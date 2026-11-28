@@ -220,6 +220,17 @@ export function cellReading(events, { censoredAsWin = false } = {}) {
     };
 }
 
+/**
+ * A non-repeat paired row's place in the counting, shared by `cells` and `detail` so that the two
+ * cannot drift (Qodo on `c95ae85`, finding 4): "cannot-respond", "across-wrap" (its input spans a
+ * loop wrap), "concordant", or "counted" (a counted discordant event).
+ */
+export function eventStatus(row, loops) {
+    if (!canRespond(row)) return "cannot-respond";
+    if (spanWrap(loops, row.record)) return "across-wrap";
+    return row.discordant ? "counted" : "concordant";
+}
+
 /** The refutation attempt: wins collapsed to distinct clip frames (a frame counts once for an arm if any of its events is that arm's win), the same sign test. */
 export function collapsedReading(events) {
     const frames = (arm) => new Set(events.filter((e) => e.arm === arm && e.cls === "win").map((e) => e.clipFrame)).size;
@@ -314,13 +325,75 @@ function marginMode() {
 
 // --- cells ------------------------------------------------------------------------------------------
 
-/** A run file's loops, the file refused unless its SHA-256 is the one `paired` read (the review's E3). */
-function loadRunLoops(runsDir, clip, schedule, seed, hashes) {
-    const name = `run-${clip}-none-s${seed}-${schedule}.json`;
-    const p = join(runsDir, name);
-    if (!existsSync(p)) fail(`${p} missing`);
-    if (hashes[name] !== sha256File(p)) fail(`${p}: not the file paired read (SHA-256)`);
-    return loopsOf(readJson(p).frames);
+/**
+ * A run file's own identity and provenance against its name (Qodo on `c95ae85`, finding 3), or null.
+ * `run-…` files are #273's runner's (`272-stage1-run`): they record clip, lever, seed and schedule,
+ * and no head, tree state or trial flag, so their provenance is the SHA-256 that `paired` recorded
+ * (the shipped arm's, checked by the reader) and nothing else. `frun-…` files are the F runs'
+ * (`280-stage1-f-run`): they also record head, clean and trial, and without `--trial` a trial or an
+ * uncommitted tree is refused.
+ */
+export function runFileRefusal(name, doc, { trial = false } = {}) {
+    const m = /^(run|frun)-([a-z]+)-([A-Za-z0-9]+)-s(\d+)-(every|device-15|device-25)\.json$/.exec(name);
+    if (!m) return `${name}: not a run file's name`;
+    const [, prefix, clip, lever, seed, schedule] = m;
+    const kind = prefix === "run" ? "272-stage1-run" : "280-stage1-f-run";
+    if (doc.kind !== kind) return `${name}: kind ${doc.kind}, not ${kind}`;
+    if (doc.clip !== clip) return `${name}: records clip ${doc.clip}`;
+    if (doc.lever !== lever) return `${name}: records lever ${doc.lever}`;
+    if (doc.seed !== +seed) return `${name}: records seed ${doc.seed}`;
+    if (doc.scheduleName !== schedule) return `${name}: records schedule ${doc.scheduleName}`;
+    if (prefix === "run" && doc.mirror !== false) return `${name}: records mirror ${doc.mirror}`;
+    if (prefix === "frun") {
+        if (typeof doc.head !== "string" || !/^[0-9a-f]{40}$/.test(doc.head)) return `${name}: records no head`;
+        if (!trial && (doc.trial !== false || doc.clean !== true)) return `${name}: a trial or an uncommitted tree (pass --trial for a trial reading)`;
+    }
+    return null;
+}
+
+/** Whether the heads the F runs record are one revision (Qodo on `c95ae85`, finding 3), or null. */
+export function revisionRefusal(heads) {
+    const set = [...new Set(heads)];
+    return set.length > 1 ? `the run files come from ${set.length} revisions (${set.map((h) => h.slice(0, 7)).join(", ")})` : null;
+}
+
+/**
+ * The one reader of run files, for `cells`, `rates` and `detail`: each file checked against its name
+ * (`runFileRefusal`), the shipped arm's `run-…-none-…` against the SHA-256 `paired` read where
+ * `hashes` is given (the review's E3), and every F run's head kept so that `revisions()` can refuse
+ * a mix. `expectHead`, where given (the head `paired` records), is the revision the F runs must share.
+ */
+function runReader(runsDir, { trial, hashes = null, expectHead = null }) {
+    const heads = [];
+    const cache = new Map();
+    const read = (prefix, clip, lever, seed, sched) => {
+        const name = `${prefix}-${clip}-${lever}-s${seed}-${sched}.json`;
+        if (cache.has(name)) return cache.get(name);
+        const p = join(runsDir, name);
+        if (!existsSync(p)) fail(`${p} missing`);
+        if (hashes && prefix === "run" && lever === "none" && hashes[name] !== sha256File(p)) fail(`${p}: not the file paired read (SHA-256)`);
+        const doc = readJson(p);
+        const why = runFileRefusal(name, doc, { trial });
+        if (why) fail(why);
+        if (prefix === "frun") heads.push(doc.head);
+        cache.set(name, doc);
+        return doc;
+    };
+    const revisions = () => {
+        const why = revisionRefusal(expectHead ? [expectHead, ...heads] : heads);
+        if (why) fail(why);
+    };
+    return { read, revisions };
+}
+
+/** A paired row's run loops, from the shipped arm's run file (through the reader), cached. */
+function runLoops(reader) {
+    const cache = new Map();
+    return (r) => {
+        const key = `${r.clip}|${r.schedule}|${r.seed}`;
+        if (!cache.has(key)) cache.set(key, loopsOf(reader.read("run", r.clip, "none", r.seed, r.schedule).frames));
+        return cache.get(key);
+    };
 }
 
 function cellsMode(toolsDir, runsDir, trial) {
@@ -335,12 +408,7 @@ function cellsMode(toolsDir, runsDir, trial) {
         if (deepById.has(r.event)) fail(`deep: event ${r.event} twice`);
         deepById.set(r.event, r);
     }
-    const loopCache = new Map();
-    const loopsFor = (r) => {
-        const key = `${r.clip}|${r.schedule}|${r.seed}`;
-        if (!loopCache.has(key)) loopCache.set(key, loadRunLoops(runsDir, r.clip, r.schedule, r.seed, P.head.inputs.files));
-        return loopCache.get(key);
-    };
+    const loopsFor = runLoops(runReader(runsDir, { trial, hashes: P.head.inputs.files }));
     const clips = ["fast", "table", "wall"];
     const cells = [];
     const usedDeep = new Set();
@@ -355,17 +423,18 @@ function cellsMode(toolsDir, runsDir, trial) {
                     const loops = loopsFor(r);
                     if (r.acrossWrap !== (loops[r.record - 1] !== loops[r.record])) fail(`${r.id}: acrossWrap ${r.acrossWrap} against the run's own loops`);
                     if (r.noVerdict) c.noVerdict++;
-                    if (!canRespond(r)) {
+                    const status = eventStatus(r, loops);
+                    if (status === "cannot-respond") {
                         if (r.discordant) fail(`${r.id}: discordant where the lever cannot respond`);
                         continue;
                     }
                     c.eligible++;
-                    if (spanWrap(loops, r.record)) {
+                    if (status === "across-wrap") {
                         c.wrapEligible++;
                         if (r.discordant) c.wrapDiscordant++;
                         continue;
                     }
-                    if (!r.discordant) continue;
+                    if (status === "concordant") continue;
                     c.discordant++;
                     const d = deepById.get(r.id);
                     if (!d) fail(`${r.id}: a counted discordant event with no deep row`);
@@ -513,17 +582,14 @@ function clipPts(file) {
 const RATE_FILES = { fast: "pinball-fast.mp4", table: "pinball-bench-table.mp4", wall: "pinball-bench.mp4" };
 function ratesMode(runsDir, trial) {
     // Every file read and checked, every figure computed, before anything is printed (the review's E2).
+    // The runner's `run-…` files record no head: here the shipped arm's is tied to the F runs' by the
+    // frame-for-frame check below, and the F runs' heads must be one revision (Qodo, finding 3).
+    const reader = runReader(runsDir, { trial });
     const out = [];
     for (const clip of ["fast", "table", "wall"]) {
         const D = loopPeriod(clipPts(RATE_FILES[clip]));
         for (const sched of SCHEDULES) {
-            const read = (prefix, lever, s) => {
-                const p = join(runsDir, `${prefix}-${clip}-${lever}-s${s}-${sched}.json`);
-                if (!existsSync(p)) fail(`${p} missing`);
-                const doc = readJson(p);
-                if (prefix === "frun" && !trial && (doc.trial || doc.clean !== true)) fail(`${p}: a trial or an uncommitted tree`);
-                return doc;
-            };
+            const read = (prefix, lever, s) => reader.read(prefix, clip, lever, s, sched);
             const base = SEEDS.map((s) => read("run", "none", s));
             const fNone = SEEDS.map((s) => read("frun", "none", s));
             base.forEach((b, i) => {
@@ -541,6 +607,7 @@ function ratesMode(runsDir, trial) {
             out.push(`| ${clip} | ${sched}${clip === "fast" && sched !== "every" ? " (modelled)" : ""} | ${sp.text} | ${V} | ${F.join(" | ")} |`);
         }
     }
+    reader.revisions();
     console.log("## The descriptive lock rate, per seed (decides nothing)\n");
     console.log("`summarizeRun(frames, { clipDurationS }).trackShare` over the run's two loops (#273's metric's definition, imported), seeds 1–8: the shipped arm's mean (s; 95% interval; range), and each lever's d = lever − shipped per seed, d̄ [95% interval]. V from #273's runner (`--levers none,V`), F0, Fs and Ffb from the F runs; the F runs' none arm is checked equal to the runner's, frame for frame.\n");
     console.log("| clip | schedule | shipped lock rate | V d̄ [interval] | F0 d̄ | Fs d̄ | Ffb d̄ |");
@@ -583,13 +650,16 @@ function detailMode(toolsDir, runsDir, trial) {
         if (why) fail(why);
         refs[clip] = ref;
     }
-    const readRun = (prefix, clip, lever, seed, sched) => {
-        const name = `${prefix}-${clip}-${lever}-s${seed}-${sched}.json`;
-        const p = join(runsDir, name);
-        if (!existsSync(p)) fail(`${p} missing`);
-        if (prefix === "run" && lever === "none" && P.head.inputs.files[name] !== sha256File(p)) fail(`${p}: not the file paired read (SHA-256)`);
-        return readJson(p);
-    };
+    // One reader (Qodo on `c95ae85`, finding 3): names, the F runs' trial and tree state, the shipped
+    // arm's SHA-256 against paired's, and the F runs' heads one revision with paired's.
+    const reader = runReader(runsDir, { trial, hashes: P.head.inputs.files, expectHead: P.head.head });
+    const readRun = reader.read;
+    const loopsFor = runLoops(reader);
+    const deepById = new Map();
+    for (const r of D.rows) {
+        if (deepById.has(r.event)) fail(`deep: event ${r.event} twice`);
+        deepById.set(r.event, r);
+    }
     const refDist = (clip, i, corners) => {
         const row = refs[clip].rows[i];
         if (row.i !== i) fail(`${clip} reference row ${i} is frame ${row.i}`);
@@ -646,8 +716,23 @@ function detailMode(toolsDir, runsDir, trial) {
     say("");
     say(`TRACK records V adds on fast \`every\`, per seed, loop 1 / loop 2: ${trackAdded.map((x, s) => `s${s + 1} ${x.join(" / ")}`).join("; ")}. Out of ${pts.length} frames a loop.\n`);
 
-    // 3. V's wins on fast every, by clip frame.
-    const wins = D.rows.filter((r) => r.clip === "fast" && r.schedule === "every" && r.lever === "V" && r.direction === "lever-kept" && r.outcome === "lasted");
+    // 3. V's wins on fast every, by clip frame: selected as `cells` counts them (Qodo on `c95ae85`,
+    // finding 4), counted events through the shared `eventStatus`, then lever-kept and classed win.
+    const wins = [];
+    for (const r of P.rows.filter((x) => x.clip === "fast" && x.schedule === "every" && x.lever === "V" && !x.repeats)) {
+        if (eventStatus(r, loopsFor(r)) !== "counted") continue;
+        const d = deepById.get(r.id);
+        if (!d) fail(`${r.id}: a counted discordant event with no deep row`);
+        if (d.direction !== r.discordant) fail(`${r.id}: the deep row's direction differs`);
+        if (d.direction !== "lever-kept") continue;
+        let cls;
+        try {
+            cls = classify(d, GROSS_MARGIN, "four");
+        } catch (e) {
+            fail(`${r.id}: ${e.message}`);
+        }
+        if (cls === "win") wins.push(d);
+    }
     const byFrame = {};
     for (const r of wins) (byFrame[r.paired.clipFrame] ??= []).push(r.seed);
     say("## V's lasting carries on fast `every`, by clip frame\n");
@@ -699,20 +784,66 @@ function detailMode(toolsDir, runsDir, trial) {
     say(`- Fs's counts per seed (age-1 steps, acted, no verdict): ${cnt("Fs").map((c, s) => `s${s + 1} ${c.age1}/${c.acted}/${c.fsNoScaledPrediction}`).join("; ")}`);
     say(`- Ffb's counts per seed (age-1 steps, acted, fell back): ${cnt("Ffb").map((c, s) => `s${s + 1} ${c.age1}/${c.acted}/${c.fellBack}`).join("; ")}`);
     say("");
+    reader.revisions();
     for (const l of out) console.log(l);
 }
 
 // --- m9 ---------------------------------------------------------------------------------------------
+
+const M9_CLIPS = ["table", "wall"];
+const M9_LEVERS = ["F0", "Fs", "Ffb"];
+
+/**
+ * Whether `m9`'s rows are unique and complete (Qodo on `c95ae85`, finding 2), or null. A state's
+ * identity is its export and record; a lever row's is its state's and its lever (a repeat-marked row
+ * keeps its own record: only its `event` names the first occurrence). Every reproduced age-1 state
+ * has exactly one row for each of F0, Fs and Ffb; no lever row belongs to a state that is absent,
+ * not at age 1 or not reproduced; and the age-1 states per clip equal the count in #278's own
+ * `m9-summary.json`, whose header must be this output's.
+ */
+export function m9Refusal(head, states, levers, summary) {
+    const sid = (r) => `${r.export}/k${r.record}`;
+    const byState = new Map();
+    for (const r of states) {
+        if (byState.has(sid(r))) return `m9: state ${sid(r)} twice`;
+        byState.set(sid(r), r);
+    }
+    const pairs = new Set();
+    for (const r of levers) {
+        if (!M9_LEVERS.includes(r.lever)) return `m9: lever row ${sid(r)} for lever ${r.lever}`;
+        const k = `${sid(r)}/${r.lever}`;
+        if (pairs.has(k)) return `m9: lever row ${k} twice`;
+        pairs.add(k);
+        const s = byState.get(sid(r));
+        if (!s) return `m9: lever row ${k} for an absent state`;
+        if (s.age !== 1 || !s.reproduced) return `m9: lever row ${k} for a state ${s.age !== 1 ? `at age ${s.age}` : "not reproduced"}`;
+    }
+    for (const s of states)
+        if (s.age === 1 && s.reproduced) for (const l of M9_LEVERS) if (!pairs.has(`${sid(s)}/${l}`)) return `m9: reproduced age-1 state ${sid(s)} has no ${l} row`;
+    if (!summary || JSON.stringify(summary.header) !== JSON.stringify(head)) return "m9: m9-summary.json's header is not this output's (another run)";
+    for (const c of M9_CLIPS) {
+        const n = states.filter((r) => r.clip === c && r.age === 1).length;
+        const want = summary.summary?.age1VerdictOnly?.[c]?.all?.states;
+        if (n !== want) return `m9: ${n} age-1 states on ${c}, m9-summary.json counts ${want}`;
+    }
+    const total = states.filter((r) => r.age === 1).length;
+    if (total !== summary.summary.age1) return `m9: ${total} age-1 states, m9-summary.json counts ${summary.summary.age1}`;
+    return null;
+}
 
 function m9Mode(toolsDir, trial) {
     const M = readJsonl(join(toolsDir, "m9", "m9.jsonl"));
     checkHead(M.head, "m9", trial);
     const states = M.rows.filter((r) => r.kind === "state");
     const levers = M.rows.filter((r) => r.kind === "lever");
+    const summaryPath = join(toolsDir, "m9", "m9-summary.json");
+    if (!existsSync(summaryPath)) fail(`${summaryPath} missing`);
+    const why = m9Refusal(M.head, states, levers, readJson(summaryPath));
+    if (why) fail(why);
     console.log(`## M9's recorded device states, as information (reproduction threshold ${REPRO_THRESHOLD} px; enters no stop condition)\n`);
     console.log("| clip | age-1 states | reproduced (kept / lost) | not reproduced | across a wrap (#278's one-hop `acrossWrap`) |");
     console.log("| --- | --- | --- | --- | --- |");
-    for (const clip of ["table", "wall"]) {
+    for (const clip of M9_CLIPS) {
         const S = states.filter((r) => r.clip === clip && r.age === 1);
         const rep = S.filter((r) => r.reproduced);
         console.log(`| ${clip} | ${S.length} | ${rep.length} (${rep.filter((r) => r.device.kept).length} / ${rep.filter((r) => !r.device.kept).length}) | ${S.length - rep.length} | ${S.filter((r) => r.acrossWrap).length} |`);
@@ -796,6 +927,44 @@ async function selfTest() {
     T("the collapse moves on six distinct frames", collapsedReading(six).moves === true);
     T("median: the middle value on an odd count", median([5, 1, 9]) === 5);
     T("median: the mean of the two middle values on an even count", median([1, 9, 5, 7]) === 6);
+    // eventStatus (Qodo, finding 4): the filter `cells` and `detail` share.
+    const loops2 = [0, 0, 0, 1, 1];
+    T("eventStatus: a lever that cannot respond", eventStatus({ lever: "V", eligible: false, record: 2, discordant: "lever-kept" }, loops2) === "cannot-respond");
+    T("eventStatus: an input across a wrap", eventStatus({ lever: "V", eligible: true, record: 3, discordant: "lever-kept" }, loops2) === "across-wrap");
+    T("eventStatus: concordant", eventStatus({ lever: "V", eligible: true, record: 2, discordant: null }, loops2) === "concordant");
+    T("eventStatus: a counted discordant event", eventStatus({ lever: "V", eligible: true, record: 2, discordant: "lever-kept" }, loops2) === "counted");
+    // m9Refusal (Qodo, finding 2): each fault refused, and a complete set passes.
+    const mHead = { kind: "278-stage1-tools", mode: "m9", head: "h" };
+    const st = (exp, record, clip, extra = {}) => ({ kind: "state", export: exp, record, clip, age: 1, reproduced: true, ...extra });
+    const lvr = (exp, record, lever, extra = {}) => ({ kind: "lever", export: exp, record, lever, event: `${exp}/k${record}/${lever}`, repeats: false, ...extra });
+    const mStates = [st("t", 1, "table"), st("t", 5, "table", { reproduced: false }), st("w", 2, "wall"), st("w", 3, "wall", { age: 2 })];
+    const all3 = (exp, record) => M9_LEVERS.map((l) => lvr(exp, record, l));
+    const mLevers = [...all3("t", 1), ...all3("w", 2)];
+    const mSum = { header: mHead, summary: { age1: 3, age1VerdictOnly: { table: { all: { states: 2 } }, wall: { all: { states: 1 } } } } };
+    T("m9: a complete, unique set passes", m9Refusal(mHead, mStates, mLevers, mSum) === null);
+    T("m9: a repeat-marked row counts as its state's row", m9Refusal(mHead, mStates, [...all3("t", 1), ...all3("w", 2).map((r) => ({ ...r, repeats: true, event: `t/k1/${r.lever}` }))], mSum) === null);
+    T("m9: a state twice is refused", /state t\/k1 twice/.test(m9Refusal(mHead, [...mStates, st("t", 1, "table")], mLevers, mSum) ?? ""));
+    T("m9: a (state, lever) row twice is refused", /lever row t\/k1\/Fs twice/.test(m9Refusal(mHead, mStates, [...mLevers, lvr("t", 1, "Fs")], mSum) ?? ""));
+    T("m9: a reproduced age-1 state without a lever's row is refused", /has no Ffb row/.test(m9Refusal(mHead, mStates, mLevers.filter((r) => !(r.export === "w" && r.lever === "Ffb")), mSum) ?? ""));
+    T("m9: a lever row for an absent state is refused", /absent state/.test(m9Refusal(mHead, mStates, [...mLevers, lvr("t", 9, "F0")], mSum) ?? ""));
+    T("m9: a lever row for a state not reproduced is refused", /not reproduced/.test(m9Refusal(mHead, mStates, [...mLevers, lvr("t", 5, "F0")], mSum) ?? ""));
+    T("m9: a lever row for a state at another age is refused", /at age 2/.test(m9Refusal(mHead, mStates, [...mLevers, lvr("w", 3, "F0")], mSum) ?? ""));
+    T("m9: a summary from another run is refused", /another run/.test(m9Refusal(mHead, mStates, mLevers, { ...mSum, header: { ...mHead, head: "other" } }) ?? ""));
+    T("m9: a per-clip count against the summary's is refused", /2 age-1 states on table, m9-summary.json counts 3/.test(m9Refusal(mHead, mStates, mLevers, { header: mHead, summary: { age1: 4, age1VerdictOnly: { table: { all: { states: 3 } }, wall: { all: { states: 1 } } } } }) ?? ""));
+    // runFileRefusal and revisionRefusal (Qodo, finding 3).
+    const H1 = "1".repeat(40);
+    const runDoc = { kind: "272-stage1-run", clip: "fast", lever: "V", seed: 3, scheduleName: "device-15", mirror: false };
+    const fDoc = { kind: "280-stage1-f-run", clip: "wall", lever: "F0", seed: 2, scheduleName: "every", head: H1, clean: true, trial: false };
+    T("run file: the runner's file matching its name passes", runFileRefusal("run-fast-V-s3-device-15.json", runDoc) === null);
+    T("run file: an F run matching its name passes", runFileRefusal("frun-wall-F0-s2-every.json", fDoc) === null);
+    T("run file: a seed that differs from the name is refused", /records seed 4/.test(runFileRefusal("run-fast-V-s3-device-15.json", { ...runDoc, seed: 4 }) ?? ""));
+    T("run file: a lever that differs from the name is refused", /records lever Fs/.test(runFileRefusal("frun-wall-F0-s2-every.json", { ...fDoc, lever: "Fs" }) ?? ""));
+    T("run file: a schedule that differs from the name is refused", /records schedule every/.test(runFileRefusal("run-fast-V-s3-device-15.json", { ...runDoc, scheduleName: "every" }) ?? ""));
+    T("run file: an F trial without --trial is refused", /a trial/.test(runFileRefusal("frun-wall-F0-s2-every.json", { ...fDoc, trial: true }) ?? ""));
+    T("run file: an F run from an uncommitted tree without --trial is refused", /a trial or an uncommitted tree/.test(runFileRefusal("frun-wall-F0-s2-every.json", { ...fDoc, clean: false }) ?? ""));
+    T("run file: an F trial with --trial passes", runFileRefusal("frun-wall-F0-s2-every.json", { ...fDoc, trial: true }, { trial: true }) === null);
+    T("revisions: one revision passes", revisionRefusal([H1, H1, H1]) === null);
+    T("revisions: two revisions mixed are refused", /2 revisions/.test(revisionRefusal([H1, "2".repeat(40), H1]) ?? ""));
     if (fails.length) {
         console.error(`self-test: ${fails.length} failed\n${fails.join("\n")}`);
         process.exit(1);

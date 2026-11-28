@@ -99,9 +99,9 @@ export const CLIP_FILES = {
     wall: "pinball-bench.mp4",
     table: "pinball-bench-table.mp4",
     cross: "pinball-tilt-cross.mp4",
-    // #280: #279's fast clip, decoded by loadClip like the others. No mode here runs it by default,
-    // and DEVICE_ACQUIRE_MS below has no entry for it: only `arms` reads that map, and #280 does not
-    // run `arms` on this clip.
+    // #280: #279's fast clip, decoded by loadClip like the others. No mode here runs it by default.
+    // `arms` refuses it on a device schedule (`deviceAcquireRefusal`), because no acquisition is
+    // recorded here: DEVICE_ACQUIRE_MS below has no entry for it.
     fast: "pinball-fast.mp4",
 };
 const LOOPS = 2;
@@ -115,6 +115,18 @@ const DEVICE_ACQUIRE_MS = { static: 36.9, wall: 20.4, table: 41.0, cross: 36.9 }
 const DEVICE_DETECT_MS = 83.2;
 const SCHEDULES = { every: { stepMs: null, label: "every frame" }, "device-15": { stepMs: 15, label: "device, 15 ms step" }, "device-25": { stepMs: 25, label: "device, 25 ms step" } };
 const RANSAC_THRESHOLD = 4;
+
+/**
+ * Why `arms` must refuse a clip on a schedule, or null (#280, Qodo on `c95ae85`, finding 1): a device
+ * schedule (`stepMs !== null`) needs the clip's acquisition time, and a clip with no
+ * DEVICE_ACQUIRE_MS entry has none recorded here. Every-frame runs read no acquisition.
+ */
+export function deviceAcquireRefusal(clipName, scheduleName) {
+    const schedule = SCHEDULES[scheduleName];
+    if (!schedule) return `--schedule: ${scheduleName}`;
+    if (schedule.stepMs !== null && !(clipName in DEVICE_ACQUIRE_MS)) return `arms: the ${clipName} clip on ${scheduleName}: no acquisition time is recorded for it here (DEVICE_ACQUIRE_MS)`;
+    return null;
+}
 
 function fail(why) {
     console.error(`262-stage1-probe: ${why}`);
@@ -223,6 +235,10 @@ function noGlobalRandom(what, run) {
 function runArms(out, clips, seeds, ratios, armNames, scheduleName) {
     const schedule = SCHEDULES[scheduleName];
     if (!schedule) fail(`--schedule: ${scheduleName}`);
+    for (const clipName of clips) {
+        const why = deviceAcquireRefusal(clipName, scheduleName);
+        if (why) fail(why);
+    }
     return (arms) => {
         for (const clipName of clips) {
             const clip = loadClip(clipName);
@@ -491,6 +507,11 @@ if (mode === "frame-hashes") {
     if (!rr) fail("check-orb needs --rreplay <dir>");
     checkOrb(out, rr);
 } else {
+    // Before any run, and before the arms are built (Qodo on `c95ae85`, finding 1).
+    if (mode === "arms") for (const c of clips) {
+        const why = deviceAcquireRefusal(c, arg("--schedule", "every"));
+        if (why) fail(why);
+    }
     const arms = await buildArms();
     if (mode === "arms") runArms(out, clips, seeds, ratios, armNames, arg("--schedule", "every"))(arms);
     else if (mode === "stateless") runStateless(out, clips, seeds, ratios, armNames, process.argv.includes("--mirror"))(arms);
