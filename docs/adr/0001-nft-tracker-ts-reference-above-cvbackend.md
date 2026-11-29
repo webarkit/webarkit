@@ -254,6 +254,28 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     maintainer's ruling of 2026-11-14.
 
   This entry changes no decision of this ADR.
+- What M12's Stage 1 — the velocity at a lock's start, V and F, on seeded
+  desktop replays of the fast, table and wall clips, on synthetic frames and
+  on M9's recorded device states — found, recorded on 2026-11-28
+  ([the probe's record](../benchmarks/2026-11-28-280-m12-stage1-probe.md),
+  [#280](https://github.com/webarkit/webarkit/issues/280)). Two facts:
+  - F, the first held step's velocity in its three forms (zero, scaled to
+    the interval it is applied over, and a zero-velocity fallback on a
+    refusal), could not be read. On the fast clip every form is void on
+    every cell: every lock its discordant events kept, whichever arm kept
+    it, was lost within 1 to 11 steps. F is deferred until a corpus where a
+    lock decided at its first held step after a fast move can last 50
+    steps, with the fast clip's device acquisition measured if the scaled
+    form is pursued, by the maintainer's ruling of 2026-11-28.
+  - V moved the fast clip's every-frame cell, 28 paired wins against 0. The
+    wins are one moment of the clip, four consecutive frames, where V locks
+    one to four frames before the shipped first step does. On the modelled
+    device schedule it lost, 0 against 8. Its carries held one wrong lock
+    where the shipped arm's held none, which excludes it by the registered
+    conditions. V stays deferred under its condition of 2026-11-14: the fast
+    clip supplies fast motion, not ground truth.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 
