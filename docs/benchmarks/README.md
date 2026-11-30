@@ -6169,6 +6169,18 @@ hashes the same. R-replay's frames are decoded, and it does not.
   is v24.18.0, silently. Run every `node` command from the root
   (`CONTRIBUTING.md`, "Testing").
 
-**Not yet known:** whether the desktop's difference is in decoding, and on
-which clip and frame. That needs the desktop's frame hashes, written beside
-#270's and compared with them; #271 stays open for it.
+**The difference is not in decoding** (#271, on the desktop at `33d56bf`).
+The desktop's decoded frames,
+[`2026-11-30-271-frame-hashes-desktop.txt`](./2026-11-30-271-frame-hashes-desktop.txt),
+are byte-identical to `nitro-walt`'s on all four clips: `pinball-static.mp4`
+(363 frames), `pinball-bench.mp4` (298), `pinball-bench-table.mp4` (267)
+and `pinball-tilt-cross.mp4` (417). Every clip's aggregate is equal, and no
+frame differs. The desktop's R-replay,
+[`2026-11-30-271-rreplay-desktop.txt`](./2026-11-30-271-rreplay-desktop.txt),
+is `98323f06…` again, from a clean tree. Of its 19 outputs, 18 are equal to
+`nitro-walt`'s, among them the `def/` and `ext/` replays of the static, wall
+and table clips. One differs: `seq.stdout`, the `--sequence` replay of the
+wall clip against `2026-10-13-tab9-m4-preflight-sync-wall.json`
+(`5fd8ad38…` on the desktop, `a25e3be6…` on `nitro-walt`). This record does
+not locate the cause. The two machines' CPUs and ffmpeg builds differ, but
+nothing here tests either.
