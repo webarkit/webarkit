@@ -691,6 +691,22 @@ the same reason `startAtSeconds` does.
   [#279](https://github.com/webarkit/webarkit/issues/279), fast moves and the
   locks that start after them. SHA-256
   `af8d3cfe9d6256bab13d3688284033b4591d49e54158427ea1882e9958aa3dbb`.
+- **`pinball-distance.mp4`** — 49.52s (49.517978), 1280×720, 1486 frames, ~4.7
+  MB (4,718,079 bytes). The printed target taped to a white cabinet door, the
+  tablet hand-held, nearly frontal and centred, moved from close to far and back
+  twice: the footage for [#289](https://github.com/webarkit/webarkit/issues/289),
+  the target's size in the image. SHA-256
+  `5fd99a80a1a00c654c1b00ecf7d173141b08361ec75f0efe2692886b5a47e040`.
+- **`pinball-edge.mp4`** — 37.85s (37.854900), 1280×720, 1136 frames, ~3.6 MB
+  (3,580,166 bytes). The same scene, the target held against the frame's right
+  edge at changing size, touching it on some frames: #289's footage for the
+  target against the frame's edge. SHA-256
+  `515139010d011957f3a306156494518981877962b1814ce60115fd6f6f41aa02`.
+- **`pinball-fast-locked.mp4`** — 30.16s (30.157389), 1280×720, 905 frames,
+  ~3.4 MB (3,358,202 bytes). The same scene, the tablet moved fast with pauses,
+  as in `pinball-fast.mp4`, with the camera's exposure locked: #289's footage
+  for fast moves at a steady exposure. SHA-256
+  `a8918b3411de9b639c54bb3c629105fff896edae1835f71ec6bf5e02fdc9dd63`.
 
 The first two are re-encoded from a phone-captured original with `-an` (audio dropped;
 nothing here reads it) and `-crf 28` (visually lossless at this content and
@@ -837,6 +853,60 @@ ffmpeg -copyts -i fast.mp4 -an -map_metadata -1 -fps_mode passthrough -enc_time_
   17.96 limit); per-frame luma PSNR median 44.67 dB, minimum 42.89 dB, SSIM median
   0.9909. The criteria are the maintainer's, fixed on 2026-11-27 before any
   encode was read. The encode is deterministic: a second run gave the same bytes.
+
+`pinball-distance.mp4`, `pinball-edge.mp4` and `pinball-fast-locked.mp4` were
+recorded on 2026-12-09 on the same Tab_9_WiFi, with the same app and settings as
+`pinball-fast.mp4`, for [#289](https://github.com/webarkit/webarkit/issues/289).
+The exposure was locked with Open Camera's exposure lock in `fast-locked` only,
+and automatic in the other two; the shutter time is not known. The backdrop is a
+white cabinet with vertical seams between its doors, not a plain wall. Their
+sources are the session's committed copies in artoolkit-nft-bench, in
+`data/videos/tab9-2026-12-09/` at the merge commit of its PR #28,
+`70620176c0839867191b61938341d8deb42a23bf` (the camera originals, their audio,
+metadata, CRF 18 re-encodes and the session's limits are described in that
+folder's `README.md`; the originals are kept outside every repository):
+
+| Clip                      | Source            | Bytes      | SHA-256                                                            |
+| ------------------------- | ----------------- | ---------- | ------------------------------------------------------------------ |
+| `pinball-distance.mp4`    | `distance.mp4`    | 11,289,949 | `dba93cff48ffe6af8aeccde10b0d65b9187659ffa68c2c18caa50e3d52c5da6c` |
+| `pinball-edge.mp4`        | `edge.mp4`        | 8,455,244  | `00bcf274cb4dd41941fc6c2587fd29d4bf8be8bd6561874ed7ef69a9658f9886` |
+| `pinball-fast-locked.mp4` | `fast-locked.mp4` | 13,799,686 | `a94ecff3cd759e662ba7173fb20b19d0414f261f1fb3fb1c3cac378f52be897d` |
+
+The page's dropdown offers them after `pinball-fast.mp4`, the pose demo's
+source list too, and `?clip=` takes them; `scripts/replay-clips.mjs` reads each
+only through a form of its own, `--clips distance`, `--clips edge` and `--clips
+fast-locked`, whose device schedules borrow the wall clip's acquisition
+(`SESSION_2026_12_09_BORROWED_ACQUIRE_MS`), not measured. They are encoded with
+ffmpeg 9.0.2 by `pinball-fast.mp4`'s command:
+
+```bash
+# pinball-<clip>.mp4 -- from artoolkit-nft-bench's data/videos/tab9-2026-12-09/<clip>.mp4 at 7062017
+ffmpeg -copyts -i <clip>.mp4 -an -map_metadata -1 -fps_mode passthrough -enc_time_base demux -video_track_timescale 90000 -c:v libx264 -preset medium -crf 28 -movflags +faststart videos/pinball-<clip>.mp4
+```
+
+- **1280×720, not the processing size,** for the reasons `pinball-fast.mp4`'s
+  entry gives. The segmented references are made at full size, on the sources
+  ([`docs/benchmarks/2026-12-09-289-reference-m13-clips.md`](../docs/benchmarks/2026-12-09-289-reference-m13-clips.md)).
+  No `-vf`: the sources are 1280×720, yuv420p, with no rotation tag.
+- **The timestamps are the sources', exactly:** the first frame at 0 ticks of
+  90 kHz in `distance`, 126 (0.001400 s) in `edge` and 774 (0.008600 s) in
+  `fast-locked`, as the sources have them.
+- **CRF 28, the first tried, for all three**, checked with
+  `scripts/verify_encode.py poster <clip>.mp4 videos/pinball-<clip>.mp4
+--tol-frac 0.02 --psnr-median 38 --psnr-min 34 --ssim-median 0.95` from
+  artoolkit-nft-bench at `7062017`, read-only. The criteria are the maintainer's,
+  fixed in #289's brief before any encode was read; CRF 28 passed on each, so 26,
+  24 and 22 were not tried:
+
+    | Clip          | Frames, timestamps | `segment.py` acceptance differs | PSNR median / min (dB) | SSIM median |
+    | ------------- | ------------------ | ------------------------------- | ---------------------- | ----------- |
+    | `distance`    | 1486, identical    | 1 frame (#11), limit 29.72      | 43.59 / 37.90          | 0.9938      |
+    | `edge`        | 1136, identical    | 0 frames, limit 22.72           | 42.80 / 39.65          | 0.9936      |
+    | `fast-locked` | 905, identical     | 0 frames, limit 18.10           | 41.19 / 38.77          | 0.9903      |
+
+    The encodes are deterministic: a second run gave the same bytes. The corners
+    the two files' segmentations give, per corner, are reported beside the static
+    noise floor in the reference record, not as a criterion.
 
 `pinball-bench.mp4` has an [ADR-0001](../docs/adr/0001-nft-tracker-ts-reference-above-cvbackend.md)
 action item 6 baseline measured against it, run **on** the reference device
