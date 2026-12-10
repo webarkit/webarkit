@@ -231,6 +231,7 @@ const counted = (r) => !r.repeats && !r.spanWrap;
 
 // --- modes -------------------------------------------------------------------------------------
 
+export const resultOf = ({ trackerTimings, ...rest }) => rest;
 function identityMode() {
     const dir = arg("--runs", null) ?? fail("identity needs --runs");
     const files = readdirSync(dir).filter((n) => /^run-.*-none-s\d+-device-15\.json$/.test(n));
@@ -239,7 +240,8 @@ function identityMode() {
         const clip = /^run-(.*)-none-s\d+-device-15\.json$/.exec(n)[1];
         const a = JSON.parse(readFileSync(join(dir, n), "utf8"));
         const b = JSON.parse(readFileSync(join(dir, n.replace("device-15", "device-25")), "utf8"));
-        const same = JSON.stringify([a.frames, a.steps]) === JSON.stringify([b.frames, b.steps]);
+        // `trackerTimings` is the tracker's wall-clock timing on this machine, not a result: left out (corrected after the registration, the probe file says why).
+        const same = JSON.stringify([a.frames.map(resultOf), a.steps]) === JSON.stringify([b.frames.map(resultOf), b.steps]);
         (byClip[clip] ??= []).push(same);
     }
     for (const [clip, s] of Object.entries(byClip)) console.log(`${clip}: device-15 and device-25 identical on ${s.filter(Boolean).length} of ${s.length} seeds -> ${s.every(Boolean) ? "one device cell (modelled)" : "two device cells (modelled)"}`);
@@ -412,6 +414,7 @@ function selfTest() {
     T("conditions: moves on events only is not keeps more", !conditions([{ clip: "fast", reading: { ...mv, movesMoments: false } }]).keepsMore);
     T("conditions: a control moving down is against", conditions([{ clip: "table", reading: { ...nm, movesDown: true } }]).controlAgainst);
     T("conditions: a control cell is not deciding", !conditions([{ clip: "table", reading: mv }]).keepsMore);
+    T("identity ignores only the measured timings", JSON.stringify(resultOf({ trackerTimings: { a: 1 }, H: [1] })) === JSON.stringify({ H: [1] }));
     T("the deciding and control clips", DECIDING.length === 4 && CONTROLS.join() === "table,wall");
     if (fails.length) {
         console.error(`self-test: ${fails.length} failed\n${fails.join("\n")}`);
