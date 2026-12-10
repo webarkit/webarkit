@@ -802,7 +802,7 @@ function replayExternal({
     // The one job the policy allows, while it is in flight or held: what the
     // worker will answer, and when.
     let pending = null;
-    for (let k = 0; k < times.length;) {
+    for (let k = 0; k < times.length; ) {
         const i = k % pts.length;
         const timestampMs = times[k] * 1000;
         if (policy.inFlight && times[k] >= pending.readyS) policy.arrive(pending.detection);

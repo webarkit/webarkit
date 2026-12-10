@@ -66,11 +66,11 @@ and orders the corners as `segment_bank` does. Here they happen to equal.
 On `edge`, the poster touches the frame's edge in one run of the reference: frames 595–607 (19.828–20.228 s), 13 frames, all
 rejected `touches-border`, so the reference has no corners there. No accepted frame of any of the three clips has a corner
 within 2 processing px of the frame's edge. On `edge`'s accepted frames, the distance from the poster's right side to the
-frame's right edge is at least 2.45 processing px, with a median of 18.06. The chat's checks on the originals, in
-artoolkit-nft-bench's session README, put the touches or near-touches at about 14, 17, 19.8–20.2, 32 and 37 s, on frames
+frame's right edge is at least 2.45 processing px, with a median of 18.06. artoolkit-nft-bench's session README at `7062017`, in
+its checks on the originals, puts the touches or near-touches at about 14, 17, 19.8–20.2, 32 and 37 s, on frames
 sampled at 640×360 by another segmentation; only the run at 19.8–20.2 s is a touch for `segment.py` at 1280×720.
 
-`distance`'s rejections are the clip's two ends, where the poster is closest and touches the frame's top edge (the chat's
+`distance`'s rejections are the clip's two ends, where the poster is closest and touches the frame's top edge (that README's
 checks: about 0.3–0.5 s and 49.5 s).
 
 ## `fast-locked`: exposure locked, shutter unknown

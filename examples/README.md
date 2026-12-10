@@ -896,17 +896,32 @@ ffmpeg -copyts -i <clip>.mp4 -an -map_metadata -1 -fps_mode passthrough -enc_tim
 --tol-frac 0.02 --psnr-median 38 --psnr-min 34 --ssim-median 0.95` from
   artoolkit-nft-bench at `7062017`, read-only. The criteria are the maintainer's,
   fixed in #289's brief before any encode was read; CRF 28 passed on each, so 26,
-  24 and 22 were not tried:
+  24 and 22 were not tried. The encodes are deterministic: a second run gave the
+  same bytes.
 
-    | Clip          | Frames, timestamps | `segment.py` acceptance differs | PSNR median / min (dB) | SSIM median |
-    | ------------- | ------------------ | ------------------------------- | ---------------------- | ----------- |
-    | `distance`    | 1486, identical    | 1 frame (#11), limit 29.72      | 43.59 / 37.90          | 0.9938      |
-    | `edge`        | 1136, identical    | 0 frames, limit 22.72           | 42.80 / 39.65          | 0.9936      |
-    | `fast-locked` | 905, identical     | 0 frames, limit 18.10           | 41.19 / 38.77          | 0.9903      |
+| Clip          | Frames, timestamps | `segment.py` acceptance differs | PSNR median / min (dB) | SSIM median |
+| ------------- | ------------------ | ------------------------------- | ---------------------- | ----------- |
+| `distance`    | 1486, identical    | 1 frame (#11), limit 29.72      | 43.59 / 37.90          | 0.9938      |
+| `edge`        | 1136, identical    | 0 frames, limit 22.72           | 42.80 / 39.65          | 0.9936      |
+| `fast-locked` | 905, identical     | 0 frames, limit 18.10           | 41.19 / 38.77          | 0.9903      |
 
-    The encodes are deterministic: a second run gave the same bytes. The corners
-    the two files' segmentations give, per corner, are reported beside the static
-    noise floor in the reference record, not as a criterion.
+The corners `segment_quad` gives on the encode against those it gives on the
+source, on frames both accept, per corner, median / p99, px at 1280×720, beside
+the noise floor of 2026-11-26's `static-tripod` (the original's own
+frame-to-frame corner movement, from artoolkit-nft-bench's
+`data/videos/tab9-2026-11-26/README.md`). Reported by `verify_encode.py`, not a
+criterion:
+
+| Clip                         | Frames | TL          | TR          | BR          | BL          |
+| ---------------------------- | ------ | ----------- | ----------- | ----------- | ----------- |
+| `distance`                   | 1477   | 0.15 / 2.61 | 0.13 / 0.50 | 0.13 / 0.45 | 0.17 / 8.32 |
+| `edge`                       | 1123   | 0.14 / 0.48 | 0.09 / 0.34 | 0.10 / 0.31 | 0.17 / 0.64 |
+| `fast-locked`                | 905    | 0.16 / 0.53 | 0.14 / 0.53 | 0.13 / 0.47 | 0.16 / 0.52 |
+| `static-tripod`, noise floor | 413    | 0.34 / 1.28 | 0.25 / 1.20 | 1.29 / 8.16 | 0.57 / 2.28 |
+
+The medians are below the noise floor's on every corner. `distance`'s TL and BL
+p99s, 2.61 and 8.32 px, are its largest; how many frames carry them was not
+checked.
 
 `pinball-bench.mp4` has an [ADR-0001](../docs/adr/0001-nft-tracker-ts-reference-above-cvbackend.md)
 action item 6 baseline measured against it, run **on** the reference device
