@@ -23,6 +23,13 @@ release pull request's body and the GitHub Release's notes.
   acquisition, not measured; the default runs and `--external` read the clips they did.
   `check:page` runs it through `?clip=` to an export
   ([#279](https://github.com/webarkit/webarkit/issues/279)).
+- The bench page offers the Tab 9's three clips of 2026-12-09 at 1280×720, after
+  `pinball-fast.mp4`: `pinball-distance.mp4`, `pinball-edge.mp4` and `pinball-fast-locked.mp4`,
+  and `?clip=` takes them; the pose demo's source list offers them too.
+  `scripts/replay-clips.mjs` reads each through a form of its own, `--clips distance`, `--clips
+edge` and `--clips fast-locked`; their device schedules borrow the wall clip's acquisition, not
+  measured; the default runs and `--external` read the clips they did. `check:page` runs each
+  through `?clip=` to an export ([#289](https://github.com/webarkit/webarkit/issues/289)).
 
 ## [0.9.1] - 2026-11-15
 

@@ -38,6 +38,9 @@
  *     node scripts/replay-clips.mjs --transfer <dir> [--seed <n>] [--out <dir>]
  *     node scripts/replay-clips.mjs --clips tilt [--seed <n>] [--out <dir>]
  *     node scripts/replay-clips.mjs --clips fast [--seed <n>] [--out <dir>]
+ *     node scripts/replay-clips.mjs --clips distance [--seed <n>] [--out <dir>]
+ *     node scripts/replay-clips.mjs --clips edge [--seed <n>] [--out <dir>]
+ *     node scripts/replay-clips.mjs --clips fast-locked [--seed <n>] [--out <dir>]
  *
  * Every form takes `--seed <n>` and, with it, `--seed-policy <run|frame>`
  * (default `frame`); see the tuning rounds below.
@@ -232,6 +235,13 @@
  * hold either, for the same reason: the same three schedules and loops. Its device schedules model an
  * acquisition **borrowed from the wall clip, not measured**, `FAST_BORROWED_ACQUIRE_MS`: the fast
  * clip is 1280×720 landscape, as the wall clip is, and every such export's `schedule` says so.
+ *
+ * **The Tab 9 clips of 2026-12-09** (#289). `--clips distance`, `--clips edge` and `--clips
+ * fast-locked` are three more forms of the same kind, one clip each, on `DISTANCE_CLIPS`,
+ * `EDGE_CLIPS` and `FAST_LOCKED_CLIPS`, which `CLIPS` does not hold, for the same reason. Their
+ * device schedules model an acquisition **borrowed from the wall clip, not measured**, one shared
+ * constant, `SESSION_2026_12_09_BORROWED_ACQUIRE_MS`: all three are 1280×720 landscape, as the wall
+ * clip is, and every such export's `schedule` says so.
  */
 
 import { execFileSync } from "node:child_process";
@@ -282,6 +292,10 @@ const CLIPS = ["pinball-static.mp4", "pinball-bench.mp4", "pinball-bench-table.m
 const TILT_CLIPS = ["pinball-tilt-cross.mp4", "pinball-tilt-mid.mp4", "pinball-tilt-sweep.mp4"];
 /** `--clips fast`'s clip, read by that form alone (#279). */
 const FAST_CLIPS = ["pinball-fast.mp4"];
+/** `--clips distance`'s, `--clips edge`'s and `--clips fast-locked`'s clip, each read by its form alone (#289). */
+const DISTANCE_CLIPS = ["pinball-distance.mp4"];
+const EDGE_CLIPS = ["pinball-edge.mp4"];
+const FAST_LOCKED_CLIPS = ["pinball-fast-locked.mp4"];
 /**
  * acquire + gray p50 on Tab_9_WiFi (docs/benchmarks/README.md): the wall clip
  * 18.9 + 1.5 ms (2026-09-19); the static and table clips 35.9–36.0 + 0.9 and
@@ -317,6 +331,13 @@ const TILT_BORROWED_ACQUIRE_MS = 36.9;
  * whose size and orientation (1280×720, landscape) the fast clip shares, not measured.
  */
 const FAST_BORROWED_ACQUIRE_MS = 20.4;
+/**
+ * The device schedules' acquisition of three forms, `--clips distance`, `--clips edge` and
+ * `--clips fast-locked` (#289): BORROWED from `DEVICE_ACQUIRE_MS`'s wall clip, whose size and
+ * orientation (1280×720, landscape) the three clips share, not measured. One constant for the
+ * three, since the three borrow the same value for the same reason.
+ */
+const SESSION_2026_12_09_BORROWED_ACQUIRE_MS = 20.4;
 /** The `--clips` forms: each one's clips, its borrowed acquisition and the clip it is borrowed from. */
 const CLIP_FORMS = {
     tilt: {
@@ -329,6 +350,24 @@ const CLIP_FORMS = {
         title: "the fast clip",
         clips: FAST_CLIPS,
         acquireMs: FAST_BORROWED_ACQUIRE_MS,
+        from: "the wall clip's",
+    },
+    distance: {
+        title: "the distance clip",
+        clips: DISTANCE_CLIPS,
+        acquireMs: SESSION_2026_12_09_BORROWED_ACQUIRE_MS,
+        from: "the wall clip's",
+    },
+    edge: {
+        title: "the edge clip",
+        clips: EDGE_CLIPS,
+        acquireMs: SESSION_2026_12_09_BORROWED_ACQUIRE_MS,
+        from: "the wall clip's",
+    },
+    "fast-locked": {
+        title: "the fast-locked clip",
+        clips: FAST_LOCKED_CLIPS,
+        acquireMs: SESSION_2026_12_09_BORROWED_ACQUIRE_MS,
         from: "the wall clip's",
     },
 };
@@ -495,7 +534,7 @@ if (TRANSFER_DIR !== null) {
 const CLIPS_FORM = arg("--clips");
 if (CLIPS_FORM !== null) {
     if (!Object.hasOwn(CLIP_FORMS, CLIPS_FORM))
-        usage(`--clips expects tilt or fast, got "${CLIPS_FORM}"`);
+        usage(`--clips expects ${Object.keys(CLIP_FORMS).join(", ")}, got "${CLIPS_FORM}"`);
     // Each of these is a form of its own, or a setting of one that `--clips` does not run.
     for (const flag of ["--external", "--sequence", "--transfer", "--device-ratio"]) {
         if (arg(flag) !== null)
@@ -1121,7 +1160,7 @@ async function externalArms() {
 }
 
 /**
- * `--clips tilt` and `--clips fast`: the three schedules on each of the form's clips
+ * `--clips tilt`, `fast`, `distance`, `edge` and `fast-locked`: the three schedules on each of the form's clips
  * (`CLIP_FORMS`), over `M3_LOOPS` loops with the summary read over the counted ones, as
  * `--external`'s synchronous arms are.
  */

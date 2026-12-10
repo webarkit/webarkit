@@ -34,6 +34,7 @@
  *     node docs/benchmarks/2026-11-21-277-segmented-reference.mjs segment --nftbench <artoolkit-nft-bench clone> --python <python> --runs <dir> [--write <dir>] [--figures <file>]
  *     node docs/benchmarks/2026-11-21-277-segmented-reference.mjs compare --replays <dir> [--figures <file>]
  *     node docs/benchmarks/2026-11-21-277-segmented-reference.mjs segment --clip fast --nftbench <artoolkit-nft-bench clone> --python <python> --runs <dir> [--write <dir>] [--figures <file>]
+ *     node docs/benchmarks/2026-11-21-277-segmented-reference.mjs segment --clip <distance|edge|fast-locked> --nftbench <artoolkit-nft-bench clone> --python <python> --runs <dir> [--write <dir>] [--figures <file>]
  *
  * Run from the repository root, after `npm run build`; ffmpeg and ffprobe on PATH.
  *
@@ -74,6 +75,17 @@
  *   wall's bench file is artoolkit-nft-bench's byte for byte, the fast clip's is a CRF 28 encode of
  *   artoolkit-nft-bench's, and #279's brief names that source as the file to segment.
  *
+ * - **segment --clip distance | edge | fast-locked** (#289): the same method as `--clip fast`, on
+ *   the Tab 9 clips of 2026-12-09, `examples/videos/pinball-<clip>.mp4`, one entry of
+ *   `SESSION_CLIPS` each. Each reference is segmented at 1280x720 on the file the bench clip was
+ *   encoded from, artoolkit-nft-bench's `data/videos/tab9-2026-12-09/<clip>.mp4` at the merge
+ *   commit of its PR #28, read with `git cat-file` and refused unless its SHA-256 is the entry's,
+ *   and scaled to the bench's processing pixels; the bench clip at the processing size is the check,
+ *   refused unless it hashes as the entry's `benchSha256` and has its source's frame times. The
+ *   overlays go into `<runs>/overlay-<clip>/`. `compare` reads none of them: a comparison with the
+ *   tracker on these clips is #290's. `segment` without `--clip`, and `--clip fast`, run exactly
+ *   as before.
+ *
  * Every refusal exits 1.
  */
 
@@ -110,14 +122,63 @@ export const FAST = {
     commit: "46bd6d6128f28884c5088bc56e70cb4b9f4d2cfb",
     path: "data/videos/tab9-2026-11-26/fast.mp4",
     sha256: "6120c7a35bb3bf37ab2677f9fb449e3cb4e7cb8abdc47edd6b8e84aaf8141915",
+    issue: "#279",
+    reference: "2026-11-27-279-reference-fast.json",
+    record: "2026-11-27-279-reference-fast.md",
+};
+/** artoolkit-nft-bench's PR #28's merge commit: the Tab 9 session of 2026-12-09 (#289). */
+const SESSION_2026_12_09 = "70620176c0839867191b61938341d8deb42a23bf";
+/**
+ * The clips `segment --clip <name>` reads, each alone: #279's fast clip, and #289's three clips of
+ * 2026-12-09, each with the bench's file and the file it was encoded from, both SHA-256, the
+ * reference file it writes and the record that describes it.
+ */
+export const SESSION_CLIPS = {
+    fast: FAST,
+    distance: {
+        clip: "distance",
+        file: "pinball-distance.mp4",
+        benchSha256: "5fd99a80a1a00c654c1b00ecf7d173141b08361ec75f0efe2692886b5a47e040",
+        commit: SESSION_2026_12_09,
+        path: "data/videos/tab9-2026-12-09/distance.mp4",
+        sha256: "dba93cff48ffe6af8aeccde10b0d65b9187659ffa68c2c18caa50e3d52c5da6c",
+        issue: "#289",
+        reference: "2026-12-09-289-reference-distance.json",
+        record: "2026-12-09-289-reference-m13-clips.md",
+    },
+    edge: {
+        clip: "edge",
+        file: "pinball-edge.mp4",
+        benchSha256: "515139010d011957f3a306156494518981877962b1814ce60115fd6f6f41aa02",
+        commit: SESSION_2026_12_09,
+        path: "data/videos/tab9-2026-12-09/edge.mp4",
+        sha256: "00bcf274cb4dd41941fc6c2587fd29d4bf8be8bd6561874ed7ef69a9658f9886",
+        issue: "#289",
+        reference: "2026-12-09-289-reference-edge.json",
+        record: "2026-12-09-289-reference-m13-clips.md",
+    },
+    "fast-locked": {
+        clip: "fast-locked",
+        file: "pinball-fast-locked.mp4",
+        benchSha256: "a8918b3411de9b639c54bb3c629105fff896edae1835f71ec6bf5e02fdc9dd63",
+        commit: SESSION_2026_12_09,
+        path: "data/videos/tab9-2026-12-09/fast-locked.mp4",
+        sha256: "a94ecff3cd759e662ba7173fb20b19d0414f261f1fb3fb1c3cac378f52be897d",
+        issue: "#289",
+        reference: "2026-12-09-289-reference-fast-locked.json",
+        record: "2026-12-09-289-reference-m13-clips.md",
+    },
 };
 /** The committed reference files and their SHA-256: `compare` refuses any other bytes. */
 export const referenceFile = (clip) =>
-    clip === FAST.clip ? "2026-11-27-279-reference-fast.json" : `2026-11-21-277-reference-${clip}.json`;
+    Object.hasOwn(SESSION_CLIPS, clip) ? SESSION_CLIPS[clip].reference : `2026-11-21-277-reference-${clip}.json`;
 export const REFERENCE_SHA256 = {
     wall: "7a8ba4c3b5e9a925646b8707a97b08da2dfacf7518ab070d2438476ea5d8d4e1",
     table: "062ee5aa4639a8d6b263c3f765418ba327b67d1efcf6fd8bba31d0584923168b",
     fast: "c7f671812a27bd5094eedf7a7766b99f1697f10e127e5cf481326669b222a8d3",
+    distance: "dfe8b92ab985cb8af30f53e529cfb73b9261e22b9e1cea1775cb1c27c5bfbfd1",
+    edge: "c19385d3aa2e0fbe5dc990db15b64769c74176a38d61e442b172e2f37a414757",
+    "fast-locked": "098fca7f1a917ee3dcfe5a263786a7a689337df316a9472745a70b61da0d2ce7",
 };
 /**
  * The size each clip's reference is segmented at. The brief said the processing size; on the wall
@@ -276,7 +337,7 @@ function selfTest() {
     // copy with one byte changed is refused.
     const tmp = mkdtempSync(join(tmpdir(), "277-self-test-"));
     try {
-        for (const clip of [...Object.keys(CLIPS), FAST.clip]) {
+        for (const clip of [...Object.keys(CLIPS), ...Object.keys(SESSION_CLIPS)]) {
             const loaded = loadReferenceFrom(HERE, clip);
             T(`the committed ${referenceFile(clip)} hashes as recorded`, !loaded.why);
             if (!loaded.why) T(`the committed ${referenceFile(clip)} has one row per frame`, loaded.ref.rows.length === loaded.ref.frames);
@@ -445,8 +506,8 @@ function agreement(a, b) {
 async function segmentMode() {
     const only = arg("--clip", null);
     if (only !== null) {
-        if (only !== FAST.clip) fail(`--clip takes ${FAST.clip}, got ${JSON.stringify(only)}`);
-        return segmentFast();
+        if (!Object.hasOwn(SESSION_CLIPS, only)) fail(`--clip takes ${Object.keys(SESSION_CLIPS).join(", ")}, got ${JSON.stringify(only)}`);
+        return segmentSession(SESSION_CLIPS[only]);
     }
     const clone = arg("--nftbench", null);
     const python = arg("--python", null);
@@ -559,10 +620,11 @@ async function segmentMode() {
 }
 
 /**
- * `segment --clip fast`: the fast clip's reference, segmented at its source's 1280x720 and scaled to
- * the bench clip's processing size; the bench clip itself at the processing size is the check.
+ * `segment --clip <name>`: a session clip's reference (`SESSION_CLIPS`), segmented at its source's
+ * 1280x720 and scaled to the bench clip's processing size; the bench clip itself at the processing
+ * size is the check. `spec` is the clip's entry; on `fast` the output is what it was before #289.
  */
-async function segmentFast() {
+async function segmentSession(spec) {
     const clone = arg("--nftbench", null);
     const python = arg("--python", null);
     const runs = arg("--runs", null);
@@ -577,19 +639,19 @@ async function segmentFast() {
         out.push(s);
         console.log(s);
     };
-    const rel = `examples/videos/${FAST.file}`;
+    const rel = `examples/videos/${spec.file}`;
     const benchPath = join(ROOT, rel);
     const bench = readFileSync(benchPath);
-    if (sha256(bench) !== FAST.benchSha256) fail(`${rel}: SHA-256 ${sha256(bench)}, recorded ${FAST.benchSha256}`);
+    if (sha256(bench) !== spec.benchSha256) fail(`${rel}: SHA-256 ${sha256(bench)}, recorded ${spec.benchSha256}`);
     // The source, from git's object store at the commit: the clone's tree is not read.
-    const theirs = git("cat-file", "blob", `${FAST.commit}:${FAST.path}`);
-    if (sha256(theirs) !== FAST.sha256) fail(`${FAST.path} at ${FAST.commit}: SHA-256 ${sha256(theirs)}, recorded ${FAST.sha256}`);
-    const sourceDir = join(runs, `nftbench-${FAST.commit.slice(0, 7)}`);
+    const theirs = git("cat-file", "blob", `${spec.commit}:${spec.path}`);
+    if (sha256(theirs) !== spec.sha256) fail(`${spec.path} at ${spec.commit}: SHA-256 ${sha256(theirs)}, recorded ${spec.sha256}`);
+    const sourceDir = join(runs, `nftbench-${spec.commit.slice(0, 7)}`);
     mkdirSync(sourceDir, { recursive: true });
-    const sourcePath = join(sourceDir, "fast.mp4");
+    const sourcePath = join(sourceDir, `${spec.clip}.mp4`);
     writeFileSync(sourcePath, theirs);
-    if (sha256(readFileSync(sourcePath)) !== FAST.sha256) fail(`${sourcePath}: the bytes written are not ${FAST.path}`);
-    say(`fast: ${FAST.path} at ${FAST.commit.slice(0, 7)} (SHA-256 ${FAST.sha256}), encoded into ${rel} (SHA-256 ${FAST.benchSha256})`);
+    if (sha256(readFileSync(sourcePath)) !== spec.sha256) fail(`${sourcePath}: the bytes written are not ${spec.path}`);
+    say(`${spec.clip}: ${spec.path} at ${spec.commit.slice(0, 7)} (SHA-256 ${spec.sha256}), encoded into ${rel} (SHA-256 ${spec.benchSha256})`);
     const source = probeClip(sourcePath);
     const { width: bw, height: bh, pts } = probeClip(benchPath);
     if (source.width !== bw || source.height !== bh) fail(`${rel} is ${bw}x${bh}, its source ${source.width}x${source.height}`);
@@ -597,23 +659,23 @@ async function segmentFast() {
     say(`  ${pts.length} frames, the same frame times in both`);
     const { width: w, height: h } = fitSize(bw, bh, PAGE_PROCESSING_BOX.width, PAGE_PROCESSING_BOX.height);
     const sizes = {
-        source: { path: sourcePath, rel: `${FAST.path} at ${FAST.commit.slice(0, 7)}`, w: bw, h: bh, scale: false },
+        source: { path: sourcePath, rel: `${spec.path} at ${spec.commit.slice(0, 7)}`, w: bw, h: bh, scale: false },
         processing: { path: benchPath, rel, w, h, scale: true },
     };
     const seg = {};
     for (const [name, s] of Object.entries(sizes)) {
-        const overlayDir = name === "source" ? join(runs, "overlay-fast") : null;
+        const overlayDir = name === "source" ? join(runs, `overlay-${spec.clip}`) : null;
         if (overlayDir) mkdirSync(overlayDir, { recursive: true });
         const lines = await runDriver({ python, pythonPath, path: s.path, w: s.w, h: s.h, scale: s.scale, overlayDir, frameCount: pts.length, overlayScale: 1 });
-        const { head, rows } = parseDriver(lines, pts.length, `fast ${s.w}x${s.h}`, pythonPath);
-        writeFileSync(join(runs, `segment-fast-${s.w}x${s.h}.jsonl`), lines.map((l) => JSON.stringify(l)).join("\n") + "\n");
+        const { head, rows } = parseDriver(lines, pts.length, `${spec.clip} ${s.w}x${s.h}`, pythonPath);
+        writeFileSync(join(runs, `segment-${spec.clip}-${s.w}x${s.h}.jsonl`), lines.map((l) => JSON.stringify(l)).join("\n") + "\n");
         const inProcessing = rows.map((r) => ({
             ...r,
             corners: r.corners ? r.corners.map(([x, y]) => [toProcessing(x, s.w, w), toProcessing(y, s.h, h)]) : null,
         }));
         seg[name] = { head, rows: inProcessing };
         const acc = rows.filter((r) => r.accepted).length;
-        say(`fast at ${s.w}x${s.h}, ${s.rel}${name === "source" ? " (the reference's basis)" : " (check)"}: ${acc} of ${rows.length} accepted, rejected ${JSON.stringify(rejectedCounts(rows))}`);
+        say(`${spec.clip} at ${s.w}x${s.h}, ${s.rel}${name === "source" ? " (the reference's basis)" : " (check)"}: ${acc} of ${rows.length} accepted, rejected ${JSON.stringify(rejectedCounts(rows))}`);
         if (overlayDir) say(`  overlay sample: ${head.overlay_frames.join(", ")}`);
     }
     const basis = seg.source;
@@ -635,15 +697,15 @@ async function segmentFast() {
     for (const r of refRows) if (r.status !== "accepted") rejected[r.status] = (rejected[r.status] ?? 0) + 1;
     const header = {
         kind: "277-segmented-reference",
-        clip: FAST.clip,
+        clip: spec.clip,
         file: rel,
-        sourceSha256: FAST.benchSha256,
+        sourceSha256: spec.benchSha256,
         sourceSize: [bw, bh],
         processingSize: [w, h],
         segmentedAt: [bw, bh],
         scale: [w / bw, h / bh],
-        basis: "segmented at the source size, corners scaled to processing pixels, as the wall's (#277's method, #279); unlike the wall's, the file segmented is not `file` but segmentedFrom, the file the bench clip was encoded from, with the same frame times (#279's brief); sourceSha256 is `file`'s",
-        segmentedFrom: { repository: "webarkit/artoolkit-nft-bench", commit: FAST.commit, file: FAST.path, sha256: FAST.sha256 },
+        basis: `segmented at the source size, corners scaled to processing pixels, as the wall's (#277's method, ${spec.issue}); unlike the wall's, the file segmented is not \`file\` but segmentedFrom, the file the bench clip was encoded from, with the same frame times (${spec.issue}'s brief); sourceSha256 is \`file\`'s`,
+        segmentedFrom: { repository: "webarkit/artoolkit-nft-bench", commit: spec.commit, file: spec.path, sha256: spec.sha256 },
         frames: pts.length,
         accepted: refRows.filter((r) => r.status === "accepted").length,
         rejected,
@@ -655,17 +717,17 @@ async function segmentFast() {
             call: "segment_quad, then order_corners against the last accepted quad, min_conf 0.5, as segment_bank",
         },
         environment: { python: basis.head.python, opencv: basis.head.opencv, numpy: basis.head.numpy },
-        command: "node docs/benchmarks/2026-11-21-277-segmented-reference.mjs segment --clip fast --nftbench <artoolkit-nft-bench clone> --python <python> --runs <dir> --write docs/benchmarks",
-        decode: `ffmpeg ${decodeArgs(`<runs>/nftbench-${FAST.commit.slice(0, 7)}/fast.mp4`, bw, bh, false).join(" ")}`,
+        command: `node docs/benchmarks/2026-11-21-277-segmented-reference.mjs segment --clip ${spec.clip} --nftbench <artoolkit-nft-bench clone> --python <python> --runs <dir> --write docs/benchmarks`,
+        decode: `ffmpeg ${decodeArgs(`<runs>/nftbench-${spec.commit.slice(0, 7)}/${spec.clip}.mp4`, bw, bh, false).join(" ")}`,
         corners: "TL, TR, BR, BL of the poster's paper, in processing pixels, pixel centres at integers; rounded to 0.001 px",
         t: "ffprobe's pts_time of the bench clip (the same as its source's), as the replay's mediaTimeSeconds",
-        limits: "colour segmentation, checked by eye; it informs (is a lock on the poster?), it does not judge a few pixels; no calibration. See 2026-11-27-279-reference-fast.md.",
+        limits: `colour segmentation, checked by eye; it informs (is a lock on the poster?), it does not judge a few pixels; no calibration. See ${spec.record}.`,
     };
     const text = referenceText(header, refRows);
-    const name = referenceFile(FAST.clip);
+    const name = referenceFile(spec.clip);
     writeFileSync(join(write, name), text);
     const got = sha256(Buffer.from(text));
-    const same = got === REFERENCE_SHA256[FAST.clip];
+    const same = got === REFERENCE_SHA256[spec.clip];
     say(`  ${name}: ${header.accepted} of ${pts.length} accepted, SHA-256 ${got} (${same ? "identical to the committed reference" : "differs from the recorded hash"})`);
     const figures = arg("--figures", null);
     if (figures) writeFileSync(figures, out.join("\n") + "\n");
