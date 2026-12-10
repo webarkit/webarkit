@@ -92,7 +92,7 @@ rejects 52 for `refinement-disagrees`, as the fast clip's check rejected 38.
 - `fast-locked`: 2, 14, 36, 66, 155, 238, 250, 272, 450, 451, 488, 503, 542, 562, 567, 579, 606, 654, 724, 736, 750, 815, 842,
   869.
 
-The overlays are at 1280×720, in the run directory (`<runs>/<clip>/overlay-<clip>/`), not committed. They were looked at whole,
+The overlays are at 1280×720, in `<runs>/overlay-<clip>/`, `<runs>` being the directory passed to `--runs` (this record's runs passed a directory per clip, `<root>/<clip>`, so they are in `<root>/<clip>/overlay-<clip>/`), not committed. They were looked at whole,
 twelve to a sheet, and each one's bottom-left corner was then cropped (100 px square around the reference's corner) and
 enlarged ×2, since that is the corner the fast clip's reference got wrong. The verdicts are by eye, and no script checks them.
 
