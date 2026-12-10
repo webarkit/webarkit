@@ -1,0 +1,6 @@
+distance: device-15 and device-25 identical on 8 of 8 seeds -> one device cell (modelled)
+edge: device-15 and device-25 identical on 8 of 8 seeds -> one device cell (modelled)
+fast-locked: device-15 and device-25 identical on 8 of 8 seeds -> one device cell (modelled)
+fast: device-15 and device-25 identical on 8 of 8 seeds -> one device cell (modelled)
+table: device-15 and device-25 identical on 8 of 8 seeds -> one device cell (modelled)
+wall: device-15 and device-25 identical on 0 of 8 seeds -> two device cells (modelled)

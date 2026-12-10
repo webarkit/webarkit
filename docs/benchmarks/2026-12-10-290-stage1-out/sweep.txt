@@ -1,0 +1,59 @@
+Question 2: at 0.6, shipped {"right":788,"wrong":0}, m2 {"right":787,"wrong":24}
+shipped: limit lifted 30 wrong (5 gross); at 0.6 0 wrong kept, rms Infinity--Infinity, errors Infinity--Infinity px; refused by 0.6: 30, nearest refused wrong rms 0.680
+  F (rms): largest right 0.3906, smallest gross 0.7072: separates on [0.3906, 0.7072)
+  C1a (rho): largest right 0.4158, smallest gross 0.9131: separates on [0.4158, 0.9131)
+m2: limit lifted 38 wrong (8 gross); at 0.6 24 wrong kept, rms 0.226-0.555, errors 0.522-9.400 px; refused by 0.6: 14, nearest refused wrong rms 0.617
+  F (rms): largest right 0.3703, smallest gross 0.4236: separates on [0.3703, 0.4236)
+  C1a (rho): largest right 0.4444, smallest gross 0.5991: separates on [0.4444, 0.5991)
+Question 3 (sweep): form | shipped rightRefused grossKept otherKept | m2 rightRefused grossKept otherKept | separates on m2
+F:0.4 | 0 0 0 | 0 0 16 | yes
+F:0.42 | 0 0 0 | 0 0 16 | yes
+F:0.45 | 0 0 0 | 0 3 16 | no
+F:0.5 | 0 0 0 | 0 4 16 | no
+F:0.55 | 0 0 0 | 0 7 16 | no
+F:0.6 | 0 0 0 | 0 8 16 | no
+F:0.65 | 0 0 0 | 0 8 19 | no
+F:0.7 | 0 0 5 | 0 8 19 | no
+F:0.75 | 0 5 8 | 0 8 24 | no
+F:0.8 | 0 5 11 | 0 8 25 | no
+C1a:0.45 | 0 0 0 | 0 0 16 | yes
+C1a:0.5 | 0 0 0 | 0 0 16 | yes
+C1a:0.55 | 0 0 0 | 0 0 16 | yes
+C1a:0.5991 | 0 0 0 | 0 1 16 | no
+C1a:0.6 | 0 0 0 | 0 1 16 | no
+C1a:0.65 | 0 0 0 | 0 4 16 | no
+C1a:0.7 | 0 0 0 | 0 6 16 | no
+C1a:0.75 | 0 0 0 | 0 8 16 | no
+C1a:0.8 | 0 0 0 | 0 8 16 | no
+C1a:0.85 | 0 0 0 | 0 8 19 | no
+C1a:0.9 | 0 0 4 | 0 8 21 | no
+C1b:m11:lo0:hiinf | 0 0 13 | 0 0 18 | yes
+C1b:m11:lo0.6:hi0.7 | 0 0 0 | 0 8 16 | no
+C1b:m11:lo0.6:hi0.8 | 0 0 5 | 0 8 18 | no
+C1b:m11:lo0.6:hiinf | 0 0 13 | 0 8 23 | no
+C1b:m14:lo0:hiinf | 23 0 5 | 8 0 5 | no
+C1b:m14:lo0.6:hi0.7 | 0 0 0 | 0 8 16 | no
+C1b:m14:lo0.6:hi0.8 | 0 0 0 | 0 8 18 | no
+C1b:m14:lo0.6:hiinf | 0 0 5 | 0 8 21 | no
+C1b:m17:lo0:hiinf | 31 0 0 | 21 0 2 | no
+C1b:m17:lo0.6:hi0.7 | 0 0 0 | 0 8 16 | no
+C1b:m17:lo0.6:hi0.8 | 0 0 0 | 0 8 16 | no
+C1b:m17:lo0.6:hiinf | 0 0 0 | 0 8 18 | no
+C1b:m20:lo0:hiinf | 88 0 0 | 46 0 0 | no
+C1b:m20:lo0.6:hi0.7 | 0 0 0 | 0 8 16 | no
+C1b:m20:lo0.6:hi0.8 | 0 0 0 | 0 8 16 | no
+C1b:m20:lo0.6:hiinf | 0 0 0 | 0 8 16 | no
+C1b:m11:lo0.6:hi0.6 | 0 0 0 | 0 8 16 | no
+S:0.42:g0.5 | 0 0 0 | 0 0 16 | yes
+S:0.42:g1 | 0 0 0 | 0 0 16 | yes
+S:0.42:g1.5 | 0 0 0 | 0 0 16 | yes
+S:0.42:g2 | 0 0 0 | 0 0 16 | yes
+S:0.5:g0.5 | 0 0 0 | 0 4 16 | no
+S:0.5:g1 | 0 0 0 | 0 4 16 | no
+S:0.5:g1.5 | 0 0 0 | 0 4 16 | no
+S:0.5:g2 | 0 0 0 | 0 4 16 | no
+S:0.6:g0.5 | 0 0 0 | 0 8 16 | no
+S:0.6:g1 | 0 0 0 | 0 8 16 | no
+S:0.6:g1.5 | 0 0 0 | 0 8 16 | no
+S:0.6:g2 | 0 0 0 | 0 8 16 | no
+S:0.6:g0 | 0 0 0 | 0 8 16 | no
