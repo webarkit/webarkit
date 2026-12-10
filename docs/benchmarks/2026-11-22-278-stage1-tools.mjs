@@ -114,7 +114,7 @@ import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { nextFrameIndex, framesAt, targetCorners, reprojectCorners } from "../../examples/js/bench-metrics.mjs";
 import { loopTimes, loopPeriod } from "../../scripts/replay-run.mjs";
-import { CLIPS as REFERENCE_CLIPS, FAST, REFERENCE_SHA256, referenceFile, loadReferenceFrom, referenceRefusal, runRefusal, meanCornerDistance } from "./2026-11-21-277-segmented-reference.mjs";
+import { CLIPS as REFERENCE_CLIPS, FAST, SESSION_CLIPS, REFERENCE_SHA256, referenceFile, loadReferenceFrom, referenceRefusal, runRefusal, meanCornerDistance } from "./2026-11-21-277-segmented-reference.mjs";
 
 // The ground truth's sequences are TypeScript, imported by `wrong` as #273's truth script imports
 // them (the same resolve hook: a `.js` specifier from a `.ts` file falls back to the `.ts`).
@@ -214,8 +214,24 @@ export function referenceGuard({ exists, name, loaded, clipSha256, pts }) {
 /**
  * #280: whether a clip has a segmented reference: #277's wall and table (`CLIPS`), and #279's fast
  * clip (`FAST`), whose file `referenceFile` names and whose bytes `REFERENCE_SHA256.fast` records.
+ * #290: and #289's three clips of 2026-12-09 (`SESSION_CLIPS`, which holds `FAST` too), under the
+ * same names, files and recorded SHA-256 (`referenceFile`, `REFERENCE_SHA256`).
  */
-export const hasReference = (name) => name in REFERENCE_CLIPS || name === FAST.clip;
+export const hasReference = (name) => name in REFERENCE_CLIPS || name === FAST.clip || Object.hasOwn(SESSION_CLIPS, name);
+
+/** #290: #289's three clips, whose device acquisition the runner borrows from the wall clip. */
+export const SESSION_2026_12_09_CLIPS = ["distance", "edge", "fast-locked"];
+/**
+ * #290: the runner's `DEVICE_ACQUIRE_MS` for each of #289's clips against `scripts/replay-clips.mjs`'s
+ * `SESSION_2026_12_09_BORROWED_ACQUIRE_MS` (borrowed from the wall clip, not measured): a refusal
+ * string or null.
+ */
+export function sessionAcquireRefusal(runnerMap, borrowed) {
+    for (const c of SESSION_2026_12_09_CLIPS) {
+        if (runnerMap?.[c] !== borrowed) return `the runner's DEVICE_ACQUIRE_MS["${c}"] is ${runnerMap?.[c]}, scripts/replay-clips.mjs's SESSION_2026_12_09_BORROWED_ACQUIRE_MS ${borrowed}`;
+    }
+    return null;
+}
 
 /**
  * #280: the runner's `DEVICE_ACQUIRE_MS.fast` against `scripts/replay-clips.mjs`'s
@@ -507,7 +523,7 @@ export function eventRegistry() {
         return { event: id, repeats: false };
     };
 }
-const stateKey = (parts) => createHash("sha1").update(JSON.stringify(parts, (k, v) => (v instanceof Float64Array ? Array.from(v) : v))).digest("hex");
+export const stateKey = (parts) => createHash("sha1").update(JSON.stringify(parts, (k, v) => (v instanceof Float64Array ? Array.from(v) : v))).digest("hex");
 
 /**
  * A repeat must be its event again: the same results for both arms. `sigs` maps each event to its
@@ -521,8 +537,8 @@ export function repeatRefusal(sigs, ev, sig) {
     }
     return sigs.get(ev.event) === sig ? null : `a row marked as repeating ${ev.event} has other results than it: the state key misses something the step depends on`;
 }
-const resultSig = (shipped, L) => JSON.stringify([shipped.ok, shipped.ok ? null : shipped.loss, shipped.ok ? Array.from(shipped.H) : null, L.r.ok, L.r.ok ? null : L.r.loss, L.r.ok ? Array.from(L.r.H) : null, L.extraSteps, !!L.noVerdict]);
-const discordantOf = (shippedOk, L) => (L.noVerdict || shippedOk === L.r.ok ? null : L.r.ok ? "lever-kept" : "shipped-kept");
+export const resultSig = (shipped, L) => JSON.stringify([shipped.ok, shipped.ok ? null : shipped.loss, shipped.ok ? Array.from(shipped.H) : null, L.r.ok, L.r.ok ? null : L.r.loss, L.r.ok ? Array.from(L.r.H) : null, L.extraSteps, !!L.noVerdict]);
+export const discordantOf = (shippedOk, L) => (L.noVerdict || shippedOk === L.r.ok ? null : L.r.ok ? "lever-kept" : "shipped-kept");
 
 /**
  * One M9 state against the desktop: `{ verdictMatch, distance, reproduced, why }`. Reproduced when
@@ -568,12 +584,12 @@ function requireParam(name) {
     if (why) fail(why);
     return Number(raw);
 }
-const sha256File = (rel) => createHash("sha256").update(readFileSync(join(ROOT, rel))).digest("hex");
+export const sha256File = (rel) => createHash("sha256").update(readFileSync(join(ROOT, rel))).digest("hex");
 const git = (...a) => execFileSync("git", a, { cwd: ROOT }).toString().trim();
-const sameH = (a, b) => a && b && a.length === b.length && Array.from(a).every((v, i) => v === b[i]);
-const f64 = (a) => (a ? Float64Array.from(a) : null);
+export const sameH = (a, b) => a && b && a.length === b.length && Array.from(a).every((v, i) => v === b[i]);
+export const f64 = (a) => (a ? Float64Array.from(a) : null);
 
-function header(mode, { clips, params, trial, inputs = null }) {
+export function header(mode, { clips, params, trial, inputs = null }) {
     const clean = git("status", "--porcelain") === "";
     // A run for the record is made from a committed tree; a trial may not be.
     if (!trial && !clean) fail("the tree is not clean: commit first, or label the run --trial");
@@ -599,7 +615,7 @@ function header(mode, { clips, params, trial, inputs = null }) {
         startedAt: new Date().toISOString(),
     };
 }
-function writeOut(out, mode, head, rows, summary) {
+export function writeOut(out, mode, head, rows, summary) {
     mkdirSync(out, { recursive: true });
     writeFileSync(join(out, `${mode}.jsonl`), [head, ...rows].map((r) => JSON.stringify(r)).join("\n") + "\n");
     writeFileSync(join(out, `${mode}-summary.json`), JSON.stringify({ header: head, summary }, null, 2));
@@ -607,7 +623,7 @@ function writeOut(out, mode, head, rows, summary) {
 }
 
 /** The tracker's packages, the shipped arm's backend and target, and the step options. Loaded only by the modes, so --self-test runs without a build. */
-async function stepping() {
+export async function stepping() {
     const { buildArms, loadClip, CLIP_FILES } = await load("docs/benchmarks/2026-11-13-262-stage1-probe.mjs");
     const { firstStep, stepOptions, trackFrame, trackTarget } = await load(LEVERS_REL);
     const { countGlobalRandomReads } = await load("scripts/replay-seeding.mjs");
@@ -620,7 +636,7 @@ async function stepping() {
 }
 
 /** The clips a mode needs, decoded once, with their SHA-256 and, for wall and table, #277's reference (guarded). */
-function loadClips(S, names) {
+export function loadClips(S, names) {
     return names.map((name) => {
         if (!S.CLIP_FILES[name]) fail(`unknown clip ${name}`);
         const clip = S.loadClip(name);
@@ -642,11 +658,11 @@ function loadClips(S, names) {
 }
 
 /** An arm's output beside the reference: verdict, fit, corners and the reference distance. */
-function armOut(r, clip, i, targetPoints, margin, extra = {}) {
+export function armOut(r, clip, i, targetPoints, margin, extra = {}) {
     const corners = r.ok ? reprojectCorners(r.H, targetPoints) : null;
     return { kept: !!r.ok, loss: r.ok ? null : r.loss, inliers: r.stats?.inliers ?? null, rms: r.stats?.rmsError ?? null, corners, reference: refCell(clip, i, corners, r.ok, margin), ...extra };
 }
-function refCell(clip, i, corners, kept, margin) {
+export function refCell(clip, i, corners, kept, margin) {
     if (!clip.ref) return { distance: null, reason: "no reference for this clip", beyondMargin: null };
     const row = clip.ref.rows[i];
     if (row.status !== "accepted") return { distance: null, reason: `reference frame ${row.status}`, beyondMargin: null };
@@ -664,10 +680,10 @@ function tallyRef(t, clip, i) {
     if (clip.ref && clip.ref.rows[i].status === "accepted") t.with++;
     else t.without++;
 }
-const fileSha = (p) => createHash("sha256").update(readFileSync(p)).digest("hex");
+export const fileSha = (p) => createHash("sha256").update(readFileSync(p)).digest("hex");
 
 /** Each record's index on the loops' timeline: its clip frame plus the loops before it (a loop starts where the media time steps back). */
-function timeline(frames, pts) {
+export function timeline(frames, pts) {
     const at = new Map(pts.map((t, i) => [t, i]));
     let loop = 0;
     return frames.map((f, k) => {
@@ -684,7 +700,7 @@ function runFile(dir, prefix, clip, seed, schedule) {
  * Every run a mode reads, guarded before any row: the seeds, each file present, #277's run check
  * (the none arm of this clip, seed and schedule, at the clip's size), and its frames on the clip.
  */
-function loadRuns(dir, clips, schedules, seeds, prefix = "run") {
+export function loadRuns(dir, clips, schedules, seeds, prefix = "run") {
     const why = seedsRefusal(seeds);
     if (why) fail(`--seeds: ${why}`);
     const runs = [];
@@ -720,7 +736,7 @@ function mirrorRunRefusal(run, { clip, seed, schedule, size }) {
  * The lock states of one desktop run, each with its age, checked fatally: ages from the runner's
  * steps; `previous` and `current` equal to the `H` of the records two and one before.
  */
-function runStates(R) {
+export function runStates(R) {
     const { run, file } = R;
     const states = [];
     let last = null;
@@ -1262,6 +1278,23 @@ function selfTest() {
     T("the runner's DEVICE_ACQUIRE_MS.fast equals replay-clips.mjs's FAST_BORROWED_ACQUIRE_MS", fastAcquireRefusal(ACQUIRE_MS.fast, borrowed) === null);
     T("an acquisition other than the borrowed one is refused", fastAcquireRefusal(36.9, borrowed) !== null && fastAcquireRefusal(undefined, borrowed) !== null);
     T("readConstant still parses the runner's DEVICE_ACQUIRE_MS literal, the existing clips' values unchanged", ACQUIRE_MS.static === 36.9 && ACQUIRE_MS.wall === 20.4 && ACQUIRE_MS.table === 41.0 && ACQUIRE_MS.cross === 36.9);
+    // #290: #289's three clips: their references under the same guards, and their borrowed acquisition.
+    T("distance, edge and fast-locked have a reference", SESSION_2026_12_09_CLIPS.every((c) => hasReference(c)) && !hasReference("tilt") && !hasReference("Fast"));
+    for (const c of SESSION_2026_12_09_CLIPS) {
+        const loaded = loadReferenceFrom(join(ROOT, "docs/benchmarks"), c);
+        T(`the committed ${c} reference loads under its recorded SHA-256`, !loaded.why && referenceFile(c) === SESSION_CLIPS[c].reference);
+        if (loaded.why) continue;
+        const pts = loaded.ref.rows.map((r) => r.t);
+        const bench = SESSION_CLIPS[c].benchSha256;
+        T(`the ${c} reference was made from the ${c} bench clip's bytes`, loaded.ref.sourceSha256 === bench);
+        T(`the ${c} reference against the ${c} clip passes`, referenceGuard({ exists: true, name: referenceFile(c), loaded, clipSha256: bench, pts }) === null);
+        T(`a ${c} reference against its source's SHA-256 (not the bench clip's) is refused`, referenceGuard({ exists: true, name: referenceFile(c), loaded, clipSha256: SESSION_CLIPS[c].sha256, pts }) !== null);
+        T(`a ${c} reference against another frame count is refused`, referenceGuard({ exists: true, name: referenceFile(c), loaded, clipSha256: bench, pts: pts.slice(1) }) !== null);
+        T(`a ${c} reference that is not on disk is refused`, referenceGuard({ exists: false, name: referenceFile(c), loaded: null, clipSha256: bench, pts }) !== null);
+    }
+    const borrowed1209 = readConstant("scripts/replay-clips.mjs", "SESSION_2026_12_09_BORROWED_ACQUIRE_MS");
+    T("the runner's DEVICE_ACQUIRE_MS for distance, edge and fast-locked equals SESSION_2026_12_09_BORROWED_ACQUIRE_MS", sessionAcquireRefusal(ACQUIRE_MS, borrowed1209) === null);
+    T("an acquisition other than the borrowed one, or a missing one, is refused", sessionAcquireRefusal({ ...ACQUIRE_MS, edge: 36.9 }, borrowed1209) !== null && sessionAcquireRefusal({ ...ACQUIRE_MS, "fast-locked": undefined }, borrowed1209) !== null);
 
     if (fails.length) {
         console.error(`self-test: ${fails.length} failed\n${fails.join("\n")}`);

@@ -103,6 +103,13 @@ export const CLIP_FILES = {
     // `arms` refuses it on a device schedule (`deviceAcquireRefusal`), because no acquisition is
     // recorded here: DEVICE_ACQUIRE_MS below has no entry for it.
     fast: "pinball-fast.mp4",
+    // #290: #289's three clips of 2026-12-09, decoded by loadClip like the others. No mode here runs
+    // them by default, and `arms` refuses them on a device schedule (`deviceAcquireRefusal`), as it
+    // refuses the fast clip: DEVICE_ACQUIRE_MS below has no entry for them. The borrowed figure stays
+    // in #273's runner alone.
+    distance: "pinball-distance.mp4",
+    edge: "pinball-edge.mp4",
+    "fast-locked": "pinball-fast-locked.mp4",
 };
 const LOOPS = 2;
 /**
@@ -151,7 +158,7 @@ function seedList(s) {
 }
 
 // Copied from scripts/replay-clips.mjs (`probe`, `greyFrames`), unchanged but for names.
-function probeClip(path) {
+export function probeClip(path) {
     const json = JSON.parse(
         execFileSync(
             "ffprobe",
@@ -161,7 +168,7 @@ function probeClip(path) {
     );
     return { width: json.streams[0].width, height: json.streams[0].height, pts: json.frames.map((f) => Number(f.pts_time)) };
 }
-function greyFrames(path, width, height) {
+export function greyFrames(path, width, height) {
     const rgb = execFileSync(
         "ffmpeg",
         ["-v", "error", "-i", path, "-fps_mode", "passthrough", "-vf", `scale=${width}:${height}:flags=bilinear`, "-pix_fmt", "rgb24", "-f", "rawvideo", "-"],

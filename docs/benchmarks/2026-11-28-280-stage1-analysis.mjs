@@ -579,7 +579,8 @@ function clipPts(file) {
     const json = JSON.parse(execFileSync("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "frame=pts_time", "-of", "json", join(ROOT, "examples/videos", file)], { maxBuffer: 64 << 20 }).toString());
     return json.frames.map((x) => Number(x.pts_time));
 }
-const RATE_FILES = { fast: "pinball-fast.mp4", table: "pinball-bench-table.mp4", wall: "pinball-bench.mp4" };
+// #290: #289's three clips added; `rates` still iterates its own three clips, so no output of it changes.
+const RATE_FILES = { fast: "pinball-fast.mp4", table: "pinball-bench-table.mp4", wall: "pinball-bench.mp4", distance: "pinball-distance.mp4", edge: "pinball-edge.mp4", "fast-locked": "pinball-fast-locked.mp4" };
 function ratesMode(runsDir, trial) {
     // Every file read and checked, every figure computed, before anything is printed (the review's E2).
     // The runner's `run-…` files record no head: here the shipped arm's is tied to the F runs' by the

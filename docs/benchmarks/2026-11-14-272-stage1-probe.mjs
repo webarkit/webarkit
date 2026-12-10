@@ -93,9 +93,13 @@ const RATIO = 0.8;
  * `fast` (#280): BORROWED from the wall clip's 20.4 ms, not measured, as `scripts/replay-clips.mjs`'s
  * `FAST_BORROWED_ACQUIRE_MS` says (the fast clip shares the wall clip's 1280×720 landscape size).
  * `2026-11-22-278-stage1-tools.mjs --self-test` checks the two equal, reading both from source text.
+ * `distance`, `edge`, `fast-locked` (#290): #289's clips of 2026-12-09, each BORROWED from the
+ * wall clip's 20.4 ms, not measured, as `scripts/replay-clips.mjs`'s
+ * `SESSION_2026_12_09_BORROWED_ACQUIRE_MS` says (all three are 1280×720 landscape, as the wall clip
+ * is). `2026-11-22-278-stage1-tools.mjs --self-test` checks each equal to it, from source text.
  * The literal stays on one line: the tools read it with `readConstant`.
  */
-const DEVICE_ACQUIRE_MS = { static: 36.9, wall: 20.4, table: 41.0, cross: 36.9, fast: 20.4 };
+const DEVICE_ACQUIRE_MS = { static: 36.9, wall: 20.4, table: 41.0, cross: 36.9, fast: 20.4, distance: 20.4, edge: 20.4, "fast-locked": 20.4 };
 const DEVICE_DETECT_MS = 83.2;
 const SCHEDULES = { every: null, "device-15": 15, "device-25": 25 };
 const LADDER = [0, 1, 2, 3, 4, 5];
