@@ -91,7 +91,8 @@
 
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { mkdirSync, writeFileSync, rmSync } from "node:fs";
+import { mkdirSync, mkdtempSync, writeFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { carry, stepsToLast, eventRegistry, stateKey, repeatRefusal, stepping, loadClips, loadRuns, runStates, armOut, timeline, header, f64, sameH, readConstant, cornerDistances } from "./2026-11-22-278-stage1-tools.mjs";
@@ -278,8 +279,10 @@ async function formsMode() {
         const clone = arg("--nftbench", null);
         if (!clone) fail("--frames source needs --nftbench <artoolkit-nft-bench clone>");
         sources = {};
+        // A directory of this run's own (Qodo on b1efcc7, finding 6): only it is deleted.
+        const sourceDir = mkdtempSync(join(tmpdir(), "290-stage1-sources-"));
         for (const clip of clips) {
-            const { path, spec } = extractSource(clone, clip.name, join(out, "sources"));
+            const { path, spec } = extractSource(clone, clip.name, sourceDir);
             const { probeClip, greyFrames } = await import(pathToFileURL(join(ROOT, "docs/benchmarks/2026-11-13-262-stage1-probe.mjs")).href);
             const p = probeClip(path);
             if (p.pts.length !== clip.pts.length || p.pts.some((t, i) => t !== clip.pts[i])) fail(`--frames source: ${clip.name}'s source has other frame times than its bench clip`);
@@ -288,7 +291,7 @@ async function formsMode() {
             clip.frames = g;
             sources[clip.name] = { commit: spec.commit, path: spec.path, sha256: spec.sha256, width: p.width, height: p.height };
         }
-        rmSync(join(out, "sources"), { recursive: true, force: true });
+        rmSync(sourceDir, { recursive: true, force: true });
     }
     const runs = loadRuns(runsDir, clips, schedules, seeds);
     const opts = S.stepOptions({ ratio: RATIO });
@@ -324,8 +327,6 @@ async function formsMode() {
         };
         const shippedAt = (i, p, c) => S.trackFrame(clip.frames[i], S.track, p, c, opts, null);
         const regKey = `${clip.name}|${schedule}`;
-        if (!registries.has(regKey)) registries.set(regKey, eventRegistry());
-        const register = registries.get(regKey);
         const byFrame = new Map(run.steps.map((x) => [x.frame, x]));
         for (const { s, k, age } of runStates(R)) {
             counts.states++;
@@ -351,7 +352,11 @@ async function formsMode() {
             counts.equivalence++;
             const wrap = spanWrap(idx, k, n);
             if (wrap) counts.spanWrap++;
-            const ev = register(stateKey([i, s.Hprev, s.Hstart]), `${clip.name}/${schedule}/s${seed}/k${k}`);
+            // Wrap occurrences are deduplicated apart (Qodo on b1efcc7, finding 4), so a state's counted
+            // occurrence is its first without a wrap, never hidden behind a wrap occurrence seen first.
+            const regFor = wrap ? `${regKey}|wrap` : regKey;
+            if (!registries.has(regFor)) registries.set(regFor, eventRegistry());
+            const ev = registries.get(regFor)(stateKey([i, s.Hprev, s.Hstart]), `${clip.name}/${schedule}/s${seed}/k${k}`);
             const sig = JSON.stringify([shipped.ok, shipped.ok ? Array.from(shipped.H) : shipped.loss, L.ok, L.ok ? Array.from(L.H) : L.loss]);
             const rw = repeatRefusal(sigs, { ...ev, event: `${regKey}|${ev.event}` }, sig);
             if (rw) fail(`${file}: record ${k}: ${rw}`);

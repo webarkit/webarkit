@@ -43,7 +43,7 @@ import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { signTest } from "./2026-11-14-272-stage1-analysis.mjs";
-import { beyond } from "./2026-11-28-280-stage1-analysis.mjs";
+import { beyond, threeCornerMean } from "./2026-11-28-280-stage1-analysis.mjs";
 import { FORMS, SHIPPED_EQUIVALENTS, responds, rho } from "./2026-12-10-290-stage1-forms.mjs";
 
 // --- the registered constants ------------------------------------------------------------------
@@ -116,7 +116,7 @@ export function median(a) {
 }
 const quant = (s, q) => s[Math.min(s.length - 1, Math.max(0, Math.floor(q * s.length)))];
 /** Percentile interval of `stat` over cluster resamples: `groups` is an array of row arrays (one per distinct clip frame). */
-export function bootstrap(groupsList, stat, rng, n = BOOT) {
+export function bootstrap(groupsList, stat, rng, n = BOOT, onReplicate = null) {
     const vals = [];
     for (let b = 0; b < n; b++) {
         const res = groupsList.map((groups) => {
@@ -124,6 +124,7 @@ export function bootstrap(groupsList, stat, rng, n = BOOT) {
             for (let i = 0; i < groups.length; i++) out.push(...groups[Math.floor(rng() * groups.length)]);
             return out;
         });
+        if (onReplicate) onReplicate(res);
         const v = stat(...res);
         if (Number.isFinite(v)) vals.push(v);
     }
@@ -132,16 +133,24 @@ export function bootstrap(groupsList, stat, rng, n = BOOT) {
 }
 const byFrame = (rows) => [...rows.reduce((m, r) => m.set(r.clipFrame, [...(m.get(r.clipFrame) || []), r]), new Map()).values()];
 
-/** The position statistic: the mean over matched size bins of median RMS edge − median RMS distance. */
-export function positionStat(edgeRows, distRows) {
-    const diffs = [];
+/** The size bins with at least MATCH_MIN_FRAMES distinct frames on both clips. */
+export function matchedBins(edgeRows, distRows) {
+    const out = [];
     for (let b = 0; b <= SIZE_EDGES.length; b++) {
-        const e = edgeRows.filter((r) => r.sizeBin === b);
-        const d = distRows.filter((r) => r.sizeBin === b);
-        if (new Set(e.map((r) => r.clipFrame)).size < MATCH_MIN_FRAMES || new Set(d.map((r) => r.clipFrame)).size < MATCH_MIN_FRAMES) continue;
-        diffs.push(median(e.map((r) => r.rms)) - median(d.map((r) => r.rms)));
+        const fr = (rows) => new Set(rows.filter((r) => r.sizeBin === b).map((r) => r.clipFrame)).size;
+        if (fr(edgeRows) >= MATCH_MIN_FRAMES && fr(distRows) >= MATCH_MIN_FRAMES) out.push(b);
     }
-    return { bins: diffs.length, value: diffs.length ? diffs.reduce((s, v) => s + v, 0) / diffs.length : NaN };
+    return out;
+}
+/**
+ * The position statistic: the mean over matched size bins of median RMS edge − median RMS distance.
+ * `bins` fixes the bin set; the bootstrap passes the point estimate's (Qodo on b1efcc7, finding 2), so
+ * every replicate measures the same statistic. A bin empty in a replicate gives NaN, and the
+ * replicate is dropped and counted.
+ */
+export function positionStat(edgeRows, distRows, bins = matchedBins(edgeRows, distRows)) {
+    const diffs = bins.map((b) => median(edgeRows.filter((r) => r.sizeBin === b).map((r) => r.rms)) - median(distRows.filter((r) => r.sizeBin === b).map((r) => r.rms)));
+    return { bins: bins.length, set: bins, value: diffs.length ? diffs.reduce((s, v) => s + v, 0) / diffs.length : NaN };
 }
 /** Question 1's reading, registered: from the two size intervals and the position interval. */
 export function q1Reading(sizeDistance, sizeEdge, position, positionBins) {
@@ -165,8 +174,9 @@ export function classify(ev, margin = GROSS_MARGIN, reading = "four") {
     if (outs.some((o) => beyond(o, margin, reading))) return "wrong";
     return { lasted: "win", lost: "tie", censored: "censored" }[ev.outcome] ?? fail(`outcome ${ev.outcome}`);
 }
-/** The largest distance among an event's kept outputs on accepted frames. */
-export const farthest = (ev) => Math.max(0, ...[ev.paired, ...ev.steps.filter((s) => s.kept)].map((x) => x.distance ?? 0));
+/** The largest distance, in the reading in use, among an event's kept outputs on accepted frames (Qodo on b1efcc7, finding 5). */
+export const readingDistance = (x, reading = "four") => (x.distance === null || x.distance === undefined ? 0 : reading === "three" ? threeCornerMean(x.cornerDistances) : x.distance);
+export const farthest = (ev, reading = "four") => Math.max(0, ...[ev.paired, ...ev.steps.filter((s) => s.kept)].map((x) => readingDistance(x, reading)));
 
 /** One cell's reading on paired events and on distinct clip moments. `events`: `{ arm: "form"|"shipped", cls, clipFrame, far }`. */
 export function cellReading(events) {
@@ -232,9 +242,24 @@ const counted = (r) => !r.repeats && !r.spanWrap;
 // --- modes -------------------------------------------------------------------------------------
 
 export const resultOf = ({ trackerTimings, ...rest }) => rest;
+export const IDENTITY_SEEDS = [1, 2, 3, 4, 5, 6, 7, 8];
+/** Refuses unless every clip has all eight registered seeds for both device schedules (Qodo on b1efcc7, finding 7). */
+export function identityRefusal(names) {
+    const have = new Map();
+    for (const n of names) {
+        const m = /^run-(.*)-none-s(\d+)-(device-15|device-25)\.json$/.exec(n);
+        if (m) (have.get(m[1]) ?? have.set(m[1], new Set()).get(m[1])).add(`${m[3]}|${m[2]}`);
+    }
+    if (!have.size) return "no device runs";
+    for (const [clip, s] of have) for (const sch of ["device-15", "device-25"]) for (const seed of IDENTITY_SEEDS) if (!s.has(`${sch}|${seed}`)) return `${clip}: ${sch} seed ${seed} missing`;
+    return null;
+}
 function identityMode() {
     const dir = arg("--runs", null) ?? fail("identity needs --runs");
-    const files = readdirSync(dir).filter((n) => /^run-.*-none-s\d+-device-15\.json$/.test(n));
+    const names = readdirSync(dir);
+    const why = identityRefusal(names);
+    if (why) fail(`identity: ${why}; a merge is recommended only on all ${IDENTITY_SEEDS.length} registered seeds of both schedules`);
+    const files = names.filter((n) => /^run-.*-none-s\d+-device-15\.json$/.test(n));
     const byClip = {};
     for (const n of files) {
         const clip = /^run-(.*)-none-s\d+-device-15\.json$/.exec(n)[1];
@@ -276,8 +301,19 @@ function q1Mode() {
     const e = sel("edge");
     const d = sel("distance");
     const ps = positionStat(e, d);
-    const pci = ps.bins ? bootstrap([byFrame(e), byFrame(d)], (a, b) => positionStat(a, b).value, rng) : [NaN, NaN];
-    console.log(`position (edge - distance, mean over ${ps.bins} matched size bins of >= ${MATCH_MIN_FRAMES} frames each): ${f(ps.value)} px [${f(pci[0])}, ${f(pci[1])}]`);
+    // How many replicates the code before the fix would have given another bin set (Qodo on b1efcc7, finding 2).
+    let reselected = 0;
+    let dropped = 0;
+    const pci = ps.bins
+        ? bootstrap([byFrame(e), byFrame(d)], (a, b) => {
+              const v = positionStat(a, b, ps.set).value;
+              if (!Number.isFinite(v)) dropped++;
+              return v;
+          }, rng, BOOT, ([a, b]) => {
+              if (matchedBins(a, b).join() !== ps.set.join()) reselected++;
+          })
+        : [NaN, NaN];
+    console.log(`position (edge - distance, mean over ${ps.bins} matched size bins of >= ${MATCH_MIN_FRAMES} frames each, bins ${ps.set.join(",")} fixed in every replicate): ${f(ps.value)} px [${f(pci[0])}, ${f(pci[1])}]; replicates whose own matched bins differ: ${reselected} of ${BOOT}; dropped (a fixed bin empty): ${dropped}`);
     if (ci.distance && ci.edge) console.log(`reading: ${q1Reading(ci.distance, ci.edge, pci, ps.bins)}`);
 }
 
@@ -327,7 +363,7 @@ function cellsMode() {
         const keys = [...new Set(St.rows.filter((r) => cellOf(r) !== null).map((r) => `${r.clip}|${cellOf(r)}`))];
         const cells = keys.map((k) => {
             const [clip, cell] = k.split("|");
-            const es = evs.filter((r) => r.clip === clip && cellOf(r) === cell).map((r) => ({ arm: r.direction === "form-kept" ? "form" : "shipped", cls: classify(r, GROSS_MARGIN, reading), clipFrame: r.clipFrame, far: farthest(r) }));
+            const es = evs.filter((r) => r.clip === clip && cellOf(r) === cell).map((r) => ({ arm: r.direction === "form-kept" ? "form" : "shipped", cls: classify(r, GROSS_MARGIN, reading), clipFrame: r.clipFrame, far: farthest(r, reading) }));
             return { clip, cell, reading: cellReading(es) };
         });
         if (SHIPPED_EQUIVALENTS.includes(fm)) {
@@ -414,6 +450,12 @@ function selfTest() {
     T("conditions: moves on events only is not keeps more", !conditions([{ clip: "fast", reading: { ...mv, movesMoments: false } }]).keepsMore);
     T("conditions: a control moving down is against", conditions([{ clip: "table", reading: { ...nm, movesDown: true } }]).controlAgainst);
     T("conditions: a control cell is not deciding", !conditions([{ clip: "table", reading: mv }]).keepsMore);
+    const full = (clip) => IDENTITY_SEEDS.flatMap((s) => [`run-${clip}-none-s${s}-device-15.json`, `run-${clip}-none-s${s}-device-25.json`]);
+    T("identity: all eight seeds of both schedules pass", identityRefusal([...full("fast"), ...full("wall")]) === null);
+    T("identity: a missing device-25 seed is refused", /device-25 seed 8 missing/.test(identityRefusal(full("fast").filter((n) => n !== "run-fast-none-s8-device-25.json")) ?? ""));
+    T("identity: a missing device-15 seed is refused", /device-15 seed 3 missing/.test(identityRefusal(full("fast").filter((n) => n !== "run-fast-none-s3-device-15.json")) ?? ""));
+    T("farthest under the three-corner reading reads the three-corner mean", farthest({ paired: { distance: 16, cornerDistances: [2, 2, 2, 58] }, steps: [] }, "three") === 2 && farthest({ paired: { distance: 16, cornerDistances: [2, 2, 2, 58] }, steps: [] }) === 16);
+    T("position stat with a fixed bin set ignores another set's bins", positionStat([...many(2, 0.5, 0), ...many(3, 0.4, 100)], [...many(2, 0.3, 0), ...many(3, 0.3, 100)], [2]).value === 0.2);
     T("identity ignores only the measured timings", JSON.stringify(resultOf({ trackerTimings: { a: 1 }, H: [1] })) === JSON.stringify({ H: [1] }));
     T("the deciding and control clips", DECIDING.length === 4 && CONTROLS.join() === "table,wall");
     if (fails.length) {
