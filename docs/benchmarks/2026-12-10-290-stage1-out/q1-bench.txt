@@ -5,5 +5,5 @@ wall: rows 1145, frames 200, poor-fit 10; rho -0.531 [-0.625, -0.423]; size bins
 distance: rows 7380, frames 1476, poor-fit 0; rho -0.752 [-0.779, -0.723]; size bins 0:1890/378fr med 0.285; 1:1235/247fr med 0.252; 2:955/191fr med 0.211; 3:715/143fr med 0.204; 4:400/80fr med 0.209; 5:455/91fr med 0.207; 6:1730/346fr med 0.206; position edge 0, mid 0, central 7380
 edge: rows 6726, frames 1121, poor-fit 0; rho 0.138 [0.077, 0.200]; size bins 0:1746/291fr med 0.333; 1:1248/208fr med 0.317; 2:972/162fr med 0.314; 3:1296/216fr med 0.327; 4:864/144fr med 0.350; 5:510/85fr med 0.365; 6:90/15fr med 0.319; position edge 6726, mid 0, central 0
 fast-locked: rows 3541, frames 886, poor-fit 4; rho 0.264 [0.194, 0.333]; size bins 0:0/0fr med n/a; 1:208/52fr med 0.201; 2:156/39fr med 0.233; 3:168/42fr med 0.211; 4:1601/401fr med 0.237; 5:744/186fr med 0.257; 6:664/166fr med 0.241; position edge 616, mid 913, central 2012
-position (edge - distance, mean over 6 matched size bins of >= 30 frames each): 0.106 px [0.104, 0.109]
+position (edge - distance, mean over 6 matched size bins of >= 30 frames each, bins 0,1,2,3,4,5 fixed in every replicate): 0.106 px [0.104, 0.109]; replicates whose own matched bins differ: 0 of 2000; dropped (a fixed bin empty): 0
 reading: unresolved
