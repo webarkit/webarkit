@@ -32,4 +32,19 @@ ok   the analysis runs on an empty and an all-refused scale
 ok   the fabricated scale 0.2 has no large fit on m2 and one on shipped (3 px >= 2.22)
 ok   A reads 'below' or 'within' or 'above', never an unread bin silently
 ok   A prints wall's extra scales apart
+ok   completeness: a trial at {0.45} passes
+ok   completeness: a trial at {0.2, 0.45} passes
+ok   completeness: a counted run at every scale passes
+ok   completeness: a missing row is refused
+ok   completeness: a duplicated row is refused
+ok   completeness: a row at an undeclared scale is refused
+ok   completeness: a scale declared twice is refused
+ok   completeness: a counted header with a subset is refused
+ok   completeness: a counted header out of order is refused
+ok   run arguments: none gives every scale
+ok   run arguments: --scales without --trial is refused
+ok   run arguments: a trial subset passes
+ok   run arguments: a duplicated scale is refused
+ok   run arguments: an unregistered scale is refused
+ok   run arguments: a list without 0.45 is refused
 self-test: passed
