@@ -276,6 +276,26 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     clip supplies fast motion, not ground truth.
 
   This entry changes no decision of this ADR.
+- What M13's Stage 1 — the residual limit's form (fixed, C1a, C1b and a
+  form scaled by the target's apparent scale) on #90's sweep and on seeded
+  desktop replays of six clips, three of them new — found, recorded on
+  2026-12-10 ([the probe's record](../benchmarks/2026-12-10-290-m13-stage1-probe.md),
+  [#290](https://github.com/webarkit/webarkit/issues/290)). Three facts:
+  - On the bench clips, three values keep more locks than the shipped
+    step on the fast clip: a bare minimum of 11 inliers, and the scaled
+    form at τ 0.42 with γ 1.5 or 2. On the clips each acts as a limit
+    looser than 0.6. On the less compressed sources every deciding cell is
+    void or inconclusive, so the result depends on the bench encoding.
+  - The sweep judges these forms only at its own scale, about 0.45. The
+    clips sit at 0.10–0.41, where no fit has been judged. No form goes on
+    to a registration until the sweep is rendered at the clips' scales
+    and #291 says a reference can judge 6–9 px, by the maintainer's ruling
+    of 2026-12-10.
+  - The residual follows the poster's apparent size when the poster is
+    central, and sits about 0.1 px higher at the frame's right edge at
+    matched size. The limit's right form is not settled by scale alone.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 
