@@ -259,14 +259,53 @@ function arg(name) {
 const git = (...a) => execFileSync("git", a, { cwd: ROOT }).toString().trim();
 const sha = (abs) => createHash("sha256").update(readFileSync(abs)).digest("hex");
 
+/**
+ * The run's scales from `--scales` (null when absent), or the refusal (added after the results, Qodo
+ * on #295): `--scales` only with `--trial`, so a counted run has the full registered set; every
+ * scale registered; none given twice; 0.45 included, where the fatal checks run.
+ */
+export function runArgs(scalesArg, trial) {
+    if (scalesArg !== null && !trial) return { error: "--scales is for a trial only: a counted run has every registered scale" };
+    const scales = scalesArg !== null ? scalesArg.split(",").map(Number) : [...SCALES];
+    for (const s of scales) if (!SCALES.includes(s)) return { error: `--scales: ${s} is not a registered scale (${SCALES.join(", ")})` };
+    if (new Set(scales).size !== scales.length) return { error: `--scales: a scale is given twice (${scales.join(", ")})` };
+    if (!scales.includes(S_SWEEP)) return { error: `--scales must include ${S_SWEEP}: the fatal checks run there` };
+    return { scales };
+}
+
+const TARGETS = ["shipped", "m2"];
+const N_PREDICTIONS = 137;
+const rowKey = (scale, target, seed, view, prediction) => `scale ${scale} ${target} seed ${seed} view ${view} prediction ${prediction}`;
+/**
+ * Whether a run's rows are complete for its header (added after the results, Qodo on #295), or the
+ * refusal: a counted header's `scales` exactly `SCALES`, in order; no scale declared twice; exactly
+ * one row per declared scale, target, seed 1–5, view 0–1 and prediction 0–136, and no other row.
+ */
+export function completenessRefusal(head, rows) {
+    const scales = head.scales;
+    if (!Array.isArray(scales) || !scales.length) return "the header declares no scales";
+    if (new Set(scales).size !== scales.length) return `the header declares a scale twice (${scales.join(", ")})`;
+    if (!head.trial && (scales.length !== SCALES.length || scales.some((s, i) => s !== SCALES[i]))) return `a counted run must declare every registered scale in order (${SCALES.join(", ")}), not ${scales.join(", ")}`;
+    const expected = new Set();
+    for (const s of scales) for (const t of TARGETS) for (let seed = 1; seed <= 5; seed++) for (let v = 0; v <= 1; v++) for (let k = 0; k < N_PREDICTIONS; k++) expected.add(rowKey(s, t, seed, v, k));
+    const seen = new Set();
+    for (const r of rows) {
+        const key = rowKey(r.scale, r.target, r.seed, r.view, r.prediction);
+        if (!expected.has(key)) return `an extra row: ${key}`;
+        if (seen.has(key)) return `a duplicated row: ${key}`;
+        seen.add(key);
+    }
+    for (const key of expected) if (!seen.has(key)) return `a missing row: ${key}`;
+    return null;
+}
+
 async function runMode() {
     const t0 = Date.now();
     const out = arg("--out") ?? fail("--out <dir> is required");
     const trial = process.argv.includes("--trial");
-    const scalesArg = arg("--scales");
-    const scales = scalesArg ? scalesArg.split(",").map(Number) : SCALES;
-    for (const s of scales) if (!SCALES.includes(s)) fail(`--scales: ${s} is not a registered scale (${SCALES.join(", ")})`);
-    if (!scales.includes(S_SWEEP)) fail(`--scales must include ${S_SWEEP}: the fatal checks run there`);
+    const checked = runArgs(arg("--scales"), trial);
+    if (checked.error) fail(checked.error);
+    const scales = checked.scales;
     const clean = git("status", "--porcelain") === "";
     if (!trial && !clean) fail("the tree is not clean: commit first, or label the run --trial");
     const { sw, tf, idx, wf } = await loadModules();
@@ -608,6 +647,8 @@ function analyseMode() {
     const head = JSON.parse(lines[0]);
     if (head.kind !== "294-sweep-scales") fail("not a 294-sweep-scales output");
     const rows = lines.slice(1).map((l) => JSON.parse(l));
+    const incomplete = completenessRefusal(head, rows);
+    if (incomplete) fail(`the run is not complete: ${incomplete}`);
     for (const rel of [`${OUT290}/q1-source.txt`, `${OUT290}/q1-bench.txt`]) if (sha(join(ROOT, rel)) !== head.inputs[rel]) fail(`${rel} differs from the run's input`);
     const q1 = { source: parseQ1(readFileSync(join(ROOT, OUT290, "q1-source.txt"), "utf8")), bench: parseQ1(readFileSync(join(ROOT, OUT290, "q1-bench.txt"), "utf8")) };
     const banner = [
@@ -718,6 +759,30 @@ async function selfTest() {
     T("the fabricated scale 0.2 has no large fit on m2 and one on shipped (3 px >= 2.22)", text.includes("0.200 shipped: steps 1, lifted fits 1, right 0, large 1, small 0"));
     T("A reads 'below' or 'within' or 'above', never an unread bin silently", /fast bin 0 .*: (within|above|below)/.test(text) && text.includes("fast bin 1 (110-130 px): 0 frames, not read"));
     T("A prints wall's extra scales apart", text.includes("printed only (not counted): scale 0.1"));
+    // Completeness and the run's arguments (added after the results, Qodo on #295).
+    const keysFor = (scales) => {
+        const out = [];
+        for (const scale of scales) for (const target of TARGETS) for (let seed = 1; seed <= 5; seed++) for (let view = 0; view <= 1; view++) for (let prediction = 0; prediction < N_PREDICTIONS; prediction++) out.push({ scale, target, seed, view, prediction });
+        return out;
+    };
+    const one = keysFor([0.45]);
+    const two = keysFor([0.2, 0.45]);
+    const trialHead = (scales) => ({ trial: true, scales });
+    T("completeness: a trial at {0.45} passes", one.length === 2740 && completenessRefusal(trialHead([0.45]), one) === null);
+    T("completeness: a trial at {0.2, 0.45} passes", completenessRefusal(trialHead([0.2, 0.45]), two) === null);
+    T("completeness: a counted run at every scale passes", completenessRefusal({ trial: false, scales: [...SCALES] }, keysFor(SCALES)) === null);
+    T("completeness: a missing row is refused", /^a missing row: scale 0.45 m2 seed 5 view 1 prediction 136$/.test(completenessRefusal(trialHead([0.45]), one.slice(0, -1)) ?? ""));
+    T("completeness: a duplicated row is refused", /^a duplicated row: /.test(completenessRefusal(trialHead([0.45]), [...one, one[17]]) ?? ""));
+    T("completeness: a row at an undeclared scale is refused", /^an extra row: scale 0.2 /.test(completenessRefusal(trialHead([0.45]), [...one, two[0]]) ?? ""));
+    T("completeness: a scale declared twice is refused", /twice/.test(completenessRefusal(trialHead([0.45, 0.45]), one) ?? ""));
+    T("completeness: a counted header with a subset is refused", /every registered scale/.test(completenessRefusal({ trial: false, scales: [0.2, 0.45] }, two) ?? ""));
+    T("completeness: a counted header out of order is refused", /every registered scale/.test(completenessRefusal({ trial: false, scales: [...SCALES].reverse() }, keysFor(SCALES)) ?? ""));
+    T("run arguments: none gives every scale", runArgs(null, false).scales?.join() === SCALES.join() && runArgs(null, true).scales?.length === 11);
+    T("run arguments: --scales without --trial is refused", /trial only/.test(runArgs("0.45", false).error ?? ""));
+    T("run arguments: a trial subset passes", runArgs("0.2,0.45", true).scales?.join() === "0.2,0.45");
+    T("run arguments: a duplicated scale is refused", /twice/.test(runArgs("0.45,0.45", true).error ?? ""));
+    T("run arguments: an unregistered scale is refused", /not a registered scale/.test(runArgs("0.3,0.45", true).error ?? ""));
+    T("run arguments: a list without 0.45 is refused", /must include 0.45/.test(runArgs("0.2", true).error ?? ""));
     if (fails.length) {
         console.error(`self-test: ${fails.length} failed\n${fails.join("\n")}`);
         process.exit(1);
