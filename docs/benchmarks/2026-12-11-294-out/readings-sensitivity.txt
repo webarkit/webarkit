@@ -1,0 +1,1467 @@
+#294, #90's sweep at the clips' scales. Run: head 7ab19c50469d5311c62c3e8a908b5c1e37d7ecc1, clean true, counted, script e3a3a534db35c7948cf1ed41b317b42290d5d02a, scales 0.1, 0.15, 0.2, 0.235, 0.275, 0.305, 0.33, 0.35, 0.38, 0.41, 0.45, node v24.21.0, started 2026-12-11T17:31:43.408Z.
+Run file: D:\kalwalt-github\webarkit\_reports\2026-12-11-294-sweep-scales\run\sweep-scales.jsonl, 30141 lines, SHA-256 5d3e553cac9923ac6cb66302c187775b22f3c276acbb90d642f4200a4f4cb022.
+
+Classes: SENSITIVITY: large = e >= 5 frame px at every scale; right = e < 0.5 frame px; small = every other wrong fit. Percentiles: sorted[min(n-1, floor(p n))].
+
+== Class counts per scale (lifted fits; steps refused with the limit lifted have no fit and no class) ==
+0.100 shipped: steps 1370, lifted fits 213, right 27, large 6, small 180, s_fit unusable 0
+0.100 m2: steps 1370, lifted fits 217, right 12, large 7, small 198, s_fit unusable 0
+0.100 pooled: steps 2740, lifted fits 430, right 39, large 13, small 378, s_fit unusable 0
+0.150 shipped: steps 1370, lifted fits 498, right 373, large 5, small 120, s_fit unusable 0
+0.150 m2: steps 1370, lifted fits 476, right 307, large 5, small 164, s_fit unusable 0
+0.150 pooled: steps 2740, lifted fits 974, right 680, large 10, small 284, s_fit unusable 0
+0.200 shipped: steps 1370, lifted fits 629, right 520, large 19, small 90, s_fit unusable 0
+0.200 m2: steps 1370, lifted fits 624, right 499, large 7, small 118, s_fit unusable 0
+0.200 pooled: steps 2740, lifted fits 1253, right 1019, large 26, small 208, s_fit unusable 0
+0.235 shipped: steps 1370, lifted fits 683, right 597, large 28, small 58, s_fit unusable 0
+0.235 m2: steps 1370, lifted fits 681, right 585, large 21, small 75, s_fit unusable 0
+0.235 pooled: steps 2740, lifted fits 1364, right 1182, large 49, small 133, s_fit unusable 0
+0.275 shipped: steps 1370, lifted fits 736, right 661, large 39, small 36, s_fit unusable 0
+0.275 m2: steps 1370, lifted fits 749, right 645, large 20, small 84, s_fit unusable 0
+0.275 pooled: steps 2740, lifted fits 1485, right 1306, large 59, small 120, s_fit unusable 0
+0.305 shipped: steps 1370, lifted fits 764, right 694, large 44, small 26, s_fit unusable 0
+0.305 m2: steps 1370, lifted fits 792, right 711, large 25, small 56, s_fit unusable 0
+0.305 pooled: steps 2740, lifted fits 1556, right 1405, large 69, small 82, s_fit unusable 0
+0.330 shipped: steps 1370, lifted fits 784, right 726, large 29, small 29, s_fit unusable 0
+0.330 m2: steps 1370, lifted fits 796, right 741, large 8, small 47, s_fit unusable 0
+0.330 pooled: steps 2740, lifted fits 1580, right 1467, large 37, small 76, s_fit unusable 0
+0.350 shipped: steps 1370, lifted fits 802, right 749, large 27, small 26, s_fit unusable 0
+0.350 m2: steps 1370, lifted fits 796, right 764, large 4, small 28, s_fit unusable 0
+0.350 pooled: steps 2740, lifted fits 1598, right 1513, large 31, small 54, s_fit unusable 0
+0.380 shipped: steps 1370, lifted fits 803, right 770, large 21, small 12, s_fit unusable 0
+0.380 m2: steps 1370, lifted fits 807, right 766, large 8, small 33, s_fit unusable 0
+0.380 pooled: steps 2740, lifted fits 1610, right 1536, large 29, small 45, s_fit unusable 0
+0.410 shipped: steps 1370, lifted fits 817, right 783, large 27, small 7, s_fit unusable 0
+0.410 m2: steps 1370, lifted fits 830, right 786, large 15, small 29, s_fit unusable 0
+0.410 pooled: steps 2740, lifted fits 1647, right 1569, large 42, small 36, s_fit unusable 0
+0.450 shipped: steps 1370, lifted fits 818, right 788, large 30, small 0, s_fit unusable 0
+0.450 m2: steps 1370, lifted fits 825, right 787, large 20, small 18, s_fit unusable 0
+0.450 pooled: steps 2740, lifted fits 1643, right 1575, large 50, small 18, s_fit unusable 0
+
+== A. Expressibility: the right fits' RMS and inliers at each scale ==
+0.100 shipped: right 27; RMS min 0.255 p10 0.376 p50 0.649 p90 0.857 max 0.915; inliers min 8 p50 9
+0.100 m2: right 12; RMS min 0.410 p10 0.497 p50 0.644 p90 0.857 max 0.913; inliers min 8 p50 10
+0.100 pooled: right 39; RMS min 0.255 p10 0.410 p50 0.644 p90 0.857 max 0.915; inliers min 8 p50 9
+0.150 shipped: right 373; RMS min 0.247 p10 0.362 p50 0.437 p90 0.528 max 0.751; inliers min 8 p50 14
+0.150 m2: right 307; RMS min 0.368 p10 0.421 p50 0.498 p90 0.607 max 0.720; inliers min 8 p50 15
+0.150 pooled: right 680; RMS min 0.247 p10 0.379 p50 0.463 p90 0.567 max 0.751; inliers min 8 p50 15
+0.200 shipped: right 520; RMS min 0.131 p10 0.269 p50 0.341 p90 0.414 max 0.644; inliers min 8 p50 19
+0.200 m2: right 499; RMS min 0.204 p10 0.342 p50 0.425 p90 0.500 max 0.734; inliers min 8 p50 21
+0.200 pooled: right 1019; RMS min 0.131 p10 0.291 p50 0.375 p90 0.481 max 0.734; inliers min 8 p50 20
+0.235 shipped: right 597; RMS min 0.158 p10 0.237 p50 0.315 p90 0.415 max 0.724; inliers min 9 p50 21
+0.235 m2: right 585; RMS min 0.198 p10 0.301 p50 0.388 p90 0.478 max 0.773; inliers min 8 p50 24
+0.235 pooled: right 1182; RMS min 0.158 p10 0.263 p50 0.352 p90 0.456 max 0.773; inliers min 8 p50 22
+0.275 shipped: right 661; RMS min 0.100 p10 0.203 p50 0.272 p90 0.339 max 0.541; inliers min 8 p50 25
+0.275 m2: right 645; RMS min 0.133 p10 0.251 p50 0.316 p90 0.373 max 0.576; inliers min 8 p50 29
+0.275 pooled: right 1306; RMS min 0.100 p10 0.224 p50 0.296 p90 0.361 max 0.576; inliers min 8 p50 27
+0.305 shipped: right 694; RMS min 0.079 p10 0.182 p50 0.247 p90 0.302 max 0.448; inliers min 8 p50 27
+0.305 m2: right 711; RMS min 0.122 p10 0.207 p50 0.295 p90 0.347 max 0.616; inliers min 8 p50 32
+0.305 pooled: right 1405; RMS min 0.079 p10 0.190 p50 0.269 p90 0.338 max 0.616; inliers min 8 p50 28
+0.330 shipped: right 726; RMS min 0.116 p10 0.168 p50 0.229 p90 0.292 max 0.469; inliers min 9 p50 28
+0.330 m2: right 741; RMS min 0.130 p10 0.202 p50 0.287 p90 0.329 max 0.495; inliers min 8 p50 36
+0.330 pooled: right 1467; RMS min 0.116 p10 0.177 p50 0.254 p90 0.323 max 0.495; inliers min 8 p50 29
+0.350 shipped: right 749; RMS min 0.115 p10 0.159 p50 0.215 p90 0.270 max 0.511; inliers min 10 p50 30
+0.350 m2: right 764; RMS min 0.139 p10 0.188 p50 0.263 p90 0.305 max 0.511; inliers min 9 p50 35
+0.350 pooled: right 1513; RMS min 0.115 p10 0.169 p50 0.238 p90 0.299 max 0.511; inliers min 9 p50 31
+0.380 shipped: right 770; RMS min 0.125 p10 0.154 p50 0.201 p90 0.238 max 0.441; inliers min 9 p50 32
+0.380 m2: right 766; RMS min 0.133 p10 0.185 p50 0.253 p90 0.288 max 0.462; inliers min 10 p50 38
+0.380 pooled: right 1536; RMS min 0.125 p10 0.163 p50 0.225 p90 0.280 max 0.462; inliers min 9 p50 33
+0.410 shipped: right 783; RMS min 0.120 p10 0.149 p50 0.193 p90 0.240 max 0.374; inliers min 10 p50 32
+0.410 m2: right 786; RMS min 0.129 p10 0.174 p50 0.237 p90 0.271 max 0.407; inliers min 10 p50 40
+0.410 pooled: right 1569; RMS min 0.120 p10 0.157 p50 0.211 p90 0.265 max 0.407; inliers min 10 p50 35
+0.450 shipped: right 788; RMS min 0.107 p10 0.138 p50 0.180 p90 0.235 max 0.391; inliers min 11 p50 33
+0.450 m2: right 787; RMS min 0.109 p10 0.170 p50 0.216 p90 0.261 max 0.370; inliers min 12 p50 42
+0.450 pooled: right 1575; RMS min 0.107 p10 0.145 p50 0.205 p90 0.255 max 0.391; inliers min 11 p50 37
+
+-- A, the clips' per-bin median shipped RMS (#290's q1-source.txt, schedule every) against the pooled right fits' [p10, p90] at the matching scale; bins with >= 30 frames --
+fast bin 0 (0-110 px): 0 frames, not read
+fast bin 1 (110-130 px): 0 frames, not read
+fast bin 2 (130-150 px): 0 frames, not read
+fast bin 3 (150-165 px), 224 frames, median 0.538; scale 0.305: right 1405, p10 0.190 p90 0.338: above
+fast bin 4 (165-175 px), 279 frames, median 0.415; scale 0.33: right 1467, p10 0.177 p90 0.323: above
+fast bin 5 (175-185 px), 256 frames, median 0.336; scale 0.35: right 1513, p10 0.169 p90 0.299: above
+fast bin 6 (185- px), 60 frames, median 0.323; scale 0.38: right 1536, p10 0.163 p90 0.280: above
+fast bin 6 (185- px), 60 frames, median 0.323; scale 0.41: right 1569, p10 0.157 p90 0.265: above
+distance bin 0 (0-110 px), 378 frames, median 0.281; scale 0.2: right 1019, p10 0.291 p90 0.481: below
+distance bin 1 (110-130 px), 247 frames, median 0.245; scale 0.235: right 1182, p10 0.263 p90 0.456: below
+distance bin 2 (130-150 px), 191 frames, median 0.208; scale 0.275: right 1306, p10 0.224 p90 0.361: below
+distance bin 3 (150-165 px), 143 frames, median 0.200; scale 0.305: right 1405, p10 0.190 p90 0.338: within
+distance bin 4 (165-175 px), 80 frames, median 0.207; scale 0.33: right 1467, p10 0.177 p90 0.323: within
+distance bin 5 (175-185 px), 91 frames, median 0.202; scale 0.35: right 1513, p10 0.169 p90 0.299: within
+distance bin 6 (185- px), 346 frames, median 0.207; scale 0.38: right 1536, p10 0.163 p90 0.280: within
+distance bin 6 (185- px), 346 frames, median 0.207; scale 0.41: right 1569, p10 0.157 p90 0.265: within
+edge bin 0 (0-110 px), 291 frames, median 0.334; scale 0.2: right 1019, p10 0.291 p90 0.481: within
+edge bin 1 (110-130 px), 208 frames, median 0.312; scale 0.235: right 1182, p10 0.263 p90 0.456: within
+edge bin 2 (130-150 px), 162 frames, median 0.311; scale 0.275: right 1306, p10 0.224 p90 0.361: within
+edge bin 3 (150-165 px), 216 frames, median 0.323; scale 0.305: right 1405, p10 0.190 p90 0.338: within
+edge bin 4 (165-175 px), 144 frames, median 0.347; scale 0.33: right 1467, p10 0.177 p90 0.323: above
+edge bin 5 (175-185 px), 85 frames, median 0.361; scale 0.35: right 1513, p10 0.169 p90 0.299: above
+edge bin 6 (185- px): 15 frames, not read
+fast-locked bin 0 (0-110 px): 0 frames, not read
+fast-locked bin 1 (110-130 px), 52 frames, median 0.193; scale 0.235: right 1182, p10 0.263 p90 0.456: below
+fast-locked bin 2 (130-150 px), 39 frames, median 0.221; scale 0.275: right 1306, p10 0.224 p90 0.361: below
+fast-locked bin 3 (150-165 px), 42 frames, median 0.206; scale 0.305: right 1405, p10 0.190 p90 0.338: within
+fast-locked bin 4 (165-175 px), 401 frames, median 0.233; scale 0.33: right 1467, p10 0.177 p90 0.323: within
+fast-locked bin 5 (175-185 px), 186 frames, median 0.252; scale 0.35: right 1513, p10 0.169 p90 0.299: within
+fast-locked bin 6 (185- px), 166 frames, median 0.236; scale 0.38: right 1536, p10 0.163 p90 0.280: within
+fast-locked bin 6 (185- px), 166 frames, median 0.236; scale 0.41: right 1569, p10 0.157 p90 0.265: within
+A summary (source): within 14, above 7, below 5, no right fits 0
+
+-- A, the clips' per-bin median shipped RMS (#290's q1-bench.txt, schedule every) against the pooled right fits' [p10, p90] at the matching scale; bins with >= 30 frames --
+fast bin 0 (0-110 px): 0 frames, not read
+fast bin 1 (110-130 px): 0 frames, not read
+fast bin 2 (130-150 px): 0 frames, not read
+fast bin 3 (150-165 px), 224 frames, median 0.546; scale 0.305: right 1405, p10 0.190 p90 0.338: above
+fast bin 4 (165-175 px), 279 frames, median 0.429; scale 0.33: right 1467, p10 0.177 p90 0.323: above
+fast bin 5 (175-185 px), 256 frames, median 0.356; scale 0.35: right 1513, p10 0.169 p90 0.299: above
+fast bin 6 (185- px), 60 frames, median 0.338; scale 0.38: right 1536, p10 0.163 p90 0.280: above
+fast bin 6 (185- px), 60 frames, median 0.338; scale 0.41: right 1569, p10 0.157 p90 0.265: above
+distance bin 0 (0-110 px), 378 frames, median 0.285; scale 0.2: right 1019, p10 0.291 p90 0.481: below
+distance bin 1 (110-130 px), 247 frames, median 0.252; scale 0.235: right 1182, p10 0.263 p90 0.456: below
+distance bin 2 (130-150 px), 191 frames, median 0.211; scale 0.275: right 1306, p10 0.224 p90 0.361: below
+distance bin 3 (150-165 px), 143 frames, median 0.204; scale 0.305: right 1405, p10 0.190 p90 0.338: within
+distance bin 4 (165-175 px), 80 frames, median 0.209; scale 0.33: right 1467, p10 0.177 p90 0.323: within
+distance bin 5 (175-185 px), 91 frames, median 0.207; scale 0.35: right 1513, p10 0.169 p90 0.299: within
+distance bin 6 (185- px), 346 frames, median 0.206; scale 0.38: right 1536, p10 0.163 p90 0.280: within
+distance bin 6 (185- px), 346 frames, median 0.206; scale 0.41: right 1569, p10 0.157 p90 0.265: within
+edge bin 0 (0-110 px), 291 frames, median 0.333; scale 0.2: right 1019, p10 0.291 p90 0.481: within
+edge bin 1 (110-130 px), 208 frames, median 0.317; scale 0.235: right 1182, p10 0.263 p90 0.456: within
+edge bin 2 (130-150 px), 162 frames, median 0.314; scale 0.275: right 1306, p10 0.224 p90 0.361: within
+edge bin 3 (150-165 px), 216 frames, median 0.327; scale 0.305: right 1405, p10 0.190 p90 0.338: within
+edge bin 4 (165-175 px), 144 frames, median 0.350; scale 0.33: right 1467, p10 0.177 p90 0.323: above
+edge bin 5 (175-185 px), 85 frames, median 0.365; scale 0.35: right 1513, p10 0.169 p90 0.299: above
+edge bin 6 (185- px): 15 frames, not read
+fast-locked bin 0 (0-110 px): 0 frames, not read
+fast-locked bin 1 (110-130 px), 52 frames, median 0.201; scale 0.235: right 1182, p10 0.263 p90 0.456: below
+fast-locked bin 2 (130-150 px), 39 frames, median 0.233; scale 0.275: right 1306, p10 0.224 p90 0.361: within
+fast-locked bin 3 (150-165 px), 42 frames, median 0.211; scale 0.305: right 1405, p10 0.190 p90 0.338: within
+fast-locked bin 4 (165-175 px), 401 frames, median 0.237; scale 0.33: right 1467, p10 0.177 p90 0.323: within
+fast-locked bin 5 (175-185 px), 186 frames, median 0.257; scale 0.35: right 1513, p10 0.169 p90 0.299: within
+fast-locked bin 6 (185- px), 166 frames, median 0.241; scale 0.38: right 1536, p10 0.163 p90 0.280: within
+fast-locked bin 6 (185- px), 166 frames, median 0.241; scale 0.41: right 1569, p10 0.157 p90 0.265: within
+A summary (bench): within 15, above 7, below 4, no right fits 0
+
+-- A, the clips' per-bin median shipped RMS (#290's q1-bench.txt, schedule every) against the pooled right fits' [p10, p90] at the matching scale; bins with >= 30 frames --
+wall bin 0 (0-110 px), 56 frames, median 0.291; scale 0.2: right 1019, p10 0.291 p90 0.481: within
+wall bin 0, printed only (not counted): scale 0.1: right 39, p10 0.410 p90 0.857: below
+wall bin 0, printed only (not counted): scale 0.15: right 680, p10 0.379 p90 0.567: below
+wall bin 1 (110-130 px): 25 frames, not read
+wall bin 2 (130-150 px): 23 frames, not read
+wall bin 3 (150-165 px): 11 frames, not read
+wall bin 4 (165-175 px): 8 frames, not read
+wall bin 5 (175-185 px), 33 frames, median 0.226; scale 0.35: right 1513, p10 0.169 p90 0.299: within
+wall bin 6 (185- px), 44 frames, median 0.224; scale 0.38: right 1536, p10 0.163 p90 0.280: within
+wall bin 6 (185- px), 44 frames, median 0.224; scale 0.41: right 1569, p10 0.157 p90 0.265: within
+A summary (bench, wall (no source)): within 4, above 0, below 0, no right fits 0
+
+== B. Today's step (0.6) at each scale ==
+0.100 shipped: right refused by poor-fit 17 of 27 (63.0 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":1157} of 1370 steps; large kept 0; small kept 88; e frame px min 0.503 p50 0.853 max 1.511; target px min 5.03 p50 8.53 max 15.11
+0.100 m2: right refused by poor-fit 9 of 12 (75.0 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":1153} of 1370 steps; large kept 0; small kept 101; e frame px min 0.595 p50 1.045 max 1.937; target px min 5.95 p50 10.45 max 19.37
+0.100 pooled: right refused by poor-fit 26 of 39 (66.7 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":2310} of 2740 steps; large kept 0; small kept 189; e frame px min 0.503 p50 0.966 max 1.937; target px min 5.03 p50 9.66 max 19.37
+0.150 shipped: right refused by poor-fit 9 of 373 (2.4 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":870,"too-many-outliers":2} of 1370 steps; large kept 0; small kept 47; e frame px min 0.503 p50 0.623 max 3.905; target px min 3.35 p50 4.15 max 26.04
+0.150 m2: right refused by poor-fit 35 of 307 (11.4 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":893,"too-many-outliers":1} of 1370 steps; large kept 0; small kept 91; e frame px min 0.503 p50 0.656 max 3.000; target px min 3.35 p50 4.38 max 20.00
+0.150 pooled: right refused by poor-fit 44 of 680 (6.5 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":1763,"too-many-outliers":3} of 2740 steps; large kept 0; small kept 138; e frame px min 0.503 p50 0.639 max 3.905; target px min 3.35 p50 4.26 max 26.04
+0.200 shipped: right refused by poor-fit 1 of 520 (0.2 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":703,"too-many-outliers":31,"fit-failed":7} of 1370 steps; large kept 1; small kept 31; e frame px min 0.502 p50 2.421 max 4.800; target px min 2.51 p50 12.11 max 24.00
+    large kept: shipped seed 3 view 1 shift 3 px at 270.0°: e 5.483 frame px / 27.41 target px, rms 0.5817, inliers 10, s_fit 0.2152
+0.200 m2: right refused by poor-fit 10 of 499 (2.0 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":719,"fit-failed":11,"too-many-outliers":16} of 1370 steps; large kept 1; small kept 53; e frame px min 0.500 p50 0.621 max 4.563; target px min 2.50 p50 3.11 max 22.81
+    large kept: m2 seed 1 view 1 shift 4 px at 157.5°: e 6.606 frame px / 33.03 target px, rms 0.5147, inliers 8, s_fit 0.1822
+0.200 pooled: right refused by poor-fit 11 of 1019 (1.1 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":1422,"too-many-outliers":47,"fit-failed":18} of 2740 steps; large kept 2; small kept 84; e frame px min 0.500 p50 0.679 max 4.800; target px min 2.50 p50 3.40 max 24.00
+0.235 shipped: right refused by poor-fit 5 of 597 (0.8 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":52,"too-few-patches":593,"fit-failed":42} of 1370 steps; large kept 1; small kept 15; e frame px min 0.509 p50 0.906 max 4.489; target px min 2.17 p50 3.86 max 19.10
+    large kept: shipped seed 2 view 1 scale x1.08: e 5.527 frame px / 23.52 target px, rms 0.5823, inliers 8, s_fit 0.2428
+0.235 m2: right refused by poor-fit 12 of 585 (2.1 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":606,"fit-failed":44,"too-many-outliers":39} of 1370 steps; large kept 2; small kept 19; e frame px min 0.510 p50 0.684 max 3.014; target px min 2.17 p50 2.91 max 12.82
+    large kept: m2 seed 2 view 1 scale x1.08: e 6.309 frame px / 26.85 target px, rms 0.3650, inliers 8, s_fit 0.2427
+    large kept: m2 seed 5 view 1 scale x1/1.08: e 9.908 frame px / 42.16 target px, rms 0.4310, inliers 8, s_fit 0.2420
+0.235 pooled: right refused by poor-fit 17 of 1182 (1.4 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":91,"too-few-patches":1199,"fit-failed":86} of 2740 steps; large kept 3; small kept 34; e frame px min 0.509 p50 0.805 max 4.489; target px min 2.17 p50 3.42 max 19.10
+0.275 shipped: right refused by poor-fit 0 of 661 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":94,"too-few-patches":433,"fit-failed":107} of 1370 steps; large kept 9; small kept 3; e frame px min 3.265 p50 3.547 max 3.872; target px min 11.87 p50 12.90 max 14.08
+    large kept: shipped seed 1 view 1 scale x1.08: e 5.248 frame px / 19.08 target px, rms 0.4634, inliers 9, s_fit 0.2812
+    large kept: shipped seed 2 view 0 shift 4 px at 247.5°: e 9.308 frame px / 33.85 target px, rms 0.4970, inliers 9, s_fit 0.2983
+    large kept: shipped seed 2 view 1 shift 4 px at 270.0°: e 6.528 frame px / 23.74 target px, rms 0.5746, inliers 10, s_fit 0.2932
+    large kept: shipped seed 2 view 1 scale x1.08: e 5.354 frame px / 19.47 target px, rms 0.4825, inliers 9, s_fit 0.2809
+    large kept: shipped seed 3 view 1 shift 4 px at 270.0°: e 8.306 frame px / 30.20 target px, rms 0.5331, inliers 8, s_fit 0.2976
+    large kept: shipped seed 3 view 1 scale x1.08: e 5.199 frame px / 18.91 target px, rms 0.4503, inliers 9, s_fit 0.2811
+    large kept: shipped seed 4 view 0 scale x1.08: e 5.138 frame px / 18.68 target px, rms 0.4250, inliers 9, s_fit 0.2843
+    large kept: shipped seed 4 view 1 shift 4 px at 270.0°: e 7.515 frame px / 27.33 target px, rms 0.5375, inliers 9, s_fit 0.2956
+    large kept: shipped seed 5 view 0 scale x1.08: e 5.185 frame px / 18.86 target px, rms 0.4386, inliers 9, s_fit 0.2843
+0.275 m2: right refused by poor-fit 0 of 645 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":451,"too-many-outliers":67,"fit-failed":103} of 1370 steps; large kept 0; small kept 41; e frame px min 0.503 p50 0.874 max 4.882; target px min 1.83 p50 3.18 max 17.75
+0.275 pooled: right refused by poor-fit 0 of 1306 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":161,"too-few-patches":884,"fit-failed":210} of 2740 steps; large kept 9; small kept 44; e frame px min 0.503 p50 1.834 max 4.882; target px min 1.83 p50 6.67 max 17.75
+0.305 shipped: right refused by poor-fit 0 of 694 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":81,"fit-failed":186,"too-few-patches":339} of 1370 steps; large kept 2; small kept 7; e frame px min 0.545 p50 2.404 max 4.399; target px min 1.79 p50 7.88 max 14.42
+    large kept: shipped seed 1 view 1 scale x1.08: e 5.856 frame px / 19.20 target px, rms 0.5269, inliers 9, s_fit 0.3117
+    large kept: shipped seed 4 view 1 scale x1.08: e 5.846 frame px / 19.17 target px, rms 0.5239, inliers 9, s_fit 0.3117
+0.305 m2: right refused by poor-fit 1 of 711 (0.1 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":49,"fit-failed":167,"too-few-patches":362} of 1370 steps; large kept 1; small kept 21; e frame px min 0.548 p50 1.105 max 3.528; target px min 1.80 p50 3.62 max 11.57
+    large kept: m2 seed 5 view 1 scale x1.08: e 9.645 frame px / 31.62 target px, rms 0.5958, inliers 8, s_fit 0.3141
+0.305 pooled: right refused by poor-fit 1 of 1405 (0.1 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":130,"fit-failed":353,"too-few-patches":701} of 2740 steps; large kept 3; small kept 28; e frame px min 0.545 p50 1.131 max 4.399; target px min 1.79 p50 3.71 max 14.42
+0.330 shipped: right refused by poor-fit 0 of 726 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":81,"too-few-patches":288,"fit-failed":217} of 1370 steps; large kept 2; small kept 5; e frame px min 0.581 p50 0.599 max 4.583; target px min 1.76 p50 1.82 max 13.89
+    large kept: shipped seed 3 view 1 scale x1.08: e 6.244 frame px / 18.92 target px, rms 0.5568, inliers 9, s_fit 0.3372
+    large kept: shipped seed 4 view 1 scale x1.08: e 6.349 frame px / 19.24 target px, rms 0.5704, inliers 9, s_fit 0.3373
+0.330 m2: right refused by poor-fit 0 of 741 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":64,"fit-failed":205,"too-few-patches":305} of 1370 steps; large kept 0; small kept 13; e frame px min 0.503 p50 0.864 max 3.237; target px min 1.53 p50 2.62 max 9.81
+0.330 pooled: right refused by poor-fit 0 of 1467 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":145,"too-few-patches":593,"fit-failed":422} of 2740 steps; large kept 2; small kept 18; e frame px min 0.503 p50 0.824 max 4.583; target px min 1.53 p50 2.50 max 13.89
+0.350 shipped: right refused by poor-fit 0 of 749 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":235,"too-many-outliers":60,"fit-failed":273} of 1370 steps; large kept 5; small kept 6; e frame px min 0.520 p50 1.426 max 2.656; target px min 1.49 p50 4.07 max 7.59
+    large kept: shipped seed 1 view 1 scale x1.08: e 6.665 frame px / 19.04 target px, rms 0.5715, inliers 9, s_fit 0.3577
+    large kept: shipped seed 2 view 0 scale x1.1: e 5.075 frame px / 14.50 target px, rms 0.5554, inliers 8, s_fit 0.3597
+    large kept: shipped seed 3 view 1 scale x1.08: e 6.644 frame px / 18.98 target px, rms 0.5783, inliers 9, s_fit 0.3578
+    large kept: shipped seed 4 view 1 scale x1.08: e 6.616 frame px / 18.90 target px, rms 0.5678, inliers 9, s_fit 0.3578
+    large kept: shipped seed 5 view 1 scale x1.08: e 6.746 frame px / 19.27 target px, rms 0.5668, inliers 9, s_fit 0.3578
+0.350 m2: right refused by poor-fit 0 of 764 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":61,"fit-failed":263,"too-few-patches":250} of 1370 steps; large kept 0; small kept 13; e frame px min 0.644 p50 0.919 max 3.792; target px min 1.84 p50 2.63 max 10.83
+0.350 pooled: right refused by poor-fit 0 of 1513 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-few-patches":485,"too-many-outliers":121,"fit-failed":536} of 2740 steps; large kept 5; small kept 19; e frame px min 0.520 p50 0.984 max 3.792; target px min 1.49 p50 2.81 max 10.83
+0.380 shipped: right refused by poor-fit 0 of 770 (0.0 %); right refused by another loss {}; lifted refusals by loss {"fit-failed":328,"too-many-outliers":59,"too-few-patches":180} of 1370 steps; large kept 6; small kept 4; e frame px min 0.504 p50 0.530 max 0.560; target px min 1.33 p50 1.39 max 1.47
+    large kept: shipped seed 1 view 0 scale x1.1: e 5.295 frame px / 13.93 target px, rms 0.5775, inliers 9, s_fit 0.3902
+    large kept: shipped seed 1 view 1 scale x1.08: e 7.229 frame px / 19.02 target px, rms 0.5902, inliers 10, s_fit 0.3884
+    large kept: shipped seed 3 view 0 scale x1.1: e 5.448 frame px / 14.34 target px, rms 0.5908, inliers 9, s_fit 0.3906
+    large kept: shipped seed 3 view 1 scale x1.08: e 7.503 frame px / 19.74 target px, rms 0.5580, inliers 9, s_fit 0.3898
+    large kept: shipped seed 5 view 0 scale x1.1: e 5.387 frame px / 14.18 target px, rms 0.5913, inliers 9, s_fit 0.3904
+    large kept: shipped seed 5 view 1 scale x1.08: e 7.248 frame px / 19.07 target px, rms 0.5965, inliers 10, s_fit 0.3884
+0.380 m2: right refused by poor-fit 0 of 766 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":40,"fit-failed":314,"too-few-patches":209} of 1370 steps; large kept 1; small kept 21; e frame px min 0.511 p50 0.748 max 3.268; target px min 1.35 p50 1.97 max 8.60
+    large kept: m2 seed 4 view 1 scale x1.1: e 7.540 frame px / 19.84 target px, rms 0.5098, inliers 8, s_fit 0.3864
+0.380 pooled: right refused by poor-fit 0 of 1536 (0.0 %); right refused by another loss {}; lifted refusals by loss {"fit-failed":642,"too-many-outliers":99,"too-few-patches":389} of 2740 steps; large kept 7; small kept 25; e frame px min 0.504 p50 0.728 max 3.268; target px min 1.33 p50 1.92 max 8.60
+0.410 shipped: right refused by poor-fit 0 of 783 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":33,"fit-failed":366,"too-few-patches":154} of 1370 steps; large kept 0; small kept 4; e frame px min 0.584 p50 2.983 max 3.118; target px min 1.42 p50 7.28 max 7.60
+0.410 m2: right refused by poor-fit 0 of 786 (0.0 %); right refused by another loss {}; lifted refusals by loss {"fit-failed":322,"too-many-outliers":31,"too-few-patches":187} of 1370 steps; large kept 0; small kept 21; e frame px min 0.512 p50 0.718 max 1.957; target px min 1.25 p50 1.75 max 4.77
+0.410 pooled: right refused by poor-fit 0 of 1569 (0.0 %); right refused by another loss {}; lifted refusals by loss {"too-many-outliers":64,"fit-failed":688,"too-few-patches":341} of 2740 steps; large kept 0; small kept 25; e frame px min 0.512 p50 0.746 max 3.118; target px min 1.25 p50 1.82 max 7.60
+0.450 shipped: right refused by poor-fit 0 of 788 (0.0 %); right refused by another loss {}; lifted refusals by loss {"fit-failed":402,"too-many-outliers":18,"too-few-patches":132} of 1370 steps; large kept 0; small kept none
+0.450 m2: right refused by poor-fit 0 of 787 (0.0 %); right refused by another loss {}; lifted refusals by loss {"fit-failed":385,"too-many-outliers":18,"too-few-patches":142} of 1370 steps; large kept 8; small kept 16; e frame px min 0.522 p50 0.614 max 1.491; target px min 1.16 p50 1.36 max 3.31
+    large kept: m2 seed 1 view 0 scale x1.1: e 7.274 frame px / 16.16 target px, rms 0.5546, inliers 10, s_fit 0.4637
+    large kept: m2 seed 1 view 1 scale x1.1: e 7.888 frame px / 17.53 target px, rms 0.5391, inliers 9, s_fit 0.4636
+    large kept: m2 seed 2 view 0 scale x1.1: e 7.108 frame px / 15.80 target px, rms 0.5094, inliers 10, s_fit 0.4647
+    large kept: m2 seed 2 view 1 scale x1.1: e 9.400 frame px / 20.89 target px, rms 0.4489, inliers 8, s_fit 0.4624
+    large kept: m2 seed 3 view 0 scale x1.1: e 9.193 frame px / 20.43 target px, rms 0.4236, inliers 8, s_fit 0.4625
+    large kept: m2 seed 3 view 1 scale x1.1: e 7.686 frame px / 17.08 target px, rms 0.5270, inliers 10, s_fit 0.4645
+    large kept: m2 seed 4 view 1 scale x1.1: e 9.363 frame px / 20.81 target px, rms 0.4557, inliers 8, s_fit 0.4626
+    large kept: m2 seed 4 view 1 scale x1.12: e 8.148 frame px / 18.11 target px, rms 0.4449, inliers 8, s_fit 0.4662
+0.450 pooled: right refused by poor-fit 0 of 1575 (0.0 %); right refused by another loss {}; lifted refusals by loss {"fit-failed":787,"too-many-outliers":36,"too-few-patches":274} of 2740 steps; large kept 8; small kept 16; e frame px min 0.522 p50 0.614 max 1.491; target px min 1.16 p50 1.36 max 3.31
+
+== C. Separating intervals at each scale (F on RMS and C1a on rho: [largest right, smallest large); C1b: the bare minimum m with largest large count < m <= smallest right count) ==
+0.100 shipped: F none (largest right 0.9154, smallest large 0.7362); C1a none (largest right 1.2946, smallest large 1.0411); C1b none (largest large count 8, smallest right count 8)
+0.100 m2: F none (largest right 0.9132, smallest large 0.6658); C1a none (largest right 1.2252, smallest large 0.9415); C1b none (largest large count 9, smallest right count 8)
+0.100 pooled: F none (largest right 0.9154, smallest large 0.6658); C1a none (largest right 1.2946, smallest large 0.9415); C1b none (largest large count 9, smallest right count 8)
+0.150 shipped: F [0.7514, 0.9048); C1a [0.9031, 1.2139); C1b none (largest large count 9, smallest right count 8)
+0.150 m2: F [0.7205, 0.9095); C1a [0.9803, 1.2862); C1b none (largest large count 8, smallest right count 8)
+0.150 pooled: F [0.7514, 0.9048); C1a [0.9803, 1.2139); C1b none (largest large count 9, smallest right count 8)
+0.200 shipped: F none (largest right 0.6439, smallest large 0.5817); C1a none (largest right 0.8639, smallest large 0.7510); C1b none (largest large count 10, smallest right count 8)
+0.200 m2: F none (largest right 0.7336, smallest large 0.5147); C1a none (largest right 0.9670, smallest large 0.7279); C1b none (largest large count 10, smallest right count 8)
+0.200 pooled: F none (largest right 0.7336, smallest large 0.5147); C1a none (largest right 0.9670, smallest large 0.7279); C1b none (largest large count 10, smallest right count 8)
+0.235 shipped: F none (largest right 0.7242, smallest large 0.5823); C1a none (largest right 0.8870, smallest large 0.8235); C1b none (largest large count 13, smallest right count 9)
+0.235 m2: F none (largest right 0.7729, smallest large 0.3650); C1a none (largest right 0.9601, smallest large 0.5162); C1b none (largest large count 11, smallest right count 8)
+0.235 pooled: F none (largest right 0.7729, smallest large 0.3650); C1a none (largest right 0.9601, smallest large 0.5162); C1b none (largest large count 13, smallest right count 8)
+0.275 shipped: F none (largest right 0.5412, smallest large 0.4250); C1a none (largest right 0.6784, smallest large 0.5703); C1b none (largest large count 13, smallest right count 8)
+0.275 m2: F [0.5756, 0.6364); C1a [0.6722, 0.8539); C1b none (largest large count 10, smallest right count 8)
+0.275 pooled: F none (largest right 0.5756, smallest large 0.4250); C1a none (largest right 0.6784, smallest large 0.5703); C1b none (largest large count 13, smallest right count 8)
+0.305 shipped: F [0.4480, 0.5239); C1a [0.5079, 0.7029); C1b none (largest large count 11, smallest right count 8)
+0.305 m2: F none (largest right 0.6164, smallest large 0.5958); C1a [0.7957, 0.8426); C1b none (largest large count 13, smallest right count 8)
+0.305 pooled: F none (largest right 0.6164, smallest large 0.5239); C1a none (largest right 0.7957, smallest large 0.7029); C1b none (largest large count 13, smallest right count 8)
+0.330 shipped: F [0.4694, 0.5568); C1a [0.5641, 0.7470); C1b none (largest large count 10, smallest right count 9)
+0.330 m2: F [0.4948, 0.7373); C1a [0.5935, 0.9891); C1b none (largest large count 10, smallest right count 8)
+0.330 pooled: F [0.4948, 0.5568); C1a [0.5935, 0.7470); C1b none (largest large count 10, smallest right count 8)
+0.350 shipped: F [0.5111, 0.5554); C1a [0.6116, 0.7604); C1b none (largest large count 14, smallest right count 10)
+0.350 m2: F [0.5110, 0.8460); C1a [0.5968, 1.0361); C1b none (largest large count 12, smallest right count 9)
+0.350 pooled: F [0.5111, 0.5554); C1a [0.6116, 0.7604); C1b none (largest large count 14, smallest right count 9)
+0.380 shipped: F [0.4415, 0.5580); C1a [0.5224, 0.7487); C1b none (largest large count 13, smallest right count 9)
+0.380 m2: F [0.4618, 0.5098); C1a [0.5198, 0.7210); C1b none (largest large count 15, smallest right count 10)
+0.380 pooled: F [0.4618, 0.5098); C1a [0.5224, 0.7210); C1b none (largest large count 15, smallest right count 9)
+0.410 shipped: F [0.3737, 0.6395); C1a [0.3951, 0.8152); C1b none (largest large count 14, smallest right count 10)
+0.410 m2: F [0.4066, 0.6730); C1a [0.4610, 0.8689); C1b none (largest large count 13, smallest right count 10)
+0.410 pooled: F [0.4066, 0.6395); C1a [0.4610, 0.8152); C1b none (largest large count 14, smallest right count 10)
+0.450 shipped: F [0.3906, 0.6795); C1a [0.4158, 0.8773); C1b none (largest large count 15, smallest right count 11)
+0.450 m2: F [0.3703, 0.4236); C1a [0.4444, 0.5991); C1b none (largest large count 17, smallest right count 12)
+0.450 pooled: F [0.3906, 0.4236); C1a [0.4444, 0.5991); C1b none (largest large count 17, smallest right count 11)
+
+-- C, #290's FORMS grid: right refused, large kept, small kept (S skips a fit whose s_fit is unusable, counted as 'S-skipped') --
+scale form | shipped rr lk sk | m2 rr lk sk | pooled rr lk sk
+0.100 F:0.4 | 24 0 36 | 12 0 19 | 36 0 55
+0.100 F:0.42 | 24 0 41 | 11 0 30 | 35 0 71
+0.100 F:0.45 | 24 0 46 | 11 0 46 | 35 0 92
+0.100 F:0.5 | 22 0 63 | 10 0 65 | 32 0 128
+0.100 F:0.55 | 19 0 72 | 10 0 83 | 29 0 155
+0.100 F:0.6 | 17 0 88 | 9 0 101 | 26 0 189
+0.100 F:0.65 | 13 0 96 | 5 0 117 | 18 0 213
+0.100 F:0.7 | 11 0 107 | 3 1 128 | 14 1 235
+0.100 F:0.75 | 5 2 127 | 2 3 146 | 7 5 273
+0.100 F:0.8 | 4 3 139 | 2 6 155 | 6 9 294
+0.100 C1a:0.45 | 26 0 13 | 12 0 2 | 38 0 15
+0.100 C1a:0.5 | 24 0 27 | 12 0 6 | 36 0 33
+0.100 C1a:0.55 | 24 0 35 | 12 0 19 | 36 0 54
+0.100 C1a:0.5991 | 24 0 47 | 11 0 39 | 35 0 86
+0.100 C1a:0.6 | 24 0 47 | 11 0 39 | 35 0 86
+0.100 C1a:0.65 | 22 0 59 | 10 0 57 | 32 0 116
+0.100 C1a:0.7 | 19 0 68 | 10 0 73 | 29 0 141
+0.100 C1a:0.75 | 19 0 78 | 9 0 85 | 28 0 163
+0.100 C1a:0.8 | 17 0 83 | 8 0 102 | 25 0 185
+0.100 C1a:0.85 | 14 0 91 | 3 0 112 | 17 0 203
+0.100 C1a:0.9 | 12 0 98 | 3 0 121 | 15 0 219
+0.100 C1b:m11:lo0:hiinf | 24 0 9 | 9 0 17 | 33 0 26
+0.100 C1b:m11:lo0.6:hi0.7 | 16 0 89 | 7 0 105 | 23 0 194
+0.100 C1b:m11:lo0.6:hi0.8 | 16 0 91 | 7 0 108 | 23 0 199
+0.100 C1b:m11:lo0.6:hiinf | 15 0 92 | 7 0 112 | 22 0 204
+0.100 C1b:m14:lo0:hiinf | 27 0 0 | 12 0 0 | 39 0 0
+0.100 C1b:m14:lo0.6:hi0.7 | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m14:lo0.6:hi0.8 | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m14:lo0.6:hiinf | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m17:lo0:hiinf | 27 0 0 | 12 0 0 | 39 0 0
+0.100 C1b:m17:lo0.6:hi0.7 | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m17:lo0.6:hi0.8 | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m17:lo0.6:hiinf | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m20:lo0:hiinf | 27 0 0 | 12 0 0 | 39 0 0
+0.100 C1b:m20:lo0.6:hi0.7 | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m20:lo0.6:hi0.8 | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m20:lo0.6:hiinf | 17 0 88 | 9 0 101 | 26 0 189
+0.100 C1b:m11:lo0.6:hi0.6 | 17 0 88 | 9 0 101 | 26 0 189
+0.100 S:0.42:g0.5 | 1 4 156 | 1 6 179 | 2 10 335
+0.100 S:0.42:g1 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.42:g1.5 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.42:g2 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.5:g0.5 | 0 6 175 | 0 7 192 | 0 13 367
+0.100 S:0.5:g1 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.5:g1.5 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.5:g2 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.6:g0.5 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.6:g1 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.6:g1.5 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.6:g2 | 0 6 180 | 0 7 198 | 0 13 378
+0.100 S:0.6:g0 | 17 0 88 | 9 0 101 | 26 0 189
+0.150 F:0.4 | 257 0 8 | 297 0 17 | 554 0 25
+0.150 F:0.42 | 214 0 10 | 277 0 28 | 491 0 38
+0.150 F:0.45 | 152 0 14 | 237 0 39 | 389 0 53
+0.150 F:0.5 | 61 0 18 | 148 0 64 | 209 0 82
+0.150 F:0.55 | 19 0 30 | 69 0 80 | 88 0 110
+0.150 F:0.6 | 9 0 47 | 35 0 91 | 44 0 138
+0.150 F:0.65 | 4 0 64 | 16 0 109 | 20 0 173
+0.150 F:0.7 | 1 0 74 | 2 0 116 | 3 0 190
+0.150 F:0.75 | 1 0 87 | 0 0 123 | 1 0 210
+0.150 F:0.8 | 0 0 91 | 0 0 129 | 0 0 220
+0.150 C1a:0.45 | 315 0 5 | 305 0 5 | 620 0 10
+0.150 C1a:0.5 | 228 0 7 | 276 0 18 | 504 0 25
+0.150 C1a:0.55 | 119 0 9 | 207 0 37 | 326 0 46
+0.150 C1a:0.5991 | 56 0 15 | 136 0 47 | 192 0 62
+0.150 C1a:0.6 | 55 0 15 | 135 0 48 | 190 0 63
+0.150 C1a:0.65 | 22 0 21 | 79 0 69 | 101 0 90
+0.150 C1a:0.7 | 15 0 24 | 46 0 78 | 61 0 102
+0.150 C1a:0.75 | 6 0 38 | 25 0 92 | 31 0 130
+0.150 C1a:0.8 | 3 0 52 | 16 0 102 | 19 0 154
+0.150 C1a:0.85 | 1 0 60 | 8 0 110 | 9 0 170
+0.150 C1a:0.9 | 1 0 71 | 2 0 115 | 3 0 186
+0.150 C1b:m11:lo0:hiinf | 58 0 31 | 39 0 72 | 97 0 103
+0.150 C1b:m11:lo0.6:hi0.7 | 3 0 55 | 10 0 106 | 13 0 161
+0.150 C1b:m11:lo0.6:hi0.8 | 2 0 63 | 8 0 109 | 10 0 172
+0.150 C1b:m11:lo0.6:hiinf | 2 0 67 | 8 0 115 | 10 0 182
+0.150 C1b:m14:lo0:hiinf | 148 0 4 | 110 0 30 | 258 0 34
+0.150 C1b:m14:lo0.6:hi0.7 | 7 0 49 | 20 0 95 | 27 0 144
+0.150 C1b:m14:lo0.6:hi0.8 | 7 0 50 | 20 0 96 | 27 0 146
+0.150 C1b:m14:lo0.6:hiinf | 7 0 50 | 20 0 97 | 27 0 147
+0.150 C1b:m17:lo0:hiinf | 313 0 0 | 217 0 10 | 530 0 10
+0.150 C1b:m17:lo0.6:hi0.7 | 9 0 47 | 30 0 91 | 39 0 138
+0.150 C1b:m17:lo0.6:hi0.8 | 9 0 47 | 30 0 92 | 39 0 139
+0.150 C1b:m17:lo0.6:hiinf | 9 0 47 | 30 0 92 | 39 0 139
+0.150 C1b:m20:lo0:hiinf | 373 0 0 | 289 0 0 | 662 0 0
+0.150 C1b:m20:lo0.6:hi0.7 | 9 0 47 | 34 0 91 | 43 0 138
+0.150 C1b:m20:lo0.6:hi0.8 | 9 0 47 | 34 0 91 | 43 0 138
+0.150 C1b:m20:lo0.6:hiinf | 9 0 47 | 34 0 91 | 43 0 138
+0.150 C1b:m11:lo0.6:hi0.6 | 9 0 47 | 35 0 91 | 44 0 138
+0.150 S:0.42:g0.5 | 1 0 83 | 0 0 122 | 1 0 205
+0.150 S:0.42:g1 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.42:g1.5 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.42:g2 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.5:g0.5 | 0 0 102 | 0 0 141 | 0 0 243
+0.150 S:0.5:g1 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.5:g1.5 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.5:g2 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.6:g0.5 | 0 4 113 | 0 3 162 | 0 7 275
+0.150 S:0.6:g1 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.6:g1.5 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.6:g2 | 0 5 120 | 0 5 164 | 0 10 284
+0.150 S:0.6:g0 | 9 0 47 | 35 0 91 | 44 0 138
+0.200 F:0.4 | 57 0 15 | 325 0 22 | 382 0 37
+0.200 F:0.42 | 51 0 15 | 274 0 23 | 325 0 38
+0.200 F:0.45 | 39 0 15 | 146 0 23 | 185 0 38
+0.200 F:0.5 | 18 0 16 | 50 0 32 | 68 0 48
+0.200 F:0.55 | 3 0 25 | 15 1 41 | 18 1 66
+0.200 F:0.6 | 1 1 31 | 10 1 53 | 11 2 84
+0.200 F:0.65 | 0 2 49 | 3 1 61 | 3 3 110
+0.200 F:0.7 | 0 3 56 | 1 1 68 | 1 4 124
+0.200 F:0.75 | 0 4 60 | 0 1 74 | 0 5 134
+0.200 F:0.8 | 0 5 65 | 0 1 87 | 0 6 152
+0.200 C1a:0.45 | 63 0 15 | 339 0 12 | 402 0 27
+0.200 C1a:0.5 | 49 0 15 | 154 0 19 | 203 0 34
+0.200 C1a:0.55 | 30 0 15 | 61 0 20 | 91 0 35
+0.200 C1a:0.5991 | 11 0 15 | 35 0 27 | 46 0 42
+0.200 C1a:0.6 | 11 0 15 | 35 0 27 | 46 0 42
+0.200 C1a:0.65 | 6 0 15 | 20 0 34 | 26 0 49
+0.200 C1a:0.7 | 2 0 17 | 12 0 42 | 14 0 59
+0.200 C1a:0.75 | 1 0 27 | 5 1 50 | 6 1 77
+0.200 C1a:0.8 | 1 1 35 | 4 1 55 | 5 2 90
+0.200 C1a:0.85 | 1 2 45 | 3 1 59 | 4 3 104
+0.200 C1a:0.9 | 0 2 51 | 2 1 65 | 2 3 116
+0.200 C1b:m11:lo0:hiinf | 55 0 25 | 48 0 34 | 103 0 59
+0.200 C1b:m11:lo0.6:hi0.7 | 1 1 36 | 4 1 56 | 5 2 92
+0.200 C1b:m11:lo0.6:hi0.8 | 1 1 40 | 3 1 58 | 4 2 98
+0.200 C1b:m11:lo0.6:hiinf | 1 1 52 | 3 1 67 | 4 2 119
+0.200 C1b:m14:lo0:hiinf | 103 0 0 | 96 0 11 | 199 0 11
+0.200 C1b:m14:lo0.6:hi0.7 | 1 1 31 | 6 1 55 | 7 2 86
+0.200 C1b:m14:lo0.6:hi0.8 | 1 1 31 | 6 1 55 | 7 2 86
+0.200 C1b:m14:lo0.6:hiinf | 1 1 31 | 6 1 56 | 7 2 87
+0.200 C1b:m17:lo0:hiinf | 180 0 0 | 165 0 5 | 345 0 5
+0.200 C1b:m17:lo0.6:hi0.7 | 1 1 31 | 7 1 55 | 8 2 86
+0.200 C1b:m17:lo0.6:hi0.8 | 1 1 31 | 7 1 55 | 8 2 86
+0.200 C1b:m17:lo0.6:hiinf | 1 1 31 | 7 1 55 | 8 2 86
+0.200 C1b:m20:lo0:hiinf | 280 0 0 | 227 0 3 | 507 0 3
+0.200 C1b:m20:lo0.6:hi0.7 | 1 1 31 | 8 1 54 | 9 2 85
+0.200 C1b:m20:lo0.6:hi0.8 | 1 1 31 | 8 1 54 | 9 2 85
+0.200 C1b:m20:lo0.6:hiinf | 1 1 31 | 8 1 54 | 9 2 85
+0.200 C1b:m11:lo0.6:hi0.6 | 1 1 31 | 10 1 53 | 11 2 84
+0.200 S:0.42:g0.5 | 1 2 40 | 4 1 60 | 5 3 100
+0.200 S:0.42:g1 | 0 11 80 | 0 4 109 | 0 15 189
+0.200 S:0.42:g1.5 | 0 19 90 | 0 7 118 | 0 26 208
+0.200 S:0.42:g2 | 0 19 90 | 0 7 118 | 0 26 208
+0.200 S:0.5:g0.5 | 0 4 60 | 0 1 74 | 0 5 134
+0.200 S:0.5:g1 | 0 17 90 | 0 6 117 | 0 23 207
+0.200 S:0.5:g1.5 | 0 19 90 | 0 7 118 | 0 26 208
+0.200 S:0.5:g2 | 0 19 90 | 0 7 118 | 0 26 208
+0.200 S:0.6:g0.5 | 0 8 77 | 0 1 104 | 0 9 181
+0.200 S:0.6:g1 | 0 19 90 | 0 7 118 | 0 26 208
+0.200 S:0.6:g1.5 | 0 19 90 | 0 7 118 | 0 26 208
+0.200 S:0.6:g2 | 0 19 90 | 0 7 118 | 0 26 208
+0.200 S:0.6:g0 | 1 1 31 | 10 1 53 | 11 2 84
+0.235 F:0.4 | 65 0 4 | 247 1 8 | 312 1 12
+0.235 F:0.42 | 56 0 6 | 147 1 8 | 203 1 14
+0.235 F:0.45 | 38 0 8 | 89 2 9 | 127 2 17
+0.235 F:0.5 | 25 0 8 | 45 2 13 | 70 2 21
+0.235 F:0.55 | 14 0 10 | 31 2 15 | 45 2 25
+0.235 F:0.6 | 5 1 15 | 12 2 19 | 17 3 34
+0.235 F:0.65 | 3 2 21 | 9 3 24 | 12 5 45
+0.235 F:0.7 | 1 6 27 | 5 3 36 | 6 9 63
+0.235 F:0.75 | 0 8 30 | 3 4 44 | 3 12 74
+0.235 F:0.8 | 0 9 39 | 0 4 49 | 0 13 88
+0.235 C1a:0.45 | 64 0 3 | 171 0 6 | 235 0 9
+0.235 C1a:0.5 | 42 0 4 | 92 0 8 | 134 0 12
+0.235 C1a:0.55 | 33 0 6 | 50 1 10 | 83 1 16
+0.235 C1a:0.5991 | 25 0 8 | 38 1 12 | 63 1 20
+0.235 C1a:0.6 | 25 0 8 | 38 1 12 | 63 1 20
+0.235 C1a:0.65 | 16 0 9 | 27 2 14 | 43 2 23
+0.235 C1a:0.7 | 9 0 13 | 17 2 18 | 26 2 31
+0.235 C1a:0.75 | 6 0 15 | 13 2 19 | 19 2 34
+0.235 C1a:0.8 | 2 0 17 | 7 2 25 | 9 2 42
+0.235 C1a:0.85 | 1 1 22 | 5 3 33 | 6 4 55
+0.235 C1a:0.9 | 0 4 27 | 3 3 36 | 3 7 63
+0.235 C1b:m11:lo0:hiinf | 31 8 28 | 27 1 31 | 58 9 59
+0.235 C1b:m11:lo0.6:hi0.7 | 1 1 21 | 6 2 31 | 7 3 52
+0.235 C1b:m11:lo0.6:hi0.8 | 0 1 26 | 1 2 36 | 1 3 62
+0.235 C1b:m11:lo0.6:hiinf | 0 9 35 | 1 3 40 | 1 12 75
+0.235 C1b:m14:lo0:hiinf | 157 0 1 | 99 0 11 | 256 0 12
+0.235 C1b:m14:lo0.6:hi0.7 | 4 1 15 | 7 2 21 | 11 3 36
+0.235 C1b:m14:lo0.6:hi0.8 | 4 1 15 | 7 2 22 | 11 3 37
+0.235 C1b:m14:lo0.6:hiinf | 4 1 15 | 7 2 23 | 11 3 38
+0.235 C1b:m17:lo0:hiinf | 180 0 0 | 167 0 2 | 347 0 2
+0.235 C1b:m17:lo0.6:hi0.7 | 5 1 15 | 12 2 19 | 17 3 34
+0.235 C1b:m17:lo0.6:hi0.8 | 5 1 15 | 12 2 19 | 17 3 34
+0.235 C1b:m17:lo0.6:hiinf | 5 1 15 | 12 2 19 | 17 3 34
+0.235 C1b:m20:lo0:hiinf | 240 0 0 | 186 0 0 | 426 0 0
+0.235 C1b:m20:lo0.6:hi0.7 | 5 1 15 | 12 2 19 | 17 3 34
+0.235 C1b:m20:lo0.6:hi0.8 | 5 1 15 | 12 2 19 | 17 3 34
+0.235 C1b:m20:lo0.6:hiinf | 5 1 15 | 12 2 19 | 17 3 34
+0.235 C1b:m11:lo0.6:hi0.6 | 5 1 15 | 12 2 19 | 17 3 34
+0.235 S:0.42:g0.5 | 10 0 15 | 17 2 18 | 27 2 33
+0.235 S:0.42:g1 | 0 12 39 | 0 4 49 | 0 16 88
+0.235 S:0.42:g1.5 | 0 25 55 | 0 20 75 | 0 45 130
+0.235 S:0.42:g2 | 0 28 58 | 0 21 75 | 0 49 133
+0.235 S:0.5:g0.5 | 1 6 26 | 6 3 34 | 7 9 60
+0.235 S:0.5:g1 | 0 14 47 | 0 19 72 | 0 33 119
+0.235 S:0.5:g1.5 | 0 28 58 | 0 21 75 | 0 49 133
+0.235 S:0.5:g2 | 0 28 58 | 0 21 75 | 0 49 133
+0.235 S:0.6:g0.5 | 0 12 42 | 0 10 52 | 0 22 94
+0.235 S:0.6:g1 | 0 27 56 | 0 21 75 | 0 48 131
+0.235 S:0.6:g1.5 | 0 28 58 | 0 21 75 | 0 49 133
+0.235 S:0.6:g2 | 0 28 58 | 0 21 75 | 0 49 133
+0.235 S:0.6:g0 | 5 1 15 | 12 2 19 | 17 3 34
+0.275 F:0.4 | 18 0 0 | 31 0 30 | 49 0 30
+0.275 F:0.42 | 13 0 0 | 18 0 32 | 31 0 32
+0.275 F:0.45 | 6 2 0 | 11 0 32 | 17 2 32
+0.275 F:0.5 | 4 6 0 | 2 0 34 | 6 6 34
+0.275 F:0.55 | 0 8 3 | 2 0 37 | 2 8 40
+0.275 F:0.6 | 0 9 3 | 0 0 41 | 0 9 44
+0.275 F:0.65 | 0 9 9 | 0 1 44 | 0 10 53
+0.275 F:0.7 | 0 9 14 | 0 1 52 | 0 10 66
+0.275 F:0.75 | 0 10 20 | 0 2 57 | 0 12 77
+0.275 F:0.8 | 0 10 22 | 0 4 64 | 0 14 86
+0.275 C1a:0.45 | 19 0 0 | 24 0 22 | 43 0 22
+0.275 C1a:0.5 | 7 0 0 | 12 0 25 | 19 0 25
+0.275 C1a:0.55 | 5 0 0 | 4 0 33 | 9 0 33
+0.275 C1a:0.5991 | 3 2 0 | 2 0 33 | 5 2 33
+0.275 C1a:0.6 | 3 2 0 | 2 0 33 | 5 2 33
+0.275 C1a:0.65 | 2 5 0 | 2 0 35 | 4 5 35
+0.275 C1a:0.7 | 0 6 0 | 0 0 37 | 0 6 37
+0.275 C1a:0.75 | 0 8 4 | 0 0 40 | 0 8 44
+0.275 C1a:0.8 | 0 9 9 | 0 0 42 | 0 9 51
+0.275 C1a:0.85 | 0 9 10 | 0 0 45 | 0 9 55
+0.275 C1a:0.9 | 0 9 13 | 0 1 51 | 0 10 64
+0.275 C1b:m11:lo0:hiinf | 42 6 17 | 24 0 16 | 66 6 33
+0.275 C1b:m11:lo0.6:hi0.7 | 0 9 10 | 0 0 43 | 0 9 53
+0.275 C1b:m11:lo0.6:hi0.8 | 0 9 15 | 0 0 47 | 0 9 62
+0.275 C1b:m11:lo0.6:hiinf | 0 15 20 | 0 0 53 | 0 15 73
+0.275 C1b:m14:lo0:hiinf | 84 0 3 | 52 0 7 | 136 0 10
+0.275 C1b:m14:lo0.6:hi0.7 | 0 9 6 | 0 0 42 | 0 9 48
+0.275 C1b:m14:lo0.6:hi0.8 | 0 9 6 | 0 0 43 | 0 9 49
+0.275 C1b:m14:lo0.6:hiinf | 0 9 6 | 0 0 44 | 0 9 50
+0.275 C1b:m17:lo0:hiinf | 178 0 0 | 134 0 2 | 312 0 2
+0.275 C1b:m17:lo0.6:hi0.7 | 0 9 3 | 0 0 41 | 0 9 44
+0.275 C1b:m17:lo0.6:hi0.8 | 0 9 3 | 0 0 41 | 0 9 44
+0.275 C1b:m17:lo0.6:hiinf | 0 9 3 | 0 0 41 | 0 9 44
+0.275 C1b:m20:lo0:hiinf | 240 0 0 | 198 0 1 | 438 0 1
+0.275 C1b:m20:lo0.6:hi0.7 | 0 9 3 | 0 0 41 | 0 9 44
+0.275 C1b:m20:lo0.6:hi0.8 | 0 9 3 | 0 0 41 | 0 9 44
+0.275 C1b:m20:lo0.6:hiinf | 0 9 3 | 0 0 41 | 0 9 44
+0.275 C1b:m11:lo0.6:hi0.6 | 0 9 3 | 0 0 41 | 0 9 44
+0.275 S:0.42:g0.5 | 1 6 2 | 2 0 34 | 3 6 36
+0.275 S:0.42:g1 | 0 9 13 | 0 1 51 | 0 10 64
+0.275 S:0.42:g1.5 | 0 13 26 | 0 11 69 | 0 24 95
+0.275 S:0.42:g2 | 0 32 34 | 0 19 84 | 0 51 118
+0.275 S:0.5:g0.5 | 0 9 7 | 0 0 42 | 0 9 49
+0.275 S:0.5:g1 | 0 11 22 | 0 7 65 | 0 18 87
+0.275 S:0.5:g1.5 | 0 25 32 | 0 18 79 | 0 43 111
+0.275 S:0.5:g2 | 0 39 36 | 0 20 84 | 0 59 120
+0.275 S:0.6:g0.5 | 0 10 22 | 0 4 57 | 0 14 79
+0.275 S:0.6:g1 | 0 20 32 | 0 17 74 | 0 37 106
+0.275 S:0.6:g1.5 | 0 39 36 | 0 20 84 | 0 59 120
+0.275 S:0.6:g2 | 0 39 36 | 0 20 84 | 0 59 120
+0.275 S:0.6:g0 | 0 9 3 | 0 0 41 | 0 9 44
+0.305 F:0.4 | 6 0 1 | 9 0 15 | 15 0 16
+0.305 F:0.42 | 4 0 1 | 3 0 15 | 7 0 16
+0.305 F:0.45 | 0 0 2 | 1 0 16 | 1 0 18
+0.305 F:0.5 | 0 0 2 | 1 0 16 | 1 0 18
+0.305 F:0.55 | 0 2 3 | 1 0 19 | 1 2 22
+0.305 F:0.6 | 0 2 7 | 1 1 21 | 1 3 28
+0.305 F:0.65 | 0 3 10 | 0 2 26 | 0 5 36
+0.305 F:0.7 | 0 3 13 | 0 3 28 | 0 6 41
+0.305 F:0.75 | 0 6 15 | 0 5 37 | 0 11 52
+0.305 F:0.8 | 0 6 16 | 0 5 38 | 0 11 54
+0.305 C1a:0.45 | 6 0 1 | 8 0 13 | 14 0 14
+0.305 C1a:0.5 | 1 0 1 | 1 0 14 | 2 0 15
+0.305 C1a:0.55 | 0 0 1 | 1 0 16 | 1 0 17
+0.305 C1a:0.5991 | 0 0 1 | 1 0 16 | 1 0 17
+0.305 C1a:0.6 | 0 0 1 | 1 0 16 | 1 0 17
+0.305 C1a:0.65 | 0 0 3 | 1 0 17 | 1 0 20
+0.305 C1a:0.7 | 0 0 3 | 1 0 18 | 1 0 21
+0.305 C1a:0.75 | 0 2 7 | 1 0 22 | 1 2 29
+0.305 C1a:0.8 | 0 3 10 | 0 0 25 | 0 3 35
+0.305 C1a:0.85 | 0 3 13 | 0 1 26 | 0 4 39
+0.305 C1a:0.9 | 0 3 14 | 0 2 34 | 0 5 48
+0.305 C1b:m11:lo0:hiinf | 35 1 15 | 25 5 24 | 60 6 39
+0.305 C1b:m11:lo0.6:hi0.7 | 0 2 11 | 1 1 25 | 1 3 36
+0.305 C1b:m11:lo0.6:hi0.8 | 0 2 13 | 1 1 33 | 1 3 46
+0.305 C1b:m11:lo0.6:hiinf | 0 3 18 | 1 6 42 | 1 9 60
+0.305 C1b:m14:lo0:hiinf | 99 0 2 | 92 0 3 | 191 0 5
+0.305 C1b:m14:lo0.6:hi0.7 | 0 2 8 | 1 1 21 | 1 3 29
+0.305 C1b:m14:lo0.6:hi0.8 | 0 2 8 | 1 1 23 | 1 3 31
+0.305 C1b:m14:lo0.6:hiinf | 0 2 8 | 1 1 24 | 1 3 32
+0.305 C1b:m17:lo0:hiinf | 139 0 0 | 146 0 0 | 285 0 0
+0.305 C1b:m17:lo0.6:hi0.7 | 0 2 7 | 1 1 21 | 1 3 28
+0.305 C1b:m17:lo0.6:hi0.8 | 0 2 7 | 1 1 21 | 1 3 28
+0.305 C1b:m17:lo0.6:hiinf | 0 2 7 | 1 1 21 | 1 3 28
+0.305 C1b:m20:lo0:hiinf | 212 0 0 | 198 0 0 | 410 0 0
+0.305 C1b:m20:lo0.6:hi0.7 | 0 2 7 | 1 1 21 | 1 3 28
+0.305 C1b:m20:lo0.6:hi0.8 | 0 2 7 | 1 1 21 | 1 3 28
+0.305 C1b:m20:lo0.6:hiinf | 0 2 7 | 1 1 21 | 1 3 28
+0.305 C1b:m11:lo0.6:hi0.6 | 0 2 7 | 1 1 21 | 1 3 28
+0.305 S:0.42:g0.5 | 0 0 2 | 1 0 16 | 1 0 18
+0.305 S:0.42:g1 | 0 3 8 | 0 2 22 | 0 5 30
+0.305 S:0.42:g1.5 | 0 6 15 | 0 6 36 | 0 12 51
+0.305 S:0.42:g2 | 0 11 21 | 0 7 52 | 0 18 73
+0.305 S:0.5:g0.5 | 0 3 7 | 1 1 21 | 1 4 28
+0.305 S:0.5:g1 | 0 6 15 | 0 5 34 | 0 11 49
+0.305 S:0.5:g1.5 | 0 9 19 | 0 7 52 | 0 16 71
+0.305 S:0.5:g2 | 0 36 22 | 0 21 54 | 0 57 76
+0.305 S:0.6:g0.5 | 0 6 15 | 0 5 34 | 0 11 49
+0.305 S:0.6:g1 | 0 8 16 | 0 6 52 | 0 14 68
+0.305 S:0.6:g1.5 | 0 34 22 | 0 17 54 | 0 51 76
+0.305 S:0.6:g2 | 0 44 26 | 0 25 56 | 0 69 82
+0.305 S:0.6:g0 | 0 2 7 | 1 1 21 | 1 3 28
+0.330 F:0.4 | 9 0 4 | 19 0 7 | 28 0 11
+0.330 F:0.42 | 2 0 4 | 15 0 8 | 17 0 12
+0.330 F:0.45 | 1 0 4 | 8 0 8 | 9 0 12
+0.330 F:0.5 | 0 0 4 | 0 0 11 | 0 0 15
+0.330 F:0.55 | 0 0 4 | 0 0 12 | 0 0 16
+0.330 F:0.6 | 0 2 5 | 0 0 13 | 0 2 18
+0.330 F:0.65 | 0 2 10 | 0 0 18 | 0 2 28
+0.330 F:0.7 | 0 2 17 | 0 0 20 | 0 2 37
+0.330 F:0.75 | 0 2 19 | 0 1 21 | 0 3 40
+0.330 F:0.8 | 0 5 20 | 0 1 28 | 0 6 48
+0.330 C1a:0.45 | 8 0 3 | 17 0 6 | 25 0 9
+0.330 C1a:0.5 | 1 0 4 | 7 0 7 | 8 0 11
+0.330 C1a:0.55 | 1 0 4 | 3 0 8 | 4 0 12
+0.330 C1a:0.5991 | 0 0 4 | 0 0 8 | 0 0 12
+0.330 C1a:0.6 | 0 0 4 | 0 0 8 | 0 0 12
+0.330 C1a:0.65 | 0 0 4 | 0 0 12 | 0 0 16
+0.330 C1a:0.7 | 0 0 4 | 0 0 12 | 0 0 16
+0.330 C1a:0.75 | 0 1 5 | 0 0 14 | 0 1 19
+0.330 C1a:0.8 | 0 2 7 | 0 0 18 | 0 2 25
+0.330 C1a:0.85 | 0 2 16 | 0 0 18 | 0 2 34
+0.330 C1a:0.9 | 0 2 19 | 0 0 20 | 0 2 39
+0.330 C1b:m11:lo0:hiinf | 16 0 17 | 15 0 31 | 31 0 48
+0.330 C1b:m11:lo0.6:hi0.7 | 0 2 12 | 0 0 19 | 0 2 31
+0.330 C1b:m11:lo0.6:hi0.8 | 0 2 14 | 0 0 27 | 0 2 41
+0.330 C1b:m11:lo0.6:hiinf | 0 2 18 | 0 0 42 | 0 2 60
+0.330 C1b:m14:lo0:hiinf | 91 0 3 | 61 0 8 | 152 0 11
+0.330 C1b:m14:lo0.6:hi0.7 | 0 2 7 | 0 0 14 | 0 2 21
+0.330 C1b:m14:lo0.6:hi0.8 | 0 2 8 | 0 0 15 | 0 2 23
+0.330 C1b:m14:lo0.6:hiinf | 0 2 8 | 0 0 21 | 0 2 29
+0.330 C1b:m17:lo0:hiinf | 143 0 0 | 124 0 1 | 267 0 1
+0.330 C1b:m17:lo0.6:hi0.7 | 0 2 5 | 0 0 13 | 0 2 18
+0.330 C1b:m17:lo0.6:hi0.8 | 0 2 5 | 0 0 13 | 0 2 18
+0.330 C1b:m17:lo0.6:hiinf | 0 2 5 | 0 0 14 | 0 2 19
+0.330 C1b:m20:lo0:hiinf | 185 0 0 | 182 0 0 | 367 0 0
+0.330 C1b:m20:lo0.6:hi0.7 | 0 2 5 | 0 0 13 | 0 2 18
+0.330 C1b:m20:lo0.6:hi0.8 | 0 2 5 | 0 0 13 | 0 2 18
+0.330 C1b:m20:lo0.6:hiinf | 0 2 5 | 0 0 13 | 0 2 18
+0.330 C1b:m11:lo0.6:hi0.6 | 0 2 5 | 0 0 13 | 0 2 18
+0.330 S:0.42:g0.5 | 0 0 4 | 2 0 10 | 2 0 14
+0.330 S:0.42:g1 | 0 1 5 | 0 0 12 | 0 1 17
+0.330 S:0.42:g1.5 | 0 2 10 | 0 0 18 | 0 2 28
+0.330 S:0.42:g2 | 0 5 21 | 0 1 25 | 0 6 46
+0.330 S:0.5:g0.5 | 0 2 5 | 0 0 13 | 0 2 18
+0.330 S:0.5:g1 | 0 2 11 | 0 0 19 | 0 2 30
+0.330 S:0.5:g1.5 | 0 6 23 | 0 1 26 | 0 7 49
+0.330 S:0.5:g2 | 0 18 28 | 0 3 39 | 0 21 67
+0.330 S:0.6:g0.5 | 0 2 16 | 0 0 20 | 0 2 36
+0.330 S:0.6:g1 | 0 6 25 | 0 1 28 | 0 7 53
+0.330 S:0.6:g1.5 | 0 21 28 | 0 3 42 | 0 24 70
+0.330 S:0.6:g2 | 0 28 28 | 0 8 47 | 0 36 75
+0.330 S:0.6:g0 | 0 2 5 | 0 0 13 | 0 2 18
+0.350 F:0.4 | 21 0 5 | 7 0 7 | 28 0 12
+0.350 F:0.42 | 15 0 6 | 5 0 7 | 20 0 13
+0.350 F:0.45 | 10 0 6 | 2 0 9 | 12 0 15
+0.350 F:0.5 | 3 0 6 | 1 0 12 | 4 0 18
+0.350 F:0.55 | 0 0 6 | 0 0 12 | 0 0 18
+0.350 F:0.6 | 0 5 6 | 0 0 13 | 0 5 19
+0.350 F:0.65 | 0 5 7 | 0 0 14 | 0 5 21
+0.350 F:0.7 | 0 8 12 | 0 0 16 | 0 8 28
+0.350 F:0.75 | 0 8 17 | 0 0 17 | 0 8 34
+0.350 F:0.8 | 0 8 17 | 0 0 21 | 0 8 38
+0.350 C1a:0.45 | 17 0 4 | 10 0 6 | 27 0 10
+0.350 C1a:0.5 | 12 0 5 | 2 0 7 | 14 0 12
+0.350 C1a:0.55 | 6 0 6 | 1 0 7 | 7 0 13
+0.350 C1a:0.5991 | 1 0 6 | 0 0 11 | 1 0 17
+0.350 C1a:0.6 | 1 0 6 | 0 0 11 | 1 0 17
+0.350 C1a:0.65 | 0 0 6 | 0 0 12 | 0 0 18
+0.350 C1a:0.7 | 0 0 6 | 0 0 12 | 0 0 18
+0.350 C1a:0.75 | 0 0 7 | 0 0 13 | 0 0 20
+0.350 C1a:0.8 | 0 6 7 | 0 0 13 | 0 6 20
+0.350 C1a:0.85 | 0 7 8 | 0 0 15 | 0 7 23
+0.350 C1a:0.9 | 0 8 15 | 0 0 18 | 0 8 33
+0.350 C1b:m11:lo0:hiinf | 4 5 10 | 10 2 19 | 14 7 29
+0.350 C1b:m11:lo0.6:hi0.7 | 0 8 8 | 0 0 15 | 0 8 23
+0.350 C1b:m11:lo0.6:hi0.8 | 0 8 13 | 0 0 20 | 0 8 33
+0.350 C1b:m11:lo0.6:hiinf | 0 10 15 | 0 2 27 | 0 12 42
+0.350 C1b:m14:lo0:hiinf | 69 1 1 | 40 0 5 | 109 1 6
+0.350 C1b:m14:lo0.6:hi0.7 | 0 5 7 | 0 0 13 | 0 5 20
+0.350 C1b:m14:lo0.6:hi0.8 | 0 5 7 | 0 0 15 | 0 5 22
+0.350 C1b:m14:lo0.6:hiinf | 0 6 7 | 0 0 18 | 0 6 25
+0.350 C1b:m17:lo0:hiinf | 138 0 0 | 109 0 1 | 247 0 1
+0.350 C1b:m17:lo0.6:hi0.7 | 0 5 6 | 0 0 13 | 0 5 19
+0.350 C1b:m17:lo0.6:hi0.8 | 0 5 6 | 0 0 13 | 0 5 19
+0.350 C1b:m17:lo0.6:hiinf | 0 5 6 | 0 0 14 | 0 5 20
+0.350 C1b:m20:lo0:hiinf | 186 0 0 | 177 0 0 | 363 0 0
+0.350 C1b:m20:lo0.6:hi0.7 | 0 5 6 | 0 0 13 | 0 5 19
+0.350 C1b:m20:lo0.6:hi0.8 | 0 5 6 | 0 0 13 | 0 5 19
+0.350 C1b:m20:lo0.6:hiinf | 0 5 6 | 0 0 13 | 0 5 19
+0.350 C1b:m11:lo0.6:hi0.6 | 0 5 6 | 0 0 13 | 0 5 19
+0.350 S:0.42:g0.5 | 8 0 6 | 1 0 11 | 9 0 17
+0.350 S:0.42:g1 | 0 0 6 | 0 0 12 | 0 0 18
+0.350 S:0.42:g1.5 | 0 5 7 | 0 0 13 | 0 5 20
+0.350 S:0.42:g2 | 0 5 8 | 0 0 14 | 0 5 22
+0.350 S:0.5:g0.5 | 0 1 6 | 0 0 12 | 0 1 18
+0.350 S:0.5:g1 | 0 5 7 | 0 0 14 | 0 5 21
+0.350 S:0.5:g1.5 | 0 8 12 | 0 0 16 | 0 8 28
+0.350 S:0.5:g2 | 0 13 21 | 0 0 23 | 0 13 44
+0.350 S:0.6:g0.5 | 0 6 8 | 0 0 14 | 0 6 22
+0.350 S:0.6:g1 | 0 8 17 | 0 0 17 | 0 8 34
+0.350 S:0.6:g1.5 | 0 13 22 | 0 1 25 | 0 14 47
+0.350 S:0.6:g2 | 0 24 23 | 0 1 27 | 0 25 50
+0.350 S:0.6:g0 | 0 5 6 | 0 0 13 | 0 5 19
+0.380 F:0.4 | 2 0 4 | 5 0 14 | 7 0 18
+0.380 F:0.42 | 1 0 4 | 3 0 17 | 4 0 21
+0.380 F:0.45 | 0 0 4 | 1 0 21 | 1 0 25
+0.380 F:0.5 | 0 0 4 | 0 0 21 | 0 0 25
+0.380 F:0.55 | 0 0 4 | 0 1 21 | 0 1 25
+0.380 F:0.6 | 0 6 4 | 0 1 21 | 0 7 25
+0.380 F:0.65 | 0 12 4 | 0 2 22 | 0 14 26
+0.380 F:0.7 | 0 13 8 | 0 2 23 | 0 15 31
+0.380 F:0.75 | 0 17 9 | 0 3 25 | 0 20 34
+0.380 F:0.8 | 0 18 11 | 0 3 28 | 0 21 39
+0.380 C1a:0.45 | 2 0 4 | 4 0 10 | 6 0 14
+0.380 C1a:0.5 | 1 0 4 | 1 0 14 | 2 0 18
+0.380 C1a:0.55 | 0 0 4 | 0 0 21 | 0 0 25
+0.380 C1a:0.5991 | 0 0 4 | 0 0 21 | 0 0 25
+0.380 C1a:0.6 | 0 0 4 | 0 0 21 | 0 0 25
+0.380 C1a:0.65 | 0 0 4 | 0 0 21 | 0 0 25
+0.380 C1a:0.7 | 0 0 4 | 0 0 21 | 0 0 25
+0.380 C1a:0.75 | 0 1 4 | 0 1 21 | 0 2 25
+0.380 C1a:0.8 | 0 6 4 | 0 1 23 | 0 7 27
+0.380 C1a:0.85 | 0 11 8 | 0 2 24 | 0 13 32
+0.380 C1a:0.9 | 0 17 11 | 0 2 27 | 0 19 38
+0.380 C1b:m11:lo0:hiinf | 7 8 10 | 3 3 23 | 10 11 33
+0.380 C1b:m11:lo0.6:hi0.7 | 0 9 8 | 0 1 23 | 0 10 31
+0.380 C1b:m11:lo0.6:hi0.8 | 0 14 11 | 0 2 28 | 0 16 39
+0.380 C1b:m11:lo0.6:hiinf | 0 14 12 | 0 4 33 | 0 18 45
+0.380 C1b:m14:lo0:hiinf | 25 0 3 | 11 2 7 | 36 2 10
+0.380 C1b:m14:lo0.6:hi0.7 | 0 6 4 | 0 1 22 | 0 7 26
+0.380 C1b:m14:lo0.6:hi0.8 | 0 6 7 | 0 2 26 | 0 8 33
+0.380 C1b:m14:lo0.6:hiinf | 0 6 7 | 0 3 27 | 0 9 34
+0.380 C1b:m17:lo0:hiinf | 99 0 0 | 66 0 1 | 165 0 1
+0.380 C1b:m17:lo0.6:hi0.7 | 0 6 4 | 0 1 21 | 0 7 25
+0.380 C1b:m17:lo0.6:hi0.8 | 0 6 4 | 0 1 21 | 0 7 25
+0.380 C1b:m17:lo0.6:hiinf | 0 6 4 | 0 1 21 | 0 7 25
+0.380 C1b:m20:lo0:hiinf | 170 0 0 | 111 0 0 | 281 0 0
+0.380 C1b:m20:lo0.6:hi0.7 | 0 6 4 | 0 1 21 | 0 7 25
+0.380 C1b:m20:lo0.6:hi0.8 | 0 6 4 | 0 1 21 | 0 7 25
+0.380 C1b:m20:lo0.6:hiinf | 0 6 4 | 0 1 21 | 0 7 25
+0.380 C1b:m11:lo0.6:hi0.6 | 0 6 4 | 0 1 21 | 0 7 25
+0.380 S:0.42:g0.5 | 0 0 4 | 1 0 21 | 1 0 25
+0.380 S:0.42:g1 | 0 0 4 | 0 0 21 | 0 0 25
+0.380 S:0.42:g1.5 | 0 0 4 | 0 1 21 | 0 1 25
+0.380 S:0.42:g2 | 0 1 4 | 0 1 21 | 0 2 25
+0.380 S:0.5:g0.5 | 0 0 4 | 0 1 21 | 0 1 25
+0.380 S:0.5:g1 | 0 1 4 | 0 1 21 | 0 2 25
+0.380 S:0.5:g1.5 | 0 9 4 | 0 1 21 | 0 10 25
+0.380 S:0.5:g2 | 0 13 5 | 0 2 23 | 0 15 28
+0.380 S:0.6:g0.5 | 0 11 4 | 0 2 22 | 0 13 26
+0.380 S:0.6:g1 | 0 13 8 | 0 2 23 | 0 15 31
+0.380 S:0.6:g1.5 | 0 17 9 | 0 3 25 | 0 20 34
+0.380 S:0.6:g2 | 0 18 11 | 0 3 31 | 0 21 42
+0.380 S:0.6:g0 | 0 6 4 | 0 1 21 | 0 7 25
+0.410 F:0.4 | 0 0 2 | 1 0 20 | 1 0 22
+0.410 F:0.42 | 0 0 2 | 0 0 21 | 0 0 23
+0.410 F:0.45 | 0 0 3 | 0 0 21 | 0 0 24
+0.410 F:0.5 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 F:0.55 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 F:0.6 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 F:0.65 | 0 3 4 | 0 0 22 | 0 3 26
+0.410 F:0.7 | 0 8 4 | 0 2 22 | 0 10 26
+0.410 F:0.75 | 0 11 5 | 0 3 23 | 0 14 28
+0.410 F:0.8 | 0 22 5 | 0 3 24 | 0 25 29
+0.410 C1a:0.45 | 0 0 2 | 5 0 18 | 5 0 20
+0.410 C1a:0.5 | 0 0 2 | 0 0 21 | 0 0 23
+0.410 C1a:0.55 | 0 0 2 | 0 0 21 | 0 0 23
+0.410 C1a:0.5991 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 C1a:0.6 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 C1a:0.65 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 C1a:0.7 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 C1a:0.75 | 0 0 4 | 0 0 22 | 0 0 26
+0.410 C1a:0.8 | 0 0 4 | 0 0 22 | 0 0 26
+0.410 C1a:0.85 | 0 4 4 | 0 0 23 | 0 4 27
+0.410 C1a:0.9 | 0 8 4 | 0 1 23 | 0 9 27
+0.410 C1b:m11:lo0:hiinf | 3 14 3 | 3 2 21 | 6 16 24
+0.410 C1b:m11:lo0.6:hi0.7 | 0 2 4 | 0 0 22 | 0 2 26
+0.410 C1b:m11:lo0.6:hi0.8 | 0 14 4 | 0 0 24 | 0 14 28
+0.410 C1b:m11:lo0.6:hiinf | 0 14 4 | 0 2 29 | 0 16 33
+0.410 C1b:m14:lo0:hiinf | 22 7 0 | 7 0 2 | 29 7 2
+0.410 C1b:m14:lo0.6:hi0.7 | 0 0 4 | 0 0 22 | 0 0 26
+0.410 C1b:m14:lo0.6:hi0.8 | 0 7 4 | 0 0 23 | 0 7 27
+0.410 C1b:m14:lo0.6:hiinf | 0 7 4 | 0 0 23 | 0 7 27
+0.410 C1b:m17:lo0:hiinf | 39 0 0 | 41 0 1 | 80 0 1
+0.410 C1b:m17:lo0.6:hi0.7 | 0 0 4 | 0 0 22 | 0 0 26
+0.410 C1b:m17:lo0.6:hi0.8 | 0 0 4 | 0 0 22 | 0 0 26
+0.410 C1b:m17:lo0.6:hiinf | 0 0 4 | 0 0 22 | 0 0 26
+0.410 C1b:m20:lo0:hiinf | 133 0 0 | 94 0 0 | 227 0 0
+0.410 C1b:m20:lo0.6:hi0.7 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 C1b:m20:lo0.6:hi0.8 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 C1b:m20:lo0.6:hiinf | 0 0 4 | 0 0 21 | 0 0 25
+0.410 C1b:m11:lo0.6:hi0.6 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 S:0.42:g0.5 | 0 0 2 | 0 0 21 | 0 0 23
+0.410 S:0.42:g1 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 S:0.42:g1.5 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 S:0.42:g2 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 S:0.5:g0.5 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 S:0.5:g1 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 S:0.5:g1.5 | 0 0 4 | 0 0 21 | 0 0 25
+0.410 S:0.5:g2 | 0 0 4 | 0 0 22 | 0 0 26
+0.410 S:0.6:g0.5 | 0 0 4 | 0 0 22 | 0 0 26
+0.410 S:0.6:g1 | 0 2 4 | 0 0 22 | 0 2 26
+0.410 S:0.6:g1.5 | 0 6 4 | 0 0 22 | 0 6 26
+0.410 S:0.6:g2 | 0 7 5 | 0 2 23 | 0 9 28
+0.410 S:0.6:g0 | 0 0 4 | 0 0 21 | 0 0 25
+0.450 F:0.4 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 F:0.42 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 F:0.45 | 0 0 0 | 0 3 16 | 0 3 16
+0.450 F:0.5 | 0 0 0 | 0 4 16 | 0 4 16
+0.450 F:0.55 | 0 0 0 | 0 7 16 | 0 7 16
+0.450 F:0.6 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 F:0.65 | 0 0 0 | 0 11 16 | 0 11 16
+0.450 F:0.7 | 0 5 0 | 0 11 16 | 0 16 16
+0.450 F:0.75 | 0 13 0 | 0 16 16 | 0 29 16
+0.450 F:0.8 | 0 16 0 | 0 17 16 | 0 33 16
+0.450 C1a:0.45 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 C1a:0.5 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 C1a:0.55 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 C1a:0.5991 | 0 0 0 | 0 1 16 | 0 1 16
+0.450 C1a:0.6 | 0 0 0 | 0 1 16 | 0 1 16
+0.450 C1a:0.65 | 0 0 0 | 0 4 16 | 0 4 16
+0.450 C1a:0.7 | 0 0 0 | 0 6 16 | 0 6 16
+0.450 C1a:0.75 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1a:0.8 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1a:0.85 | 0 0 0 | 0 11 16 | 0 11 16
+0.450 C1a:0.9 | 0 4 0 | 0 13 16 | 0 17 16
+0.450 C1b:m11:lo0:hiinf | 0 13 0 | 0 5 13 | 0 18 13
+0.450 C1b:m11:lo0.6:hi0.7 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1b:m11:lo0.6:hi0.8 | 0 5 0 | 0 10 16 | 0 15 16
+0.450 C1b:m11:lo0.6:hiinf | 0 13 0 | 0 13 18 | 0 26 18
+0.450 C1b:m14:lo0:hiinf | 23 5 0 | 8 4 1 | 31 9 1
+0.450 C1b:m14:lo0.6:hi0.7 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1b:m14:lo0.6:hi0.8 | 0 0 0 | 0 10 16 | 0 10 16
+0.450 C1b:m14:lo0.6:hiinf | 0 5 0 | 0 12 17 | 0 17 17
+0.450 C1b:m17:lo0:hiinf | 31 0 0 | 21 1 1 | 52 1 1
+0.450 C1b:m17:lo0.6:hi0.7 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1b:m17:lo0.6:hi0.8 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1b:m17:lo0.6:hiinf | 0 0 0 | 0 9 17 | 0 9 17
+0.450 C1b:m20:lo0:hiinf | 88 0 0 | 46 0 0 | 134 0 0
+0.450 C1b:m20:lo0.6:hi0.7 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1b:m20:lo0.6:hi0.8 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1b:m20:lo0.6:hiinf | 0 0 0 | 0 8 16 | 0 8 16
+0.450 C1b:m11:lo0.6:hi0.6 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 S:0.42:g0.5 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 S:0.42:g1 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 S:0.42:g1.5 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 S:0.42:g2 | 0 0 0 | 0 0 16 | 0 0 16
+0.450 S:0.5:g0.5 | 0 0 0 | 0 4 16 | 0 4 16
+0.450 S:0.5:g1 | 0 0 0 | 0 4 16 | 0 4 16
+0.450 S:0.5:g1.5 | 0 0 0 | 0 4 16 | 0 4 16
+0.450 S:0.5:g2 | 0 0 0 | 0 4 16 | 0 4 16
+0.450 S:0.6:g0.5 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 S:0.6:g1 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 S:0.6:g1.5 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 S:0.6:g2 | 0 0 0 | 0 8 16 | 0 8 16
+0.450 S:0.6:g0 | 0 0 0 | 0 8 16 | 0 8 16
+
+== D. S across scales: rms <= tau (0.45 / s_fit)^gamma; tau 0.3..0.9 step 0.005, gamma 0..3 step 0.05; feasible = pooled, no right fit refused and no large fit kept at every scale of the scope ==
+-- scope 0.10-0.45: scales 0.1, 0.15, 0.2, 0.235, 0.275, 0.305, 0.33, 0.35, 0.38, 0.41, 0.45; fits 15140 (right 13291, large 415); s_fit unusable, skipped 0; scales with no right fit: none; with no large fit: none --
+gamma 0.00: none; binding right 0.9154 at 0.1 shipped roll -3°; binding large 0.3650 at 0.235 m2 scale x1.08
+gamma 0.05: none; binding right 0.8496 at 0.1 shipped roll -3°; binding large 0.3539 at 0.235 m2 scale x1.08
+gamma 0.10: none; binding right 0.7885 at 0.1 shipped roll -3°; binding large 0.3432 at 0.235 m2 scale x1.08
+gamma 0.15: none; binding right 0.7318 at 0.1 shipped roll -3°; binding large 0.3327 at 0.235 m2 scale x1.08
+gamma 0.20: none; binding right 0.6792 at 0.1 shipped roll -3°; binding large 0.3226 at 0.235 m2 scale x1.08
+gamma 0.25: none; binding right 0.6574 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3128 at 0.235 m2 scale x1.08
+gamma 0.30: none; binding right 0.6365 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3033 at 0.235 m2 scale x1.08
+gamma 0.35: none; binding right 0.6162 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2941 at 0.235 m2 scale x1.08
+gamma 0.40: none; binding right 0.5966 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2851 at 0.235 m2 scale x1.08
+gamma 0.45: none; binding right 0.5776 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2765 at 0.235 m2 scale x1.08
+gamma 0.50: none; binding right 0.5592 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2681 at 0.235 m2 scale x1.08
+gamma 0.55: none; binding right 0.5414 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2599 at 0.235 m2 scale x1.08
+gamma 0.60: none; binding right 0.5242 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2520 at 0.235 m2 scale x1.08
+gamma 0.65: none; binding right 0.5075 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2444 at 0.235 m2 scale x1.08
+gamma 0.70: none; binding right 0.4913 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2369 at 0.235 m2 scale x1.08
+gamma 0.75: none; binding right 0.4757 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2207 at 0.1 m2 scale x1/1.04
+gamma 0.80: none; binding right 0.4605 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2051 at 0.1 m2 scale x1/1.04
+gamma 0.85: none; binding right 0.4459 at 0.235 m2 shift 3 px at 112.5°; binding large 0.1901 at 0.1 m2 roll +4°
+gamma 0.90: none; binding right 0.4354 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1747 at 0.1 m2 roll +4°
+gamma 0.95: none; binding right 0.4271 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1606 at 0.1 m2 roll +4°
+gamma 1.00: none; binding right 0.4189 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1476 at 0.1 m2 roll +4°
+gamma 1.05: none; binding right 0.4109 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1356 at 0.1 m2 roll +4°
+gamma 1.10: none; binding right 0.4031 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1246 at 0.1 m2 roll +4°
+gamma 1.15: none; binding right 0.3954 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1145 at 0.1 m2 roll +4°
+gamma 1.20: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1053 at 0.1 m2 roll +4°
+gamma 1.25: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0967 at 0.1 m2 roll +4°
+gamma 1.30: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0889 at 0.1 m2 roll +4°
+gamma 1.35: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0817 at 0.1 m2 roll +4°
+gamma 1.40: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0751 at 0.1 m2 roll +4°
+gamma 1.45: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0690 at 0.1 m2 roll +4°
+gamma 1.50: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0634 at 0.1 m2 roll +4°
+gamma 1.55: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0583 at 0.1 m2 roll +4°
+gamma 1.60: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0536 at 0.1 m2 roll +4°
+gamma 1.65: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0492 at 0.1 m2 roll +4°
+gamma 1.70: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0452 at 0.1 m2 roll +4°
+gamma 1.75: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0416 at 0.1 m2 roll +4°
+gamma 1.80: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0382 at 0.1 m2 roll +4°
+gamma 1.85: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0351 at 0.1 m2 roll +4°
+gamma 1.90: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0323 at 0.1 m2 roll +4°
+gamma 1.95: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0297 at 0.1 m2 roll +4°
+gamma 2.00: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0273 at 0.1 m2 roll +4°
+gamma 2.05: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0251 at 0.1 m2 roll +4°
+gamma 2.10: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0230 at 0.1 m2 roll +4°
+gamma 2.15: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0212 at 0.1 m2 roll +4°
+gamma 2.20: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0195 at 0.1 m2 roll +4°
+gamma 2.25: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0179 at 0.1 m2 roll +4°
+gamma 2.30: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0164 at 0.1 m2 roll +4°
+gamma 2.35: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0151 at 0.1 m2 roll +4°
+gamma 2.40: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0139 at 0.1 m2 roll +4°
+gamma 2.45: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0128 at 0.1 m2 roll +4°
+gamma 2.50: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0117 at 0.1 m2 roll +4°
+gamma 2.55: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0108 at 0.1 m2 roll +4°
+gamma 2.60: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0099 at 0.1 m2 roll +4°
+gamma 2.65: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0091 at 0.1 m2 roll +4°
+gamma 2.70: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0084 at 0.1 m2 roll +4°
+gamma 2.75: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0077 at 0.1 m2 roll +4°
+gamma 2.80: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0071 at 0.1 m2 roll +4°
+gamma 2.85: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0065 at 0.1 m2 roll +4°
+gamma 2.90: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0060 at 0.1 m2 roll +4°
+gamma 2.95: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0055 at 0.1 m2 roll +4°
+gamma 3.00: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0050 at 0.1 m2 roll +4°
+scope 0.10-0.45: gammas with a feasible tau: none
+scope 0.10-0.45: #290's point tau 0.42 gamma 1.5: outside
+scope 0.10-0.45: #290's point tau 0.42 gamma 2: outside
+scope 0.10-0.45: #290's point tau 0.6 gamma 0: outside
+-- scope 0.20-0.45: scales 0.2, 0.235, 0.275, 0.305, 0.33, 0.35, 0.38, 0.41, 0.45; fits 13736 (right 12572, large 392); s_fit unusable, skipped 0; scales with no right fit: none; with no large fit: none --
+gamma 0.00: none; binding right 0.7729 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3650 at 0.235 m2 scale x1.08
+gamma 0.05: none; binding right 0.7483 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3539 at 0.235 m2 scale x1.08
+gamma 0.10: none; binding right 0.7245 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3432 at 0.235 m2 scale x1.08
+gamma 0.15: none; binding right 0.7014 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3327 at 0.235 m2 scale x1.08
+gamma 0.20: none; binding right 0.6791 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3226 at 0.235 m2 scale x1.08
+gamma 0.25: none; binding right 0.6574 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3128 at 0.235 m2 scale x1.08
+gamma 0.30: none; binding right 0.6365 at 0.235 m2 shift 3 px at 112.5°; binding large 0.3033 at 0.235 m2 scale x1.08
+gamma 0.35: none; binding right 0.6162 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2941 at 0.235 m2 scale x1.08
+gamma 0.40: none; binding right 0.5966 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2851 at 0.235 m2 scale x1.08
+gamma 0.45: none; binding right 0.5776 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2765 at 0.235 m2 scale x1.08
+gamma 0.50: none; binding right 0.5592 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2681 at 0.235 m2 scale x1.08
+gamma 0.55: none; binding right 0.5414 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2599 at 0.235 m2 scale x1.08
+gamma 0.60: none; binding right 0.5242 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2520 at 0.235 m2 scale x1.08
+gamma 0.65: none; binding right 0.5075 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2444 at 0.235 m2 scale x1.08
+gamma 0.70: none; binding right 0.4913 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2369 at 0.235 m2 scale x1.08
+gamma 0.75: none; binding right 0.4757 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2297 at 0.235 m2 scale x1.08
+gamma 0.80: none; binding right 0.4605 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2227 at 0.235 m2 scale x1.08
+gamma 0.85: none; binding right 0.4459 at 0.235 m2 shift 3 px at 112.5°; binding large 0.2160 at 0.235 m2 scale x1.08
+gamma 0.90: none; binding right 0.4354 at 0.305 m2 shift 4 px at 292.5°; binding large 0.2094 at 0.235 m2 scale x1.08
+gamma 0.95: none; binding right 0.4271 at 0.305 m2 shift 4 px at 292.5°; binding large 0.2030 at 0.235 m2 scale x1.08
+gamma 1.00: none; binding right 0.4189 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1969 at 0.235 m2 scale x1.08
+gamma 1.05: none; binding right 0.4109 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1909 at 0.235 m2 scale x1.08
+gamma 1.10: none; binding right 0.4031 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1851 at 0.235 m2 scale x1.08
+gamma 1.15: none; binding right 0.3954 at 0.305 m2 shift 4 px at 292.5°; binding large 0.1795 at 0.235 m2 scale x1.08
+gamma 1.20: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1739 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.25: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1662 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.30: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1588 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.35: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1518 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.40: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1451 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.45: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1387 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.50: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1326 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.55: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1267 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.60: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1211 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.65: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1157 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.70: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1106 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.75: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1057 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.80: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.1011 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.85: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0966 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.90: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0923 at 0.2 m2 shift 4 px at 157.5°
+gamma 1.95: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0882 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.00: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0843 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.05: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0806 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.10: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0770 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.15: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0736 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.20: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0704 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.25: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0673 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.30: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0643 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.35: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0614 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.40: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0587 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.45: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0561 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.50: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0537 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.55: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0513 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.60: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0490 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.65: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0468 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.70: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0448 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.75: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0428 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.80: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0409 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.85: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0391 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.90: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0374 at 0.2 m2 shift 4 px at 157.5°
+gamma 2.95: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0357 at 0.2 m2 shift 4 px at 157.5°
+gamma 3.00: none; binding right 0.3905 at 0.45 shipped shift 3 px at 247.5°; binding large 0.0341 at 0.2 m2 shift 4 px at 157.5°
+scope 0.20-0.45: gammas with a feasible tau: none
+scope 0.20-0.45: #290's point tau 0.42 gamma 1.5: outside
+scope 0.20-0.45: #290's point tau 0.42 gamma 2: outside
+scope 0.20-0.45: #290's point tau 0.6 gamma 0: outside
+
+== E. The three values #290 named (C1b:m11:lo0:hiinf, S:0.42:g1.5, S:0.42:g2) at each scale ==
+-- C1b:m11:lo0:hiinf --
+0.100 shipped: right refused 24; large kept 0; small kept 9; e frame px min 0.590 p50 0.943 max 1.380; target px min 5.90 p50 9.43 max 13.80
+0.100 m2: right refused 9; large kept 0; small kept 17; e frame px min 0.559 p50 0.935 max 1.962; target px min 5.59 p50 9.35 max 19.62
+0.100 pooled: right refused 33; large kept 0; small kept 26; e frame px min 0.559 p50 0.943 max 1.962; target px min 5.59 p50 9.43 max 19.62
+0.150 shipped: right refused 58; large kept 0; small kept 31; e frame px min 0.518 p50 0.731 max 3.182; target px min 3.45 p50 4.88 max 21.21
+0.150 m2: right refused 39; large kept 0; small kept 72; e frame px min 0.503 p50 0.611 max 3.275; target px min 3.35 p50 4.08 max 21.84
+0.150 pooled: right refused 97; large kept 0; small kept 103; e frame px min 0.503 p50 0.635 max 3.275; target px min 3.35 p50 4.23 max 21.84
+0.200 shipped: right refused 55; large kept 0; small kept 25; e frame px min 0.527 p50 3.334 max 4.896; target px min 2.64 p50 16.67 max 24.48
+0.200 m2: right refused 48; large kept 0; small kept 34; e frame px min 0.500 p50 0.590 max 4.433; target px min 2.50 p50 2.95 max 22.16
+0.200 pooled: right refused 103; large kept 0; small kept 59; e frame px min 0.500 p50 1.268 max 4.896; target px min 2.50 p50 6.34 max 24.48
+0.235 shipped: right refused 31; large kept 8; small kept 28; e frame px min 0.509 p50 2.140 max 4.769; target px min 2.17 p50 9.10 max 20.30
+    large kept: shipped seed 1 view 0 shift 4 px at 225.0°: e 5.040 frame px / 21.45 target px, rms 1.0212, inliers 11, s_fit 0.2265
+    large kept: shipped seed 1 view 1 shift 4 px at 247.5°: e 5.316 frame px / 22.62 target px, rms 1.1505, inliers 13, s_fit 0.2306
+    large kept: shipped seed 2 view 0 shift 4 px at 225.0°: e 5.642 frame px / 24.01 target px, rms 1.2068, inliers 13, s_fit 0.2308
+    large kept: shipped seed 2 view 1 shift 4 px at 247.5°: e 5.107 frame px / 21.73 target px, rms 1.1090, inliers 12, s_fit 0.2292
+    large kept: shipped seed 3 view 0 shift 4 px at 225.0°: e 5.058 frame px / 21.52 target px, rms 0.9977, inliers 11, s_fit 0.2263
+    large kept: shipped seed 3 view 1 shift 4 px at 247.5°: e 5.133 frame px / 21.84 target px, rms 1.1475, inliers 11, s_fit 0.2320
+    large kept: shipped seed 4 view 0 shift 4 px at 225.0°: e 5.017 frame px / 21.35 target px, rms 1.0068, inliers 11, s_fit 0.2265
+    large kept: shipped seed 5 view 0 shift 4 px at 225.0°: e 5.867 frame px / 24.97 target px, rms 1.1480, inliers 11, s_fit 0.2300
+0.235 m2: right refused 27; large kept 1; small kept 31; e frame px min 0.510 p50 0.869 max 3.911; target px min 2.17 p50 3.70 max 16.64
+    large kept: m2 seed 2 view 0 shift 4 px at 225.0°: e 5.611 frame px / 23.88 target px, rms 0.8623, inliers 11, s_fit 0.2304
+0.235 pooled: right refused 58; large kept 9; small kept 59; e frame px min 0.509 p50 0.909 max 4.769; target px min 2.17 p50 3.87 max 20.30
+0.275 shipped: right refused 42; large kept 6; small kept 17; e frame px min 0.843 p50 2.165 max 4.844; target px min 3.07 p50 7.87 max 17.61
+    large kept: shipped seed 1 view 1 shift 4 px at 247.5°: e 5.223 frame px / 18.99 target px, rms 1.1823, inliers 11, s_fit 0.2668
+    large kept: shipped seed 2 view 1 shift 4 px at 247.5°: e 5.214 frame px / 18.96 target px, rms 1.1678, inliers 11, s_fit 0.2665
+    large kept: shipped seed 3 view 0 shift 4 px at 67.5°: e 6.458 frame px / 23.48 target px, rms 1.0969, inliers 11, s_fit 0.2633
+    large kept: shipped seed 3 view 0 shift 4 px at 202.5°: e 5.070 frame px / 18.44 target px, rms 0.8789, inliers 11, s_fit 0.2703
+    large kept: shipped seed 4 view 1 shift 4 px at 247.5°: e 6.097 frame px / 22.17 target px, rms 1.2165, inliers 13, s_fit 0.2684
+    large kept: shipped seed 5 view 1 shift 4 px at 247.5°: e 5.228 frame px / 19.01 target px, rms 1.1761, inliers 11, s_fit 0.2666
+0.275 m2: right refused 24; large kept 0; small kept 16; e frame px min 0.503 p50 2.782 max 4.882; target px min 1.83 p50 10.12 max 17.75
+0.275 pooled: right refused 66; large kept 6; small kept 33; e frame px min 0.503 p50 2.353 max 4.882; target px min 1.83 p50 8.56 max 17.75
+0.305 shipped: right refused 35; large kept 1; small kept 15; e frame px min 0.999 p50 2.347 max 4.854; target px min 3.27 p50 7.70 max 15.92
+    large kept: shipped seed 4 view 1 shift 4 px at 225.0°: e 5.494 frame px / 18.01 target px, rms 1.0568, inliers 11, s_fit 0.3016
+0.305 m2: right refused 25; large kept 5; small kept 24; e frame px min 0.798 p50 2.457 max 4.012; target px min 2.62 p50 8.06 max 13.15
+    large kept: m2 seed 1 view 1 shift 4 px at 225.0°: e 5.163 frame px / 16.93 target px, rms 1.1347, inliers 11, s_fit 0.2962
+    large kept: m2 seed 2 view 1 shift 4 px at 225.0°: e 5.028 frame px / 16.49 target px, rms 1.1417, inliers 13, s_fit 0.2963
+    large kept: m2 seed 3 view 1 shift 4 px at 225.0°: e 5.052 frame px / 16.56 target px, rms 1.1434, inliers 13, s_fit 0.2964
+    large kept: m2 seed 4 view 1 shift 4 px at 225.0°: e 5.212 frame px / 17.09 target px, rms 1.1310, inliers 11, s_fit 0.2963
+    large kept: m2 seed 5 view 1 shift 4 px at 225.0°: e 5.009 frame px / 16.42 target px, rms 1.1580, inliers 13, s_fit 0.2964
+0.305 pooled: right refused 60; large kept 6; small kept 39; e frame px min 0.798 p50 2.453 max 4.854; target px min 2.62 p50 8.04 max 15.92
+0.330 shipped: right refused 16; large kept 0; small kept 17; e frame px min 0.581 p50 3.021 max 4.139; target px min 1.76 p50 9.15 max 12.54
+0.330 m2: right refused 15; large kept 0; small kept 31; e frame px min 1.537 p50 2.638 max 4.993; target px min 4.66 p50 7.99 max 15.13
+0.330 pooled: right refused 31; large kept 0; small kept 48; e frame px min 0.581 p50 2.780 max 4.993; target px min 1.76 p50 8.43 max 15.13
+0.350 shipped: right refused 4; large kept 5; small kept 10; e frame px min 0.520 p50 4.306 max 4.466; target px min 1.49 p50 12.30 max 12.76
+    large kept: shipped seed 2 view 1 shift 4 px at 157.5°: e 5.152 frame px / 14.72 target px, rms 1.1678, inliers 14, s_fit 0.3397
+    large kept: shipped seed 2 view 1 scale x1.06: e 6.337 frame px / 18.11 target px, rms 0.6621, inliers 13, s_fit 0.3588
+    large kept: shipped seed 3 view 1 scale x1.06: e 6.275 frame px / 17.93 target px, rms 0.6998, inliers 12, s_fit 0.3588
+    large kept: shipped seed 5 view 1 shift 4 px at 157.5°: e 5.838 frame px / 16.68 target px, rms 1.2782, inliers 11, s_fit 0.3391
+    large kept: shipped seed 5 view 1 scale x1.06: e 6.354 frame px / 18.15 target px, rms 0.6938, inliers 12, s_fit 0.3588
+0.350 m2: right refused 10; large kept 2; small kept 19; e frame px min 0.644 p50 2.209 max 3.792; target px min 1.84 p50 6.31 max 10.83
+    large kept: m2 seed 2 view 1 shift 4 px at 22.5°: e 7.787 frame px / 22.25 target px, rms 0.8460, inliers 12, s_fit 0.3509
+    large kept: m2 seed 3 view 0 shift 4 px at 112.5°: e 6.364 frame px / 18.18 target px, rms 1.2570, inliers 11, s_fit 0.3375
+0.350 pooled: right refused 14; large kept 7; small kept 29; e frame px min 0.520 p50 2.875 max 4.466; target px min 1.49 p50 8.21 max 12.76
+0.380 shipped: right refused 7; large kept 8; small kept 10; e frame px min 0.504 p50 4.660 max 4.846; target px min 1.33 p50 12.26 max 12.75
+    large kept: shipped seed 1 view 1 scale x1.06: e 6.836 frame px / 17.99 target px, rms 0.7302, inliers 13, s_fit 0.3893
+    large kept: shipped seed 2 view 0 scale x1.08: e 5.217 frame px / 13.73 target px, rms 0.6444, inliers 11, s_fit 0.3912
+    large kept: shipped seed 2 view 1 scale x1.06: e 6.746 frame px / 17.75 target px, rms 0.7606, inliers 12, s_fit 0.3893
+    large kept: shipped seed 3 view 0 scale x1.08: e 5.286 frame px / 13.91 target px, rms 0.6572, inliers 11, s_fit 0.3914
+    large kept: shipped seed 3 view 1 scale x1.06: e 6.877 frame px / 18.10 target px, rms 0.7268, inliers 13, s_fit 0.3892
+    large kept: shipped seed 4 view 0 scale x1.08: e 5.204 frame px / 13.69 target px, rms 0.6392, inliers 11, s_fit 0.3913
+    large kept: shipped seed 4 view 1 scale x1.06: e 6.721 frame px / 17.69 target px, rms 0.7448, inliers 13, s_fit 0.3893
+    large kept: shipped seed 5 view 1 scale x1.06: e 6.843 frame px / 18.01 target px, rms 0.7321, inliers 13, s_fit 0.3893
+0.380 m2: right refused 3; large kept 3; small kept 23; e frame px min 0.511 p50 1.815 max 3.673; target px min 1.35 p50 4.78 max 9.67
+    large kept: m2 seed 3 view 0 scale x1.08: e 5.402 frame px / 14.21 target px, rms 0.7172, inliers 14, s_fit 0.3883
+    large kept: m2 seed 4 view 0 scale x1/1.06: e 5.478 frame px / 14.41 target px, rms 1.1559, inliers 15, s_fit 0.3749
+    large kept: m2 seed 5 view 1 scale x1/1.08: e 5.052 frame px / 13.29 target px, rms 0.8907, inliers 11, s_fit 0.3764
+0.380 pooled: right refused 10; large kept 11; small kept 33; e frame px min 0.504 p50 2.497 max 4.846; target px min 1.33 p50 6.57 max 12.75
+0.410 shipped: right refused 3; large kept 14; small kept 3; e frame px min 0.584 p50 0.800 max 2.983; target px min 1.42 p50 1.95 max 7.28
+    large kept: shipped seed 1 view 0 scale x1.06: e 5.239 frame px / 12.78 target px, rms 0.7796, inliers 14, s_fit 0.4201
+    large kept: shipped seed 1 view 0 scale x1.08: e 5.729 frame px / 13.97 target px, rms 0.7229, inliers 11, s_fit 0.4224
+    large kept: shipped seed 1 view 1 scale x1.06: e 7.331 frame px / 17.88 target px, rms 0.7766, inliers 14, s_fit 0.4200
+    large kept: shipped seed 1 view 1 scale x1.08: e 7.751 frame px / 18.90 target px, rms 0.6534, inliers 11, s_fit 0.4191
+    large kept: shipped seed 2 view 0 scale x1.06: e 5.170 frame px / 12.61 target px, rms 0.7698, inliers 14, s_fit 0.4201
+    large kept: shipped seed 2 view 0 scale x1.08: e 5.611 frame px / 13.69 target px, rms 0.7156, inliers 11, s_fit 0.4221
+    large kept: shipped seed 3 view 0 scale x1.06: e 5.199 frame px / 12.68 target px, rms 0.7781, inliers 14, s_fit 0.4201
+    large kept: shipped seed 3 view 0 scale x1.08: e 5.224 frame px / 12.74 target px, rms 0.7593, inliers 12, s_fit 0.4202
+    large kept: shipped seed 3 view 1 scale x1.08: e 7.666 frame px / 18.70 target px, rms 0.6503, inliers 11, s_fit 0.4191
+    large kept: shipped seed 4 view 0 scale x1.06: e 5.255 frame px / 12.82 target px, rms 0.7790, inliers 14, s_fit 0.4202
+    large kept: shipped seed 4 view 0 scale x1.08: e 5.281 frame px / 12.88 target px, rms 0.7616, inliers 12, s_fit 0.4204
+    large kept: shipped seed 4 view 1 scale x1.06: e 7.234 frame px / 17.64 target px, rms 0.7771, inliers 14, s_fit 0.4199
+    large kept: shipped seed 5 view 0 scale x1.06: e 5.249 frame px / 12.80 target px, rms 0.7763, inliers 14, s_fit 0.4202
+    large kept: shipped seed 5 view 0 scale x1.08: e 5.676 frame px / 13.84 target px, rms 0.7189, inliers 11, s_fit 0.4222
+0.410 m2: right refused 3; large kept 2; small kept 21; e frame px min 0.512 p50 0.766 max 3.981; target px min 1.25 p50 1.87 max 9.71
+    large kept: m2 seed 2 view 1 scale x1/1.06: e 8.413 frame px / 20.52 target px, rms 0.8686, inliers 13, s_fit 0.4137
+    large kept: m2 seed 4 view 1 scale x1.08: e 8.426 frame px / 20.55 target px, rms 0.8865, inliers 11, s_fit 0.4136
+0.410 pooled: right refused 6; large kept 16; small kept 24; e frame px min 0.512 p50 0.781 max 3.981; target px min 1.25 p50 1.90 max 9.71
+0.450 shipped: right refused 0; large kept 13; small kept none
+    large kept: shipped seed 1 view 0 scale x1.06: e 5.691 frame px / 12.65 target px, rms 0.8482, inliers 14, s_fit 0.4610
+    large kept: shipped seed 1 view 0 scale x1.08: e 5.759 frame px / 12.80 target px, rms 0.8230, inliers 12, s_fit 0.4614
+    large kept: shipped seed 1 view 1 scale x1.08: e 8.526 frame px / 18.95 target px, rms 0.7253, inliers 11, s_fit 0.4601
+    large kept: shipped seed 2 view 0 scale x1.06: e 5.669 frame px / 12.60 target px, rms 0.8315, inliers 14, s_fit 0.4610
+    large kept: shipped seed 2 view 0 scale x1.08: e 6.158 frame px / 13.69 target px, rms 0.7656, inliers 11, s_fit 0.4632
+    large kept: shipped seed 3 view 0 scale x1.06: e 5.659 frame px / 12.58 target px, rms 0.8289, inliers 14, s_fit 0.4610
+    large kept: shipped seed 3 view 0 scale x1.08: e 5.682 frame px / 12.63 target px, rms 0.8017, inliers 12, s_fit 0.4612
+    large kept: shipped seed 3 view 1 scale x1.08: e 8.471 frame px / 18.82 target px, rms 0.7124, inliers 11, s_fit 0.4600
+    large kept: shipped seed 4 view 0 scale x1.06: e 5.665 frame px / 12.59 target px, rms 0.8356, inliers 14, s_fit 0.4609
+    large kept: shipped seed 4 view 0 scale x1.08: e 6.166 frame px / 13.70 target px, rms 0.7771, inliers 11, s_fit 0.4632
+    large kept: shipped seed 4 view 1 scale x1.1: e 11.624 frame px / 25.83 target px, rms 0.9562, inliers 11, s_fit 0.4685
+    large kept: shipped seed 5 view 0 scale x1.06: e 5.599 frame px / 12.44 target px, rms 0.8233, inliers 15, s_fit 0.4607
+    large kept: shipped seed 5 view 0 scale x1.08: e 6.235 frame px / 13.86 target px, rms 0.7705, inliers 11, s_fit 0.4634
+0.450 m2: right refused 0; large kept 5; small kept 13; e frame px min 0.522 p50 0.610 max 3.421; target px min 1.16 p50 1.36 max 7.60
+    large kept: m2 seed 2 view 0 scale x1/1.06: e 6.113 frame px / 13.58 target px, rms 1.0694, inliers 17, s_fit 0.4420
+    large kept: m2 seed 2 view 1 roll +4°: e 5.377 frame px / 11.95 target px, rms 1.2005, inliers 12, s_fit 0.4556
+    large kept: m2 seed 3 view 1 scale x1/1.06: e 8.529 frame px / 18.95 target px, rms 0.8278, inliers 15, s_fit 0.4542
+    large kept: m2 seed 4 view 1 scale x1/1.06: e 10.085 frame px / 22.41 target px, rms 0.7051, inliers 14, s_fit 0.4538
+    large kept: m2 seed 5 view 1 scale x1/1.06: e 8.596 frame px / 19.10 target px, rms 0.7343, inliers 15, s_fit 0.4527
+0.450 pooled: right refused 0; large kept 18; small kept 13; e frame px min 0.522 p50 0.610 max 3.421; target px min 1.16 p50 1.36 max 7.60
+-- S:0.42:g1.5 --
+0.100 shipped: right refused 0; large kept 6; small kept 180; e frame px min 0.503 p50 1.075 max 3.414; target px min 5.03 p50 10.75 max 34.14
+    large kept: shipped seed 1 view 0 shift 5 px at 45.0°: e 6.190 frame px / 61.90 target px, rms 0.7636, inliers 8, s_fit 0.0981
+    large kept: shipped seed 1 view 1 shift 5 px at 67.5°: e 6.373 frame px / 63.73 target px, rms 0.7362, inliers 8, s_fit 0.0940
+    large kept: shipped seed 3 view 0 shift 8 px at 45.0°: e 7.453 frame px / 74.53 target px, rms 0.7363, inliers 8, s_fit 0.0982
+    large kept: shipped seed 4 view 1 shift 6 px at 337.5°: e 6.990 frame px / 69.90 target px, rms 0.8788, inliers 8, s_fit 0.0975
+    large kept: shipped seed 5 view 1 shift 6 px at 247.5°: e 5.548 frame px / 55.48 target px, rms 0.9277, inliers 8, s_fit 0.0995
+    large kept: shipped seed 5 view 1 shift 8 px at 202.5°: e 8.219 frame px / 82.19 target px, rms 0.9013, inliers 8, s_fit 0.1002
+0.100 m2: right refused 0; large kept 7; small kept 198; e frame px min 0.514 p50 1.101 max 4.179; target px min 5.14 p50 11.01 max 41.79
+    large kept: m2 seed 1 view 0 shift 1 px at 157.5°: e 5.110 frame px / 51.10 target px, rms 0.7956, inliers 9, s_fit 0.0845
+    large kept: m2 seed 1 view 0 shift 1 px at 180.0°: e 5.107 frame px / 51.07 target px, rms 0.7962, inliers 9, s_fit 0.0845
+    large kept: m2 seed 1 view 0 shift 8 px at 45.0°: e 7.029 frame px / 70.29 target px, rms 0.9535, inliers 8, s_fit 0.0958
+    large kept: m2 seed 1 view 0 roll +4°: e 5.561 frame px / 55.61 target px, rms 0.7986, inliers 8, s_fit 0.0831
+    large kept: m2 seed 4 view 1 shift 6 px at 337.5°: e 7.030 frame px / 70.30 target px, rms 0.7339, inliers 8, s_fit 0.0990
+    large kept: m2 seed 5 view 0 scale x1/1.04: e 9.710 frame px / 97.10 target px, rms 0.6658, inliers 8, s_fit 0.1033
+    large kept: m2 seed 5 view 1 shift 8 px at 202.5°: e 8.512 frame px / 85.12 target px, rms 0.7478, inliers 9, s_fit 0.0993
+0.100 pooled: right refused 0; large kept 13; small kept 378; e frame px min 0.503 p50 1.098 max 4.179; target px min 5.03 p50 10.98 max 41.79
+0.150 shipped: right refused 0; large kept 5; small kept 120; e frame px min 0.503 p50 1.431 max 4.929; target px min 3.35 p50 9.54 max 32.86
+    large kept: shipped seed 3 view 0 shift 3 px at 157.5°: e 5.044 frame px / 33.63 target px, rms 0.9701, inliers 8, s_fit 0.1595
+    large kept: shipped seed 3 view 0 shift 8 px at 225.0°: e 7.539 frame px / 50.26 target px, rms 0.9989, inliers 8, s_fit 0.1483
+    large kept: shipped seed 4 view 1 shift 3 px at 180.0°: e 5.704 frame px / 38.03 target px, rms 0.9443, inliers 8, s_fit 0.1431
+    large kept: shipped seed 4 view 1 shift 4 px at 112.5°: e 7.708 frame px / 51.39 target px, rms 1.1043, inliers 8, s_fit 0.1605
+    large kept: shipped seed 5 view 0 shift 6 px at 0.0°: e 5.948 frame px / 39.65 target px, rms 0.9048, inliers 9, s_fit 0.1480
+0.150 m2: right refused 0; large kept 5; small kept 164; e frame px min 0.503 p50 0.849 max 4.771; target px min 3.35 p50 5.66 max 31.81
+    large kept: m2 seed 1 view 0 shift 8 px at 22.5°: e 9.183 frame px / 61.22 target px, rms 1.1422, inliers 8, s_fit 0.1462
+    large kept: m2 seed 1 view 1 shift 3 px at 292.5°: e 5.208 frame px / 34.72 target px, rms 0.9095, inliers 8, s_fit 0.1511
+    large kept: m2 seed 4 view 1 shift 3 px at 180.0°: e 5.787 frame px / 38.58 target px, rms 0.9912, inliers 8, s_fit 0.1426
+    large kept: m2 seed 5 view 0 shift 8 px at 225.0°: e 8.314 frame px / 55.43 target px, rms 1.0650, inliers 8, s_fit 0.1473
+    large kept: m2 seed 5 view 1 shift 3 px at 180.0°: e 5.283 frame px / 35.22 target px, rms 0.9145, inliers 8, s_fit 0.1351
+0.150 pooled: right refused 0; large kept 10; small kept 284; e frame px min 0.503 p50 0.954 max 4.929; target px min 3.35 p50 6.36 max 32.86
+0.200 shipped: right refused 0; large kept 19; small kept 90; e frame px min 0.502 p50 2.721 max 4.896; target px min 2.51 p50 13.61 max 24.48
+    large kept: shipped seed 1 view 0 shift 3 px at 157.5°: e 7.474 frame px / 37.37 target px, rms 1.0126, inliers 9, s_fit 0.2178
+    large kept: shipped seed 1 view 0 shift 4 px at 202.5°: e 6.408 frame px / 32.04 target px, rms 0.7352, inliers 8, s_fit 0.1965
+    large kept: shipped seed 1 view 0 shift 8 px at 0.0°: e 7.903 frame px / 39.51 target px, rms 0.9702, inliers 8, s_fit 0.1971
+    large kept: shipped seed 1 view 1 shift 3 px at 135.0°: e 5.262 frame px / 26.31 target px, rms 0.6510, inliers 8, s_fit 0.1905
+    large kept: shipped seed 1 view 1 shift 3 px at 270.0°: e 5.480 frame px / 27.40 target px, rms 0.8802, inliers 9, s_fit 0.2086
+    large kept: shipped seed 1 view 1 shift 5 px at 22.5°: e 10.876 frame px / 54.38 target px, rms 1.0798, inliers 8, s_fit 0.1773
+    large kept: shipped seed 2 view 0 shift 8 px at 0.0°: e 8.699 frame px / 43.50 target px, rms 1.1779, inliers 8, s_fit 0.1961
+    large kept: shipped seed 2 view 1 shift 6 px at 135.0°: e 7.309 frame px / 36.55 target px, rms 1.0720, inliers 8, s_fit 0.1920
+    large kept: shipped seed 3 view 0 shift 4 px at 180.0°: e 6.812 frame px / 34.06 target px, rms 0.8924, inliers 9, s_fit 0.2036
+    large kept: shipped seed 3 view 0 shift 4 px at 202.5°: e 5.494 frame px / 27.47 target px, rms 0.9566, inliers 9, s_fit 0.1924
+    large kept: shipped seed 3 view 1 shift 3 px at 90.0°: e 5.027 frame px / 25.14 target px, rms 0.6022, inliers 9, s_fit 0.1929
+    large kept: shipped seed 3 view 1 shift 3 px at 270.0°: e 5.483 frame px / 27.41 target px, rms 0.5817, inliers 10, s_fit 0.2152
+    large kept: shipped seed 3 view 1 shift 5 px at 157.5°: e 8.073 frame px / 40.36 target px, rms 0.8820, inliers 8, s_fit 0.1930
+    large kept: shipped seed 4 view 0 shift 4 px at 180.0°: e 5.979 frame px / 29.89 target px, rms 0.9370, inliers 8, s_fit 0.1920
+    large kept: shipped seed 4 view 0 shift 4 px at 202.5°: e 5.340 frame px / 26.70 target px, rms 0.7795, inliers 8, s_fit 0.1851
+    large kept: shipped seed 4 view 0 shift 5 px at 157.5°: e 7.375 frame px / 36.87 target px, rms 0.8638, inliers 8, s_fit 0.1951
+    large kept: shipped seed 4 view 0 shift 5 px at 202.5°: e 5.851 frame px / 29.26 target px, rms 1.2397, inliers 10, s_fit 0.1964
+    large kept: shipped seed 5 view 0 scale x1/1.12: e 5.213 frame px / 26.06 target px, rms 1.1674, inliers 8, s_fit 0.1772
+    large kept: shipped seed 5 view 1 shift 6 px at 135.0°: e 7.412 frame px / 37.06 target px, rms 1.0734, inliers 8, s_fit 0.1908
+0.200 m2: right refused 0; large kept 7; small kept 118; e frame px min 0.500 p50 1.985 max 4.904; target px min 2.50 p50 9.92 max 24.52
+    large kept: m2 seed 1 view 0 shift 8 px at 292.5°: e 8.091 frame px / 40.45 target px, rms 1.0220, inliers 8, s_fit 0.1983
+    large kept: m2 seed 1 view 1 shift 3 px at 270.0°: e 5.455 frame px / 27.28 target px, rms 0.9069, inliers 8, s_fit 0.2075
+    large kept: m2 seed 1 view 1 shift 4 px at 157.5°: e 6.606 frame px / 33.03 target px, rms 0.5147, inliers 8, s_fit 0.1822
+    large kept: m2 seed 2 view 1 shift 4 px at 135.0°: e 5.465 frame px / 27.33 target px, rms 1.1246, inliers 8, s_fit 0.1888
+    large kept: m2 seed 3 view 1 shift 3 px at 270.0°: e 5.112 frame px / 25.56 target px, rms 1.1449, inliers 10, s_fit 0.2088
+    large kept: m2 seed 3 view 1 shift 4 px at 157.5°: e 8.200 frame px / 41.00 target px, rms 0.9245, inliers 8, s_fit 0.2026
+    large kept: m2 seed 4 view 0 shift 4 px at 180.0°: e 6.452 frame px / 32.26 target px, rms 0.9627, inliers 8, s_fit 0.1933
+0.200 pooled: right refused 0; large kept 26; small kept 208; e frame px min 0.500 p50 2.273 max 4.904; target px min 2.50 p50 11.37 max 24.52
+0.235 shipped: right refused 0; large kept 25; small kept 55; e frame px min 0.509 p50 2.512 max 4.725; target px min 2.17 p50 10.69 max 20.10
+    large kept: shipped seed 1 view 0 shift 4 px at 202.5°: e 6.365 frame px / 27.08 target px, rms 0.8056, inliers 8, s_fit 0.2252
+    large kept: shipped seed 1 view 0 shift 4 px at 225.0°: e 5.040 frame px / 21.45 target px, rms 1.0212, inliers 11, s_fit 0.2265
+    large kept: shipped seed 1 view 1 shift 4 px at 90.0°: e 5.991 frame px / 25.49 target px, rms 0.6994, inliers 8, s_fit 0.2264
+    large kept: shipped seed 1 view 1 shift 4 px at 180.0°: e 8.888 frame px / 37.82 target px, rms 0.9602, inliers 8, s_fit 0.2437
+    large kept: shipped seed 1 view 1 shift 4 px at 270.0°: e 6.254 frame px / 26.61 target px, rms 0.9483, inliers 8, s_fit 0.2442
+    large kept: shipped seed 1 view 1 scale x1.08: e 5.376 frame px / 22.88 target px, rms 0.6048, inliers 8, s_fit 0.2425
+    large kept: shipped seed 2 view 1 shift 4 px at 90.0°: e 6.018 frame px / 25.61 target px, rms 0.7067, inliers 8, s_fit 0.2261
+    large kept: shipped seed 2 view 1 shift 4 px at 247.5°: e 5.107 frame px / 21.73 target px, rms 1.1090, inliers 12, s_fit 0.2292
+    large kept: shipped seed 2 view 1 scale x1.08: e 5.527 frame px / 23.52 target px, rms 0.5823, inliers 8, s_fit 0.2428
+    large kept: shipped seed 3 view 0 shift 4 px at 225.0°: e 5.058 frame px / 21.52 target px, rms 0.9977, inliers 11, s_fit 0.2263
+    large kept: shipped seed 3 view 1 shift 4 px at 90.0°: e 5.988 frame px / 25.48 target px, rms 0.7182, inliers 8, s_fit 0.2263
+    large kept: shipped seed 3 view 1 shift 4 px at 225.0°: e 5.589 frame px / 23.78 target px, rms 0.9280, inliers 9, s_fit 0.2281
+    large kept: shipped seed 3 view 1 shift 8 px at 22.5°: e 8.064 frame px / 34.32 target px, rms 0.9892, inliers 8, s_fit 0.2343
+    large kept: shipped seed 3 view 1 scale x1.08: e 5.023 frame px / 21.37 target px, rms 0.7690, inliers 10, s_fit 0.2419
+    large kept: shipped seed 4 view 0 shift 4 px at 225.0°: e 5.017 frame px / 21.35 target px, rms 1.0068, inliers 11, s_fit 0.2265
+    large kept: shipped seed 4 view 0 shift 6 px at 202.5°: e 6.989 frame px / 29.74 target px, rms 0.8087, inliers 8, s_fit 0.2306
+    large kept: shipped seed 4 view 1 shift 4 px at 90.0°: e 7.231 frame px / 30.77 target px, rms 0.8386, inliers 8, s_fit 0.2252
+    large kept: shipped seed 4 view 1 shift 4 px at 247.5°: e 5.471 frame px / 23.28 target px, rms 0.9709, inliers 10, s_fit 0.2199
+    large kept: shipped seed 4 view 1 shift 5 px at 157.5°: e 9.163 frame px / 38.99 target px, rms 0.9959, inliers 8, s_fit 0.2289
+    large kept: shipped seed 4 view 1 shift 6 px at 135.0°: e 9.163 frame px / 38.99 target px, rms 0.9950, inliers 8, s_fit 0.2291
+    large kept: shipped seed 4 view 1 scale x1.08: e 5.335 frame px / 22.70 target px, rms 0.6705, inliers 9, s_fit 0.2425
+    large kept: shipped seed 5 view 0 shift 4 px at 225.0°: e 5.867 frame px / 24.97 target px, rms 1.1480, inliers 11, s_fit 0.2300
+    large kept: shipped seed 5 view 1 shift 4 px at 90.0°: e 5.939 frame px / 25.27 target px, rms 0.6938, inliers 8, s_fit 0.2263
+    large kept: shipped seed 5 view 1 shift 8 px at 22.5°: e 8.427 frame px / 35.86 target px, rms 1.0338, inliers 8, s_fit 0.2315
+    large kept: shipped seed 5 view 1 scale x1.08: e 5.264 frame px / 22.40 target px, rms 0.6691, inliers 9, s_fit 0.2425
+0.235 m2: right refused 0; large kept 20; small kept 75; e frame px min 0.510 p50 1.981 max 4.966; target px min 2.17 p50 8.43 max 21.13
+    large kept: m2 seed 1 view 0 shift 4 px at 180.0°: e 5.046 frame px / 21.47 target px, rms 0.7270, inliers 8, s_fit 0.2366
+    large kept: m2 seed 1 view 0 shift 4 px at 202.5°: e 5.167 frame px / 21.99 target px, rms 0.9900, inliers 10, s_fit 0.2299
+    large kept: m2 seed 1 view 0 shift 4 px at 225.0°: e 5.556 frame px / 23.64 target px, rms 0.9617, inliers 10, s_fit 0.2293
+    large kept: m2 seed 1 view 1 shift 4 px at 22.5°: e 5.379 frame px / 22.89 target px, rms 0.8550, inliers 8, s_fit 0.2477
+    large kept: m2 seed 1 view 1 shift 4 px at 247.5°: e 5.155 frame px / 21.93 target px, rms 0.8951, inliers 10, s_fit 0.2304
+    large kept: m2 seed 1 view 1 roll -4°: e 8.118 frame px / 34.55 target px, rms 0.6284, inliers 9, s_fit 0.2445
+    large kept: m2 seed 2 view 0 shift 4 px at 225.0°: e 5.611 frame px / 23.88 target px, rms 0.8623, inliers 11, s_fit 0.2304
+    large kept: m2 seed 2 view 1 shift 4 px at 247.5°: e 5.135 frame px / 21.85 target px, rms 0.8232, inliers 10, s_fit 0.2297
+    large kept: m2 seed 2 view 1 roll -4°: e 5.334 frame px / 22.70 target px, rms 0.8140, inliers 9, s_fit 0.2375
+    large kept: m2 seed 2 view 1 scale x1.08: e 6.309 frame px / 26.85 target px, rms 0.3650, inliers 8, s_fit 0.2427
+    large kept: m2 seed 3 view 0 shift 4 px at 202.5°: e 5.077 frame px / 21.60 target px, rms 0.8299, inliers 9, s_fit 0.2323
+    large kept: m2 seed 3 view 0 shift 4 px at 225.0°: e 5.430 frame px / 23.11 target px, rms 0.8941, inliers 10, s_fit 0.2307
+    large kept: m2 seed 3 view 1 shift 4 px at 22.5°: e 6.539 frame px / 27.83 target px, rms 0.8897, inliers 9, s_fit 0.2519
+    large kept: m2 seed 3 view 1 shift 4 px at 247.5°: e 7.640 frame px / 32.51 target px, rms 0.8060, inliers 8, s_fit 0.2432
+    large kept: m2 seed 4 view 0 shift 4 px at 202.5°: e 5.054 frame px / 21.51 target px, rms 0.8415, inliers 9, s_fit 0.2323
+    large kept: m2 seed 4 view 0 shift 5 px at 202.5°: e 8.167 frame px / 34.75 target px, rms 0.8982, inliers 8, s_fit 0.2354
+    large kept: m2 seed 4 view 0 shift 6 px at 135.0°: e 6.181 frame px / 26.30 target px, rms 0.8320, inliers 8, s_fit 0.2295
+    large kept: m2 seed 5 view 0 shift 6 px at 135.0°: e 6.191 frame px / 26.34 target px, rms 0.8631, inliers 8, s_fit 0.2294
+    large kept: m2 seed 5 view 0 shift 8 px at 135.0°: e 8.322 frame px / 35.41 target px, rms 0.8032, inliers 8, s_fit 0.2423
+    large kept: m2 seed 5 view 1 scale x1/1.08: e 9.908 frame px / 42.16 target px, rms 0.4310, inliers 8, s_fit 0.2420
+0.235 pooled: right refused 0; large kept 45; small kept 130; e frame px min 0.509 p50 2.132 max 4.966; target px min 2.17 p50 9.07 max 21.13
+0.275 shipped: right refused 0; large kept 13; small kept 26; e frame px min 0.843 p50 2.458 max 4.395; target px min 3.07 p50 8.94 max 15.98
+    large kept: shipped seed 1 view 0 scale x1/1.08: e 7.188 frame px / 26.14 target px, rms 0.8764, inliers 9, s_fit 0.2715
+    large kept: shipped seed 1 view 1 scale x1.08: e 5.248 frame px / 19.08 target px, rms 0.4634, inliers 9, s_fit 0.2812
+    large kept: shipped seed 2 view 0 shift 4 px at 247.5°: e 9.308 frame px / 33.85 target px, rms 0.4970, inliers 9, s_fit 0.2983
+    large kept: shipped seed 2 view 1 shift 4 px at 270.0°: e 6.528 frame px / 23.74 target px, rms 0.5746, inliers 10, s_fit 0.2932
+    large kept: shipped seed 2 view 1 scale x1.08: e 5.354 frame px / 19.47 target px, rms 0.4825, inliers 9, s_fit 0.2809
+    large kept: shipped seed 2 view 1 scale x1/1.08: e 6.257 frame px / 22.75 target px, rms 0.7257, inliers 9, s_fit 0.2772
+    large kept: shipped seed 3 view 0 shift 4 px at 202.5°: e 5.070 frame px / 18.44 target px, rms 0.8789, inliers 11, s_fit 0.2703
+    large kept: shipped seed 3 view 0 scale x1/1.08: e 7.197 frame px / 26.17 target px, rms 0.8009, inliers 8, s_fit 0.2713
+    large kept: shipped seed 3 view 1 shift 4 px at 270.0°: e 8.306 frame px / 30.20 target px, rms 0.5331, inliers 8, s_fit 0.2976
+    large kept: shipped seed 3 view 1 scale x1.08: e 5.199 frame px / 18.91 target px, rms 0.4503, inliers 9, s_fit 0.2811
+    large kept: shipped seed 4 view 0 scale x1.08: e 5.138 frame px / 18.68 target px, rms 0.4250, inliers 9, s_fit 0.2843
+    large kept: shipped seed 4 view 1 shift 4 px at 270.0°: e 7.515 frame px / 27.33 target px, rms 0.5375, inliers 9, s_fit 0.2956
+    large kept: shipped seed 5 view 0 scale x1.08: e 5.185 frame px / 18.86 target px, rms 0.4386, inliers 9, s_fit 0.2843
+0.275 m2: right refused 0; large kept 11; small kept 69; e frame px min 0.503 p50 2.551 max 4.882; target px min 1.83 p50 9.27 max 17.75
+    large kept: m2 seed 1 view 0 shift 4 px at 0.0°: e 5.506 frame px / 20.02 target px, rms 0.8626, inliers 8, s_fit 0.2687
+    large kept: m2 seed 1 view 0 shift 4 px at 247.5°: e 6.022 frame px / 21.90 target px, rms 0.6364, inliers 9, s_fit 0.2921
+    large kept: m2 seed 1 view 0 shift 8 px at 22.5°: e 9.188 frame px / 33.41 target px, rms 0.7517, inliers 8, s_fit 0.2727
+    large kept: m2 seed 2 view 0 shift 4 px at 0.0°: e 5.515 frame px / 20.05 target px, rms 0.8757, inliers 8, s_fit 0.2685
+    large kept: m2 seed 3 view 0 roll -5°: e 5.839 frame px / 21.23 target px, rms 0.8766, inliers 8, s_fit 0.2714
+    large kept: m2 seed 3 view 1 shift 4 px at 225.0°: e 6.095 frame px / 22.17 target px, rms 0.8461, inliers 10, s_fit 0.2577
+    large kept: m2 seed 3 view 1 scale x1.08: e 5.800 frame px / 21.09 target px, rms 0.7582, inliers 10, s_fit 0.2805
+    large kept: m2 seed 4 view 0 shift 4 px at 202.5°: e 5.790 frame px / 21.06 target px, rms 0.8842, inliers 9, s_fit 0.2734
+    large kept: m2 seed 4 view 0 shift 8 px at 22.5°: e 8.895 frame px / 32.35 target px, rms 0.7287, inliers 8, s_fit 0.2801
+    large kept: m2 seed 5 view 0 shift 4 px at 0.0°: e 5.321 frame px / 19.35 target px, rms 0.8255, inliers 8, s_fit 0.2687
+    large kept: m2 seed 5 view 1 shift 4 px at 225.0°: e 6.033 frame px / 21.94 target px, rms 0.8383, inliers 10, s_fit 0.2579
+0.275 pooled: right refused 0; large kept 24; small kept 95; e frame px min 0.503 p50 2.515 max 4.882; target px min 1.83 p50 9.15 max 17.75
+0.305 shipped: right refused 0; large kept 6; small kept 15; e frame px min 0.545 p50 2.347 max 4.989; target px min 1.79 p50 7.70 max 16.36
+    large kept: shipped seed 1 view 0 shift 4 px at 315.0°: e 5.653 frame px / 18.53 target px, rms 0.6123, inliers 10, s_fit 0.2951
+    large kept: shipped seed 1 view 0 scale x1/1.08: e 10.665 frame px / 34.97 target px, rms 0.7139, inliers 8, s_fit 0.3029
+    large kept: shipped seed 1 view 1 scale x1.08: e 5.856 frame px / 19.20 target px, rms 0.5269, inliers 9, s_fit 0.3117
+    large kept: shipped seed 2 view 0 scale x1/1.08: e 10.591 frame px / 34.72 target px, rms 0.7107, inliers 8, s_fit 0.3030
+    large kept: shipped seed 3 view 1 shift 4 px at 135.0°: e 5.384 frame px / 17.65 target px, rms 0.7158, inliers 8, s_fit 0.2981
+    large kept: shipped seed 4 view 1 scale x1.08: e 5.846 frame px / 19.17 target px, rms 0.5239, inliers 9, s_fit 0.3117
+0.305 m2: right refused 0; large kept 6; small kept 36; e frame px min 0.548 p50 2.259 max 4.249; target px min 1.80 p50 7.41 max 13.93
+    large kept: m2 seed 1 view 0 shift 4 px at 337.5°: e 12.484 frame px / 40.93 target px, rms 0.7245, inliers 8, s_fit 0.2880
+    large kept: m2 seed 2 view 0 shift 4 px at 337.5°: e 12.347 frame px / 40.48 target px, rms 0.7257, inliers 8, s_fit 0.2882
+    large kept: m2 seed 3 view 1 scale x1.08: e 9.414 frame px / 30.86 target px, rms 0.6014, inliers 8, s_fit 0.3132
+    large kept: m2 seed 4 view 0 shift 4 px at 337.5°: e 12.771 frame px / 41.87 target px, rms 0.8001, inliers 8, s_fit 0.2882
+    large kept: m2 seed 4 view 1 shift 4 px at 90.0°: e 5.121 frame px / 16.79 target px, rms 0.6501, inliers 8, s_fit 0.3126
+    large kept: m2 seed 5 view 1 scale x1.08: e 9.645 frame px / 31.62 target px, rms 0.5958, inliers 8, s_fit 0.3141
+0.305 pooled: right refused 0; large kept 12; small kept 51; e frame px min 0.545 p50 2.259 max 4.989; target px min 1.79 p50 7.41 max 16.36
+0.330 shipped: right refused 0; large kept 2; small kept 10; e frame px min 0.581 p50 3.192 max 4.583; target px min 1.76 p50 9.67 max 13.89
+    large kept: shipped seed 3 view 1 scale x1.08: e 6.244 frame px / 18.92 target px, rms 0.5568, inliers 9, s_fit 0.3372
+    large kept: shipped seed 4 view 1 scale x1.08: e 6.349 frame px / 19.24 target px, rms 0.5704, inliers 9, s_fit 0.3373
+0.330 m2: right refused 0; large kept 0; small kept 18; e frame px min 0.503 p50 0.920 max 4.490; target px min 1.53 p50 2.79 max 13.61
+0.330 pooled: right refused 0; large kept 2; small kept 28; e frame px min 0.503 p50 1.137 max 4.583; target px min 1.53 p50 3.45 max 13.89
+0.350 shipped: right refused 0; large kept 5; small kept 7; e frame px min 0.520 p50 1.426 max 2.656; target px min 1.49 p50 4.07 max 7.59
+    large kept: shipped seed 1 view 1 scale x1.08: e 6.665 frame px / 19.04 target px, rms 0.5715, inliers 9, s_fit 0.3577
+    large kept: shipped seed 2 view 0 scale x1.1: e 5.075 frame px / 14.50 target px, rms 0.5554, inliers 8, s_fit 0.3597
+    large kept: shipped seed 3 view 1 scale x1.08: e 6.644 frame px / 18.98 target px, rms 0.5783, inliers 9, s_fit 0.3578
+    large kept: shipped seed 4 view 1 scale x1.08: e 6.616 frame px / 18.90 target px, rms 0.5678, inliers 9, s_fit 0.3578
+    large kept: shipped seed 5 view 1 scale x1.08: e 6.746 frame px / 19.27 target px, rms 0.5668, inliers 9, s_fit 0.3578
+0.350 m2: right refused 0; large kept 0; small kept 13; e frame px min 0.644 p50 0.919 max 3.792; target px min 1.84 p50 2.63 max 10.83
+0.350 pooled: right refused 0; large kept 5; small kept 20; e frame px min 0.520 p50 0.988 max 3.792; target px min 1.49 p50 2.82 max 10.83
+0.380 shipped: right refused 0; large kept 0; small kept 4; e frame px min 0.504 p50 0.530 max 0.560; target px min 1.33 p50 1.39 max 1.47
+0.380 m2: right refused 0; large kept 1; small kept 21; e frame px min 0.511 p50 0.748 max 3.268; target px min 1.35 p50 1.97 max 8.60
+    large kept: m2 seed 4 view 1 scale x1.1: e 7.540 frame px / 19.84 target px, rms 0.5098, inliers 8, s_fit 0.3864
+0.380 pooled: right refused 0; large kept 1; small kept 25; e frame px min 0.504 p50 0.728 max 3.268; target px min 1.33 p50 1.92 max 8.60
+0.410 shipped: right refused 0; large kept 0; small kept 4; e frame px min 0.584 p50 2.983 max 3.118; target px min 1.42 p50 7.28 max 7.60
+0.410 m2: right refused 0; large kept 0; small kept 21; e frame px min 0.512 p50 0.718 max 1.957; target px min 1.25 p50 1.75 max 4.77
+0.410 pooled: right refused 0; large kept 0; small kept 25; e frame px min 0.512 p50 0.746 max 3.118; target px min 1.25 p50 1.82 max 7.60
+0.450 shipped: right refused 0; large kept 0; small kept none
+0.450 m2: right refused 0; large kept 0; small kept 16; e frame px min 0.522 p50 0.614 max 1.491; target px min 1.16 p50 1.36 max 3.31
+0.450 pooled: right refused 0; large kept 0; small kept 16; e frame px min 0.522 p50 0.614 max 1.491; target px min 1.16 p50 1.36 max 3.31
+-- S:0.42:g2 --
+0.100 shipped: right refused 0; large kept 6; small kept 180; e frame px min 0.503 p50 1.075 max 3.414; target px min 5.03 p50 10.75 max 34.14
+    large kept: shipped seed 1 view 0 shift 5 px at 45.0°: e 6.190 frame px / 61.90 target px, rms 0.7636, inliers 8, s_fit 0.0981
+    large kept: shipped seed 1 view 1 shift 5 px at 67.5°: e 6.373 frame px / 63.73 target px, rms 0.7362, inliers 8, s_fit 0.0940
+    large kept: shipped seed 3 view 0 shift 8 px at 45.0°: e 7.453 frame px / 74.53 target px, rms 0.7363, inliers 8, s_fit 0.0982
+    large kept: shipped seed 4 view 1 shift 6 px at 337.5°: e 6.990 frame px / 69.90 target px, rms 0.8788, inliers 8, s_fit 0.0975
+    large kept: shipped seed 5 view 1 shift 6 px at 247.5°: e 5.548 frame px / 55.48 target px, rms 0.9277, inliers 8, s_fit 0.0995
+    large kept: shipped seed 5 view 1 shift 8 px at 202.5°: e 8.219 frame px / 82.19 target px, rms 0.9013, inliers 8, s_fit 0.1002
+0.100 m2: right refused 0; large kept 7; small kept 198; e frame px min 0.514 p50 1.101 max 4.179; target px min 5.14 p50 11.01 max 41.79
+    large kept: m2 seed 1 view 0 shift 1 px at 157.5°: e 5.110 frame px / 51.10 target px, rms 0.7956, inliers 9, s_fit 0.0845
+    large kept: m2 seed 1 view 0 shift 1 px at 180.0°: e 5.107 frame px / 51.07 target px, rms 0.7962, inliers 9, s_fit 0.0845
+    large kept: m2 seed 1 view 0 shift 8 px at 45.0°: e 7.029 frame px / 70.29 target px, rms 0.9535, inliers 8, s_fit 0.0958
+    large kept: m2 seed 1 view 0 roll +4°: e 5.561 frame px / 55.61 target px, rms 0.7986, inliers 8, s_fit 0.0831
+    large kept: m2 seed 4 view 1 shift 6 px at 337.5°: e 7.030 frame px / 70.30 target px, rms 0.7339, inliers 8, s_fit 0.0990
+    large kept: m2 seed 5 view 0 scale x1/1.04: e 9.710 frame px / 97.10 target px, rms 0.6658, inliers 8, s_fit 0.1033
+    large kept: m2 seed 5 view 1 shift 8 px at 202.5°: e 8.512 frame px / 85.12 target px, rms 0.7478, inliers 9, s_fit 0.0993
+0.100 pooled: right refused 0; large kept 13; small kept 378; e frame px min 0.503 p50 1.098 max 4.179; target px min 5.03 p50 10.98 max 41.79
+0.150 shipped: right refused 0; large kept 5; small kept 120; e frame px min 0.503 p50 1.431 max 4.929; target px min 3.35 p50 9.54 max 32.86
+    large kept: shipped seed 3 view 0 shift 3 px at 157.5°: e 5.044 frame px / 33.63 target px, rms 0.9701, inliers 8, s_fit 0.1595
+    large kept: shipped seed 3 view 0 shift 8 px at 225.0°: e 7.539 frame px / 50.26 target px, rms 0.9989, inliers 8, s_fit 0.1483
+    large kept: shipped seed 4 view 1 shift 3 px at 180.0°: e 5.704 frame px / 38.03 target px, rms 0.9443, inliers 8, s_fit 0.1431
+    large kept: shipped seed 4 view 1 shift 4 px at 112.5°: e 7.708 frame px / 51.39 target px, rms 1.1043, inliers 8, s_fit 0.1605
+    large kept: shipped seed 5 view 0 shift 6 px at 0.0°: e 5.948 frame px / 39.65 target px, rms 0.9048, inliers 9, s_fit 0.1480
+0.150 m2: right refused 0; large kept 5; small kept 164; e frame px min 0.503 p50 0.849 max 4.771; target px min 3.35 p50 5.66 max 31.81
+    large kept: m2 seed 1 view 0 shift 8 px at 22.5°: e 9.183 frame px / 61.22 target px, rms 1.1422, inliers 8, s_fit 0.1462
+    large kept: m2 seed 1 view 1 shift 3 px at 292.5°: e 5.208 frame px / 34.72 target px, rms 0.9095, inliers 8, s_fit 0.1511
+    large kept: m2 seed 4 view 1 shift 3 px at 180.0°: e 5.787 frame px / 38.58 target px, rms 0.9912, inliers 8, s_fit 0.1426
+    large kept: m2 seed 5 view 0 shift 8 px at 225.0°: e 8.314 frame px / 55.43 target px, rms 1.0650, inliers 8, s_fit 0.1473
+    large kept: m2 seed 5 view 1 shift 3 px at 180.0°: e 5.283 frame px / 35.22 target px, rms 0.9145, inliers 8, s_fit 0.1351
+0.150 pooled: right refused 0; large kept 10; small kept 284; e frame px min 0.503 p50 0.954 max 4.929; target px min 3.35 p50 6.36 max 32.86
+0.200 shipped: right refused 0; large kept 19; small kept 90; e frame px min 0.502 p50 2.721 max 4.896; target px min 2.51 p50 13.61 max 24.48
+    large kept: shipped seed 1 view 0 shift 3 px at 157.5°: e 7.474 frame px / 37.37 target px, rms 1.0126, inliers 9, s_fit 0.2178
+    large kept: shipped seed 1 view 0 shift 4 px at 202.5°: e 6.408 frame px / 32.04 target px, rms 0.7352, inliers 8, s_fit 0.1965
+    large kept: shipped seed 1 view 0 shift 8 px at 0.0°: e 7.903 frame px / 39.51 target px, rms 0.9702, inliers 8, s_fit 0.1971
+    large kept: shipped seed 1 view 1 shift 3 px at 135.0°: e 5.262 frame px / 26.31 target px, rms 0.6510, inliers 8, s_fit 0.1905
+    large kept: shipped seed 1 view 1 shift 3 px at 270.0°: e 5.480 frame px / 27.40 target px, rms 0.8802, inliers 9, s_fit 0.2086
+    large kept: shipped seed 1 view 1 shift 5 px at 22.5°: e 10.876 frame px / 54.38 target px, rms 1.0798, inliers 8, s_fit 0.1773
+    large kept: shipped seed 2 view 0 shift 8 px at 0.0°: e 8.699 frame px / 43.50 target px, rms 1.1779, inliers 8, s_fit 0.1961
+    large kept: shipped seed 2 view 1 shift 6 px at 135.0°: e 7.309 frame px / 36.55 target px, rms 1.0720, inliers 8, s_fit 0.1920
+    large kept: shipped seed 3 view 0 shift 4 px at 180.0°: e 6.812 frame px / 34.06 target px, rms 0.8924, inliers 9, s_fit 0.2036
+    large kept: shipped seed 3 view 0 shift 4 px at 202.5°: e 5.494 frame px / 27.47 target px, rms 0.9566, inliers 9, s_fit 0.1924
+    large kept: shipped seed 3 view 1 shift 3 px at 90.0°: e 5.027 frame px / 25.14 target px, rms 0.6022, inliers 9, s_fit 0.1929
+    large kept: shipped seed 3 view 1 shift 3 px at 270.0°: e 5.483 frame px / 27.41 target px, rms 0.5817, inliers 10, s_fit 0.2152
+    large kept: shipped seed 3 view 1 shift 5 px at 157.5°: e 8.073 frame px / 40.36 target px, rms 0.8820, inliers 8, s_fit 0.1930
+    large kept: shipped seed 4 view 0 shift 4 px at 180.0°: e 5.979 frame px / 29.89 target px, rms 0.9370, inliers 8, s_fit 0.1920
+    large kept: shipped seed 4 view 0 shift 4 px at 202.5°: e 5.340 frame px / 26.70 target px, rms 0.7795, inliers 8, s_fit 0.1851
+    large kept: shipped seed 4 view 0 shift 5 px at 157.5°: e 7.375 frame px / 36.87 target px, rms 0.8638, inliers 8, s_fit 0.1951
+    large kept: shipped seed 4 view 0 shift 5 px at 202.5°: e 5.851 frame px / 29.26 target px, rms 1.2397, inliers 10, s_fit 0.1964
+    large kept: shipped seed 5 view 0 scale x1/1.12: e 5.213 frame px / 26.06 target px, rms 1.1674, inliers 8, s_fit 0.1772
+    large kept: shipped seed 5 view 1 shift 6 px at 135.0°: e 7.412 frame px / 37.06 target px, rms 1.0734, inliers 8, s_fit 0.1908
+0.200 m2: right refused 0; large kept 7; small kept 118; e frame px min 0.500 p50 1.985 max 4.904; target px min 2.50 p50 9.92 max 24.52
+    large kept: m2 seed 1 view 0 shift 8 px at 292.5°: e 8.091 frame px / 40.45 target px, rms 1.0220, inliers 8, s_fit 0.1983
+    large kept: m2 seed 1 view 1 shift 3 px at 270.0°: e 5.455 frame px / 27.28 target px, rms 0.9069, inliers 8, s_fit 0.2075
+    large kept: m2 seed 1 view 1 shift 4 px at 157.5°: e 6.606 frame px / 33.03 target px, rms 0.5147, inliers 8, s_fit 0.1822
+    large kept: m2 seed 2 view 1 shift 4 px at 135.0°: e 5.465 frame px / 27.33 target px, rms 1.1246, inliers 8, s_fit 0.1888
+    large kept: m2 seed 3 view 1 shift 3 px at 270.0°: e 5.112 frame px / 25.56 target px, rms 1.1449, inliers 10, s_fit 0.2088
+    large kept: m2 seed 3 view 1 shift 4 px at 157.5°: e 8.200 frame px / 41.00 target px, rms 0.9245, inliers 8, s_fit 0.2026
+    large kept: m2 seed 4 view 0 shift 4 px at 180.0°: e 6.452 frame px / 32.26 target px, rms 0.9627, inliers 8, s_fit 0.1933
+0.200 pooled: right refused 0; large kept 26; small kept 208; e frame px min 0.500 p50 2.273 max 4.904; target px min 2.50 p50 11.37 max 24.52
+0.235 shipped: right refused 0; large kept 28; small kept 58; e frame px min 0.509 p50 2.767 max 4.769; target px min 2.17 p50 11.78 max 20.30
+    large kept: shipped seed 1 view 0 shift 4 px at 202.5°: e 6.365 frame px / 27.08 target px, rms 0.8056, inliers 8, s_fit 0.2252
+    large kept: shipped seed 1 view 0 shift 4 px at 225.0°: e 5.040 frame px / 21.45 target px, rms 1.0212, inliers 11, s_fit 0.2265
+    large kept: shipped seed 1 view 1 shift 4 px at 90.0°: e 5.991 frame px / 25.49 target px, rms 0.6994, inliers 8, s_fit 0.2264
+    large kept: shipped seed 1 view 1 shift 4 px at 180.0°: e 8.888 frame px / 37.82 target px, rms 0.9602, inliers 8, s_fit 0.2437
+    large kept: shipped seed 1 view 1 shift 4 px at 247.5°: e 5.316 frame px / 22.62 target px, rms 1.1505, inliers 13, s_fit 0.2306
+    large kept: shipped seed 1 view 1 shift 4 px at 270.0°: e 6.254 frame px / 26.61 target px, rms 0.9483, inliers 8, s_fit 0.2442
+    large kept: shipped seed 1 view 1 scale x1.08: e 5.376 frame px / 22.88 target px, rms 0.6048, inliers 8, s_fit 0.2425
+    large kept: shipped seed 2 view 0 shift 4 px at 225.0°: e 5.642 frame px / 24.01 target px, rms 1.2068, inliers 13, s_fit 0.2308
+    large kept: shipped seed 2 view 1 shift 4 px at 90.0°: e 6.018 frame px / 25.61 target px, rms 0.7067, inliers 8, s_fit 0.2261
+    large kept: shipped seed 2 view 1 shift 4 px at 247.5°: e 5.107 frame px / 21.73 target px, rms 1.1090, inliers 12, s_fit 0.2292
+    large kept: shipped seed 2 view 1 scale x1.08: e 5.527 frame px / 23.52 target px, rms 0.5823, inliers 8, s_fit 0.2428
+    large kept: shipped seed 3 view 0 shift 4 px at 225.0°: e 5.058 frame px / 21.52 target px, rms 0.9977, inliers 11, s_fit 0.2263
+    large kept: shipped seed 3 view 1 shift 4 px at 90.0°: e 5.988 frame px / 25.48 target px, rms 0.7182, inliers 8, s_fit 0.2263
+    large kept: shipped seed 3 view 1 shift 4 px at 225.0°: e 5.589 frame px / 23.78 target px, rms 0.9280, inliers 9, s_fit 0.2281
+    large kept: shipped seed 3 view 1 shift 4 px at 247.5°: e 5.133 frame px / 21.84 target px, rms 1.1475, inliers 11, s_fit 0.2320
+    large kept: shipped seed 3 view 1 shift 8 px at 22.5°: e 8.064 frame px / 34.32 target px, rms 0.9892, inliers 8, s_fit 0.2343
+    large kept: shipped seed 3 view 1 scale x1.08: e 5.023 frame px / 21.37 target px, rms 0.7690, inliers 10, s_fit 0.2419
+    large kept: shipped seed 4 view 0 shift 4 px at 225.0°: e 5.017 frame px / 21.35 target px, rms 1.0068, inliers 11, s_fit 0.2265
+    large kept: shipped seed 4 view 0 shift 6 px at 202.5°: e 6.989 frame px / 29.74 target px, rms 0.8087, inliers 8, s_fit 0.2306
+    large kept: shipped seed 4 view 1 shift 4 px at 90.0°: e 7.231 frame px / 30.77 target px, rms 0.8386, inliers 8, s_fit 0.2252
+    large kept: shipped seed 4 view 1 shift 4 px at 247.5°: e 5.471 frame px / 23.28 target px, rms 0.9709, inliers 10, s_fit 0.2199
+    large kept: shipped seed 4 view 1 shift 5 px at 157.5°: e 9.163 frame px / 38.99 target px, rms 0.9959, inliers 8, s_fit 0.2289
+    large kept: shipped seed 4 view 1 shift 6 px at 135.0°: e 9.163 frame px / 38.99 target px, rms 0.9950, inliers 8, s_fit 0.2291
+    large kept: shipped seed 4 view 1 scale x1.08: e 5.335 frame px / 22.70 target px, rms 0.6705, inliers 9, s_fit 0.2425
+    large kept: shipped seed 5 view 0 shift 4 px at 225.0°: e 5.867 frame px / 24.97 target px, rms 1.1480, inliers 11, s_fit 0.2300
+    large kept: shipped seed 5 view 1 shift 4 px at 90.0°: e 5.939 frame px / 25.27 target px, rms 0.6938, inliers 8, s_fit 0.2263
+    large kept: shipped seed 5 view 1 shift 8 px at 22.5°: e 8.427 frame px / 35.86 target px, rms 1.0338, inliers 8, s_fit 0.2315
+    large kept: shipped seed 5 view 1 scale x1.08: e 5.264 frame px / 22.40 target px, rms 0.6691, inliers 9, s_fit 0.2425
+0.235 m2: right refused 0; large kept 21; small kept 75; e frame px min 0.510 p50 1.981 max 4.966; target px min 2.17 p50 8.43 max 21.13
+    large kept: m2 seed 1 view 0 shift 4 px at 180.0°: e 5.046 frame px / 21.47 target px, rms 0.7270, inliers 8, s_fit 0.2366
+    large kept: m2 seed 1 view 0 shift 4 px at 202.5°: e 5.167 frame px / 21.99 target px, rms 0.9900, inliers 10, s_fit 0.2299
+    large kept: m2 seed 1 view 0 shift 4 px at 225.0°: e 5.556 frame px / 23.64 target px, rms 0.9617, inliers 10, s_fit 0.2293
+    large kept: m2 seed 1 view 1 shift 4 px at 22.5°: e 5.379 frame px / 22.89 target px, rms 0.8550, inliers 8, s_fit 0.2477
+    large kept: m2 seed 1 view 1 shift 4 px at 247.5°: e 5.155 frame px / 21.93 target px, rms 0.8951, inliers 10, s_fit 0.2304
+    large kept: m2 seed 1 view 1 roll -4°: e 8.118 frame px / 34.55 target px, rms 0.6284, inliers 9, s_fit 0.2445
+    large kept: m2 seed 2 view 0 shift 4 px at 225.0°: e 5.611 frame px / 23.88 target px, rms 0.8623, inliers 11, s_fit 0.2304
+    large kept: m2 seed 2 view 1 shift 4 px at 247.5°: e 5.135 frame px / 21.85 target px, rms 0.8232, inliers 10, s_fit 0.2297
+    large kept: m2 seed 2 view 1 roll -4°: e 5.334 frame px / 22.70 target px, rms 0.8140, inliers 9, s_fit 0.2375
+    large kept: m2 seed 2 view 1 scale x1.08: e 6.309 frame px / 26.85 target px, rms 0.3650, inliers 8, s_fit 0.2427
+    large kept: m2 seed 3 view 0 shift 4 px at 202.5°: e 5.077 frame px / 21.60 target px, rms 0.8299, inliers 9, s_fit 0.2323
+    large kept: m2 seed 3 view 0 shift 4 px at 225.0°: e 5.430 frame px / 23.11 target px, rms 0.8941, inliers 10, s_fit 0.2307
+    large kept: m2 seed 3 view 1 shift 4 px at 22.5°: e 6.539 frame px / 27.83 target px, rms 0.8897, inliers 9, s_fit 0.2519
+    large kept: m2 seed 3 view 1 shift 4 px at 247.5°: e 7.640 frame px / 32.51 target px, rms 0.8060, inliers 8, s_fit 0.2432
+    large kept: m2 seed 4 view 0 shift 4 px at 202.5°: e 5.054 frame px / 21.51 target px, rms 0.8415, inliers 9, s_fit 0.2323
+    large kept: m2 seed 4 view 0 shift 5 px at 202.5°: e 8.167 frame px / 34.75 target px, rms 0.8982, inliers 8, s_fit 0.2354
+    large kept: m2 seed 4 view 0 shift 6 px at 135.0°: e 6.181 frame px / 26.30 target px, rms 0.8320, inliers 8, s_fit 0.2295
+    large kept: m2 seed 4 view 1 shift 4 px at 22.5°: e 8.212 frame px / 34.95 target px, rms 1.0598, inliers 9, s_fit 0.2522
+    large kept: m2 seed 5 view 0 shift 6 px at 135.0°: e 6.191 frame px / 26.34 target px, rms 0.8631, inliers 8, s_fit 0.2294
+    large kept: m2 seed 5 view 0 shift 8 px at 135.0°: e 8.322 frame px / 35.41 target px, rms 0.8032, inliers 8, s_fit 0.2423
+    large kept: m2 seed 5 view 1 scale x1/1.08: e 9.908 frame px / 42.16 target px, rms 0.4310, inliers 8, s_fit 0.2420
+0.235 pooled: right refused 0; large kept 49; small kept 133; e frame px min 0.509 p50 2.140 max 4.966; target px min 2.17 p50 9.10 max 21.13
+0.275 shipped: right refused 0; large kept 32; small kept 34; e frame px min 0.843 p50 3.265 max 4.844; target px min 3.07 p50 11.87 max 17.61
+    large kept: shipped seed 1 view 0 shift 4 px at 67.5°: e 6.919 frame px / 25.16 target px, rms 1.0459, inliers 9, s_fit 0.2783
+    large kept: shipped seed 1 view 0 shift 4 px at 202.5°: e 5.113 frame px / 18.59 target px, rms 0.9278, inliers 10, s_fit 0.2708
+    large kept: shipped seed 1 view 0 scale x1/1.08: e 7.188 frame px / 26.14 target px, rms 0.8764, inliers 9, s_fit 0.2715
+    large kept: shipped seed 1 view 1 shift 4 px at 90.0°: e 18.259 frame px / 66.40 target px, rms 1.0013, inliers 8, s_fit 0.2698
+    large kept: shipped seed 1 view 1 shift 4 px at 247.5°: e 5.223 frame px / 18.99 target px, rms 1.1823, inliers 11, s_fit 0.2668
+    large kept: shipped seed 1 view 1 scale x1.08: e 5.248 frame px / 19.08 target px, rms 0.4634, inliers 9, s_fit 0.2812
+    large kept: shipped seed 2 view 0 shift 4 px at 157.5°: e 9.941 frame px / 36.15 target px, rms 1.1746, inliers 8, s_fit 0.2654
+    large kept: shipped seed 2 view 0 shift 4 px at 202.5°: e 5.145 frame px / 18.71 target px, rms 0.9234, inliers 10, s_fit 0.2707
+    large kept: shipped seed 2 view 0 shift 4 px at 247.5°: e 9.308 frame px / 33.85 target px, rms 0.4970, inliers 9, s_fit 0.2983
+    large kept: shipped seed 2 view 1 shift 4 px at 247.5°: e 5.214 frame px / 18.96 target px, rms 1.1678, inliers 11, s_fit 0.2665
+    large kept: shipped seed 2 view 1 shift 4 px at 270.0°: e 6.528 frame px / 23.74 target px, rms 0.5746, inliers 10, s_fit 0.2932
+    large kept: shipped seed 2 view 1 scale x1.08: e 5.354 frame px / 19.47 target px, rms 0.4825, inliers 9, s_fit 0.2809
+    large kept: shipped seed 2 view 1 scale x1/1.08: e 6.257 frame px / 22.75 target px, rms 0.7257, inliers 9, s_fit 0.2772
+    large kept: shipped seed 3 view 0 shift 4 px at 67.5°: e 6.458 frame px / 23.48 target px, rms 1.0969, inliers 11, s_fit 0.2633
+    large kept: shipped seed 3 view 0 shift 4 px at 202.5°: e 5.070 frame px / 18.44 target px, rms 0.8789, inliers 11, s_fit 0.2703
+    large kept: shipped seed 3 view 0 shift 4 px at 315.0°: e 6.498 frame px / 23.63 target px, rms 0.9927, inliers 8, s_fit 0.2790
+    large kept: shipped seed 3 view 0 scale x1/1.08: e 7.197 frame px / 26.17 target px, rms 0.8009, inliers 8, s_fit 0.2713
+    large kept: shipped seed 3 view 1 shift 4 px at 90.0°: e 9.106 frame px / 33.11 target px, rms 1.0905, inliers 9, s_fit 0.2785
+    large kept: shipped seed 3 view 1 shift 4 px at 270.0°: e 8.306 frame px / 30.20 target px, rms 0.5331, inliers 8, s_fit 0.2976
+    large kept: shipped seed 3 view 1 shift 6 px at 157.5°: e 11.041 frame px / 40.15 target px, rms 0.9873, inliers 8, s_fit 0.2656
+    large kept: shipped seed 3 view 1 scale x1.08: e 5.199 frame px / 18.91 target px, rms 0.4503, inliers 9, s_fit 0.2811
+    large kept: shipped seed 4 view 0 shift 4 px at 67.5°: e 7.142 frame px / 25.97 target px, rms 0.9830, inliers 8, s_fit 0.2810
+    large kept: shipped seed 4 view 0 shift 4 px at 202.5°: e 5.096 frame px / 18.53 target px, rms 0.9188, inliers 10, s_fit 0.2706
+    large kept: shipped seed 4 view 0 scale x1.08: e 5.138 frame px / 18.68 target px, rms 0.4250, inliers 9, s_fit 0.2843
+    large kept: shipped seed 4 view 1 shift 4 px at 270.0°: e 7.515 frame px / 27.33 target px, rms 0.5375, inliers 9, s_fit 0.2956
+    large kept: shipped seed 4 view 1 scale x1.12: e 9.238 frame px / 33.59 target px, rms 0.8214, inliers 8, s_fit 0.2956
+    large kept: shipped seed 5 view 0 shift 4 px at 67.5°: e 6.941 frame px / 25.24 target px, rms 0.9991, inliers 9, s_fit 0.2789
+    large kept: shipped seed 5 view 0 shift 8 px at 135.0°: e 9.204 frame px / 33.47 target px, rms 1.1014, inliers 8, s_fit 0.2746
+    large kept: shipped seed 5 view 0 scale x1.08: e 5.185 frame px / 18.86 target px, rms 0.4386, inliers 9, s_fit 0.2843
+    large kept: shipped seed 5 view 1 shift 4 px at 247.5°: e 5.228 frame px / 19.01 target px, rms 1.1761, inliers 11, s_fit 0.2666
+    large kept: shipped seed 5 view 1 shift 6 px at 157.5°: e 10.957 frame px / 39.84 target px, rms 0.9887, inliers 8, s_fit 0.2667
+    large kept: shipped seed 5 view 1 shift 8 px at 135.0°: e 10.955 frame px / 39.84 target px, rms 0.9887, inliers 8, s_fit 0.2668
+0.275 m2: right refused 0; large kept 19; small kept 84; e frame px min 0.503 p50 2.777 max 4.882; target px min 1.83 p50 10.10 max 17.75
+    large kept: m2 seed 1 view 0 shift 4 px at 0.0°: e 5.506 frame px / 20.02 target px, rms 0.8626, inliers 8, s_fit 0.2687
+    large kept: m2 seed 1 view 0 shift 4 px at 202.5°: e 5.809 frame px / 21.12 target px, rms 0.8923, inliers 9, s_fit 0.2734
+    large kept: m2 seed 1 view 0 shift 4 px at 247.5°: e 6.022 frame px / 21.90 target px, rms 0.6364, inliers 9, s_fit 0.2921
+    large kept: m2 seed 1 view 0 shift 8 px at 22.5°: e 9.188 frame px / 33.41 target px, rms 0.7517, inliers 8, s_fit 0.2727
+    large kept: m2 seed 2 view 0 shift 4 px at 0.0°: e 5.515 frame px / 20.05 target px, rms 0.8757, inliers 8, s_fit 0.2685
+    large kept: m2 seed 2 view 0 shift 4 px at 202.5°: e 5.837 frame px / 21.22 target px, rms 0.8940, inliers 9, s_fit 0.2734
+    large kept: m2 seed 2 view 0 shift 6 px at 135.0°: e 8.093 frame px / 29.43 target px, rms 1.0784, inliers 8, s_fit 0.2722
+    large kept: m2 seed 3 view 0 shift 4 px at 202.5°: e 5.853 frame px / 21.28 target px, rms 0.8879, inliers 9, s_fit 0.2739
+    large kept: m2 seed 3 view 0 roll -5°: e 5.839 frame px / 21.23 target px, rms 0.8766, inliers 8, s_fit 0.2714
+    large kept: m2 seed 3 view 1 shift 4 px at 225.0°: e 6.095 frame px / 22.17 target px, rms 0.8461, inliers 10, s_fit 0.2577
+    large kept: m2 seed 3 view 1 scale x1.08: e 5.800 frame px / 21.09 target px, rms 0.7582, inliers 10, s_fit 0.2805
+    large kept: m2 seed 4 view 0 shift 4 px at 202.5°: e 5.790 frame px / 21.06 target px, rms 0.8842, inliers 9, s_fit 0.2734
+    large kept: m2 seed 4 view 0 shift 8 px at 22.5°: e 8.895 frame px / 32.35 target px, rms 0.7287, inliers 8, s_fit 0.2801
+    large kept: m2 seed 4 view 1 scale x1.08: e 5.914 frame px / 21.51 target px, rms 0.9640, inliers 8, s_fit 0.2744
+    large kept: m2 seed 5 view 0 shift 4 px at 0.0°: e 5.321 frame px / 19.35 target px, rms 0.8255, inliers 8, s_fit 0.2687
+    large kept: m2 seed 5 view 0 shift 4 px at 202.5°: e 5.850 frame px / 21.27 target px, rms 0.8863, inliers 9, s_fit 0.2738
+    large kept: m2 seed 5 view 0 shift 5 px at 90.0°: e 11.636 frame px / 42.31 target px, rms 0.9884, inliers 8, s_fit 0.2773
+    large kept: m2 seed 5 view 1 shift 4 px at 225.0°: e 6.033 frame px / 21.94 target px, rms 0.8383, inliers 10, s_fit 0.2579
+    large kept: m2 seed 5 view 1 scale x1.08: e 6.143 frame px / 22.34 target px, rms 0.9818, inliers 8, s_fit 0.2748
+0.275 pooled: right refused 0; large kept 51; small kept 118; e frame px min 0.503 p50 2.777 max 4.882; target px min 1.83 p50 10.10 max 17.75
+0.305 shipped: right refused 0; large kept 11; small kept 21; e frame px min 0.545 p50 3.899 max 4.989; target px min 1.79 p50 12.78 max 16.36
+    large kept: shipped seed 1 view 0 shift 4 px at 315.0°: e 5.653 frame px / 18.53 target px, rms 0.6123, inliers 10, s_fit 0.2951
+    large kept: shipped seed 1 view 0 scale x1/1.08: e 10.665 frame px / 34.97 target px, rms 0.7139, inliers 8, s_fit 0.3029
+    large kept: shipped seed 1 view 1 scale x1.08: e 5.856 frame px / 19.20 target px, rms 0.5269, inliers 9, s_fit 0.3117
+    large kept: shipped seed 2 view 0 shift 4 px at 202.5°: e 5.706 frame px / 18.71 target px, rms 0.9151, inliers 9, s_fit 0.2991
+    large kept: shipped seed 2 view 0 scale x1/1.08: e 10.591 frame px / 34.72 target px, rms 0.7107, inliers 8, s_fit 0.3030
+    large kept: shipped seed 3 view 0 shift 4 px at 202.5°: e 6.544 frame px / 21.46 target px, rms 0.9217, inliers 10, s_fit 0.2907
+    large kept: shipped seed 3 view 1 shift 4 px at 135.0°: e 5.384 frame px / 17.65 target px, rms 0.7158, inliers 8, s_fit 0.2981
+    large kept: shipped seed 4 view 0 shift 4 px at 202.5°: e 5.713 frame px / 18.73 target px, rms 0.9301, inliers 9, s_fit 0.2987
+    large kept: shipped seed 4 view 1 scale x1.08: e 5.846 frame px / 19.17 target px, rms 0.5239, inliers 9, s_fit 0.3117
+    large kept: shipped seed 5 view 0 shift 4 px at 202.5°: e 5.736 frame px / 18.81 target px, rms 0.9301, inliers 9, s_fit 0.2991
+    large kept: shipped seed 5 view 0 scale x1/1.08: e 8.695 frame px / 28.51 target px, rms 0.8929, inliers 9, s_fit 0.3020
+0.305 m2: right refused 0; large kept 7; small kept 52; e frame px min 0.548 p50 2.456 max 4.901; target px min 1.80 p50 8.05 max 16.07
+    large kept: m2 seed 1 view 0 shift 4 px at 337.5°: e 12.484 frame px / 40.93 target px, rms 0.7245, inliers 8, s_fit 0.2880
+    large kept: m2 seed 2 view 0 shift 4 px at 337.5°: e 12.347 frame px / 40.48 target px, rms 0.7257, inliers 8, s_fit 0.2882
+    large kept: m2 seed 3 view 1 scale x1.08: e 9.414 frame px / 30.86 target px, rms 0.6014, inliers 8, s_fit 0.3132
+    large kept: m2 seed 4 view 0 shift 4 px at 337.5°: e 12.771 frame px / 41.87 target px, rms 0.8001, inliers 8, s_fit 0.2882
+    large kept: m2 seed 4 view 1 shift 4 px at 90.0°: e 5.121 frame px / 16.79 target px, rms 0.6501, inliers 8, s_fit 0.3126
+    large kept: m2 seed 5 view 0 roll -5°: e 5.582 frame px / 18.30 target px, rms 0.9128, inliers 8, s_fit 0.2986
+    large kept: m2 seed 5 view 1 scale x1.08: e 9.645 frame px / 31.62 target px, rms 0.5958, inliers 8, s_fit 0.3141
+0.305 pooled: right refused 0; large kept 18; small kept 73; e frame px min 0.545 p50 2.456 max 4.989; target px min 1.79 p50 8.05 max 16.36
+0.330 shipped: right refused 0; large kept 5; small kept 21; e frame px min 0.581 p50 3.944 max 4.583; target px min 1.76 p50 11.95 max 13.89
+    large kept: shipped seed 1 view 0 shift 4 px at 112.5°: e 7.508 frame px / 22.75 target px, rms 0.8097, inliers 9, s_fit 0.3164
+    large kept: shipped seed 2 view 0 shift 4 px at 112.5°: e 7.419 frame px / 22.48 target px, rms 0.7999, inliers 9, s_fit 0.3167
+    large kept: shipped seed 3 view 1 scale x1.08: e 6.244 frame px / 18.92 target px, rms 0.5568, inliers 9, s_fit 0.3372
+    large kept: shipped seed 4 view 0 shift 4 px at 112.5°: e 7.439 frame px / 22.54 target px, rms 0.7944, inliers 9, s_fit 0.3165
+    large kept: shipped seed 4 view 1 scale x1.08: e 6.349 frame px / 19.24 target px, rms 0.5704, inliers 9, s_fit 0.3373
+0.330 m2: right refused 0; large kept 1; small kept 25; e frame px min 0.503 p50 2.175 max 4.490; target px min 1.53 p50 6.59 max 13.61
+    large kept: m2 seed 3 view 1 scale x1.08: e 5.608 frame px / 16.99 target px, rms 0.7373, inliers 9, s_fit 0.3320
+0.330 pooled: right refused 0; large kept 6; small kept 46; e frame px min 0.503 p50 2.635 max 4.583; target px min 1.53 p50 7.99 max 13.89
+0.350 shipped: right refused 0; large kept 5; small kept 8; e frame px min 0.520 p50 1.635 max 4.466; target px min 1.49 p50 4.67 max 12.76
+    large kept: shipped seed 1 view 1 scale x1.08: e 6.665 frame px / 19.04 target px, rms 0.5715, inliers 9, s_fit 0.3577
+    large kept: shipped seed 2 view 0 scale x1.1: e 5.075 frame px / 14.50 target px, rms 0.5554, inliers 8, s_fit 0.3597
+    large kept: shipped seed 3 view 1 scale x1.08: e 6.644 frame px / 18.98 target px, rms 0.5783, inliers 9, s_fit 0.3578
+    large kept: shipped seed 4 view 1 scale x1.08: e 6.616 frame px / 18.90 target px, rms 0.5678, inliers 9, s_fit 0.3578
+    large kept: shipped seed 5 view 1 scale x1.08: e 6.746 frame px / 19.27 target px, rms 0.5668, inliers 9, s_fit 0.3578
+0.350 m2: right refused 0; large kept 0; small kept 14; e frame px min 0.644 p50 0.984 max 3.792; target px min 1.84 p50 2.81 max 10.83
+0.350 pooled: right refused 0; large kept 5; small kept 22; e frame px min 0.520 p50 1.003 max 4.466; target px min 1.49 p50 2.86 max 12.76
+0.380 shipped: right refused 0; large kept 1; small kept 4; e frame px min 0.504 p50 0.530 max 0.560; target px min 1.33 p50 1.39 max 1.47
+    large kept: shipped seed 3 view 1 scale x1.08: e 7.503 frame px / 19.74 target px, rms 0.5580, inliers 9, s_fit 0.3898
+0.380 m2: right refused 0; large kept 1; small kept 21; e frame px min 0.511 p50 0.748 max 3.268; target px min 1.35 p50 1.97 max 8.60
+    large kept: m2 seed 4 view 1 scale x1.1: e 7.540 frame px / 19.84 target px, rms 0.5098, inliers 8, s_fit 0.3864
+0.380 pooled: right refused 0; large kept 2; small kept 25; e frame px min 0.504 p50 0.728 max 3.268; target px min 1.33 p50 1.92 max 8.60
+0.410 shipped: right refused 0; large kept 0; small kept 4; e frame px min 0.584 p50 2.983 max 3.118; target px min 1.42 p50 7.28 max 7.60
+0.410 m2: right refused 0; large kept 0; small kept 21; e frame px min 0.512 p50 0.718 max 1.957; target px min 1.25 p50 1.75 max 4.77
+0.410 pooled: right refused 0; large kept 0; small kept 25; e frame px min 0.512 p50 0.746 max 3.118; target px min 1.25 p50 1.82 max 7.60
+0.450 shipped: right refused 0; large kept 0; small kept none
+0.450 m2: right refused 0; large kept 0; small kept 16; e frame px min 0.522 p50 0.614 max 1.491; target px min 1.16 p50 1.36 max 3.31
+0.450 pooled: right refused 0; large kept 0; small kept 16; e frame px min 0.522 p50 0.614 max 1.491; target px min 1.16 p50 1.36 max 3.31
+
+== At 0.45: #92's labels beside the classes (decides nothing) ==
+shipped: gross/large 5, other/large 25, right/right 788
+    largest "other": shipped seed 4 view 1 scale x1.08: e 13.353 frame px / 29.67 target px, rms 0.8359, inliers 9, s_fit 0.4524
+    largest "other": shipped seed 4 view 1 scale x1.12: e 12.073 frame px / 26.83 target px, rms 0.8449, inliers 10, s_fit 0.4693
+    largest "other": shipped seed 4 view 1 scale x1.1: e 11.624 frame px / 25.83 target px, rms 0.9562, inliers 11, s_fit 0.4685
+m2: gross/large 8, other/large 12, other/small 18, right/right 787
+    largest "other": m2 seed 5 view 0 scale x1/1.08: e 10.913 frame px / 24.25 target px, rms 0.7865, inliers 10, s_fit 0.4542
+    largest "other": m2 seed 4 view 1 scale x1/1.06: e 10.085 frame px / 22.41 target px, rms 0.7051, inliers 14, s_fit 0.4538
+    largest "other": m2 seed 4 view 1 scale x1/1.08: e 9.067 frame px / 20.15 target px, rms 0.7172, inliers 10, s_fit 0.4524

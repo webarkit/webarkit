@@ -1,0 +1,35 @@
+ok   views at 0.45 are sw.VIEWS bit for bit (Float64Array)
+ok   views at 0.2 differ from sw.VIEWS
+ok   the registered scales
+ok   right below 0.5 frame px
+ok   large in target px: 5 / 0.45
+ok   large at 0.45: 5 frame px
+ok   large at 0.2: 2.222 frame px
+ok   large at 0.41: 4.556 frame px
+ok   sensitivity: 5 frame px at every scale
+ok   target px: e / s_v
+ok   a non-finite error is refused
+ok   #92's labels
+ok   percentile rule
+ok   each matching scale lies in its bin's range
+ok   bin edges
+ok   wall's extra scales lie in bin 0
+ok   every registered scale below 0.45 is a matching scale or wall's extra
+ok   median at p10 or p90 is within
+ok   median above p90 / below p10
+ok   no right fits
+ok   D's grid holds #290's points exactly
+ok   D toy, gamma 0: the right fit at 0.9 needs tau 0.9, the large fit refuses above 0.495: none
+ok   D toy, gamma 1: tau in [0.450, 0.495]
+ok   D toy, gamma 2: tau in [0.400, 0.495] (0.9 / 4 = 0.225 < 0.4)
+ok   D toy: a small fit constrains nothing
+ok   D toy: no large fit leaves the top open
+ok   F interval
+ok   C1b range
+ok   parseQ1
+ok   parseQ1 on #290's q1-source.txt: four clips, fast bin 3 224 frames median 0.538
+ok   the analysis runs on an empty and an all-refused scale
+ok   the fabricated scale 0.2 has no large fit on m2 and one on shipped (3 px >= 2.22)
+ok   A reads 'below' or 'within' or 'above', never an unread bin silently
+ok   A prints wall's extra scales apart
+self-test: passed
