@@ -1,0 +1,34 @@
+reading three, margin 10 px, one device cell for fast, table, distance, edge, fast-locked; form-kept wins only
+forms-bench C1b:m11:lo0:hiinf fast every: wins 85 on 19 moments; largest distance 4.20, largest corner 6.63, wins above 5 px 0; wins with no judged output 0
+forms-bench C1b:m11:lo0:hiinf fast device (modelled): wins 10 on 2 moments; largest distance 2.74, largest corner 4.63, wins above 5 px 0; wins with no judged output 6
+forms-bench C1b:m11:lo0:hiinf fast-locked every: wins 4 on 1 moments; largest distance 3.16, largest corner 3.51, wins above 5 px 0; wins with no judged output 0
+forms-bench C1b:m11:lo0:hiinf fast-locked device (modelled): wins 9 on 2 moments; largest distance 3.18, largest corner 3.51, wins above 5 px 0; wins with no judged output 0
+forms-bench C1b:m11:lo0:hiinf distance device (modelled): wins 8 on 2 moments; largest distance 1.61, largest corner 2.08, wins above 5 px 0; wins with no judged output 0
+forms-bench C1b:m11:lo0:hiinf edge device (modelled): wins 10 on 2 moments; largest distance 1.68, largest corner 1.99, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g1.5 fast every: wins 82 on 18 moments; largest distance 3.97, largest corner 6.54, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g1.5 fast device (modelled): wins 10 on 2 moments; largest distance 2.74, largest corner 4.63, wins above 5 px 0; wins with no judged output 6
+forms-bench S:0.42:g1.5 fast-locked every: wins 4 on 1 moments; largest distance 3.16, largest corner 3.51, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g1.5 fast-locked device (modelled): wins 9 on 2 moments; largest distance 3.18, largest corner 3.51, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g1.5 distance device (modelled): wins 8 on 2 moments; largest distance 1.61, largest corner 2.08, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g1.5 edge device (modelled): wins 10 on 2 moments; largest distance 1.68, largest corner 1.99, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g2 fast every: wins 82 on 18 moments; largest distance 3.97, largest corner 6.54, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g2 fast device (modelled): wins 45 on 9 moments; largest distance 4.18, largest corner 7.31, wins above 5 px 0; wins with no judged output 6
+forms-bench S:0.42:g2 fast-locked every: wins 4 on 1 moments; largest distance 3.16, largest corner 3.51, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g2 fast-locked device (modelled): wins 9 on 2 moments; largest distance 3.18, largest corner 3.51, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g2 distance device (modelled): wins 8 on 2 moments; largest distance 1.61, largest corner 2.08, wins above 5 px 0; wins with no judged output 0
+forms-bench S:0.42:g2 edge device (modelled): wins 10 on 2 moments; largest distance 1.68, largest corner 1.99, wins above 5 px 0; wins with no judged output 0
+forms-source C1b:m11:lo0:hiinf fast every: wins 5 on 1 moments; largest distance 2.51, largest corner 3.92, wins above 5 px 0; wins with no judged output 0
+forms-source C1b:m11:lo0:hiinf fast device (modelled): wins 10 on 2 moments; largest distance 2.68, largest corner 4.02, wins above 5 px 0; wins with no judged output 6
+forms-source C1b:m11:lo0:hiinf fast-locked device (modelled): wins 24 on 5 moments; largest distance 3.51, largest corner 4.34, wins above 5 px 0; wins with no judged output 0
+forms-source C1b:m11:lo0:hiinf distance device (modelled): wins 8 on 2 moments; largest distance 1.56, largest corner 1.82, wins above 5 px 0; wins with no judged output 0
+forms-source C1b:m11:lo0:hiinf edge device (modelled): wins 19 on 4 moments; largest distance 1.69, largest corner 2.00, wins above 5 px 0; wins with no judged output 0
+forms-source S:0.42:g1.5 fast every: wins 5 on 1 moments; largest distance 2.51, largest corner 3.92, wins above 5 px 0; wins with no judged output 0
+forms-source S:0.42:g1.5 fast device (modelled): wins 6 on 1 moments; largest distance 0.00, largest corner 0.00, wins above 5 px 0; wins with no judged output 6
+forms-source S:0.42:g1.5 fast-locked device (modelled): wins 18 on 4 moments; largest distance 3.34, largest corner 3.85, wins above 5 px 0; wins with no judged output 0
+forms-source S:0.42:g1.5 distance device (modelled): wins 8 on 2 moments; largest distance 1.56, largest corner 1.82, wins above 5 px 0; wins with no judged output 0
+forms-source S:0.42:g1.5 edge device (modelled): wins 19 on 4 moments; largest distance 1.69, largest corner 2.00, wins above 5 px 0; wins with no judged output 0
+forms-source S:0.42:g2 fast every: wins 5 on 1 moments; largest distance 2.51, largest corner 3.92, wins above 5 px 0; wins with no judged output 0
+forms-source S:0.42:g2 fast device (modelled): wins 10 on 2 moments; largest distance 2.68, largest corner 4.02, wins above 5 px 0; wins with no judged output 6
+forms-source S:0.42:g2 fast-locked device (modelled): wins 18 on 4 moments; largest distance 3.34, largest corner 3.85, wins above 5 px 0; wins with no judged output 0
+forms-source S:0.42:g2 distance device (modelled): wins 8 on 2 moments; largest distance 1.56, largest corner 1.82, wins above 5 px 0; wins with no judged output 0
+forms-source S:0.42:g2 edge device (modelled): wins 19 on 4 moments; largest distance 1.69, largest corner 2.00, wins above 5 px 0; wins with no judged output 0

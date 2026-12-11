@@ -1,0 +1,725 @@
+Question 3 (clips), reading four, margin 10 px, one device cell for fast, table, distance, edge, fast-locked. Per form value and cell: events/moments, form wins vs shipped wins (p), on moments (p), ties, wrong (moments), censored, void labels.
+F:0.4 | fast every | 2680/469 | 0 v 1997 (0.000) | mom 0 v 327 (0.000) | ties 0,683 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.4 | fast device (modelled) | 1197/212 | 0 v 1040 (0.000) | mom 0 v 184 (0.000) | ties 0,157 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.4 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.4 | table device (modelled) | 22/9 | 0 v 7 (0.016) | mom 0 v 3 (0.250) | ties 0,15 wrong 0,0 (0,0) cens 0,0 | moves down; void (frames)
+F:0.4 | wall every | 84/19 | 0 v 66 (0.000) | mom 0 v 15 (0.000) | ties 0,14 wrong 0,4 (0,1) cens 0,0 | moves down; moves down
+F:0.4 | wall device-15 (modelled) | 28/8 | 0 v 22 (0.000) | mom 0 v 6 (0.031) | ties 0,1 wrong 0,5 (0,1) cens 0,0 | moves down; moves down
+F:0.4 | wall device-25 (modelled) | 28/11 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,24 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+F:0.4 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.4 | distance device (modelled) | 31/9 | 0 v 31 (0.000) | mom 0 v 9 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.4 | edge every | 102/17 | 0 v 102 (0.000) | mom 0 v 17 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.4 | edge device (modelled) | 104/26 | 0 v 104 (0.000) | mom 0 v 26 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.4 | fast-locked every | 301/76 | 0 v 301 (0.000) | mom 0 v 76 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.4 | fast-locked device (modelled) | 426/74 | 0 v 426 (0.000) | mom 0 v 74 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.42 | fast every | 2230/404 | 0 v 1547 (0.000) | mom 0 v 262 (0.000) | ties 0,683 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.42 | fast device (modelled) | 1003/184 | 0 v 846 (0.000) | mom 0 v 156 (0.000) | ties 0,157 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.42 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.42 | table device (modelled) | 19/7 | 0 v 5 (0.063) | mom 0 v 2 (0.500) | ties 0,14 wrong 0,0 (0,0) cens 0,0 | void (wins); void (frames)
+F:0.42 | wall every | 64/16 | 0 v 46 (0.000) | mom 0 v 12 (0.000) | ties 0,14 wrong 0,4 (0,1) cens 0,0 | moves down; moves down
+F:0.42 | wall device-15 (modelled) | 23/7 | 0 v 17 (0.000) | mom 0 v 5 (0.063) | ties 0,1 wrong 0,5 (0,1) cens 0,0 | moves down; void (frames)
+F:0.42 | wall device-25 (modelled) | 24/10 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,20 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+F:0.42 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.42 | distance device (modelled) | 25/7 | 0 v 25 (0.000) | mom 0 v 7 (0.016) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.42 | edge every | 6/1 | 0 v 6 (0.031) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+F:0.42 | edge device (modelled) | 72/18 | 0 v 72 (0.000) | mom 0 v 18 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.42 | fast-locked every | 241/61 | 0 v 241 (0.000) | mom 0 v 61 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.42 | fast-locked device (modelled) | 351/61 | 0 v 351 (0.000) | mom 0 v 61 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.45 | fast every | 1726/326 | 0 v 1044 (0.000) | mom 0 v 184 (0.000) | ties 0,682 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.45 | fast device (modelled) | 777/147 | 0 v 620 (0.000) | mom 0 v 119 (0.000) | ties 0,157 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.45 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.45 | table device (modelled) | 18/6 | 0 v 5 (0.063) | mom 0 v 2 (0.500) | ties 0,13 wrong 0,0 (0,0) cens 0,0 | void (wins); void (frames)
+F:0.45 | wall every | 38/11 | 0 v 24 (0.000) | mom 0 v 8 (0.008) | ties 0,10 wrong 0,4 (0,1) cens 0,0 | moves down; moves down
+F:0.45 | wall device-15 (modelled) | 10/5 | 0 v 4 (0.125) | mom 0 v 3 (0.250) | ties 0,1 wrong 0,5 (0,1) cens 0,0 | void (wins); void (moments)
+F:0.45 | wall device-25 (modelled) | 21/7 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,17 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+F:0.45 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.45 | distance device (modelled) | 22/6 | 0 v 22 (0.000) | mom 0 v 6 (0.031) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.45 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.45 | edge device (modelled) | 35/8 | 0 v 35 (0.000) | mom 0 v 8 (0.008) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.45 | fast-locked every | 168/42 | 0 v 168 (0.000) | mom 0 v 42 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.45 | fast-locked device (modelled) | 248/43 | 0 v 248 (0.000) | mom 0 v 43 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.5 | fast every | 1450/280 | 0 v 780 (0.000) | mom 0 v 139 (0.000) | ties 0,670 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.5 | fast device (modelled) | 613/117 | 0 v 462 (0.000) | mom 0 v 90 (0.000) | ties 0,151 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.5 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.5 | table device (modelled) | 5/2 | 0 v 4 (0.125) | mom 0 v 1 (1.000) | ties 0,1 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.5 | wall every | 11/5 | 0 v 3 (0.250) | mom 0 v 3 (0.250) | ties 0,4 wrong 0,4 (0,1) cens 0,0 | void (wins); void (moments)
+F:0.5 | wall device-15 (modelled) | 6/2 | 0 v 1 (1.000) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,5 (0,1) cens 0,0 | void (wins); void (moments)
+F:0.5 | wall device-25 (modelled) | 14/4 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,14 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+F:0.5 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.5 | distance device (modelled) | 13/3 | 0 v 13 (0.000) | mom 0 v 3 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+F:0.5 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.5 | edge device (modelled) | 13/3 | 0 v 13 (0.000) | mom 0 v 3 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+F:0.5 | fast-locked every | 60/15 | 0 v 60 (0.000) | mom 0 v 15 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.5 | fast-locked device (modelled) | 95/17 | 0 v 95 (0.000) | mom 0 v 17 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.55 | fast every | 971/192 | 0 v 340 (0.000) | mom 0 v 62 (0.000) | ties 0,631 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.55 | fast device (modelled) | 336/67 | 0 v 206 (0.000) | mom 0 v 43 (0.000) | ties 0,130 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.55 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.55 | table device (modelled) | 5/2 | 0 v 4 (0.125) | mom 0 v 1 (1.000) | ties 0,1 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.55 | wall every | 7/4 | 0 v 3 (0.250) | mom 0 v 3 (0.250) | ties 0,4 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+F:0.55 | wall device-15 (modelled) | 1/1 | 0 v 1 (1.000) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.55 | wall device-25 (modelled) | 14/4 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,14 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+F:0.55 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.55 | distance device (modelled) | 13/3 | 0 v 13 (0.000) | mom 0 v 3 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+F:0.55 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.55 | edge device (modelled) | 9/2 | 0 v 9 (0.004) | mom 0 v 2 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+F:0.55 | fast-locked every | 16/4 | 0 v 16 (0.000) | mom 0 v 4 (0.125) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+F:0.55 | fast-locked device (modelled) | 32/6 | 0 v 32 (0.000) | mom 0 v 6 (0.031) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+F:0.65 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+F:0.65 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+F:0.65 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | table device (modelled) | 8/4 | 7 v 0 (0.016) | mom 3 v 0 (0.250) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.65 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | wall device-25 (modelled) | 5/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 5,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.65 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.7 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+F:0.7 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+F:0.7 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.7 | table device (modelled) | 8/4 | 7 v 0 (0.016) | mom 3 v 0 (0.250) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.7 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.7 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.7 | wall device-25 (modelled) | 10/3 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 10,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+F:0.7 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.7 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.7 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.7 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.7 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.7 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.75 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+F:0.75 | fast device (modelled) | 45/9 | 45 v 0 (0.000) | mom 9 v 0 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+F:0.75 | table every | 2/2 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+F:0.75 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.75 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.75 | wall device-15 (modelled) | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.75 | wall device-25 (modelled) | 10/3 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 10,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+F:0.75 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.75 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.75 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.75 | edge device (modelled) | 6/1 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.75 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.75 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.8 | fast every | 85/19 | 85 v 0 (0.000) | mom 19 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+F:0.8 | fast device (modelled) | 45/9 | 45 v 0 (0.000) | mom 9 v 0 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+F:0.8 | table every | 2/2 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+F:0.8 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.8 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.8 | wall device-15 (modelled) | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.8 | wall device-25 (modelled) | 11/4 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 11,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+F:0.8 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.8 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.8 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.8 | edge device (modelled) | 6/1 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+F:0.8 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+F:0.8 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.45 | fast every | 2259/408 | 0 v 1576 (0.000) | mom 0 v 266 (0.000) | ties 0,683 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.45 | fast device (modelled) | 1011/185 | 0 v 854 (0.000) | mom 0 v 157 (0.000) | ties 0,157 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.45 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.45 | table device (modelled) | 22/9 | 0 v 7 (0.016) | mom 0 v 3 (0.250) | ties 0,15 wrong 0,0 (0,0) cens 0,0 | moves down; void (frames)
+C1a:0.45 | wall every | 64/16 | 0 v 46 (0.000) | mom 0 v 12 (0.000) | ties 0,14 wrong 0,4 (0,1) cens 0,0 | moves down; moves down
+C1a:0.45 | wall device-15 (modelled) | 23/7 | 0 v 17 (0.000) | mom 0 v 5 (0.063) | ties 0,1 wrong 0,5 (0,1) cens 0,0 | moves down; void (frames)
+C1a:0.45 | wall device-25 (modelled) | 31/12 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,27 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+C1a:0.45 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.45 | distance device (modelled) | 28/8 | 0 v 28 (0.000) | mom 0 v 8 (0.008) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.45 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.45 | edge device (modelled) | 80/20 | 0 v 80 (0.000) | mom 0 v 20 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.45 | fast-locked every | 241/61 | 0 v 241 (0.000) | mom 0 v 61 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.45 | fast-locked device (modelled) | 363/63 | 0 v 363 (0.000) | mom 0 v 63 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5 | fast every | 1676/318 | 0 v 993 (0.000) | mom 0 v 176 (0.000) | ties 0,683 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5 | fast device (modelled) | 741/141 | 0 v 584 (0.000) | mom 0 v 113 (0.000) | ties 0,157 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.5 | table device (modelled) | 18/6 | 0 v 5 (0.063) | mom 0 v 2 (0.500) | ties 0,13 wrong 0,0 (0,0) cens 0,0 | void (wins); void (frames)
+C1a:0.5 | wall every | 43/13 | 0 v 25 (0.000) | mom 0 v 9 (0.004) | ties 0,14 wrong 0,4 (0,1) cens 0,0 | moves down; moves down
+C1a:0.5 | wall device-15 (modelled) | 11/5 | 0 v 5 (0.063) | mom 0 v 3 (0.250) | ties 0,1 wrong 0,5 (0,1) cens 0,0 | void (wins); void (moments)
+C1a:0.5 | wall device-25 (modelled) | 26/10 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,22 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+C1a:0.5 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.5 | distance device (modelled) | 25/7 | 0 v 25 (0.000) | mom 0 v 7 (0.016) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.5 | edge device (modelled) | 32/7 | 0 v 32 (0.000) | mom 0 v 7 (0.016) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5 | fast-locked every | 136/34 | 0 v 136 (0.000) | mom 0 v 34 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5 | fast-locked device (modelled) | 200/35 | 0 v 200 (0.000) | mom 0 v 35 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.55 | fast every | 1397/271 | 0 v 727 (0.000) | mom 0 v 130 (0.000) | ties 0,670 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.55 | fast device (modelled) | 556/108 | 0 v 405 (0.000) | mom 0 v 81 (0.000) | ties 0,151 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.55 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.55 | table device (modelled) | 10/4 | 0 v 5 (0.063) | mom 0 v 2 (0.500) | ties 0,5 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+C1a:0.55 | wall every | 27/8 | 0 v 15 (0.000) | mom 0 v 5 (0.063) | ties 0,8 wrong 0,4 (0,1) cens 0,0 | moves down; void (frames)
+C1a:0.55 | wall device-15 (modelled) | 8/4 | 0 v 2 (0.500) | mom 0 v 2 (0.500) | ties 0,1 wrong 0,5 (0,1) cens 0,0 | void (wins); void (moments)
+C1a:0.55 | wall device-25 (modelled) | 20/7 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,16 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+C1a:0.55 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.55 | distance device (modelled) | 19/5 | 0 v 19 (0.000) | mom 0 v 5 (0.063) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.55 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.55 | edge device (modelled) | 13/3 | 0 v 13 (0.000) | mom 0 v 3 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.55 | fast-locked every | 52/13 | 0 v 52 (0.000) | mom 0 v 13 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.55 | fast-locked device (modelled) | 83/15 | 0 v 83 (0.000) | mom 0 v 15 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5991 | fast every | 871/178 | 0 v 244 (0.000) | mom 0 v 45 (0.000) | ties 0,627 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5991 | fast device (modelled) | 300/60 | 0 v 170 (0.000) | mom 0 v 36 (0.000) | ties 0,130 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.5991 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.5991 | table device (modelled) | 5/2 | 0 v 4 (0.125) | mom 0 v 1 (1.000) | ties 0,1 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.5991 | wall every | 11/5 | 0 v 3 (0.250) | mom 0 v 3 (0.250) | ties 0,4 wrong 0,4 (0,1) cens 0,0 | void (wins); void (moments)
+C1a:0.5991 | wall device-15 (modelled) | 6/2 | 0 v 1 (1.000) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,5 (0,1) cens 0,0 | void (wins); void (moments)
+C1a:0.5991 | wall device-25 (modelled) | 19/6 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,15 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+C1a:0.5991 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.5991 | distance device (modelled) | 13/3 | 0 v 13 (0.000) | mom 0 v 3 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.5991 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.5991 | edge device (modelled) | 9/2 | 0 v 9 (0.004) | mom 0 v 2 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.5991 | fast-locked every | 16/4 | 0 v 16 (0.000) | mom 0 v 4 (0.125) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.5991 | fast-locked device (modelled) | 32/6 | 0 v 32 (0.000) | mom 0 v 6 (0.031) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.6 | fast every | 851/174 | 0 v 226 (0.000) | mom 0 v 42 (0.000) | ties 0,625 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.6 | fast device (modelled) | 300/60 | 0 v 170 (0.000) | mom 0 v 36 (0.000) | ties 0,130 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.6 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.6 | table device (modelled) | 5/2 | 0 v 4 (0.125) | mom 0 v 1 (1.000) | ties 0,1 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.6 | wall every | 11/5 | 0 v 3 (0.250) | mom 0 v 3 (0.250) | ties 0,4 wrong 0,4 (0,1) cens 0,0 | void (wins); void (moments)
+C1a:0.6 | wall device-15 (modelled) | 6/2 | 0 v 1 (1.000) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,5 (0,1) cens 0,0 | void (wins); void (moments)
+C1a:0.6 | wall device-25 (modelled) | 19/6 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,15 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+C1a:0.6 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.6 | distance device (modelled) | 13/3 | 0 v 13 (0.000) | mom 0 v 3 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.6 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.6 | edge device (modelled) | 9/2 | 0 v 9 (0.004) | mom 0 v 2 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.6 | fast-locked every | 16/4 | 0 v 16 (0.000) | mom 0 v 4 (0.125) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.6 | fast-locked device (modelled) | 32/6 | 0 v 32 (0.000) | mom 0 v 6 (0.031) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1a:0.65 | fast every | 52/13 | 22 v 0 (0.000) | mom 5 v 0 (0.063) | ties 27,3 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1a:0.65 | fast device (modelled) | 10/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 10,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+C1a:0.65 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.65 | table device (modelled) | 4/1 | 0 v 4 (0.125) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.65 | wall every | 5/2 | 0 v 1 (1.000) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,4 (0,1) cens 0,0 | void (events); void (moments)
+C1a:0.65 | wall device-15 (modelled) | 6/2 | 0 v 1 (1.000) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,5 (0,1) cens 0,0 | void (wins); void (moments)
+C1a:0.65 | wall device-25 (modelled) | 18/5 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,14 wrong 0,4 (0,1) cens 0,0 | void (wins); void (moments)
+C1a:0.65 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.65 | distance device (modelled) | 5/1 | 0 v 5 (0.063) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.65 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.65 | edge device (modelled) | 3/1 | 0 v 3 (0.250) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.65 | fast-locked every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.65 | fast-locked device (modelled) | 9/2 | 0 v 9 (0.004) | mom 0 v 2 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1a:0.7 | fast every | 77/17 | 77 v 0 (0.000) | mom 17 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1a:0.7 | fast device (modelled) | 35/7 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 29,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1a:0.7 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.7 | table device (modelled) | 1/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.7 | wall every | 4/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,4 (0,1) cens 0,0 | void (events); void (moments)
+C1a:0.7 | wall device-15 (modelled) | 5/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,5 (0,1) cens 0,0 | void (events); void (moments)
+C1a:0.7 | wall device-25 (modelled) | 5/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,5 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.7 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.7 | distance device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.7 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.7 | edge device (modelled) | 2/1 | 0 v 2 (0.500) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.7 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.7 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.75 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1a:0.75 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1a:0.75 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | table device (modelled) | 8/4 | 7 v 0 (0.016) | mom 3 v 0 (0.250) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.75 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | wall device-25 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.75 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.8 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1a:0.8 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1a:0.8 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | table device (modelled) | 8/4 | 7 v 0 (0.016) | mom 3 v 0 (0.250) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.8 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | wall device-25 (modelled) | 5/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 5,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.8 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.85 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1a:0.85 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1a:0.85 | table every | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.85 | table device (modelled) | 8/4 | 7 v 0 (0.016) | mom 3 v 0 (0.250) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.85 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.85 | wall device-15 (modelled) | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.85 | wall device-25 (modelled) | 6/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 6,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+C1a:0.85 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.85 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.85 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.85 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.85 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.85 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.9 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1a:0.9 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1a:0.9 | table every | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.9 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.9 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.9 | wall device-15 (modelled) | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.9 | wall device-25 (modelled) | 10/3 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 10,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+C1a:0.9 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.9 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.9 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.9 | edge device (modelled) | 6/1 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1a:0.9 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1a:0.9 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0:hiinf | fast every | 85/19 | 85 v 0 (0.000) | mom 19 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m11:lo0:hiinf | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m11:lo0:hiinf | table every | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0:hiinf | table device (modelled) | 11/6 | 8 v 2 (0.109) | mom 4 v 1 (0.375) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | does not move; void (frames)
+C1b:m11:lo0:hiinf | wall every | 22/5 | 0 v 4 (0.125) | mom 0 v 1 (1.000) | ties 6,4 wrong 4,4 (1,1) cens 0,0 | void (wins); void (moments)
+C1b:m11:lo0:hiinf | wall device-15 (modelled) | 18/5 | 2 v 5 (0.453) | mom 2 v 1 (1.000) | ties 0,1 wrong 5,5 (1,1) cens 0,0 | does not move; void (moments)
+C1b:m11:lo0:hiinf | wall device-25 (modelled) | 22/9 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 9,5 wrong 4,4 (1,1) cens 0,0 | void (wins); void (frames)
+C1b:m11:lo0:hiinf | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0:hiinf | distance device (modelled) | 11/3 | 8 v 3 (0.227) | mom 2 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | does not move; void (moments)
+C1b:m11:lo0:hiinf | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0:hiinf | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0:hiinf | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0:hiinf | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hi0.7 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m11:lo0.6:hi0.7 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m11:lo0.6:hi0.7 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.7 | table device (modelled) | 8/4 | 7 v 0 (0.016) | mom 3 v 0 (0.250) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hi0.7 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.7 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.7 | wall device-25 (modelled) | 6/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 6,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+C1b:m11:lo0.6:hi0.7 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.7 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.7 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.7 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.7 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.7 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hi0.8 | fast every | 85/19 | 85 v 0 (0.000) | mom 19 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m11:lo0.6:hi0.8 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m11:lo0.6:hi0.8 | table every | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.8 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hi0.8 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.8 | wall device-15 (modelled) | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.8 | wall device-25 (modelled) | 7/3 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 7,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+C1b:m11:lo0.6:hi0.8 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.8 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hi0.8 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.8 | edge device (modelled) | 6/1 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hi0.8 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hi0.8 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hiinf | fast every | 85/19 | 85 v 0 (0.000) | mom 19 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m11:lo0.6:hiinf | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m11:lo0.6:hiinf | table every | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hiinf | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hiinf | wall every | 10/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 6,0 wrong 4,0 (1,0) cens 0,0 | void (wins); void (moments)
+C1b:m11:lo0.6:hiinf | wall device-15 (modelled) | 7/3 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 5,0 (1,0) cens 0,0 | void (wins); void (moments)
+C1b:m11:lo0.6:hiinf | wall device-25 (modelled) | 13/5 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 9,0 wrong 4,0 (1,0) cens 0,0 | void (wins); void (moments)
+C1b:m11:lo0.6:hiinf | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hiinf | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hiinf | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hiinf | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m11:lo0.6:hiinf | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m11:lo0.6:hiinf | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0:hiinf | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m14:lo0:hiinf | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m14:lo0:hiinf | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0:hiinf | table device (modelled) | 15/7 | 8 v 6 (0.791) | mom 4 v 2 (0.688) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | does not move; does not move
+C1b:m14:lo0:hiinf | wall every | 37/7 | 0 v 28 (0.000) | mom 0 v 4 (0.125) | ties 0,5 wrong 0,4 (0,1) cens 0,0 | moves down; void (frames)
+C1b:m14:lo0:hiinf | wall device-15 (modelled) | 29/7 | 0 v 22 (0.000) | mom 0 v 4 (0.125) | ties 1,1 wrong 0,5 (0,1) cens 0,0 | moves down; void (frames)
+C1b:m14:lo0:hiinf | wall device-25 (modelled) | 32/19 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 2,26 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+C1b:m14:lo0:hiinf | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0:hiinf | distance device (modelled) | 17/5 | 8 v 9 (1.000) | mom 2 v 3 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | does not move; void (moments)
+C1b:m14:lo0:hiinf | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0:hiinf | edge device (modelled) | 13/3 | 10 v 3 (0.092) | mom 2 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | does not move; void (moments)
+C1b:m14:lo0:hiinf | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0:hiinf | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hi0.7 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m14:lo0.6:hi0.7 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m14:lo0.6:hi0.7 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | table device (modelled) | 8/4 | 7 v 0 (0.016) | mom 3 v 0 (0.250) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hi0.7 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | wall device-25 (modelled) | 1/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.7 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hi0.8 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m14:lo0.6:hi0.8 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m14:lo0.6:hi0.8 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.8 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hi0.8 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.8 | wall device-15 (modelled) | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.8 | wall device-25 (modelled) | 2/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 2,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.8 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.8 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hi0.8 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.8 | edge device (modelled) | 6/1 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hi0.8 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hi0.8 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hiinf | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m14:lo0.6:hiinf | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m14:lo0.6:hiinf | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hiinf | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hiinf | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hiinf | wall device-15 (modelled) | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hiinf | wall device-25 (modelled) | 2/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 2,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hiinf | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hiinf | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hiinf | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hiinf | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m14:lo0.6:hiinf | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m14:lo0.6:hiinf | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m17:lo0:hiinf | fast every | 87/20 | 77 v 0 (0.000) | mom 17 v 0 (0.000) | ties 3,7 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m17:lo0:hiinf | fast device (modelled) | 47/9 | 6 v 6 (1.000) | mom 1 v 1 (1.000) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | does not move; void (frames)
+C1b:m17:lo0:hiinf | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0:hiinf | table device (modelled) | 18/8 | 4 v 7 (0.549) | mom 1 v 3 (0.625) | ties 2,5 wrong 0,0 (0,0) cens 0,0 | does not move; void (frames)
+C1b:m17:lo0:hiinf | wall every | 63/12 | 0 v 53 (0.000) | mom 0 v 9 (0.004) | ties 0,6 wrong 0,4 (0,1) cens 0,0 | moves down; moves down
+C1b:m17:lo0:hiinf | wall device-15 (modelled) | 39/13 | 0 v 32 (0.000) | mom 0 v 10 (0.002) | ties 1,1 wrong 0,5 (0,1) cens 0,0 | moves down; moves down
+C1b:m17:lo0:hiinf | wall device-25 (modelled) | 54/24 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,46 wrong 0,4 (0,1) cens 0,4 | void (wins); void (frames)
+C1b:m17:lo0:hiinf | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0:hiinf | distance device (modelled) | 48/14 | 3 v 45 (0.000) | mom 1 v 13 (0.002) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1b:m17:lo0:hiinf | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0:hiinf | edge device (modelled) | 18/5 | 0 v 18 (0.000) | mom 0 v 5 (0.063) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+C1b:m17:lo0:hiinf | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0:hiinf | fast-locked device (modelled) | 15/3 | 9 v 6 (0.607) | mom 2 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | does not move; void (moments)
+C1b:m17:lo0.6:hi0.7 | fast every | 80/18 | 77 v 0 (0.000) | mom 17 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m17:lo0.6:hi0.7 | fast device (modelled) | 41/8 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m17:lo0.6:hi0.7 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | table device (modelled) | 6/3 | 6 v 0 (0.031) | mom 3 v 0 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m17:lo0.6:hi0.7 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | wall device-25 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.7 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m17:lo0.6:hi0.8 | fast every | 80/18 | 77 v 0 (0.000) | mom 17 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m17:lo0.6:hi0.8 | fast device (modelled) | 41/8 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m17:lo0.6:hi0.8 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | table device (modelled) | 6/3 | 6 v 0 (0.031) | mom 3 v 0 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m17:lo0.6:hi0.8 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | wall device-15 (modelled) | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | wall device-25 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hi0.8 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m17:lo0.6:hiinf | fast every | 80/18 | 77 v 0 (0.000) | mom 17 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m17:lo0.6:hiinf | fast device (modelled) | 41/8 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m17:lo0.6:hiinf | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | table device (modelled) | 6/3 | 6 v 0 (0.031) | mom 3 v 0 (0.250) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m17:lo0.6:hiinf | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | wall device-15 (modelled) | 1/1 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | wall device-25 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m17:lo0.6:hiinf | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m20:lo0:hiinf | fast every | 89/20 | 77 v 5 (0.000) | mom 17 v 1 (0.000) | ties 0,7 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m20:lo0:hiinf | fast device (modelled) | 51/10 | 6 v 10 (0.454) | mom 1 v 2 (1.000) | ties 29,6 wrong 0,0 (0,0) cens 0,0 | does not move; void (frames)
+C1b:m20:lo0:hiinf | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0:hiinf | table device (modelled) | 35/14 | 0 v 18 (0.000) | mom 0 v 6 (0.031) | ties 0,17 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1b:m20:lo0:hiinf | wall every | 109/23 | 0 v 96 (0.000) | mom 0 v 18 (0.000) | ties 0,9 wrong 0,4 (0,1) cens 0,0 | moves down; moves down
+C1b:m20:lo0:hiinf | wall device-15 (modelled) | 57/17 | 0 v 51 (0.000) | mom 0 v 15 (0.000) | ties 0,1 wrong 0,5 (0,1) cens 0,0 | moves down; moves down
+C1b:m20:lo0:hiinf | wall device-25 (modelled) | 77/31 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,60 wrong 0,4 (0,1) cens 0,13 | void (wins); void (frames)
+C1b:m20:lo0:hiinf | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0:hiinf | distance device (modelled) | 61/17 | 3 v 58 (0.000) | mom 1 v 16 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1b:m20:lo0:hiinf | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0:hiinf | edge device (modelled) | 64/16 | 0 v 64 (0.000) | mom 0 v 16 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+C1b:m20:lo0:hiinf | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0:hiinf | fast-locked device (modelled) | 33/6 | 9 v 24 (0.014) | mom 2 v 4 (0.688) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; does not move
+C1b:m20:lo0.6:hi0.7 | fast every | 77/17 | 77 v 0 (0.000) | mom 17 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m20:lo0.6:hi0.7 | fast device (modelled) | 35/7 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 29,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m20:lo0.6:hi0.7 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | table device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | wall device-25 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.7 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m20:lo0.6:hi0.8 | fast every | 77/17 | 77 v 0 (0.000) | mom 17 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m20:lo0.6:hi0.8 | fast device (modelled) | 35/7 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 29,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m20:lo0.6:hi0.8 | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | table device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | wall device-25 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hi0.8 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+C1b:m20:lo0.6:hiinf | fast every | 77/17 | 77 v 0 (0.000) | mom 17 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+C1b:m20:lo0.6:hiinf | fast device (modelled) | 35/7 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 29,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+C1b:m20:lo0.6:hiinf | table every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | table device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | wall device-15 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | wall device-25 (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+C1b:m20:lo0.6:hiinf | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g0.5 | fast every | 1449/280 | 0 v 779 (0.000) | mom 0 v 139 (0.000) | ties 0,670 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+S:0.42:g0.5 | fast device (modelled) | 617/118 | 0 v 460 (0.000) | mom 0 v 90 (0.000) | ties 0,157 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+S:0.42:g0.5 | table every | 1/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.42:g0.5 | table device (modelled) | 8/4 | 0 v 4 (0.125) | mom 0 v 1 (1.000) | ties 4,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+S:0.42:g0.5 | wall every | 8/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,4 wrong 0,4 (0,1) cens 0,0 | void (wins); void (moments)
+S:0.42:g0.5 | wall device-15 (modelled) | 5/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,5 (0,1) cens 0,0 | void (events); void (moments)
+S:0.42:g0.5 | wall device-25 (modelled) | 9/3 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,5 wrong 0,4 (0,1) cens 0,0 | void (wins); void (moments)
+S:0.42:g0.5 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g0.5 | distance device (modelled) | 3/1 | 0 v 3 (0.250) | mom 0 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g0.5 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g0.5 | edge device (modelled) | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g0.5 | fast-locked every | 116/29 | 0 v 116 (0.000) | mom 0 v 29 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+S:0.42:g0.5 | fast-locked device (modelled) | 161/28 | 0 v 161 (0.000) | mom 0 v 28 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+S:0.42:g1 | fast every | 313/72 | 12 v 5 (0.143) | mom 2 v 1 (1.000) | ties 0,296 wrong 0,0 (0,0) cens 0,0 | does not move; void (frames)
+S:0.42:g1 | fast device (modelled) | 110/20 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 0,104 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+S:0.42:g1 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g1 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1 | wall device-15 (modelled) | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1 | wall device-25 (modelled) | 21/8 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 12,5 wrong 0,4 (0,1) cens 0,0 | void (wins); void (frames)
+S:0.42:g1 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g1 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g1 | fast-locked every | 32/8 | 0 v 32 (0.000) | mom 0 v 8 (0.008) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+S:0.42:g1 | fast-locked device (modelled) | 63/11 | 0 v 63 (0.000) | mom 0 v 11 (0.001) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; moves down
+S:0.42:g1.5 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.42:g1.5 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+S:0.42:g1.5 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1.5 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g1.5 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1.5 | wall device-15 (modelled) | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1.5 | wall device-25 (modelled) | 15/6 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 15,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (frames)
+S:0.42:g1.5 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1.5 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g1.5 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g1.5 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g1.5 | fast-locked every | 8/2 | 4 v 4 (1.000) | mom 1 v 1 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | does not move; void (moments)
+S:0.42:g1.5 | fast-locked device (modelled) | 27/5 | 9 v 18 (0.122) | mom 2 v 3 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | does not move; void (moments)
+S:0.42:g2 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.42:g2 | fast device (modelled) | 45/9 | 45 v 0 (0.000) | mom 9 v 0 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.42:g2 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.42:g2 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g2 | wall every | 4/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 4,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.42:g2 | wall device-15 (modelled) | 7/3 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 5,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.42:g2 | wall device-25 (modelled) | 17/7 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 8,0 wrong 9,0 (4,0) cens 0,0 | void (wins); void (frames)
+S:0.42:g2 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g2 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g2 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g2 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.42:g2 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.42:g2 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g0.5 | fast every | 217/49 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 0,211 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+S:0.5:g0.5 | fast device (modelled) | 61/12 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,61 wrong 0,0 (0,0) cens 0,0 | void (wins); void (frames)
+S:0.5:g0.5 | table every | 2/2 | 1 v 0 (1.000) | mom 1 v 0 (1.000) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.5:g0.5 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g0.5 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g0.5 | wall device-15 (modelled) | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g0.5 | wall device-25 (modelled) | 16/6 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 11,5 wrong 0,0 (0,0) cens 0,0 | void (wins); void (frames)
+S:0.5:g0.5 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g0.5 | distance device (modelled) | 3/1 | 3 v 0 (0.250) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g0.5 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g0.5 | edge device (modelled) | 6/1 | 6 v 0 (0.031) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g0.5 | fast-locked every | 16/4 | 0 v 16 (0.000) | mom 0 v 4 (0.125) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+S:0.5:g0.5 | fast-locked device (modelled) | 27/5 | 0 v 27 (0.000) | mom 0 v 5 (0.063) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves down; void (moments)
+S:0.5:g1 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.5:g1 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+S:0.5:g1 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g1 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1 | wall device-15 (modelled) | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1 | wall device-25 (modelled) | 14/6 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 14,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (frames)
+S:0.5:g1 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g1 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g1 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g1.5 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.5:g1.5 | fast device (modelled) | 45/9 | 45 v 0 (0.000) | mom 9 v 0 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.5:g1.5 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1.5 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g1.5 | wall every | 4/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 4,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1.5 | wall device-15 (modelled) | 7/3 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 5,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.5:g1.5 | wall device-25 (modelled) | 17/7 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 8,0 wrong 9,0 (4,0) cens 0,0 | void (wins); void (frames)
+S:0.5:g1.5 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1.5 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g1.5 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1.5 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g1.5 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g1.5 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g2 | fast every | 85/19 | 85 v 0 (0.000) | mom 19 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.5:g2 | fast device (modelled) | 45/9 | 45 v 0 (0.000) | mom 9 v 0 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.5:g2 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.5:g2 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g2 | wall every | 10/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 6,0 wrong 4,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.5:g2 | wall device-15 (modelled) | 7/3 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 5,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.5:g2 | wall device-25 (modelled) | 17/7 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 8,0 wrong 9,0 (4,0) cens 0,0 | void (wins); void (frames)
+S:0.5:g2 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g2 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g2 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g2 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.5:g2 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.5:g2 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g0.5 | fast every | 85/19 | 82 v 0 (0.000) | mom 18 v 0 (0.000) | ties 3,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.6:g0.5 | fast device (modelled) | 45/9 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 35,0 wrong 0,0 (0,0) cens 0,0 | moves; void (frames)
+S:0.6:g0.5 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.6:g0.5 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g0.5 | wall every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g0.5 | wall device-15 (modelled) | 2/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g0.5 | wall device-25 (modelled) | 11/4 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 11,0 wrong 0,0 (0,0) cens 0,0 | void (wins); void (moments)
+S:0.6:g0.5 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g0.5 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g0.5 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g0.5 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g0.5 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g0.5 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g1 | fast every | 85/19 | 85 v 0 (0.000) | mom 19 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.6:g1 | fast device (modelled) | 45/9 | 45 v 0 (0.000) | mom 9 v 0 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.6:g1 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g1 | wall every | 4/1 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 4,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1 | wall device-15 (modelled) | 7/3 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 5,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.6:g1 | wall device-25 (modelled) | 17/7 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 15,0 wrong 2,0 (1,0) cens 0,0 | void (wins); void (frames)
+S:0.6:g1 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g1 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g1 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g1.5 | fast every | 85/19 | 85 v 0 (0.000) | mom 19 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.6:g1.5 | fast device (modelled) | 45/9 | 45 v 0 (0.000) | mom 9 v 0 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.6:g1.5 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1.5 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g1.5 | wall every | 10/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 6,0 wrong 4,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.6:g1.5 | wall device-15 (modelled) | 7/3 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 5,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.6:g1.5 | wall device-25 (modelled) | 17/7 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 8,0 wrong 9,0 (4,0) cens 0,0 | void (wins); void (frames)
+S:0.6:g1.5 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1.5 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g1.5 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1.5 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g1.5 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g1.5 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g2 | fast every | 85/19 | 85 v 0 (0.000) | mom 19 v 0 (0.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.6:g2 | fast device (modelled) | 45/9 | 45 v 0 (0.000) | mom 9 v 0 (0.004) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; moves
+S:0.6:g2 | table every | 3/2 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 1,0 (1,0) cens 0,0 | void (events); void (moments)
+S:0.6:g2 | table device (modelled) | 9/5 | 8 v 0 (0.008) | mom 4 v 0 (0.125) | ties 1,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g2 | wall every | 10/2 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 6,0 wrong 4,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.6:g2 | wall device-15 (modelled) | 7/3 | 2 v 0 (0.500) | mom 2 v 0 (0.500) | ties 0,0 wrong 5,0 (1,0) cens 0,0 | void (wins); void (moments)
+S:0.6:g2 | wall device-25 (modelled) | 17/7 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 8,0 wrong 9,0 (4,0) cens 0,0 | void (wins); void (frames)
+S:0.6:g2 | distance every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g2 | distance device (modelled) | 8/2 | 8 v 0 (0.008) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g2 | edge every | 0/0 | 0 v 0 (1.000) | mom 0 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g2 | edge device (modelled) | 10/2 | 10 v 0 (0.002) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+S:0.6:g2 | fast-locked every | 4/1 | 4 v 0 (0.125) | mom 1 v 0 (1.000) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | void (events); void (moments)
+S:0.6:g2 | fast-locked device (modelled) | 9/2 | 9 v 0 (0.004) | mom 2 v 0 (0.500) | ties 0,0 wrong 0,0 (0,0) cens 0,0 | moves; void (moments)
+
+Stop conditions per form value: direction | separates on m2 (2) | every deciding cell void (1) | keeps more (3) | more wrong (4) | control against (5) | proposed
+F:0.4 | refuse-only | true | false | cannot respond (refuse-only) | false | true | not proposed
+F:0.42 | refuse-only | true | false | cannot respond (refuse-only) | false | true | not proposed
+F:0.45 | refuse-only | false | false | cannot respond (refuse-only) | false | true | not proposed
+F:0.5 | refuse-only | false | false | cannot respond (refuse-only) | false | false | not proposed
+F:0.55 | refuse-only | false | false | cannot respond (refuse-only) | false | false | not proposed
+F:0.65 | keep-only | false | false | true | false | false | not proposed
+F:0.7 | keep-only | false | false | true | false | false | not proposed
+F:0.75 | keep-only | false | false | true | false | false | not proposed
+F:0.8 | keep-only | false | false | true | false | false | not proposed
+C1a:0.45 | refuse-only | true | false | cannot respond (refuse-only) | false | true | not proposed
+C1a:0.5 | refuse-only | true | false | cannot respond (refuse-only) | false | true | not proposed
+C1a:0.55 | refuse-only | true | false | cannot respond (refuse-only) | false | true | not proposed
+C1a:0.5991 | refuse-only | false | false | cannot respond (refuse-only) | false | false | not proposed
+C1a:0.6 | refuse-only | false | false | cannot respond (refuse-only) | false | false | not proposed
+C1a:0.65 | both | false | true | false | false | false | not proposed
+C1a:0.7 | both | false | false | true | false | false | not proposed
+C1a:0.75 | both | false | false | true | false | false | not proposed
+C1a:0.8 | both | false | false | true | false | false | not proposed
+C1a:0.85 | both | false | false | true | false | false | not proposed
+C1a:0.9 | both | false | false | true | false | false | not proposed
+C1b:m11:lo0:hiinf | both | true | false | true | false | false | worth a registration
+C1b:m11:lo0.6:hi0.7 | keep-only | false | false | true | false | false | not proposed
+C1b:m11:lo0.6:hi0.8 | keep-only | false | false | true | false | false | not proposed
+C1b:m11:lo0.6:hiinf | keep-only | false | false | true | false | false | not proposed
+C1b:m14:lo0:hiinf | both | false | false | true | false | true | not proposed
+C1b:m14:lo0.6:hi0.7 | keep-only | false | false | true | false | false | not proposed
+C1b:m14:lo0.6:hi0.8 | keep-only | false | false | true | false | false | not proposed
+C1b:m14:lo0.6:hiinf | keep-only | false | false | true | false | false | not proposed
+C1b:m17:lo0:hiinf | both | false | false | false | false | true | not proposed
+C1b:m17:lo0.6:hi0.7 | keep-only | false | false | true | false | false | not proposed
+C1b:m17:lo0.6:hi0.8 | keep-only | false | false | true | false | false | not proposed
+C1b:m17:lo0.6:hiinf | keep-only | false | false | true | false | false | not proposed
+C1b:m20:lo0:hiinf | both | false | false | false | false | true | not proposed
+C1b:m20:lo0.6:hi0.7 | keep-only | false | false | true | false | false | not proposed
+C1b:m20:lo0.6:hi0.8 | keep-only | false | false | true | false | false | not proposed
+C1b:m20:lo0.6:hiinf | keep-only | false | false | true | false | false | not proposed
+S:0.42:g0.5 | both | true | false | false | false | false | not proposed
+S:0.42:g1 | both | true | false | false | false | false | not proposed
+S:0.42:g1.5 | both | true | false | true | false | false | worth a registration
+S:0.42:g2 | both | true | false | true | false | false | worth a registration
+S:0.5:g0.5 | both | false | true | false | false | false | not proposed
+S:0.5:g1 | both | false | false | true | false | false | not proposed
+S:0.5:g1.5 | both | false | false | true | false | false | not proposed
+S:0.5:g2 | both | false | false | true | false | false | not proposed
+S:0.6:g0.5 | both | false | false | true | false | false | not proposed
+S:0.6:g1 | both | false | false | true | false | false | not proposed
+S:0.6:g1.5 | both | false | false | true | false | false | not proposed
+S:0.6:g2 | both | false | false | true | false | false | not proposed
+
+Refusals by bin (every schedule; counted states, reference accepted): form | clip | bin size/pos: form refuses a shipped keep, form keeps a shipped refusal
+F:0.4: fast 3/0 674,0; fast 3/1 373,0; fast 3/2 167,0; fast 4/2 773,0; fast 5/2 111,0; fast 4/1 198,0; fast 4/0 316,0; wall 0/2 18,0; wall 1/1 4,0; wall 2/1 8,0; wall 3/1 10,0; wall 3/2 12,0; wall 4/2 16,0; wall 5/2 8,0; wall 6/2 8,0; edge 0/0 18,0; edge 5/0 12,0; edge 4/0 18,0; fast-locked 5/2 60,0; fast-locked 4/2 88,0; fast-locked 4/1 13,0; fast-locked 6/1 20,0; fast-locked 6/2 76,0; fast-locked 5/1 4,0; fast-locked 3/1 8,0; fast-locked 3/2 32,0
+F:0.42: fast 3/0 674,0; fast 3/1 373,0; fast 3/2 143,0; fast 4/2 435,0; fast 5/2 41,0; fast 4/1 180,0; fast 4/0 316,0; wall 0/2 18,0; wall 1/1 4,0; wall 2/1 4,0; wall 3/1 10,0; wall 3/2 12,0; wall 5/2 8,0; wall 6/2 8,0; fast-locked 4/2 76,0; fast-locked 4/1 5,0; fast-locked 5/2 36,0; fast-locked 6/1 20,0; fast-locked 6/2 68,0; fast-locked 3/1 8,0; fast-locked 3/2 28,0
+F:0.45: fast 3/0 674,0; fast 3/1 356,0; fast 3/2 73,0; fast 4/2 116,0; fast 4/1 108,0; fast 5/2 15,0; fast 4/0 316,0; wall 0/2 16,0; wall 2/1 4,0; wall 3/1 10,0; wall 3/2 8,0; fast-locked 4/2 48,0; fast-locked 5/2 28,0; fast-locked 6/1 12,0; fast-locked 6/2 56,0; fast-locked 3/2 24,0
+F:0.5: fast 3/0 674,0; fast 3/1 275,0; fast 4/1 24,0; fast 3/2 30,0; fast 4/2 63,0; fast 4/0 316,0; wall 2/1 4,0; wall 3/1 4,0; wall 0/2 3,0; fast-locked 4/2 20,0; fast-locked 6/1 4,0; fast-locked 6/2 24,0; fast-locked 5/2 4,0; fast-locked 3/2 8,0
+F:0.55: fast 3/0 506,0; fast 3/1 69,0; fast 4/2 15,0; fast 4/0 307,0; fast 4/1 6,0; wall 3/1 4,0; wall 0/2 3,0; fast-locked 4/2 8,0; fast-locked 6/1 4,0; fast-locked 6/2 4,0
+F:0.65: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+F:0.7: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+F:0.75: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,2; fast-locked 4/2 0,4
+F:0.8: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,2; fast-locked 4/2 0,4
+C1a:0.45: fast 3/0 674,0; fast 3/1 373,0; fast 3/2 143,0; fast 4/2 459,0; fast 5/2 46,0; fast 4/1 180,0; fast 4/0 316,0; wall 0/2 18,0; wall 1/1 4,0; wall 2/1 4,0; wall 3/1 10,0; wall 3/2 12,0; wall 5/2 8,0; wall 6/2 8,0; fast-locked 4/2 76,0; fast-locked 4/1 5,0; fast-locked 5/2 36,0; fast-locked 6/1 20,0; fast-locked 6/2 68,0; fast-locked 3/1 8,0; fast-locked 3/2 28,0
+C1a:0.5: fast 3/0 674,0; fast 3/1 357,0; fast 3/2 67,0; fast 4/1 90,0; fast 4/2 89,0; fast 5/2 15,0; fast 4/0 316,0; wall 0/2 17,0; wall 2/1 4,0; wall 3/1 10,0; wall 3/2 12,0; fast-locked 4/2 40,0; fast-locked 5/2 16,0; fast-locked 6/1 8,0; fast-locked 6/2 52,0; fast-locked 3/2 20,0
+C1a:0.55: fast 3/0 674,0; fast 3/1 229,0; fast 3/2 35,0; fast 4/2 63,0; fast 4/0 316,0; fast 4/1 12,0; wall 0/2 7,0; wall 2/1 4,0; wall 3/1 4,0; wall 3/2 12,0; fast-locked 4/2 20,0; fast-locked 6/1 4,0; fast-locked 6/2 20,0; fast-locked 3/2 8,0
+C1a:0.5991: fast 3/0 435,0; fast 3/1 35,0; fast 4/2 20,0; fast 4/0 305,0; fast 4/1 9,0; wall 2/1 4,0; wall 3/1 4,0; wall 0/2 3,0; fast-locked 4/2 8,0; fast-locked 6/1 4,0; fast-locked 6/2 4,0
+C1a:0.6: fast 3/0 423,0; fast 3/1 29,0; fast 4/2 20,0; fast 4/0 303,0; fast 4/1 9,0; wall 2/1 4,0; wall 3/1 4,0; wall 0/2 3,0; fast-locked 4/2 8,0; fast-locked 6/1 4,0; fast-locked 6/2 4,0
+C1a:0.65: fast 3/0 0,12; fast 4/0 0,26; fast 4/1 3,0; wall 2/1 4,0; wall 0/2 1,0
+C1a:0.7: fast 3/0 0,26; fast 4/0 0,35; wall 2/1 4,0; fast-locked 4/2 0,4
+C1a:0.75: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1a:0.8: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1a:0.85: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,1; fast-locked 4/2 0,4
+C1a:0.9: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,1; fast-locked 4/2 0,4
+C1b:m11:lo0:hiinf: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,2; wall 2/1 8,0; wall 3/1 0,10; wall 3/2 4,0; fast-locked 4/2 0,4
+C1b:m11:lo0.6:hi0.7: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1b:m11:lo0.6:hi0.8: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,1; fast-locked 4/2 0,4
+C1b:m11:lo0.6:hiinf: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,2; wall 3/1 0,10; fast-locked 4/2 0,4
+C1b:m14:lo0:hiinf: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; wall 2/1 8,0; wall 3/2 12,0; wall 6/2 16,0; wall 3/1 1,0; fast-locked 4/2 0,4
+C1b:m14:lo0.6:hi0.7: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1b:m14:lo0.6:hi0.8: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1b:m14:lo0.6:hiinf: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1b:m17:lo0:hiinf: fast 3/0 0,26; fast 3/1 7,0; fast 4/0 0,35; fast 4/1 0,3; wall 0/2 9,0; wall 2/1 8,0; wall 3/2 20,0; wall 4/2 8,0; wall 6/2 16,0; wall 3/1 2,0; fast-locked 4/2 0,4
+C1b:m17:lo0.6:hi0.7: fast 3/0 0,26; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1b:m17:lo0.6:hi0.8: fast 3/0 0,26; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1b:m17:lo0.6:hiinf: fast 3/0 0,26; fast 4/0 0,35; fast 4/1 0,3; fast-locked 4/2 0,4
+C1b:m20:lo0:hiinf: fast 3/0 0,26; fast 4/2 5,0; fast 3/1 7,0; fast 4/0 0,35; wall 0/2 20,0; wall 1/1 4,0; wall 2/1 12,0; wall 3/2 20,0; wall 4/2 16,0; wall 5/2 8,0; wall 6/2 24,0; wall 3/1 2,0; fast-locked 4/2 0,4
+C1b:m20:lo0.6:hi0.7: fast 3/0 0,26; fast 4/0 0,35; fast-locked 4/2 0,4
+C1b:m20:lo0.6:hi0.8: fast 3/0 0,26; fast 4/0 0,35; fast-locked 4/2 0,4
+C1b:m20:lo0.6:hiinf: fast 3/0 0,26; fast 4/0 0,35; fast-locked 4/2 0,4
+S:0.42:g0.5: fast 3/0 674,0; fast 3/1 259,0; fast 4/1 24,0; fast 3/2 35,0; fast 4/2 63,0; fast 5/2 10,0; fast 4/0 316,0; table 0/1 0,1; wall 2/1 4,0; wall 3/1 4,0; fast-locked 4/2 28,0; fast-locked 6/1 12,0; fast-locked 6/2 52,0; fast-locked 5/2 12,0; fast-locked 3/2 12,0
+S:0.42:g1: fast 3/0 0,12; fast 4/2 5,0; fast 4/0 293,0; fast 4/1 3,0; table 0/1 0,3; fast-locked 4/2 8,0; fast-locked 6/1 4,0; fast-locked 6/2 20,0
+S:0.42:g1.5: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; fast-locked 4/2 0,4; fast-locked 6/1 4,0
+S:0.42:g2: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; wall 3/1 0,4; fast-locked 4/2 0,4
+S:0.5:g0.5: fast 3/0 0,6; fast 4/0 208,0; fast 4/1 3,0; table 0/1 0,2; fast-locked 4/2 8,0; fast-locked 6/1 4,0; fast-locked 6/2 4,0
+S:0.5:g1: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; fast-locked 4/2 0,4
+S:0.5:g1.5: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; wall 3/1 0,4; fast-locked 4/2 0,4
+S:0.5:g2: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; wall 3/1 0,10; fast-locked 4/2 0,4
+S:0.6:g0.5: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; fast-locked 4/2 0,4
+S:0.6:g1: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; wall 3/1 0,4; fast-locked 4/2 0,4
+S:0.6:g1.5: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; wall 3/1 0,10; fast-locked 4/2 0,4
+S:0.6:g2: fast 3/0 0,26; fast 3/2 0,5; fast 4/0 0,35; fast 4/1 0,3; table 0/1 0,3; wall 3/1 0,10; fast-locked 4/2 0,4
