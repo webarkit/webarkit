@@ -296,6 +296,26 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     matched size. The limit's right form is not settled by scale alone.
 
   This entry changes no decision of this ADR.
+- What #90's sweep at the clips' apparent scales (0.10–0.45, eleven
+  scales, both targets, 30,140 steps) found, recorded on 2026-12-11
+  ([the record](../benchmarks/2026-12-11-294-m13-sweep-scales.md),
+  [#294](https://github.com/webarkit/webarkit/issues/294)). Three facts:
+  - No form of the residual limit alone separates right fits from wrong
+    ones (11 target px or more off) across the clips' scales: no fixed
+    value, no inlier-scaled form and no form scaled by the apparent
+    scale. M13 registers no form, by the maintainer's ruling of
+    2026-12-11.
+  - The shipped limit, 0.6 px, holds only near the scale it was set at.
+    At 0.10–0.305 it refuses right fits (two thirds at 0.10), and on the
+    shipped target it keeps wrong ones at every scale from 0.10 to 0.38.
+    It stays as shipped: no residual-only value does better on both
+    sides.
+  - #92 stays open with a new reopening condition: a step-verdict
+    signal other than the residual alone, which first separates on this
+    sweep at every scale. The implied motion's plausibility, #92's own
+    second direction, has not been measured.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 
