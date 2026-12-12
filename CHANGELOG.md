@@ -33,7 +33,8 @@ states, with its registration committed before any counted run
 ruling of 2026-11-28, **neither V nor any form of F goes on to a registration.** F is void on every
 fast-clip cell: every lock its discordant events kept was lost within 1 to 11 steps, so none could
 last 50. It is deferred until a corpus where a lock decided at its first held step after a fast
-move can last 50 steps
+move can last 50 steps, with the fast clip's acquisition measured on the Tab 9 if its scaled
+form is pursued
 ([#280's comment](https://github.com/webarkit/webarkit/issues/280#issuecomment-7263792463)). V
 moved the fast clip's every-frame cell, 28 paired wins against 0, on one moment of the clip; on the
 modelled device schedule it lost, 0 against 8, and its carries held one wrong lock, which excludes
