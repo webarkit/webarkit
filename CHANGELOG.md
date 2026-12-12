@@ -14,6 +14,67 @@ release pull request's body and the GitHub Release's notes.
 
 ## [Unreleased]
 
+## [0.9.2] - 2026-12-12
+
+A patch with no package change: the records of the two milestones that closed on their Stage 1
+since 0.9.1, M12 and M13, and four Tab 9 clips in the bench. It is
+[#297](https://github.com/webarkit/webarkit/issues/297), an item of no milestone: M12
+and M13 closed before it, so this release closes none. Nothing under `packages/` or `crates/`
+changed since 0.9.1, so every package and crate moves to 0.9.2 by
+[ADR-0002](docs/adr/0002-lockstep-versioning.md)'s lockstep alone, as 0.9.1, 0.6.1 and 0.5.1 did.
+
+The "M12 — fast footage, and the velocity at a lock's start" milestone
+([milestone 14](https://github.com/webarkit/webarkit/milestone/14)) closed on
+[#280](https://github.com/webarkit/webarkit/issues/280)'s Stage 1
+([#287](https://github.com/webarkit/webarkit/pull/287)): the velocity at a lock's start, V and three
+forms of F, on seeded replays of the new fast clip and the existing ones and on M9's recorded device
+states, with its registration committed before any counted run
+([the probe's record](docs/benchmarks/2026-11-28-280-m12-stage1-probe.md)). By the maintainer's
+ruling of 2026-11-28, **neither V nor any form of F goes on to a registration.** F is void on every
+fast-clip cell: every lock its discordant events kept was lost within 1 to 11 steps, so none could
+last 50. It is deferred until a corpus where a lock decided at its first held step after a fast
+move can last 50 steps
+([#280's comment](https://github.com/webarkit/webarkit/issues/280#issuecomment-7263792463)). V
+moved the fast clip's every-frame cell, 28 paired wins against 0, on one moment of the clip; on the
+modelled device schedule it lost, 0 against 8, and its carries held one wrong lock, which excludes
+it by the registered conditions. V stays deferred under its condition of 2026-11-14. M12 also left
+the corpus a segmented corner reference for the wall and table clips
+([#277](https://github.com/webarkit/webarkit/issues/277), #284), its Stage 1 tooling
+([#278](https://github.com/webarkit/webarkit/issues/278), #285) and the Tab 9's fast clip with its
+segmented reference ([#279](https://github.com/webarkit/webarkit/issues/279), #286); and #283
+hardened M10's Stage 1 analysis ([#262](https://github.com/webarkit/webarkit/issues/262)).
+
+The "M13 — the residual limit on real held steps, and a reference that can judge it" milestone
+([milestone 15](https://github.com/webarkit/webarkit/milestone/15)) closed on
+[#290](https://github.com/webarkit/webarkit/issues/290)'s Stage 1
+([#293](https://github.com/webarkit/webarkit/pull/293)) and on #90's sweep rendered at the clips'
+scales ([#294](https://github.com/webarkit/webarkit/issues/294),
+[#295](https://github.com/webarkit/webarkit/pull/295)). The Stage 1 placed the tracker's residual
+limit (`maxFitRms`, 0.6 px), two inlier-scaled forms and a form scaled by the apparent scale on six
+clips and on #90's synthetic sweep, with its registration committed before any counted run
+([the probe's record](docs/benchmarks/2026-12-10-290-m13-stage1-probe.md)). On the bench clips three
+values kept more of the fast clip's locks, each acting as a limit looser than 0.6; on the source
+videos every deciding cell was void or inconclusive; and the sweep could judge them only at the
+scale it had been rendered at, 0.45. So the sweep was rendered at eleven scales from 0.10 to 0.45,
+on both targets, 30,140 steps, reproduced byte for byte on a second machine
+([the record](docs/benchmarks/2026-12-11-294-m13-sweep-scales.md)). **No form of the residual
+limit alone separates right fits from wrong ones across those scales**, and by the maintainer's
+ruling of 2026-12-11 ([#296](https://github.com/webarkit/webarkit/pull/296)) **none goes on to a
+registration.** The shipped 0.6 px stays: on the sweep it refuses right fits at 0.10–0.305 and, on
+the shipped target, keeps fits 11.11 target px or more off at 0.10–0.38, and no residual-only value
+does better on both sides. M13 also left the corpus the Tab 9's three clips of 2026-12-09, distance,
+edge and fast-locked, with their segmented references
+([#289](https://github.com/webarkit/webarkit/issues/289), #292).
+
+Both outcomes are recorded as measurements under "To revisit" in
+[ADR-0001](docs/adr/0001-nft-tracker-ts-reference-above-cvbackend.md), in three new entries, M12's
+of 2026-11-28, M13's Stage 1 of 2026-12-10 and the sweep's of 2026-12-11, none of which changes a
+decision of the ADR. The release also carries #288's answer to
+[#271](https://github.com/webarkit/webarkit/issues/271): the desktop's decoded frames are
+byte-identical to `nitro-walt`'s on all four clips, so the per-machine difference is not in
+decoding; of the 19 R-replay outputs, 18 are equal and `seq.stdout` differs, a cause the record
+does not locate. `.wnft` format: still **0.3**, in both codecs, so this tag freezes no new corpus.
+
 ### Added
 
 - The bench page offers `pinball-fast.mp4`, the Tab 9's fast hand-held clip of 2026-11-26 at
@@ -30,6 +91,28 @@ release pull request's body and the GitHub Release's notes.
 edge` and `--clips fast-locked`; their device schedules borrow the wall clip's acquisition, not
   measured; the default runs and `--external` read the clips they did. `check:page` runs each
   through `?clip=` to an export ([#289](https://github.com/webarkit/webarkit/issues/289)).
+
+### What this release did not deliver
+
+- **No default changed, and no package changed behaviour.** `maxFitRms` stays 0.6 px, the backend
+  stays ORB-only, and the tracker's first tracking step is unchanged.
+- **F, V and TEBLID stay deferred,** each under its condition: F's and V's above, TEBLID's of
+  2026-11-14 in the `[0.9.1]` entry. None is met.
+- **The residual limit's question stays open** in
+  [#92](https://github.com/webarkit/webarkit/issues/92), with its reopening condition restated on
+  2026-12-11 ([its comment](https://github.com/webarkit/webarkit/issues/92#issuecomment-7636727963)):
+  a step-verdict signal other than the residual alone, which first separates right fits from wrong
+  ones on #294's sweep at every scale. The plausibility of a step's implied motion, #92's second
+  direction, has not been measured.
+- **No reference yet judges wrong fits of 6–9 px on real footage.**
+  [#291](https://github.com/webarkit/webarkit/issues/291) stays open
+  ([its comment](https://github.com/webarkit/webarkit/issues/291#issuecomment-7636731566)), waiting
+  on `artoolkit-nft-bench`'s calibration and annotations.
+- **The new clips' device acquisition is not measured.** Their device schedules borrow the wall
+  clip's.
+- **The bench page's `?poseFilter=one-euro` in the detection-only mode
+  ([#261](https://github.com/webarkit/webarkit/issues/261)) is still not fixed.** The `[0.9.1]`
+  entry records why the `[0.9.0]` sentence about it does not describe the shipped behaviour.
 
 ## [0.9.1] - 2026-11-15
 
@@ -1145,7 +1228,8 @@ this entry is reconstructed from what the tag contains. No `.wnft` format existe
 - The original single-page jsartoolkitNFT demo the repository started as. It is kept at the tag
   `archive/original-nft-demo`.
 
-[Unreleased]: https://github.com/webarkit/webarkit/compare/v0.9.1...dev
+[Unreleased]: https://github.com/webarkit/webarkit/compare/v0.9.2...dev
+[0.9.2]: https://github.com/webarkit/webarkit/compare/v0.9.1...v0.9.2
 [0.9.1]: https://github.com/webarkit/webarkit/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/webarkit/webarkit/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/webarkit/webarkit/compare/v0.7.0...v0.8.0
