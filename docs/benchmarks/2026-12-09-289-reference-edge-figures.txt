@@ -1,0 +1,9 @@
+edge: data/videos/tab9-2026-12-09/edge.mp4 at 7062017 (SHA-256 00bcf274cb4dd41941fc6c2587fd29d4bf8be8bd6561874ed7ef69a9658f9886), encoded into examples/videos/pinball-edge.mp4 (SHA-256 515139010d011957f3a306156494518981877962b1814ce60115fd6f6f41aa02)
+  1136 frames, the same frame times in both
+edge at 1280x720, data/videos/tab9-2026-12-09/edge.mp4 at 7062017 (the reference's basis): 1123 of 1136 accepted, rejected {"touches-border":13}
+  overlay sample: 3, 18, 45, 84, 196, 301, 314, 343, 566, 569, 614, 633, 683, 709, 713, 729, 761, 822, 912, 925, 946, 1025, 1058, 1094
+edge at 480x270, examples/videos/pinball-edge.mp4 (check): 1102 of 1136 accepted, rejected {"touches-border":34}
+  source against processing, in processing px: both accepted 1102, only at source 21, only at processing 0
+    mean corner distance p50 0.137, p90 0.209, p99 0.278, max 0.355; largest single corner p50 0.217, p90 0.355, max 0.726
+    frames whose mean exceeds 1 px: 0
+  2026-12-09-289-reference-edge.json: 1123 of 1136 accepted, SHA-256 c19385d3aa2e0fbe5dc990db15b64769c74176a38d61e442b172e2f37a414757 (identical to the committed reference)

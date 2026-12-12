@@ -1,0 +1,16 @@
+shipped all: n 818, s min 0.4327 p1 0.4500 p50 0.4501 p99 0.4622 max 0.4693
+shipped right: n 788, s min 0.4499 p1 0.4500 p50 0.4501 p99 0.4504 max 0.4509
+shipped gross: n 5, s min 0.4618 p1 0.4618 p50 0.4619 p99 0.4621 max 0.4621
+shipped other: n 25, s min 0.4327 p1 0.4327 p50 0.4612 p99 0.4693 max 0.4693
+shipped S:0.42:g0.5: rightRefused 0 grossKept 0 otherKept 0; tightest gross margin 0.2927, tightest right margin 0.0295
+shipped S:0.42:g1: rightRefused 0 grossKept 0 otherKept 0; tightest gross margin 0.2980, tightest right margin 0.0295
+shipped S:0.42:g1.5: rightRefused 0 grossKept 0 otherKept 0; tightest gross margin 0.3033, tightest right margin 0.0295
+shipped S:0.42:g2: rightRefused 0 grossKept 0 otherKept 0; tightest gross margin 0.3085, tightest right margin 0.0295
+m2 all: n 825, s min 0.4420 p1 0.4496 p50 0.4500 p99 0.4613 max 0.4662
+m2 right: n 787, s min 0.4496 p1 0.4498 p50 0.4500 p99 0.4509 max 0.4512
+m2 gross: n 8, s min 0.4624 p1 0.4624 p50 0.4637 p99 0.4662 max 0.4662
+m2 other: n 30, s min 0.4420 p1 0.4420 p50 0.4513 p99 0.4613 max 0.4613
+m2 S:0.42:g0.5: rightRefused 0 grossKept 0 otherKept 16; tightest gross margin 0.0093, tightest right margin 0.0492
+m2 S:0.42:g1: rightRefused 0 grossKept 0 otherKept 16; tightest gross margin 0.0150, tightest right margin 0.0487
+m2 S:0.42:g1.5: rightRefused 0 grossKept 0 otherKept 16; tightest gross margin 0.0205, tightest right margin 0.0482
+m2 S:0.42:g2: rightRefused 0 grossKept 0 otherKept 16; tightest gross margin 0.0260, tightest right margin 0.0476

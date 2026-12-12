@@ -1,0 +1,9 @@
+distance: data/videos/tab9-2026-12-09/distance.mp4 at 7062017 (SHA-256 dba93cff48ffe6af8aeccde10b0d65b9187659ffa68c2c18caa50e3d52c5da6c), encoded into examples/videos/pinball-distance.mp4 (SHA-256 5fd99a80a1a00c654c1b00ecf7d173141b08361ec75f0efe2692886b5a47e040)
+  1486 frames, the same frame times in both
+distance at 1280x720, data/videos/tab9-2026-12-09/distance.mp4 at 7062017 (the reference's basis): 1478 of 1486 accepted, rejected {"touches-border":8}
+  overlay sample: 4, 24, 60, 110, 257, 395, 411, 451, 742, 748, 804, 829, 895, 932, 935, 956, 996, 1078, 1197, 1210, 1244, 1345, 1385, 1433
+distance at 480x270, examples/videos/pinball-distance.mp4 (check): 1462 of 1486 accepted, rejected {"touches-border":24}
+  source against processing, in processing px: both accepted 1462, only at source 16, only at processing 0
+    mean corner distance p50 0.151, p90 0.282, p99 2.420, max 5.572; largest single corner p50 0.238, p90 0.451, max 17.364
+    frames whose mean exceeds 1 px: 128: 2, 24, 30, 34, 73, 89, 92, 93, 95, 96, 98, 101, 102, 105, 380, 402, 405, 414, 436, 442, 448, 449, 469, 472, 491, 494, 516, 526, 531, 701, 702, 707, 709, 712, 713, 715, 716, 717, 720, 724, 733, 734, 735, 736, 737, 742, 755, 762, 776, 780, 781, 789, 793, 796, 797, 798, 801, 804, 823, 825, 827, 830, 852, 863, 864, 869, 878, 893, 895, 896, 897, 903, 909, 911, 914, 915, 920, 921, 923, 926, 927, 928, 929, 933, 934, 935, 936, 940, 941, 1177, 1181, 1189, 1354, 1356, 1358, 1361, 1362, 1366, 1368, 1370, 1371, 1372, 1373, 1374, 1377, 1378, 1379, 1381, 1383, 1388, 1389, 1390, 1410, 1419, 1422, 1425, 1438, 1439, 1446, 1447, 1448, 1453, 1454, 1455, 1461, 1466, 1475, 1481
+  2026-12-09-289-reference-distance.json: 1478 of 1486 accepted, SHA-256 dfe8b92ab985cb8af30f53e529cfb73b9261e22b9e1cea1775cb1c27c5bfbfd1 (identical to the committed reference)

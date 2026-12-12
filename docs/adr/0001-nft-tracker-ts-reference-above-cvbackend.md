@@ -254,6 +254,68 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     maintainer's ruling of 2026-11-14.
 
   This entry changes no decision of this ADR.
+- What M12's Stage 1 — the velocity at a lock's start, V and F, on seeded
+  desktop replays of the fast, table and wall clips, on synthetic frames and
+  on M9's recorded device states — found, recorded on 2026-11-28
+  ([the probe's record](../benchmarks/2026-11-28-280-m12-stage1-probe.md),
+  [#280](https://github.com/webarkit/webarkit/issues/280)). Two facts:
+  - F, the first held step's velocity in its three forms (zero, scaled to
+    the interval it is applied over, and a zero-velocity fallback on a
+    refusal), could not be read. On the fast clip every form is void on
+    every cell: every lock its discordant events kept, whichever arm kept
+    it, was lost within 1 to 11 steps. F is deferred until a corpus where a
+    lock decided at its first held step after a fast move can last 50
+    steps, with the fast clip's device acquisition measured if the scaled
+    form is pursued, by the maintainer's ruling of 2026-11-28.
+  - V moved the fast clip's every-frame cell, 28 paired wins against 0. The
+    wins are one moment of the clip, four consecutive frames, where V locks
+    one to four frames before the shipped first step does. On the modelled
+    device schedule it lost, 0 against 8. Its carries held one wrong lock
+    where the shipped arm's held none, which excludes it by the registered
+    conditions. V stays deferred under its condition of 2026-11-14: the fast
+    clip supplies fast motion, not ground truth.
+
+  This entry changes no decision of this ADR.
+- What M13's Stage 1 — the residual limit's form (fixed, C1a, C1b and a
+  form scaled by the target's apparent scale) on #90's sweep and on seeded
+  desktop replays of six clips, three of them new — found, recorded on
+  2026-12-10 ([the probe's record](../benchmarks/2026-12-10-290-m13-stage1-probe.md),
+  [#290](https://github.com/webarkit/webarkit/issues/290)). Three facts:
+  - On the bench clips, three values keep more locks than the shipped
+    step on the fast clip: a bare minimum of 11 inliers, and the scaled
+    form at τ 0.42 with γ 1.5 or 2. On the clips each acts as a limit
+    looser than 0.6. On the less compressed sources every deciding cell is
+    void or inconclusive, so the result depends on the bench encoding.
+  - The sweep judges these forms only at its own scale, about 0.45. The
+    clips sit at 0.10–0.41, where no fit has been judged. No form goes on
+    to a registration until the sweep is rendered at the clips' scales
+    and #291 says a reference can judge 6–9 px, by the maintainer's ruling
+    of 2026-12-10.
+  - The residual follows the poster's apparent size when the poster is
+    central, and sits about 0.1 px higher at the frame's right edge at
+    matched size. The limit's right form is not settled by scale alone.
+
+  This entry changes no decision of this ADR.
+- What #90's sweep at the clips' apparent scales (0.10–0.45, eleven
+  scales, both targets, 30,140 steps) found, recorded on 2026-12-11
+  ([the record](../benchmarks/2026-12-11-294-m13-sweep-scales.md),
+  [#294](https://github.com/webarkit/webarkit/issues/294)). Three facts:
+  - No form of the residual limit alone separates right fits from wrong
+    ones (11 target px or more off) across the clips' scales: no fixed
+    value, no inlier-scaled form and no form scaled by the apparent
+    scale. M13 registers no form, by the maintainer's ruling of
+    2026-12-11.
+  - The shipped limit, 0.6 px, holds only near the scale it was set at.
+    At 0.10–0.305 it refuses right fits (two thirds at 0.10), and on the
+    shipped target it keeps wrong ones at every scale from 0.10 to 0.38.
+    It stays as shipped: no residual-only value does better on both
+    sides.
+  - #92 stays open with a new reopening condition: a step-verdict
+    signal other than the residual alone, which first separates on this
+    sweep at every scale. The implied motion's plausibility, #92's own
+    second direction, has not been measured.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 

@@ -1,0 +1,36 @@
+#92's gross label at every scale: prediction scale x1.1 or x1.12, e in [7.05, 9.45) * s_v / 0.45 frame px ([15.67, 21.00) target px).
+scale group: labelled n (large, small); kept by 0.6; kept by C1b m11 bare, S 0.42 g1.5, S 0.42 g2; F [largest right RMS, smallest labelled RMS)
+0.100 shipped: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.100 m2: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.100 pooled: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.150 shipped: labelled 2 (large 2, small 0); kept by 0.6 1; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 2, S:0.42:g2 2; F none (largest right 0.7514, smallest labelled 0.5311)
+0.150 m2: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.150 pooled: labelled 2 (large 2, small 0); kept by 0.6 1; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 2, S:0.42:g2 2; F none (largest right 0.7514, smallest labelled 0.5311)
+0.200 shipped: labelled 1 (large 1, small 0); kept by 0.6 1; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 1, S:0.42:g2 1; F none (largest right 0.6439, smallest labelled 0.4773)
+0.200 m2: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.200 pooled: labelled 1 (large 1, small 0); kept by 0.6 1; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 1, S:0.42:g2 1; F none (largest right 0.7336, smallest labelled 0.4773)
+0.235 shipped: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.235 m2: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.235 pooled: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.275 shipped: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.275 m2: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.275 pooled: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.305 shipped: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.305 m2: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.305 pooled: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.330 shipped: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.330 m2: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.330 pooled: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.350 shipped: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.350 m2: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.350 pooled: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.380 shipped: labelled 0 (large 0, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F no such fits
+0.380 m2: labelled 1 (large 1, small 0); kept by 0.6 1; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 1, S:0.42:g2 1; F [0.4618, 0.5098)
+0.380 pooled: labelled 1 (large 1, small 0); kept by 0.6 1; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 1, S:0.42:g2 1; F [0.4618, 0.5098)
+0.410 shipped: labelled 1 (large 1, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F [0.3737, 0.6637)
+0.410 m2: labelled 1 (large 1, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F [0.4066, 0.6730)
+0.410 pooled: labelled 2 (large 2, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F [0.4066, 0.6637)
+0.450 shipped: labelled 5 (large 5, small 0); kept by 0.6 0; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F [0.3906, 0.7072)
+0.450 m2: labelled 8 (large 8, small 0); kept by 0.6 8; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F [0.3703, 0.4236)
+0.450 pooled: labelled 13 (large 13, small 0); kept by 0.6 8; kept by C1b:m11:lo0:hiinf 0, S:0.42:g1.5 0, S:0.42:g2 0; F [0.3906, 0.4236)
+fatal check at 0.45: pooled 13 (5 shipped, 8 M2), F [0.3906, 0.4236): passed
