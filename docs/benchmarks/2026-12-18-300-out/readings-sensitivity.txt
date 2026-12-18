@@ -1,0 +1,1297 @@
+#300, step-verdict signals on #294's sweep. Run: head 62401a2989b3ca81abef7e79f97fc9bf738a142e, clean true, counted, script 70371e7b3be74602e277395bd1fffc881fa64da7, scales 0.1, 0.15, 0.2, 0.235, 0.275, 0.305, 0.33, 0.35, 0.38, 0.41, 0.45, node v24.21.0, started 2026-12-18T17:09:35.510Z.
+Run file: signals.jsonl, 30141 lines, SHA-256 6d0b5ac87ad6c57dd78470d3db5b5e53500b8ae7ba6c1664bc724e4bb39cf981. rows294.jsonl: 30140 lines, SHA-256 584f1ee5d2ad47fe87f2488dcf1ad9308c91d1314ed9f15252a3be9240018946.
+The row schema passes on all 30140 rows of this run and, in the run, on #294's 30140 counted rows.
+
+Classes: SENSITIVITY: large = e >= 5 frame px; right = e < 0.5 frame px; small = the rest. Only lifted fits enter.
+Sets are exact, from the extreme right and large values: [a, b) for a candidate that refuses high (keep when X <= t), (a, b] for one that refuses low (keep when X >= t).
+A near miss is 'refused right + kept large'; of equal counts the first grid value and the strictest t are given. Percentiles: sorted[min(n-1, floor(p n))].
+
+== Class counts ==
+0.1: pooled: lifted 430, right 39, large 13, small 378 | shipped: lifted 213, right 27, large 6, small 180 | m2: lifted 217, right 12, large 7, small 198
+0.15: pooled: lifted 974, right 680, large 10, small 284 | shipped: lifted 498, right 373, large 5, small 120 | m2: lifted 476, right 307, large 5, small 164
+0.2: pooled: lifted 1253, right 1019, large 26, small 208 | shipped: lifted 629, right 520, large 19, small 90 | m2: lifted 624, right 499, large 7, small 118
+0.235: pooled: lifted 1364, right 1182, large 49, small 133 | shipped: lifted 683, right 597, large 28, small 58 | m2: lifted 681, right 585, large 21, small 75
+0.275: pooled: lifted 1485, right 1306, large 59, small 120 | shipped: lifted 736, right 661, large 39, small 36 | m2: lifted 749, right 645, large 20, small 84
+0.305: pooled: lifted 1556, right 1405, large 69, small 82 | shipped: lifted 764, right 694, large 44, small 26 | m2: lifted 792, right 711, large 25, small 56
+0.33: pooled: lifted 1580, right 1467, large 37, small 76 | shipped: lifted 784, right 726, large 29, small 29 | m2: lifted 796, right 741, large 8, small 47
+0.35: pooled: lifted 1598, right 1513, large 31, small 54 | shipped: lifted 802, right 749, large 27, small 26 | m2: lifted 796, right 764, large 4, small 28
+0.38: pooled: lifted 1610, right 1536, large 29, small 45 | shipped: lifted 803, right 770, large 21, small 12 | m2: lifted 807, right 766, large 8, small 33
+0.41: pooled: lifted 1647, right 1569, large 42, small 36 | shipped: lifted 817, right 783, large 27, small 7 | m2: lifted 830, right 786, large 15, small 29
+0.45: pooled: lifted 1643, right 1575, large 50, small 18 | shipped: lifted 818, right 788, large 30, small 0 | m2: lifted 825, right 787, large 20, small 18
+all: pooled: lifted 15140, right 13291, large 415, small 1434 | shipped: lifted 7547, right 6688, large 275, small 584 | m2: lifted 7593, right 6603, large 140, small 850
+windows: attempted 838404, read 837942, of which the alignment would not read at level 0 by points 0; fits with no A_in 0, with no A_all 0; s_fit unusable 0
+
+== Q: refuse when low ==
+-- the values, pooled --
+0.1 right: min 0.116663 p10 0.139167 p50 0.165959 p90 0.204631 max 0.221613
+0.1 large: min 0.0924105 p10 0.114596 p50 0.129945 p90 0.148873 max 0.150114
+0.15 right: min 0.112691 p10 0.166619 p50 0.256166 p90 0.327157 max 0.367551
+0.15 large: min 0.0992709 p10 0.106398 p50 0.123353 p90 0.167298 max 0.167298
+0.2 right: min 0.109246 p10 0.186264 p50 0.349814 p90 0.450892 max 0.493066
+0.2 large: min 0.0823082 p10 0.102499 p50 0.139002 p90 0.15938 max 0.198904
+0.235 right: min 0.123974 p10 0.201967 p50 0.399553 p90 0.531838 max 0.61274
+0.235 large: min 0.0986528 p10 0.111648 p50 0.139608 p90 0.19932 max 0.219068
+0.275 right: min 0.124497 p10 0.217487 p50 0.466917 p90 0.618686 max 0.698919
+0.275 large: min 0.0896702 p10 0.106184 p50 0.142614 p90 0.186952 max 0.205804
+0.305 right: min 0.124428 p10 0.217713 p50 0.523933 p90 0.680382 max 0.741785
+0.305 large: min 0.0861924 p10 0.107595 p50 0.144695 p90 0.171713 max 0.187549
+0.33 right: min 0.124658 p10 0.233381 p50 0.572192 p90 0.722451 max 0.797439
+0.33 large: min 0.114554 p10 0.12066 p50 0.14798 p90 0.182183 max 0.184031
+0.35 right: min 0.13908 p10 0.25469 p50 0.603282 p90 0.744842 max 0.800357
+0.35 large: min 0.110586 p10 0.139437 p50 0.172614 p90 0.187721 max 0.266943
+0.38 right: min 0.158032 p10 0.305226 p50 0.649707 p90 0.799052 max 0.846813
+0.38 large: min 0.0865471 p10 0.0876025 p50 0.183383 p90 0.269198 max 0.269491
+0.41 right: min 0.16082 p10 0.338094 p50 0.686008 p90 0.846064 max 0.894242
+0.41 large: min 0.0988678 p10 0.0993186 p50 0.179239 p90 0.269113 max 0.293553
+0.45 right: min 0.199633 p10 0.373649 p50 0.708103 p90 0.877969 max 0.909308
+0.45 large: min 0.122196 p10 0.13447 p50 0.199785 p90 0.264839 max 0.285159
+-- 1. fixed: the separating set of t --
+0.1: pooled none (smallest right 0.116663, largest large 0.150114) | shipped none (smallest right 0.145261, largest large 0.150114) | m2 none (smallest right 0.116663, largest large 0.129945)
+0.15: pooled none (smallest right 0.112691, largest large 0.167298) | shipped none (smallest right 0.163122, largest large 0.167298) | m2 (0.111277, 0.112691]
+0.2: pooled none (smallest right 0.109246, largest large 0.198904) | shipped none (smallest right 0.146059, largest large 0.198904) | m2 none (smallest right 0.109246, largest large 0.116169)
+0.235: pooled none (smallest right 0.123974, largest large 0.219068) | shipped none (smallest right 0.170282, largest large 0.219068) | m2 none (smallest right 0.123974, largest large 0.154606)
+0.275: pooled none (smallest right 0.124497, largest large 0.205804) | shipped none (smallest right 0.166066, largest large 0.205804) | m2 none (smallest right 0.124497, largest large 0.144411)
+0.305: pooled none (smallest right 0.124428, largest large 0.187549) | shipped none (smallest right 0.164861, largest large 0.187549) | m2 none (smallest right 0.124428, largest large 0.151808)
+0.33: pooled none (smallest right 0.124658, largest large 0.184031) | shipped (0.184031, 0.187061] | m2 none (smallest right 0.124658, largest large 0.132301)
+0.35: pooled none (smallest right 0.13908, largest large 0.266943) | shipped none (smallest right 0.207598, largest large 0.266943) | m2 none (smallest right 0.13908, largest large 0.172614)
+0.38: pooled none (smallest right 0.158032, largest large 0.269491) | shipped none (smallest right 0.185348, largest large 0.269491) | m2 none (smallest right 0.158032, largest large 0.204391)
+0.41: pooled none (smallest right 0.16082, largest large 0.293553) | shipped none (smallest right 0.21695, largest large 0.293553) | m2 none (smallest right 0.16082, largest large 0.182985)
+0.45: pooled none (smallest right 0.199633, largest large 0.285159) | shipped none (smallest right 0.226693, largest large 0.285159) | m2 none (smallest right 0.199633, largest large 0.225754)
+all, 0.1-0.45 (11 scales): pooled none (smallest right 0.109246, largest large 0.293553) | shipped none (smallest right 0.145261, largest large 0.293553) | m2 none (smallest right 0.109246, largest large 0.225754)
+-- 2. scaled: threshold t (0.45 / s_fit)^gamma --
+gamma 0.00: pooled none (smallest right 0.109246, largest large 0.293553) | shipped none (smallest right 0.145261, largest large 0.293553) | m2 none (smallest right 0.109246, largest large 0.225754)
+gamma 0.05: pooled none (smallest right 0.10492, largest large 0.292543) | shipped none (smallest right 0.134815, largest large 0.292543) | m2 none (smallest right 0.10492, largest large 0.225822)
+gamma 0.10: pooled none (smallest right 0.100477, largest large 0.291535) | shipped none (smallest right 0.125119, largest large 0.291535) | m2 none (smallest right 0.100477, largest large 0.22589)
+gamma 0.15: pooled none (smallest right 0.0932465, largest large 0.290531) | shipped none (smallest right 0.116121, largest large 0.290531) | m2 none (smallest right 0.0932465, largest large 0.225959)
+gamma 0.20: pooled none (smallest right 0.0865364, largest large 0.289531) | shipped none (smallest right 0.10777, largest large 0.289531) | m2 none (smallest right 0.0865364, largest large 0.226027)
+gamma 0.25: pooled none (smallest right 0.0803091, largest large 0.288534) | shipped none (smallest right 0.100019, largest large 0.288534) | m2 none (smallest right 0.0803091, largest large 0.226103)
+gamma 0.30: pooled none (smallest right 0.07453, largest large 0.28754) | shipped none (smallest right 0.092826, largest large 0.28754) | m2 none (smallest right 0.07453, largest large 0.226208)
+gamma 0.35: pooled none (smallest right 0.0691667, largest large 0.287521) | shipped none (smallest right 0.0861502, largest large 0.287521) | m2 none (smallest right 0.0691667, largest large 0.226312)
+gamma 0.40: pooled none (smallest right 0.0641894, largest large 0.28786) | shipped none (smallest right 0.0799545, largest large 0.28786) | m2 none (smallest right 0.0641894, largest large 0.226416)
+gamma 0.45: pooled none (smallest right 0.0595703, largest large 0.2882) | shipped none (smallest right 0.0742044, largest large 0.2882) | m2 none (smallest right 0.0595703, largest large 0.22652)
+gamma 0.50: pooled none (smallest right 0.0552836, largest large 0.288539) | shipped none (smallest right 0.0688678, largest large 0.288539) | m2 none (smallest right 0.0552836, largest large 0.226625)
+gamma 0.55: pooled none (smallest right 0.0513053, largest large 0.28888) | shipped none (smallest right 0.063915, largest large 0.28888) | m2 none (smallest right 0.0513053, largest large 0.226729)
+gamma 0.60: pooled none (smallest right 0.0476133, largest large 0.28922) | shipped none (smallest right 0.0593184, largest large 0.28922) | m2 none (smallest right 0.0476133, largest large 0.226834)
+gamma 0.65: pooled none (smallest right 0.044187, largest large 0.289561) | shipped none (smallest right 0.0550524, largest large 0.289561) | m2 none (smallest right 0.044187, largest large 0.226938)
+gamma 0.70: pooled none (smallest right 0.0410073, largest large 0.289903) | shipped none (smallest right 0.0510932, largest large 0.289903) | m2 none (smallest right 0.0410073, largest large 0.227043)
+gamma 0.75: pooled none (smallest right 0.0380564, largest large 0.290245) | shipped none (smallest right 0.0474187, largest large 0.290245) | m2 none (smallest right 0.0380564, largest large 0.227147)
+gamma 0.80: pooled none (smallest right 0.0353178, largest large 0.290587) | shipped none (smallest right 0.0440084, largest large 0.290587) | m2 none (smallest right 0.0353178, largest large 0.227252)
+gamma 0.85: pooled none (smallest right 0.0327763, largest large 0.29093) | shipped none (smallest right 0.0408435, largest large 0.29093) | m2 none (smallest right 0.0327763, largest large 0.227357)
+gamma 0.90: pooled none (smallest right 0.0304177, largest large 0.291273) | shipped none (smallest right 0.0379061, largest large 0.291273) | m2 none (smallest right 0.0304177, largest large 0.227462)
+gamma 0.95: pooled none (smallest right 0.0282288, largest large 0.291616) | shipped none (smallest right 0.03518, largest large 0.291616) | m2 none (smallest right 0.0282288, largest large 0.227566)
+gamma 1.00: pooled none (smallest right 0.0261974, largest large 0.29196) | shipped none (smallest right 0.0326499, largest large 0.29196) | m2 none (smallest right 0.0261974, largest large 0.227671)
+gamma 1.05: pooled none (smallest right 0.0243122, largest large 0.292305) | shipped none (smallest right 0.0303018, largest large 0.292305) | m2 none (smallest right 0.0243122, largest large 0.227776)
+gamma 1.10: pooled none (smallest right 0.0225627, largest large 0.292649) | shipped none (smallest right 0.0281226, largest large 0.292649) | m2 none (smallest right 0.0225627, largest large 0.227881)
+gamma 1.15: pooled none (smallest right 0.0209391, largest large 0.292995) | shipped none (smallest right 0.0261001, largest large 0.292995) | m2 none (smallest right 0.0209391, largest large 0.227986)
+gamma 1.20: pooled none (smallest right 0.0194323, largest large 0.29334) | shipped none (smallest right 0.0242231, largest large 0.29334) | m2 none (smallest right 0.0194323, largest large 0.228091)
+gamma 1.25: pooled none (smallest right 0.0180339, largest large 0.293686) | shipped none (smallest right 0.022481, largest large 0.293686) | m2 none (smallest right 0.0180339, largest large 0.228196)
+gamma 1.30: pooled none (smallest right 0.0167362, largest large 0.294032) | shipped none (smallest right 0.0208642, largest large 0.294032) | m2 none (smallest right 0.0167362, largest large 0.228302)
+gamma 1.35: pooled none (smallest right 0.0155318, largest large 0.294379) | shipped none (smallest right 0.0193637, largest large 0.294379) | m2 none (smallest right 0.0155318, largest large 0.228407)
+gamma 1.40: pooled none (smallest right 0.0144141, largest large 0.294726) | shipped none (smallest right 0.0179711, largest large 0.294726) | m2 none (smallest right 0.0144141, largest large 0.228512)
+gamma 1.45: pooled none (smallest right 0.0133769, largest large 0.295074) | shipped none (smallest right 0.0166787, largest large 0.295074) | m2 none (smallest right 0.0133769, largest large 0.228617)
+gamma 1.50: pooled none (smallest right 0.0124143, largest large 0.295422) | shipped none (smallest right 0.0154792, largest large 0.295422) | m2 none (smallest right 0.0124143, largest large 0.228723)
+gamma 1.55: pooled none (smallest right 0.0115209, largest large 0.29577) | shipped none (smallest right 0.014366, largest large 0.29577) | m2 none (smallest right 0.0115209, largest large 0.228828)
+gamma 1.60: pooled none (smallest right 0.0106919, largest large 0.296119) | shipped none (smallest right 0.0133328, largest large 0.296119) | m2 none (smallest right 0.0106919, largest large 0.228934)
+gamma 1.65: pooled none (smallest right 0.00992247, largest large 0.296468) | shipped none (smallest right 0.012374, largest large 0.296468) | m2 none (smallest right 0.00992247, largest large 0.229039)
+gamma 1.70: pooled none (smallest right 0.00920844, largest large 0.296818) | shipped none (smallest right 0.0114841, largest large 0.296818) | m2 none (smallest right 0.00920844, largest large 0.229145)
+gamma 1.75: pooled none (smallest right 0.00854579, largest large 0.297168) | shipped none (smallest right 0.0106582, largest large 0.297168) | m2 none (smallest right 0.00854579, largest large 0.22925)
+gamma 1.80: pooled none (smallest right 0.00793083, largest large 0.297518) | shipped none (smallest right 0.00989164, largest large 0.297518) | m2 none (smallest right 0.00793083, largest large 0.229356)
+gamma 1.85: pooled none (smallest right 0.00736012, largest large 0.297869) | shipped none (smallest right 0.00918026, largest large 0.297869) | m2 none (smallest right 0.00736012, largest large 0.229461)
+gamma 1.90: pooled none (smallest right 0.00683047, largest large 0.298221) | shipped none (smallest right 0.00852004, largest large 0.298221) | m2 none (smallest right 0.00683047, largest large 0.229567)
+gamma 1.95: pooled none (smallest right 0.00633895, largest large 0.298572) | shipped none (smallest right 0.0079073, largest large 0.298572) | m2 none (smallest right 0.00633895, largest large 0.229673)
+gamma 2.00: pooled none (smallest right 0.00588279, largest large 0.298924) | shipped none (smallest right 0.00733863, largest large 0.298924) | m2 none (smallest right 0.00588279, largest large 0.229779)
+gamma 2.05: pooled none (smallest right 0.00545946, largest large 0.299277) | shipped none (smallest right 0.00681085, largest large 0.299277) | m2 none (smallest right 0.00545946, largest large 0.229885)
+gamma 2.10: pooled none (smallest right 0.00506659, largest large 0.29963) | shipped none (smallest right 0.00632103, largest large 0.29963) | m2 none (smallest right 0.00506659, largest large 0.229991)
+gamma 2.15: pooled none (smallest right 0.00470199, largest large 0.299983) | shipped none (smallest right 0.00586644, largest large 0.299983) | m2 none (smallest right 0.00470199, largest large 0.230097)
+gamma 2.20: pooled none (smallest right 0.00436363, largest large 0.300337) | shipped none (smallest right 0.00544454, largest large 0.300337) | m2 none (smallest right 0.00436363, largest large 0.230203)
+gamma 2.25: pooled none (smallest right 0.00404962, largest large 0.300691) | shipped none (smallest right 0.00505299, largest large 0.300691) | m2 none (smallest right 0.00404962, largest large 0.230309)
+gamma 2.30: pooled none (smallest right 0.00375821, largest large 0.301046) | shipped none (smallest right 0.00468959, largest large 0.301046) | m2 none (smallest right 0.00375821, largest large 0.230415)
+gamma 2.35: pooled none (smallest right 0.00348776, largest large 0.301401) | shipped none (smallest right 0.00435232, largest large 0.301401) | m2 none (smallest right 0.00348776, largest large 0.230521)
+gamma 2.40: pooled none (smallest right 0.00323678, largest large 0.301756) | shipped none (smallest right 0.00403932, largest large 0.301756) | m2 none (smallest right 0.00323678, largest large 0.230627)
+gamma 2.45: pooled none (smallest right 0.00300386, largest large 0.302112) | shipped none (smallest right 0.00374882, largest large 0.302112) | m2 none (smallest right 0.00300386, largest large 0.230734)
+gamma 2.50: pooled none (smallest right 0.0027877, largest large 0.302469) | shipped none (smallest right 0.00347921, largest large 0.302469) | m2 none (smallest right 0.0027877, largest large 0.23084)
+gamma 2.55: pooled none (smallest right 0.00258709, largest large 0.302825) | shipped none (smallest right 0.003229, largest large 0.302825) | m2 none (smallest right 0.00258709, largest large 0.230946)
+gamma 2.60: pooled none (smallest right 0.00240092, largest large 0.303182) | shipped none (smallest right 0.00299678, largest large 0.303182) | m2 none (smallest right 0.00240092, largest large 0.231053)
+gamma 2.65: pooled none (smallest right 0.00222815, largest large 0.30354) | shipped none (smallest right 0.00278126, largest large 0.30354) | m2 none (smallest right 0.00222815, largest large 0.231159)
+gamma 2.70: pooled none (smallest right 0.00206781, largest large 0.303898) | shipped none (smallest right 0.00258124, largest large 0.303898) | m2 none (smallest right 0.00206781, largest large 0.231266)
+gamma 2.75: pooled none (smallest right 0.00191901, largest large 0.304256) | shipped none (smallest right 0.0023956, largest large 0.304256) | m2 none (smallest right 0.00191901, largest large 0.231372)
+gamma 2.80: pooled none (smallest right 0.00178092, largest large 0.304615) | shipped none (smallest right 0.00222331, largest large 0.304615) | m2 none (smallest right 0.00178092, largest large 0.231479)
+gamma 2.85: pooled none (smallest right 0.00165276, largest large 0.304974) | shipped none (smallest right 0.00206342, largest large 0.304974) | m2 none (smallest right 0.00165276, largest large 0.231586)
+gamma 2.90: pooled none (smallest right 0.00153382, largest large 0.305334) | shipped none (smallest right 0.00191502, largest large 0.305334) | m2 none (smallest right 0.00153382, largest large 0.231692)
+gamma 2.95: pooled none (smallest right 0.00142345, largest large 0.305694) | shipped none (smallest right 0.0017773, largest large 0.305694) | m2 none (smallest right 0.00142345, largest large 0.231799)
+gamma 3.00: pooled none (smallest right 0.00132102, largest large 0.306055) | shipped none (smallest right 0.00164948, largest large 0.306055) | m2 none (smallest right 0.00132102, largest large 0.231906)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+gamma with a separating set at 0.1: pooled none | shipped 2.55-3.00 | m2 none
+gamma with a separating set at 0.15: pooled none | shipped none | m2 0.00-2.25
+gamma with a separating set at 0.2: pooled none | shipped none | m2 none
+gamma with a separating set at 0.235: pooled none | shipped none | m2 none
+gamma with a separating set at 0.275: pooled none | shipped none | m2 none
+gamma with a separating set at 0.305: pooled none | shipped none | m2 none
+gamma with a separating set at 0.33: pooled none | shipped 0.00-0.50 | m2 none
+gamma with a separating set at 0.35: pooled none | shipped none | m2 none
+gamma with a separating set at 0.38: pooled none | shipped none | m2 none
+gamma with a separating set at 0.41: pooled none | shipped none | m2 none
+gamma with a separating set at 0.45: pooled none | shipped none | m2 none
+-- 3. beside the residual: rms <= tau and the candidate --
+tau 0.300: pooled none (4168 right fits refused by the residual) | shipped none (1648 right fits refused by the residual) | m2 none (2520 right fits refused by the residual)
+tau 0.900: pooled none (2 right fits refused by the residual) | shipped none (1 right fits refused by the residual) | m2 none (1 right fits refused by the residual)
+tau with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+tau with a separating set at 0.1: pooled none | shipped none | m2 none
+tau with a separating set at 0.15: pooled 0.755-0.900 | shipped 0.755-0.900 | m2 0.725-0.900
+tau with a separating set at 0.2: pooled none | shipped none | m2 0.735-0.900
+tau with a separating set at 0.235: pooled none | shipped none | m2 none
+tau with a separating set at 0.275: pooled none | shipped none | m2 0.580-0.635
+tau with a separating set at 0.305: pooled none | shipped 0.450-0.520 | m2 0.620-0.900
+tau with a separating set at 0.33: pooled 0.495-0.555 | shipped 0.470-0.900 | m2 0.495-0.735
+tau with a separating set at 0.35: pooled 0.515-0.555 | shipped 0.515-0.660 | m2 0.515-0.845
+tau with a separating set at 0.38: pooled 0.465-0.555 | shipped 0.445-0.555 | m2 0.465-0.715
+tau with a separating set at 0.41: pooled 0.410-0.635 | shipped 0.375-0.635 | m2 0.410-0.865
+tau with a separating set at 0.45: pooled 0.395-0.690 | shipped 0.395-0.710 | m2 0.375-0.705
+-- 4. the near miss over all, 0.1-0.45 (11 scales), pooled: errors = refused right + kept large; then per scale --
+fixed: 337 = 66 + 271 at t 0.137621; per scale 0.1 2+5, 0.15 17+3, 0.2 23+14, 0.235 6+27, 0.275 7+31, 0.305 8+42, 0.33 3+26, 0.35 0+28, 0.38 0+23, 0.41 0+28, 0.45 0+44
+scaled: threshold t (0.45 / s_fit)^gamma: 337 = 66 + 271 at gamma 0.00 (1 of 61 grid values tie), t 0.137621; per scale 0.1 2+5, 0.15 17+3, 0.2 23+14, 0.235 6+27, 0.275 7+31, 0.305 8+42, 0.33 3+26, 0.35 0+28, 0.38 0+23, 0.41 0+28, 0.45 0+44
+beside the residual: rms <= tau and the candidate: 98 = 29 + 69 at tau 0.690 (1 of 121 grid values tie), t 0.109246; per scale 0.1 14+1, 0.15 7+0, 0.2 1+3, 0.235 7+7, 0.275 0+10, 0.305 0+4, 0.33 0+2, 0.35 0+6, 0.38 0+15, 0.41 0+8, 0.45 0+13
+-- 5. small fits kept at each form's near miss, pooled --
+fixed: 1021; e frame px min 0.500054 p10 0.555673 p50 1.23741 p90 4.07742 max 4.98859; target px min 1.15986 p10 2.54908 p50 7.96134 p90 19.1294 max 34.1369
+scaled: threshold t (0.45 / s_fit)^gamma: 1021; e frame px min 0.500054 p10 0.555673 p50 1.23741 p90 4.07742 max 4.98859; target px min 1.15986 p10 2.54908 p50 7.96134 p90 19.1294 max 34.1369
+beside the residual: rms <= tau and the candidate: 829; e frame px min 0.500054 p10 0.545269 p50 0.872491 p90 3.34889 max 4.88213; target px min 1.15986 p10 2.26314 p50 6.20221 p90 14.3215 max 30.3353
+-- information only, no part of the criterion --
+(a) beside the residual at tau 0.915431, the largest right RMS: none (smallest right 0.109246, largest large 0.293553); near miss 224 = 17 + 207 at t 0.123687; per scale 0.1 2+8, 0.15 7+1, 0.2 8+8, 0.235 0+20, 0.275 0+19, 0.305 0+14, 0.33 0+23, 0.35 0+17, 0.38 0+22, 0.41 0+32, 0.45 0+43
+-- (b) scaled with gamma below 0 --
+gamma -3.00: pooled none (smallest right 0.198267, largest large 19.4458)
+gamma -2.95: pooled none (smallest right 0.198289, largest large 17.8862)
+gamma -2.90: pooled none (smallest right 0.198312, largest large 16.4517)
+gamma -2.85: pooled none (smallest right 0.198335, largest large 15.1323)
+gamma -2.80: pooled none (smallest right 0.198358, largest large 13.9187)
+gamma -2.75: pooled none (smallest right 0.19838, largest large 12.8024)
+gamma -2.70: pooled none (smallest right 0.198403, largest large 11.7757)
+gamma -2.65: pooled none (smallest right 0.198426, largest large 10.8313)
+gamma -2.60: pooled none (smallest right 0.198448, largest large 9.96258)
+gamma -2.55: pooled none (smallest right 0.198471, largest large 9.16358)
+gamma -2.50: pooled none (smallest right 0.198494, largest large 8.42866)
+gamma -2.45: pooled none (smallest right 0.198517, largest large 7.75268)
+gamma -2.40: pooled none (smallest right 0.198539, largest large 7.13092)
+gamma -2.35: pooled none (smallest right 0.198562, largest large 6.55902)
+gamma -2.30: pooled none (smallest right 0.198585, largest large 6.03299)
+gamma -2.25: pooled none (smallest right 0.198608, largest large 5.54914)
+gamma -2.20: pooled none (smallest right 0.197752, largest large 5.1041)
+gamma -2.15: pooled none (smallest right 0.196825, largest large 4.69475)
+gamma -2.10: pooled none (smallest right 0.195903, largest large 4.31823)
+gamma -2.05: pooled none (smallest right 0.194985, largest large 3.97191)
+gamma -2.00: pooled none (smallest right 0.194071, largest large 3.65336)
+gamma -1.95: pooled none (smallest right 0.193161, largest large 3.36036)
+gamma -1.90: pooled none (smallest right 0.192256, largest large 3.09086)
+gamma -1.85: pooled none (smallest right 0.191355, largest large 2.84297)
+gamma -1.80: pooled none (smallest right 0.190459, largest large 2.61497)
+gamma -1.75: pooled none (smallest right 0.189566, largest large 2.40525)
+gamma -1.70: pooled none (smallest right 0.188678, largest large 2.21234)
+gamma -1.65: pooled none (smallest right 0.187793, largest large 2.03491)
+gamma -1.60: pooled none (smallest right 0.186913, largest large 1.87171)
+gamma -1.55: pooled none (smallest right 0.186037, largest large 1.7216)
+gamma -1.50: pooled none (smallest right 0.185166, largest large 1.58353)
+gamma -1.45: pooled none (smallest right 0.184298, largest large 1.45653)
+gamma -1.40: pooled none (smallest right 0.183434, largest large 1.33972)
+gamma -1.35: pooled none (smallest right 0.182575, largest large 1.23227)
+gamma -1.30: pooled none (smallest right 0.181719, largest large 1.13344)
+gamma -1.25: pooled none (smallest right 0.180867, largest large 1.04254)
+gamma -1.20: pooled none (smallest right 0.18002, largest large 0.958929)
+gamma -1.15: pooled none (smallest right 0.177952, largest large 0.882023)
+gamma -1.10: pooled none (smallest right 0.175219, largest large 0.811285)
+gamma -1.05: pooled none (smallest right 0.172528, largest large 0.747999)
+gamma -1.00: pooled none (smallest right 0.169879, largest large 0.692927)
+gamma -0.95: pooled none (smallest right 0.16727, largest large 0.64191)
+gamma -0.90: pooled none (smallest right 0.164701, largest large 0.594649)
+gamma -0.85: pooled none (smallest right 0.162172, largest large 0.550868)
+gamma -0.80: pooled none (smallest right 0.159682, largest large 0.51031)
+gamma -0.75: pooled none (smallest right 0.15723, largest large 0.472738)
+gamma -0.70: pooled none (smallest right 0.154815, largest large 0.437933)
+gamma -0.65: pooled none (smallest right 0.152438, largest large 0.40569)
+gamma -0.60: pooled none (smallest right 0.150097, largest large 0.375821)
+gamma -0.55: pooled none (smallest right 0.147792, largest large 0.348151)
+gamma -0.50: pooled none (smallest right 0.145522, largest large 0.322518)
+gamma -0.45: pooled none (smallest right 0.143288, largest large 0.302809)
+gamma -0.40: pooled none (smallest right 0.141087, largest large 0.301767)
+gamma -0.35: pooled none (smallest right 0.138921, largest large 0.300728)
+gamma -0.30: pooled none (smallest right 0.136787, largest large 0.299692)
+gamma -0.25: pooled none (smallest right 0.133702, largest large 0.29866)
+gamma -0.20: pooled none (smallest right 0.128407, largest large 0.297632)
+gamma -0.15: pooled none (smallest right 0.123323, largest large 0.296607)
+gamma -0.10: pooled none (smallest right 0.11844, largest large 0.295586)
+gamma -0.05: pooled none (smallest right 0.11375, largest large 0.294568)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none
+gamma with a separating set at 0.1: pooled none
+gamma with a separating set at 0.15: pooled none
+gamma with a separating set at 0.2: pooled none
+gamma with a separating set at 0.235: pooled none
+gamma with a separating set at 0.275: pooled none
+gamma with a separating set at 0.305: pooled none
+gamma with a separating set at 0.33: pooled none
+gamma with a separating set at 0.35: pooled none
+gamma with a separating set at 0.38: pooled none
+gamma with a separating set at 0.41: pooled none
+gamma with a separating set at 0.45: pooled none
+(b) near miss 273 = 65 + 208 at gamma -0.90 (2 of 60 grid values tie), t 0.217271; per scale 0.1 0+13, 0.15 0+10, 0.2 0+24, 0.235 0+38, 0.275 7+30, 0.305 11+23, 0.33 15+10, 0.35 16+17, 0.38 5+14, 0.41 4+16, 0.45 7+13
+
+== C: refuse when low ==
+-- the values, pooled --
+0.1 right: min 0.567025 p10 0.648897 p50 0.706031 p90 0.781266 max 0.808817
+0.1 right, / the target's area: min 0.446419 p10 0.511763 p50 0.556822 p90 0.615091 max 0.637886
+0.1 large: min 0.307697 p10 0.338818 p50 0.516729 p90 0.675721 max 0.718339
+0.1 large, / the target's area: min 0.24225 p10 0.266751 p50 0.406821 p90 0.532918 max 0.565549
+0.15 right: min 0.295763 p10 0.604384 p50 0.750055 p90 0.830159 max 0.860487
+0.15 right, / the target's area: min 0.233258 p10 0.475832 p50 0.590518 p90 0.654718 max 0.677461
+0.15 large: min 0.296175 p10 0.375731 p50 0.509818 p90 0.719307 max 0.719307
+0.15 large, / the target's area: min 0.233583 p10 0.295813 p50 0.401379 p90 0.56631 max 0.56631
+0.2 right: min 0.329223 p10 0.582916 p50 0.817251 p90 0.851988 max 0.877994
+0.2 right, / the target's area: min 0.259647 p10 0.458929 p50 0.643422 p90 0.671732 max 0.691245
+0.2 large: min 0.212518 p10 0.275138 p50 0.405851 p90 0.57662 max 0.65124
+0.2 large, / the target's area: min 0.167606 p10 0.216992 p50 0.320081 p90 0.454761 max 0.513611
+0.235 right: min 0.3203 p10 0.60623 p50 0.830571 p90 0.852144 max 0.88274
+0.235 right, / the target's area: min 0.252609 p10 0.478113 p50 0.655043 p90 0.672057 max 0.694981
+0.235 large: min 0.191699 p10 0.261193 p50 0.406263 p90 0.66049 max 0.670156
+0.235 large, / the target's area: min 0.150925 p10 0.205994 p50 0.320406 p90 0.520168 max 0.527614
+0.275 right: min 0.171474 p10 0.619674 p50 0.838861 p90 0.880213 max 0.899922
+0.275 right, / the target's area: min 0.135236 p10 0.487869 p50 0.660435 p90 0.692992 max 0.708508
+0.275 large: min 0.142499 p10 0.241477 p50 0.333809 p90 0.455307 max 0.666204
+0.275 large, / the target's area: min 0.112384 p10 0.190445 p50 0.262808 p90 0.359085 max 0.524503
+0.305 right: min 0.156377 p10 0.60623 p50 0.84052 p90 0.88274 max 0.92171
+0.305 right, / the target's area: min 0.123329 p10 0.478006 p50 0.661742 p90 0.694981 max 0.725662
+0.305 large: min 0.148279 p10 0.215458 p50 0.369159 p90 0.573062 max 0.657163
+0.305 large, / the target's area: min 0.114032 p10 0.16963 p50 0.290639 p90 0.451172 max 0.517384
+0.33 right: min 0.181275 p10 0.640117 p50 0.852144 p90 0.899922 max 0.931787
+0.33 right, / the target's area: min 0.142966 p10 0.504839 p50 0.669742 p90 0.702393 max 0.725662
+0.33 large: min 0.149824 p10 0.205442 p50 0.360661 p90 0.510849 max 0.543596
+0.33 large, / the target's area: min 0.118161 p10 0.157993 p50 0.277937 p90 0.400591 max 0.418045
+0.35 right: min 0.224101 p10 0.687828 p50 0.853405 p90 0.902666 max 0.953236
+0.35 right, / the target's area: min 0.176741 p10 0.533371 p50 0.671143 p90 0.708508 max 0.733073
+0.35 large: min 0.191483 p10 0.236897 p50 0.411716 p90 0.499168 max 0.585533
+0.35 large, / the target's area: min 0.151016 p10 0.181067 p50 0.316624 p90 0.393677 max 0.451231
+0.38 right: min 0.137776 p10 0.759208 p50 0.853405 p90 0.909273 max 0.960765
+0.38 right, / the target's area: min 0.108659 p10 0.584132 p50 0.672726 p90 0.708508 max 0.734338
+0.38 large: min 0.181534 p10 0.193987 p50 0.294005 p90 0.451317 max 0.499168
+0.38 large, / the target's area: min 0.142921 p10 0.152991 p50 0.222467 p90 0.350839 max 0.393677
+0.41 right: min 0.143601 p10 0.772535 p50 0.86776 p90 0.924033 max 0.983058
+0.41 right, / the target's area: min 0.108659 p10 0.588528 p50 0.673051 p90 0.715919 max 0.74726
+0.41 large: min 0.126226 p10 0.1474 p50 0.212489 p90 0.340436 max 0.367021
+0.41 large, / the target's area: min 0.0959488 p10 0.116048 p50 0.158505 p90 0.268491 max 0.268491
+0.45 right: min 0.137776 p10 0.788749 p50 0.878554 p90 0.947897 max 0.982253
+0.45 right, / the target's area: min 0.108659 p10 0.583612 p50 0.663731 p90 0.715919 max 0.74726
+0.45 large: min 0.0982276 p10 0.160248 p50 0.228523 p90 0.361371 max 0.506226
+0.45 large, / the target's area: min 0.0773346 p10 0.115378 p50 0.174423 p90 0.268491 max 0.367357
+-- 1. fixed: the separating set of t --
+0.1: pooled none (smallest right 0.567025, largest large 0.718339) | shipped none (smallest right 0.608592, largest large 0.675721) | m2 none (smallest right 0.567025, largest large 0.718339)
+0.15: pooled none (smallest right 0.295763, largest large 0.719307) | shipped none (smallest right 0.295763, largest large 0.583175) | m2 none (smallest right 0.482035, largest large 0.719307)
+0.2: pooled none (smallest right 0.329223, largest large 0.65124) | shipped none (smallest right 0.329223, largest large 0.65124) | m2 none (smallest right 0.367168, largest large 0.560439)
+0.235: pooled none (smallest right 0.3203, largest large 0.670156) | shipped none (smallest right 0.3203, largest large 0.66049) | m2 none (smallest right 0.352326, largest large 0.670156)
+0.275: pooled none (smallest right 0.171474, largest large 0.666204) | shipped none (smallest right 0.171474, largest large 0.66049) | m2 none (smallest right 0.36944, largest large 0.666204)
+0.305: pooled none (smallest right 0.156377, largest large 0.657163) | shipped none (smallest right 0.156377, largest large 0.582162) | m2 none (smallest right 0.272955, largest large 0.657163)
+0.33: pooled none (smallest right 0.181275, largest large 0.543596) | shipped none (smallest right 0.181275, largest large 0.510849) | m2 none (smallest right 0.272955, largest large 0.543596)
+0.35: pooled none (smallest right 0.224101, largest large 0.585533) | shipped none (smallest right 0.224101, largest large 0.585533) | m2 none (smallest right 0.257095, largest large 0.530986)
+0.38: pooled none (smallest right 0.137776, largest large 0.499168) | shipped none (smallest right 0.137776, largest large 0.499168) | m2 none (smallest right 0.398512, largest large 0.456206)
+0.41: pooled none (smallest right 0.143601, largest large 0.367021) | shipped none (smallest right 0.143601, largest large 0.366922) | m2 none (smallest right 0.276118, largest large 0.367021)
+0.45: pooled none (smallest right 0.137776, largest large 0.506226) | shipped none (smallest right 0.137776, largest large 0.36224) | m2 none (smallest right 0.2345, largest large 0.506226)
+all, 0.1-0.45 (11 scales): pooled none (smallest right 0.137776, largest large 0.719307) | shipped none (smallest right 0.137776, largest large 0.675721) | m2 none (smallest right 0.2345, largest large 0.719307)
+-- 2. scaled: threshold t (0.45 / s_fit)^gamma --
+gamma 0.00: pooled none (smallest right 0.137776, largest large 0.719307) | shipped none (smallest right 0.137776, largest large 0.675721) | m2 none (smallest right 0.2345, largest large 0.719307)
+gamma 0.05: pooled none (smallest right 0.136631, largest large 0.680237) | shipped none (smallest right 0.136631, largest large 0.643642) | m2 none (smallest right 0.234527, largest large 0.680237)
+gamma 0.10: pooled none (smallest right 0.135496, largest large 0.64329) | shipped none (smallest right 0.135496, largest large 0.627223) | m2 none (smallest right 0.234554, largest large 0.64329)
+gamma 0.15: pooled none (smallest right 0.13437, largest large 0.617461) | shipped none (smallest right 0.13437, largest large 0.611223) | m2 none (smallest right 0.234581, largest large 0.617461)
+gamma 0.20: pooled none (smallest right 0.133254, largest large 0.604515) | shipped none (smallest right 0.133254, largest large 0.595631) | m2 none (smallest right 0.234608, largest large 0.604515)
+gamma 0.25: pooled none (smallest right 0.132147, largest large 0.592026) | shipped none (smallest right 0.132147, largest large 0.580437) | m2 none (smallest right 0.234635, largest large 0.592026)
+gamma 0.30: pooled none (smallest right 0.131049, largest large 0.579795) | shipped none (smallest right 0.131049, largest large 0.56563) | m2 none (smallest right 0.234662, largest large 0.579795)
+gamma 0.35: pooled none (smallest right 0.12996, largest large 0.567816) | shipped none (smallest right 0.12996, largest large 0.551201) | m2 none (smallest right 0.234688, largest large 0.567816)
+gamma 0.40: pooled none (smallest right 0.12888, largest large 0.556085) | shipped none (smallest right 0.12888, largest large 0.537141) | m2 none (smallest right 0.232495, largest large 0.556085)
+gamma 0.45: pooled none (smallest right 0.127809, largest large 0.544597) | shipped none (smallest right 0.127809, largest large 0.523439) | m2 none (smallest right 0.22921, largest large 0.544597)
+gamma 0.50: pooled none (smallest right 0.126747, largest large 0.533345) | shipped none (smallest right 0.126747, largest large 0.510086) | m2 none (smallest right 0.224805, largest large 0.533345)
+gamma 0.55: pooled none (smallest right 0.125694, largest large 0.522326) | shipped none (smallest right 0.125694, largest large 0.501656) | m2 none (smallest right 0.220484, largest large 0.522326)
+gamma 0.60: pooled none (smallest right 0.124022, largest large 0.511535) | shipped none (smallest right 0.124022, largest large 0.494654) | m2 none (smallest right 0.216246, largest large 0.511535)
+gamma 0.65: pooled none (smallest right 0.12165, largest large 0.510292) | shipped none (smallest right 0.12165, largest large 0.48775) | m2 none (smallest right 0.21209, largest large 0.510292)
+gamma 0.70: pooled none (smallest right 0.119322, largest large 0.510606) | shipped none (smallest right 0.119322, largest large 0.480942) | m2 none (smallest right 0.197203, largest large 0.510606)
+gamma 0.75: pooled none (smallest right 0.117039, largest large 0.510921) | shipped none (smallest right 0.117039, largest large 0.47423) | m2 none (smallest right 0.182873, largest large 0.510921)
+gamma 0.80: pooled none (smallest right 0.1148, largest large 0.511235) | shipped none (smallest right 0.1148, largest large 0.467611) | m2 none (smallest right 0.169585, largest large 0.511235)
+gamma 0.85: pooled none (smallest right 0.112604, largest large 0.51155) | shipped none (smallest right 0.112604, largest large 0.461085) | m2 none (smallest right 0.157262, largest large 0.51155)
+gamma 0.90: pooled none (smallest right 0.109261, largest large 0.511865) | shipped none (smallest right 0.109261, largest large 0.454649) | m2 none (smallest right 0.145834, largest large 0.511865)
+gamma 0.95: pooled none (smallest right 0.10338, largest large 0.51218) | shipped none (smallest right 0.10338, largest large 0.448304) | m2 none (smallest right 0.135237, largest large 0.51218)
+gamma 1.00: pooled none (smallest right 0.0978161, largest large 0.512495) | shipped none (smallest right 0.0978161, largest large 0.442047) | m2 none (smallest right 0.12541, largest large 0.512495)
+gamma 1.05: pooled none (smallest right 0.0925516, largest large 0.512811) | shipped none (smallest right 0.0925516, largest large 0.435877) | m2 none (smallest right 0.116297, largest large 0.512811)
+gamma 1.10: pooled none (smallest right 0.0875703, largest large 0.513126) | shipped none (smallest right 0.0875703, largest large 0.429793) | m2 none (smallest right 0.107847, largest large 0.513126)
+gamma 1.15: pooled none (smallest right 0.0828572, largest large 0.513442) | shipped none (smallest right 0.0828572, largest large 0.423795) | m2 none (smallest right 0.10001, largest large 0.513442)
+gamma 1.20: pooled none (smallest right 0.0783978, largest large 0.513758) | shipped none (smallest right 0.0783978, largest large 0.41788) | m2 none (smallest right 0.0927427, largest large 0.513758)
+gamma 1.25: pooled none (smallest right 0.0741783, largest large 0.514074) | shipped none (smallest right 0.0741783, largest large 0.412047) | m2 none (smallest right 0.0860035, largest large 0.514074)
+gamma 1.30: pooled none (smallest right 0.070186, largest large 0.514391) | shipped none (smallest right 0.070186, largest large 0.406296) | m2 none (smallest right 0.079754, largest large 0.514391)
+gamma 1.35: pooled none (smallest right 0.0664085, largest large 0.514708) | shipped none (smallest right 0.0664085, largest large 0.400626) | m2 none (smallest right 0.0739587, largest large 0.514708)
+gamma 1.40: pooled none (smallest right 0.0628343, largest large 0.515024) | shipped none (smallest right 0.0628343, largest large 0.395034) | m2 none (smallest right 0.0685845, largest large 0.515024)
+gamma 1.45: pooled none (smallest right 0.0594525, largest large 0.515341) | shipped none (smallest right 0.0594525, largest large 0.389521) | m2 none (smallest right 0.0636008, largest large 0.515341)
+gamma 1.50: pooled none (smallest right 0.0562527, largest large 0.515659) | shipped none (smallest right 0.0562527, largest large 0.385755) | m2 none (smallest right 0.0589792, largest large 0.515659)
+gamma 1.55: pooled none (smallest right 0.0532252, largest large 0.515976) | shipped none (smallest right 0.0532252, largest large 0.386564) | m2 none (smallest right 0.0546935, largest large 0.515976)
+gamma 1.60: pooled none (smallest right 0.0503605, largest large 0.516294) | shipped none (smallest right 0.0503605, largest large 0.387376) | m2 none (smallest right 0.0507192, largest large 0.516294)
+gamma 1.65: pooled none (smallest right 0.0470336, largest large 0.516611) | shipped none (smallest right 0.0476501, largest large 0.388189) | m2 none (smallest right 0.0470336, largest large 0.516611)
+gamma 1.70: pooled none (smallest right 0.0436159, largest large 0.516929) | shipped none (smallest right 0.0450855, largest large 0.389003) | m2 none (smallest right 0.0436159, largest large 0.516929)
+gamma 1.75: pooled none (smallest right 0.0404466, largest large 0.517248) | shipped none (smallest right 0.042659, largest large 0.38982) | m2 none (smallest right 0.0404466, largest large 0.517248)
+gamma 1.80: pooled none (smallest right 0.0375075, largest large 0.517566) | shipped none (smallest right 0.040363, largest large 0.390638) | m2 none (smallest right 0.0375075, largest large 0.517566)
+gamma 1.85: pooled none (smallest right 0.034782, largest large 0.517885) | shipped none (smallest right 0.0374517, largest large 0.391458) | m2 none (smallest right 0.034782, largest large 0.517885)
+gamma 1.90: pooled none (smallest right 0.0322546, largest large 0.518204) | shipped none (smallest right 0.0347333, largest large 0.392279) | m2 none (smallest right 0.0322546, largest large 0.518204)
+gamma 1.95: pooled none (smallest right 0.0299108, largest large 0.518523) | shipped none (smallest right 0.0322122, largest large 0.393102) | m2 none (smallest right 0.0299108, largest large 0.518523)
+gamma 2.00: pooled none (smallest right 0.0277373, largest large 0.518842) | shipped none (smallest right 0.0298741, largest large 0.393927) | m2 none (smallest right 0.0277373, largest large 0.518842)
+gamma 2.05: pooled none (smallest right 0.0257218, largest large 0.519161) | shipped none (smallest right 0.0277057, largest large 0.394754) | m2 none (smallest right 0.0257218, largest large 0.519161)
+gamma 2.10: pooled none (smallest right 0.0238527, largest large 0.519481) | shipped none (smallest right 0.0256947, largest large 0.395583) | m2 none (smallest right 0.0238527, largest large 0.519481)
+gamma 2.15: pooled none (smallest right 0.0221194, largest large 0.5198) | shipped none (smallest right 0.0238296, largest large 0.396413) | m2 none (smallest right 0.0221194, largest large 0.5198)
+gamma 2.20: pooled none (smallest right 0.0205121, largest large 0.52012) | shipped none (smallest right 0.0221, largest large 0.397245) | m2 none (smallest right 0.0205121, largest large 0.52012)
+gamma 2.25: pooled none (smallest right 0.0190216, largest large 0.520441) | shipped none (smallest right 0.0204958, largest large 0.398078) | m2 none (smallest right 0.0190216, largest large 0.520441)
+gamma 2.30: pooled none (smallest right 0.0176394, largest large 0.520761) | shipped none (smallest right 0.0190081, largest large 0.398914) | m2 none (smallest right 0.0176394, largest large 0.520761)
+gamma 2.35: pooled none (smallest right 0.0163576, largest large 0.521082) | shipped none (smallest right 0.0176284, largest large 0.399751) | m2 none (smallest right 0.0163576, largest large 0.521082)
+gamma 2.40: pooled none (smallest right 0.015169, largest large 0.521402) | shipped none (smallest right 0.0163489, largest large 0.40059) | m2 none (smallest right 0.015169, largest large 0.521402)
+gamma 2.45: pooled none (smallest right 0.0140667, largest large 0.521723) | shipped none (smallest right 0.0151622, largest large 0.401431) | m2 none (smallest right 0.0140667, largest large 0.521723)
+gamma 2.50: pooled none (smallest right 0.0130446, largest large 0.522044) | shipped none (smallest right 0.0140617, largest large 0.402273) | m2 none (smallest right 0.0130446, largest large 0.522044)
+gamma 2.55: pooled none (smallest right 0.0120967, largest large 0.522366) | shipped none (smallest right 0.013041, largest large 0.403117) | m2 none (smallest right 0.0120967, largest large 0.522366)
+gamma 2.60: pooled none (smallest right 0.0112177, largest large 0.522687) | shipped none (smallest right 0.0120944, largest large 0.403963) | m2 none (smallest right 0.0112177, largest large 0.522687)
+gamma 2.65: pooled none (smallest right 0.0104026, largest large 0.523009) | shipped none (smallest right 0.0112165, largest large 0.404811) | m2 none (smallest right 0.0104026, largest large 0.523009)
+gamma 2.70: pooled none (smallest right 0.00964665, largest large 0.523331) | shipped none (smallest right 0.0104024, largest large 0.405661) | m2 none (smallest right 0.00964665, largest large 0.523331)
+gamma 2.75: pooled none (smallest right 0.00894567, largest large 0.523653) | shipped none (smallest right 0.00964734, largest large 0.406512) | m2 none (smallest right 0.00894567, largest large 0.523653)
+gamma 2.80: pooled none (smallest right 0.00829563, largest large 0.523976) | shipped none (smallest right 0.00894709, largest large 0.407365) | m2 none (smallest right 0.00829563, largest large 0.523976)
+gamma 2.85: pooled none (smallest right 0.00769283, largest large 0.524298) | shipped none (smallest right 0.00829767, largest large 0.40822) | m2 none (smallest right 0.00769283, largest large 0.524298)
+gamma 2.90: pooled none (smallest right 0.00713383, largest large 0.524621) | shipped none (smallest right 0.00769538, largest large 0.409077) | m2 none (smallest right 0.00713383, largest large 0.524621)
+gamma 2.95: pooled none (smallest right 0.00661545, largest large 0.524944) | shipped none (smallest right 0.00713681, largest large 0.409935) | m2 none (smallest right 0.00661545, largest large 0.524944)
+gamma 3.00: pooled none (smallest right 0.00613473, largest large 0.525267) | shipped none (smallest right 0.00661879, largest large 0.410796) | m2 none (smallest right 0.00613473, largest large 0.525267)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+gamma with a separating set at 0.1: pooled none | shipped none | m2 none
+gamma with a separating set at 0.15: pooled none | shipped none | m2 none
+gamma with a separating set at 0.2: pooled none | shipped none | m2 none
+gamma with a separating set at 0.235: pooled none | shipped none | m2 none
+gamma with a separating set at 0.275: pooled none | shipped none | m2 none
+gamma with a separating set at 0.305: pooled none | shipped none | m2 none
+gamma with a separating set at 0.33: pooled none | shipped none | m2 none
+gamma with a separating set at 0.35: pooled none | shipped none | m2 none
+gamma with a separating set at 0.38: pooled none | shipped none | m2 none
+gamma with a separating set at 0.41: pooled none | shipped none | m2 none
+gamma with a separating set at 0.45: pooled none | shipped none | m2 none
+-- 3. beside the residual: rms <= tau and the candidate --
+tau 0.300: pooled none (4168 right fits refused by the residual) | shipped none (1648 right fits refused by the residual) | m2 none (2520 right fits refused by the residual)
+tau 0.900: pooled none (2 right fits refused by the residual) | shipped none (1 right fits refused by the residual) | m2 none (1 right fits refused by the residual)
+tau with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+tau with a separating set at 0.1: pooled none | shipped none | m2 none
+tau with a separating set at 0.15: pooled 0.755-0.900 | shipped 0.755-0.900 | m2 0.725-0.900
+tau with a separating set at 0.2: pooled none | shipped none | m2 0.735-0.900
+tau with a separating set at 0.235: pooled none | shipped none | m2 0.775-0.800
+tau with a separating set at 0.275: pooled none | shipped none | m2 0.580-0.635
+tau with a separating set at 0.305: pooled none | shipped 0.450-0.520 | m2 0.620-0.650
+tau with a separating set at 0.33: pooled 0.495-0.555 | shipped 0.470-0.555 | m2 0.495-0.900
+tau with a separating set at 0.35: pooled 0.515-0.565 | shipped 0.515-0.565 | m2 0.515-0.845
+tau with a separating set at 0.38: pooled 0.465-0.505 | shipped 0.445-0.555 | m2 0.465-0.715
+tau with a separating set at 0.41: pooled 0.410-0.635 | shipped 0.375-0.635 | m2 0.410-0.670
+tau with a separating set at 0.45: pooled 0.395-0.440 | shipped 0.395-0.675 | m2 0.375-0.440
+-- 4. the near miss over all, 0.1-0.45 (11 scales), pooled: errors = refused right + kept large; then per scale --
+fixed: 286 = 89 + 197 at t 0.348172; per scale 0.1 0+11, 0.15 3+9, 0.2 2+16, 0.235 1+27, 0.275 10+26, 0.305 11+45, 0.33 8+20, 0.35 10+21, 0.38 6+14, 0.41 15+3, 0.45 23+5
+scaled: threshold t (0.45 / s_fit)^gamma: 286 = 89 + 197 at gamma 0.00 (1 of 61 grid values tie), t 0.348172; per scale 0.1 0+11, 0.15 3+9, 0.2 2+16, 0.235 1+27, 0.275 10+26, 0.305 11+45, 0.33 8+20, 0.35 10+21, 0.38 6+14, 0.41 15+3, 0.45 23+5
+beside the residual: rms <= tau and the candidate: 98 = 29 + 69 at tau 0.690 (1 of 121 grid values tie), t 0.137776; per scale 0.1 14+1, 0.15 7+0, 0.2 1+4, 0.235 7+7, 0.275 0+10, 0.305 0+6, 0.33 0+2, 0.35 0+6, 0.38 0+15, 0.41 0+8, 0.45 0+10
+-- 5. small fits kept at each form's near miss, pooled --
+fixed: 1163; e frame px min 0.500054 p10 0.571214 p50 1.38105 p90 3.88568 max 4.99297; target px min 1.39347 p10 3.52913 p50 9.22111 p90 19.4421 max 41.7929
+scaled: threshold t (0.45 / s_fit)^gamma: 1163; e frame px min 0.500054 p10 0.571214 p50 1.38105 p90 3.88568 max 4.99297; target px min 1.39347 p10 3.52913 p50 9.22111 p90 19.4421 max 41.7929
+beside the residual: rms <= tau and the candidate: 833; e frame px min 0.500054 p10 0.545589 p50 0.875028 p90 3.34889 max 4.88213; target px min 1.15986 p10 2.2632 p50 6.29708 p90 14.423 max 30.3353
+-- information only, no part of the criterion --
+(a) beside the residual at tau 0.915431, the largest right RMS: none (smallest right 0.137776, largest large 0.718339); near miss 166 = 88 + 78 at t 0.345237; per scale 0.1 0+9, 0.15 3+3, 0.2 2+6, 0.235 1+14, 0.275 10+10, 0.305 11+4, 0.33 8+9, 0.35 10+10, 0.38 6+8, 0.41 15+3, 0.45 22+2
+-- (b) scaled with gamma below 0 --
+gamma -3.00: pooled none (smallest right 0.136957, largest large 66.7782)
+gamma -2.95: pooled none (smallest right 0.13697, largest large 61.9198)
+gamma -2.90: pooled none (smallest right 0.136984, largest large 57.4149)
+gamma -2.85: pooled none (smallest right 0.136997, largest large 53.2377)
+gamma -2.80: pooled none (smallest right 0.137011, largest large 49.3645)
+gamma -2.75: pooled none (smallest right 0.137025, largest large 45.773)
+gamma -2.70: pooled none (smallest right 0.137038, largest large 42.4428)
+gamma -2.65: pooled none (smallest right 0.137052, largest large 39.3549)
+gamma -2.60: pooled none (smallest right 0.137066, largest large 36.4917)
+gamma -2.55: pooled none (smallest right 0.137079, largest large 33.8368)
+gamma -2.50: pooled none (smallest right 0.137093, largest large 31.375)
+gamma -2.45: pooled none (smallest right 0.137106, largest large 29.0924)
+gamma -2.40: pooled none (smallest right 0.13712, largest large 26.9758)
+gamma -2.35: pooled none (smallest right 0.137134, largest large 25.0132)
+gamma -2.30: pooled none (smallest right 0.137147, largest large 23.1934)
+gamma -2.25: pooled none (smallest right 0.137161, largest large 21.5059)
+gamma -2.20: pooled none (smallest right 0.137175, largest large 19.9413)
+gamma -2.15: pooled none (smallest right 0.137188, largest large 18.4905)
+gamma -2.10: pooled none (smallest right 0.137202, largest large 17.1452)
+gamma -2.05: pooled none (smallest right 0.137216, largest large 15.8978)
+gamma -2.00: pooled none (smallest right 0.137229, largest large 14.7412)
+gamma -1.95: pooled none (smallest right 0.137243, largest large 13.6687)
+gamma -1.90: pooled none (smallest right 0.137257, largest large 12.6743)
+gamma -1.85: pooled none (smallest right 0.13727, largest large 11.7522)
+gamma -1.80: pooled none (smallest right 0.137284, largest large 10.8971)
+gamma -1.75: pooled none (smallest right 0.137297, largest large 10.1043)
+gamma -1.70: pooled none (smallest right 0.137311, largest large 9.3692)
+gamma -1.65: pooled none (smallest right 0.137325, largest large 8.68755)
+gamma -1.60: pooled none (smallest right 0.137338, largest large 8.0555)
+gamma -1.55: pooled none (smallest right 0.137352, largest large 7.46943)
+gamma -1.50: pooled none (smallest right 0.137366, largest large 6.926)
+gamma -1.45: pooled none (smallest right 0.137379, largest large 6.4221)
+gamma -1.40: pooled none (smallest right 0.137393, largest large 5.95487)
+gamma -1.35: pooled none (smallest right 0.137407, largest large 5.52163)
+gamma -1.30: pooled none (smallest right 0.13742, largest large 5.11991)
+gamma -1.25: pooled none (smallest right 0.137434, largest large 4.74741)
+gamma -1.20: pooled none (smallest right 0.137448, largest large 4.40202)
+gamma -1.15: pooled none (smallest right 0.137461, largest large 4.08175)
+gamma -1.10: pooled none (smallest right 0.137475, largest large 3.78479)
+gamma -1.05: pooled none (smallest right 0.137489, largest large 3.50943)
+gamma -1.00: pooled none (smallest right 0.137502, largest large 3.2541)
+gamma -0.95: pooled none (smallest right 0.137516, largest large 3.01735)
+gamma -0.90: pooled none (smallest right 0.13753, largest large 2.79783)
+gamma -0.85: pooled none (smallest right 0.137543, largest large 2.59428)
+gamma -0.80: pooled none (smallest right 0.137557, largest large 2.40553)
+gamma -0.75: pooled none (smallest right 0.137571, largest large 2.23052)
+gamma -0.70: pooled none (smallest right 0.137585, largest large 2.06824)
+gamma -0.65: pooled none (smallest right 0.137598, largest large 1.91777)
+gamma -0.60: pooled none (smallest right 0.137612, largest large 1.77824)
+gamma -0.55: pooled none (smallest right 0.137626, largest large 1.64887)
+gamma -0.50: pooled none (smallest right 0.137639, largest large 1.52891)
+gamma -0.45: pooled none (smallest right 0.137653, largest large 1.41767)
+gamma -0.40: pooled none (smallest right 0.137667, largest large 1.31453)
+gamma -0.35: pooled none (smallest right 0.13768, largest large 1.21889)
+gamma -0.30: pooled none (smallest right 0.137694, largest large 1.13021)
+gamma -0.25: pooled none (smallest right 0.137708, largest large 1.04799)
+gamma -0.20: pooled none (smallest right 0.137721, largest large 0.97174)
+gamma -0.15: pooled none (smallest right 0.137735, largest large 0.901042)
+gamma -0.10: pooled none (smallest right 0.137749, largest large 0.835487)
+gamma -0.05: pooled none (smallest right 0.137762, largest large 0.774702)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none
+gamma with a separating set at 0.1: pooled none
+gamma with a separating set at 0.15: pooled none
+gamma with a separating set at 0.2: pooled none
+gamma with a separating set at 0.235: pooled none
+gamma with a separating set at 0.275: pooled none
+gamma with a separating set at 0.305: pooled none
+gamma with a separating set at 0.33: pooled none
+gamma with a separating set at 0.35: pooled none
+gamma with a separating set at 0.38: pooled none
+gamma with a separating set at 0.41: pooled none
+gamma with a separating set at 0.45: pooled none
+(b) near miss 282 = 90 + 192 at gamma -0.15 (2 of 60 grid values tie), t 0.367074; per scale 0.1 0+13, 0.15 3+9, 0.2 0+18, 0.235 1+29, 0.275 10+27, 0.305 11+45, 0.33 8+20, 0.35 10+18, 0.38 7+8, 0.41 15+3, 0.45 25+2
+
+== M_s: refuse when high ==
+-- the values, pooled --
+0.1 right: min 0.0000337878 p10 0.000485899 p50 0.00983246 p90 0.0182112 max 0.0289583
+0.1 large: min 0.00164076 p10 0.004717 p50 0.025453 p90 0.167904 max 0.184578
+0.15 right: min 0.00000452336 p10 0.000387268 p50 0.0021473 p90 0.0180827 max 0.0583145
+0.15 large: min 0.00712574 p10 0.0112979 p50 0.0469449 p90 0.104449 max 0.104449
+0.2 right: min 2.88363e-7 p10 0.000119123 p50 0.000800858 p90 0.0186419 max 0.0588914
+0.2 large: min 0.00745038 p10 0.0128185 p50 0.0386466 p90 0.0852167 max 0.120282
+0.235 right: min 2.45201e-7 p10 0.000100209 p50 0.000620205 p90 0.0038697 max 0.0745103
+0.235 large: min 0.00182938 p10 0.0113635 p50 0.0304347 p90 0.0524429 max 0.106426
+0.275 right: min 6.75763e-8 p10 0.000060143 p50 0.000370226 p90 0.00240777 max 0.0783174
+0.275 large: min 0.00128651 p10 0.005969 p50 0.0240018 p90 0.0778575 max 0.107791
+0.305 right: min 3.62482e-7 p10 0.000058371 p50 0.000348081 p90 0.00157294 max 0.0961206
+0.305 large: min 0.00200589 p10 0.0096699 p50 0.0213737 p90 0.0564871 max 0.0764123
+0.33 right: min 7.09306e-8 p10 0.0000491992 p50 0.000260278 p90 0.00103879 max 0.0959534
+0.33 large: min 0.00029284 p10 0.000486088 p50 0.0368121 p90 0.0570253 max 0.0774309
+0.35 right: min 1.85174e-7 p10 0.000045392 p50 0.000237435 p90 0.000813706 max 0.0775914
+0.35 large: min 0.000151006 p10 0.00243807 p50 0.0351996 p90 0.0552199 max 0.0895096
+0.38 right: min 8.26133e-7 p10 0.0000409531 p50 0.000193384 p90 0.000644495 max 0.0775826
+0.38 large: min 0.0026381 p10 0.00288897 p50 0.0548298 p90 0.0787049 max 0.0982
+0.41 right: min 5.67534e-8 p10 0.0000299394 p50 0.000198406 p90 0.000680127 max 0.0775505
+0.41 large: min 0.00814613 p10 0.0197439 p50 0.0510225 p90 0.0814084 max 0.0912435
+0.45 right: min 1.44899e-8 p10 0.0000219475 p50 0.000136115 p90 0.000560129 max 0.0775551
+0.45 large: min 0.000140184 p10 0.0340828 p50 0.0652323 p90 0.0835588 max 0.0868632
+-- 1. fixed: the separating set of t --
+0.1: pooled none (largest right 0.0289583, smallest large 0.00164076) | shipped none (largest right 0.0289583, smallest large 0.00164076) | m2 none (largest right 0.0285144, smallest large 0.00665258)
+0.15: pooled none (largest right 0.0583145, smallest large 0.00712574) | shipped none (largest right 0.0557734, smallest large 0.0112979) | m2 none (largest right 0.0583145, smallest large 0.00712574)
+0.2: pooled none (largest right 0.0588914, smallest large 0.00745038) | shipped none (largest right 0.0588914, smallest large 0.00745038) | m2 none (largest right 0.0573651, smallest large 0.00856574)
+0.235: pooled none (largest right 0.0745103, smallest large 0.00182938) | shipped none (largest right 0.0585933, smallest large 0.00312227) | m2 none (largest right 0.0745103, smallest large 0.00182938)
+0.275: pooled none (largest right 0.0783174, smallest large 0.00128651) | shipped none (largest right 0.0763337, smallest large 0.00128651) | m2 none (largest right 0.0783174, smallest large 0.00405789)
+0.305: pooled none (largest right 0.0961206, smallest large 0.00200589) | shipped none (largest right 0.0768673, smallest large 0.00400416) | m2 none (largest right 0.0961206, smallest large 0.00200589)
+0.33: pooled none (largest right 0.0959534, smallest large 0.00029284) | shipped none (largest right 0.0773144, smallest large 0.00029284) | m2 none (largest right 0.0959534, smallest large 0.0368121)
+0.35: pooled none (largest right 0.0775914, smallest large 0.000151006) | shipped none (largest right 0.0775914, smallest large 0.000151006) | m2 none (largest right 0.0770836, smallest large 0.00243807)
+0.38: pooled none (largest right 0.0775826, smallest large 0.0026381) | shipped none (largest right 0.0775826, smallest large 0.0339649) | m2 none (largest right 0.0758571, smallest large 0.0026381)
+0.41: pooled none (largest right 0.0775505, smallest large 0.00814613) | shipped none (largest right 0.0775505, smallest large 0.0307572) | m2 none (largest right 0.0761064, smallest large 0.00814613)
+0.45: pooled none (largest right 0.0775551, smallest large 0.000140184) | shipped none (largest right 0.0775551, smallest large 0.00637565) | m2 none (largest right 0.0763655, smallest large 0.000140184)
+all, 0.1-0.45 (11 scales): pooled none (largest right 0.0961206, smallest large 0.000140184) | shipped none (largest right 0.0775914, smallest large 0.000151006) | m2 none (largest right 0.0961206, smallest large 0.000140184)
+-- 2. scaled: threshold t (0.45 / s_fit)^gamma --
+gamma 0.00: pooled none (largest right 0.0961206, smallest large 0.000140184) | shipped none (largest right 0.0775914, smallest large 0.000151006) | m2 none (largest right 0.0961206, smallest large 0.000140184)
+gamma 0.05: pooled none (largest right 0.0944799, smallest large 0.000140183) | shipped none (largest right 0.0775574, smallest large 0.000149119) | m2 none (largest right 0.0944799, smallest large 0.000140183)
+gamma 0.10: pooled none (largest right 0.093029, smallest large 0.000140182) | shipped none (largest right 0.0775597, smallest large 0.000147256) | m2 none (largest right 0.093029, smallest large 0.000140182)
+gamma 0.15: pooled none (largest right 0.0916004, smallest large 0.000140181) | shipped none (largest right 0.077562, smallest large 0.000145416) | m2 none (largest right 0.0916004, smallest large 0.000140181)
+gamma 0.20: pooled none (largest right 0.0901938, smallest large 0.00014018) | shipped none (largest right 0.0775643, smallest large 0.000143599) | m2 none (largest right 0.0901938, smallest large 0.00014018)
+gamma 0.25: pooled none (largest right 0.0888087, smallest large 0.000140179) | shipped none (largest right 0.0775666, smallest large 0.000141805) | m2 none (largest right 0.0888087, smallest large 0.000140179)
+gamma 0.30: pooled none (largest right 0.0874449, smallest large 0.000140033) | shipped none (largest right 0.0775689, smallest large 0.000140033) | m2 none (largest right 0.0874449, smallest large 0.000140179)
+gamma 0.35: pooled none (largest right 0.0861021, smallest large 0.000138284) | shipped none (largest right 0.0775712, smallest large 0.000138284) | m2 none (largest right 0.0861021, smallest large 0.000140178)
+gamma 0.40: pooled none (largest right 0.0847799, smallest large 0.000136556) | shipped none (largest right 0.0775735, smallest large 0.000136556) | m2 none (largest right 0.0847799, smallest large 0.000140177)
+gamma 0.45: pooled none (largest right 0.083478, smallest large 0.00013485) | shipped none (largest right 0.0775758, smallest large 0.00013485) | m2 none (largest right 0.083478, smallest large 0.000140176)
+gamma 0.50: pooled none (largest right 0.082196, smallest large 0.000133165) | shipped none (largest right 0.0775781, smallest large 0.000133165) | m2 none (largest right 0.082196, smallest large 0.000140175)
+gamma 0.55: pooled none (largest right 0.0809338, smallest large 0.000131501) | shipped none (largest right 0.0775804, smallest large 0.000131501) | m2 none (largest right 0.0809338, smallest large 0.000140174)
+gamma 0.60: pooled none (largest right 0.0796909, smallest large 0.000129858) | shipped none (largest right 0.0775827, smallest large 0.000129858) | m2 none (largest right 0.0796909, smallest large 0.000140173)
+gamma 0.65: pooled none (largest right 0.0784672, smallest large 0.000128235) | shipped none (largest right 0.077585, smallest large 0.000128235) | m2 none (largest right 0.0784672, smallest large 0.000140172)
+gamma 0.70: pooled none (largest right 0.0775873, smallest large 0.000126633) | shipped none (largest right 0.0775873, smallest large 0.000126633) | m2 none (largest right 0.0772622, smallest large 0.000140171)
+gamma 0.75: pooled none (largest right 0.0775896, smallest large 0.000125051) | shipped none (largest right 0.0775896, smallest large 0.000125051) | m2 none (largest right 0.0763314, smallest large 0.00014017)
+gamma 0.80: pooled none (largest right 0.077592, smallest large 0.000123488) | shipped none (largest right 0.077592, smallest large 0.000123488) | m2 none (largest right 0.0763291, smallest large 0.000140169)
+gamma 0.85: pooled none (largest right 0.0775943, smallest large 0.000121945) | shipped none (largest right 0.0775943, smallest large 0.000121945) | m2 none (largest right 0.0763268, smallest large 0.000140168)
+gamma 0.90: pooled none (largest right 0.0775966, smallest large 0.000120422) | shipped none (largest right 0.0775966, smallest large 0.000120422) | m2 none (largest right 0.0763246, smallest large 0.000140167)
+gamma 0.95: pooled none (largest right 0.0775989, smallest large 0.000118917) | shipped none (largest right 0.0775989, smallest large 0.000118917) | m2 none (largest right 0.0763223, smallest large 0.000140166)
+gamma 1.00: pooled none (largest right 0.0776012, smallest large 0.000117431) | shipped none (largest right 0.0776012, smallest large 0.000117431) | m2 none (largest right 0.07632, smallest large 0.000140165)
+gamma 1.05: pooled none (largest right 0.0776035, smallest large 0.000115964) | shipped none (largest right 0.0776035, smallest large 0.000115964) | m2 none (largest right 0.0763178, smallest large 0.000140164)
+gamma 1.10: pooled none (largest right 0.0776058, smallest large 0.000114515) | shipped none (largest right 0.0776058, smallest large 0.000114515) | m2 none (largest right 0.0763155, smallest large 0.000140163)
+gamma 1.15: pooled none (largest right 0.0776081, smallest large 0.000113084) | shipped none (largest right 0.0776081, smallest large 0.000113084) | m2 none (largest right 0.0763132, smallest large 0.000140162)
+gamma 1.20: pooled none (largest right 0.0776104, smallest large 0.000111671) | shipped none (largest right 0.0776104, smallest large 0.000111671) | m2 none (largest right 0.0763109, smallest large 0.000140161)
+gamma 1.25: pooled none (largest right 0.0776127, smallest large 0.000110276) | shipped none (largest right 0.0776127, smallest large 0.000110276) | m2 none (largest right 0.0763087, smallest large 0.00014016)
+gamma 1.30: pooled none (largest right 0.077615, smallest large 0.000108898) | shipped none (largest right 0.077615, smallest large 0.000108898) | m2 none (largest right 0.0763064, smallest large 0.000140159)
+gamma 1.35: pooled none (largest right 0.0776173, smallest large 0.000107538) | shipped none (largest right 0.0776173, smallest large 0.000107538) | m2 none (largest right 0.0763041, smallest large 0.000140158)
+gamma 1.40: pooled none (largest right 0.0776196, smallest large 0.000106194) | shipped none (largest right 0.0776196, smallest large 0.000106194) | m2 none (largest right 0.0763018, smallest large 0.000140157)
+gamma 1.45: pooled none (largest right 0.0776219, smallest large 0.000104867) | shipped none (largest right 0.0776219, smallest large 0.000104867) | m2 none (largest right 0.0762996, smallest large 0.000140156)
+gamma 1.50: pooled none (largest right 0.0776242, smallest large 0.000103557) | shipped none (largest right 0.0776242, smallest large 0.000103557) | m2 none (largest right 0.0762973, smallest large 0.000140155)
+gamma 1.55: pooled none (largest right 0.0776265, smallest large 0.000102263) | shipped none (largest right 0.0776265, smallest large 0.000102263) | m2 none (largest right 0.076295, smallest large 0.000140154)
+gamma 1.60: pooled none (largest right 0.0776288, smallest large 0.000100985) | shipped none (largest right 0.0776288, smallest large 0.000100985) | m2 none (largest right 0.0762928, smallest large 0.000140153)
+gamma 1.65: pooled none (largest right 0.0776311, smallest large 0.0000997235) | shipped none (largest right 0.0776311, smallest large 0.0000997235) | m2 none (largest right 0.0762905, smallest large 0.000140152)
+gamma 1.70: pooled none (largest right 0.0776334, smallest large 0.0000984775) | shipped none (largest right 0.0776334, smallest large 0.0000984775) | m2 none (largest right 0.0762882, smallest large 0.000140151)
+gamma 1.75: pooled none (largest right 0.0776358, smallest large 0.0000972471) | shipped none (largest right 0.0776358, smallest large 0.0000972471) | m2 none (largest right 0.0762859, smallest large 0.00014015)
+gamma 1.80: pooled none (largest right 0.0776381, smallest large 0.000096032) | shipped none (largest right 0.0776381, smallest large 0.000096032) | m2 none (largest right 0.0762837, smallest large 0.000140149)
+gamma 1.85: pooled none (largest right 0.0776404, smallest large 0.0000948322) | shipped none (largest right 0.0776404, smallest large 0.0000948322) | m2 none (largest right 0.0762814, smallest large 0.000140148)
+gamma 1.90: pooled none (largest right 0.0776427, smallest large 0.0000936473) | shipped none (largest right 0.0776427, smallest large 0.0000936473) | m2 none (largest right 0.0762791, smallest large 0.000140147)
+gamma 1.95: pooled none (largest right 0.077645, smallest large 0.0000876333) | shipped none (largest right 0.077645, smallest large 0.0000876333) | m2 none (largest right 0.0762769, smallest large 0.000140146)
+gamma 2.00: pooled none (largest right 0.0776473, smallest large 0.0000812913) | shipped none (largest right 0.0776473, smallest large 0.0000812913) | m2 none (largest right 0.0762746, smallest large 0.000140145)
+gamma 2.05: pooled none (largest right 0.0776496, smallest large 0.0000754083) | shipped none (largest right 0.0776496, smallest large 0.0000754083) | m2 none (largest right 0.0762723, smallest large 0.000140144)
+gamma 2.10: pooled none (largest right 0.0776519, smallest large 0.000069951) | shipped none (largest right 0.0776519, smallest large 0.000069951) | m2 none (largest right 0.07627, smallest large 0.000140143)
+gamma 2.15: pooled none (largest right 0.0776542, smallest large 0.0000648887) | shipped none (largest right 0.0776542, smallest large 0.0000648887) | m2 none (largest right 0.0762678, smallest large 0.000140142)
+gamma 2.20: pooled none (largest right 0.0776565, smallest large 0.0000601927) | shipped none (largest right 0.0776565, smallest large 0.0000601927) | m2 none (largest right 0.0762655, smallest large 0.000140141)
+gamma 2.25: pooled none (largest right 0.0776588, smallest large 0.0000558366) | shipped none (largest right 0.0776588, smallest large 0.0000558366) | m2 none (largest right 0.0762632, smallest large 0.00014014)
+gamma 2.30: pooled none (largest right 0.0776611, smallest large 0.0000517958) | shipped none (largest right 0.0776611, smallest large 0.0000517958) | m2 none (largest right 0.076261, smallest large 0.000140139)
+gamma 2.35: pooled none (largest right 0.0776634, smallest large 0.0000480473) | shipped none (largest right 0.0776634, smallest large 0.0000480473) | m2 none (largest right 0.0762587, smallest large 0.000140138)
+gamma 2.40: pooled none (largest right 0.0776657, smallest large 0.0000445702) | shipped none (largest right 0.0776657, smallest large 0.0000445702) | m2 none (largest right 0.0762564, smallest large 0.000140137)
+gamma 2.45: pooled none (largest right 0.077668, smallest large 0.0000413446) | shipped none (largest right 0.077668, smallest large 0.0000413446) | m2 none (largest right 0.0762541, smallest large 0.000140136)
+gamma 2.50: pooled none (largest right 0.0776704, smallest large 0.0000383525) | shipped none (largest right 0.0776704, smallest large 0.0000383525) | m2 none (largest right 0.0762519, smallest large 0.000140135)
+gamma 2.55: pooled none (largest right 0.0776727, smallest large 0.000035577) | shipped none (largest right 0.0776727, smallest large 0.000035577) | m2 none (largest right 0.0762496, smallest large 0.000140134)
+gamma 2.60: pooled none (largest right 0.077675, smallest large 0.0000330023) | shipped none (largest right 0.077675, smallest large 0.0000330023) | m2 none (largest right 0.0762473, smallest large 0.000130956)
+gamma 2.65: pooled none (largest right 0.0776773, smallest large 0.0000306139) | shipped none (largest right 0.0776773, smallest large 0.0000306139) | m2 none (largest right 0.0762451, smallest large 0.000121429)
+gamma 2.70: pooled none (largest right 0.0776796, smallest large 0.0000283984) | shipped none (largest right 0.0776796, smallest large 0.0000283984) | m2 none (largest right 0.0762428, smallest large 0.000112594)
+gamma 2.75: pooled none (largest right 0.0776819, smallest large 0.0000263432) | shipped none (largest right 0.0776819, smallest large 0.0000263432) | m2 none (largest right 0.0762405, smallest large 0.000104402)
+gamma 2.80: pooled none (largest right 0.0776842, smallest large 0.0000244368) | shipped none (largest right 0.0776842, smallest large 0.0000244368) | m2 none (largest right 0.0762383, smallest large 0.0000968067)
+gamma 2.85: pooled none (largest right 0.0776865, smallest large 0.0000226683) | shipped none (largest right 0.0776865, smallest large 0.0000226683) | m2 none (largest right 0.076236, smallest large 0.0000897636)
+gamma 2.90: pooled none (largest right 0.0776888, smallest large 0.0000210278) | shipped none (largest right 0.0776888, smallest large 0.0000210278) | m2 none (largest right 0.0762337, smallest large 0.000083233)
+gamma 2.95: pooled none (largest right 0.0776911, smallest large 0.000019506) | shipped none (largest right 0.0776911, smallest large 0.000019506) | m2 none (largest right 0.0762314, smallest large 0.0000771774)
+gamma 3.00: pooled none (largest right 0.0776934, smallest large 0.0000180944) | shipped none (largest right 0.0776934, smallest large 0.0000180944) | m2 none (largest right 0.0762292, smallest large 0.0000715625)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+gamma with a separating set at 0.1: pooled none | shipped none | m2 none
+gamma with a separating set at 0.15: pooled none | shipped none | m2 none
+gamma with a separating set at 0.2: pooled none | shipped none | m2 none
+gamma with a separating set at 0.235: pooled none | shipped none | m2 none
+gamma with a separating set at 0.275: pooled none | shipped none | m2 none
+gamma with a separating set at 0.305: pooled none | shipped none | m2 none
+gamma with a separating set at 0.33: pooled none | shipped none | m2 none
+gamma with a separating set at 0.35: pooled none | shipped none | m2 none
+gamma with a separating set at 0.38: pooled none | shipped none | m2 none
+gamma with a separating set at 0.41: pooled none | shipped none | m2 none
+gamma with a separating set at 0.45: pooled none | shipped none | m2 none
+-- 3. beside the residual: rms <= tau and the candidate --
+tau 0.300: pooled none (4168 right fits refused by the residual) | shipped none (1648 right fits refused by the residual) | m2 none (2520 right fits refused by the residual)
+tau 0.900: pooled none (2 right fits refused by the residual) | shipped none (1 right fits refused by the residual) | m2 none (1 right fits refused by the residual)
+tau with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+tau with a separating set at 0.1: pooled none | shipped none | m2 none
+tau with a separating set at 0.15: pooled 0.755-0.900 | shipped 0.755-0.900 | m2 0.725-0.900
+tau with a separating set at 0.2: pooled none | shipped none | m2 0.735-0.900
+tau with a separating set at 0.235: pooled none | shipped none | m2 none
+tau with a separating set at 0.275: pooled none | shipped none | m2 0.580-0.635
+tau with a separating set at 0.305: pooled none | shipped 0.450-0.520 | m2 none
+tau with a separating set at 0.33: pooled 0.495-0.555 | shipped 0.470-0.555 | m2 0.495-0.735
+tau with a separating set at 0.35: pooled 0.515-0.555 | shipped 0.515-0.555 | m2 0.515-0.845
+tau with a separating set at 0.38: pooled 0.465-0.555 | shipped 0.445-0.555 | m2 0.465-0.715
+tau with a separating set at 0.41: pooled 0.410-0.635 | shipped 0.375-0.635 | m2 0.410-0.670
+tau with a separating set at 0.45: pooled 0.395-0.420 | shipped 0.395-0.675 | m2 0.375-0.420
+-- 4. the near miss over all, 0.1-0.45 (11 scales), pooled: errors = refused right + kept large; then per scale --
+fixed: 391 = 6 + 385 at t 0.0776642; per scale 0.1 0+10, 0.15 0+9, 0.2 0+23, 0.235 0+48, 0.275 1+53, 0.305 2+69, 0.33 3+37, 0.35 0+30, 0.38 0+26, 0.41 0+37, 0.45 0+43
+scaled: threshold t (0.45 / s_fit)^gamma: 391 = 6 + 385 at gamma 0.00 (1 of 61 grid values tie), t 0.0776642; per scale 0.1 0+10, 0.15 0+9, 0.2 0+23, 0.235 0+48, 0.275 1+53, 0.305 2+69, 0.33 3+37, 0.35 0+30, 0.38 0+26, 0.41 0+37, 0.45 0+43
+beside the residual: rms <= tau and the candidate: 98 = 35 + 63 at tau 0.690 (1 of 121 grid values tie), t 0.0776642; per scale 0.1 14+1, 0.15 7+0, 0.2 1+3, 0.235 7+6, 0.275 1+8, 0.305 2+6, 0.33 3+2, 0.35 0+6, 0.38 0+14, 0.41 0+8, 0.45 0+9
+-- 5. small fits kept at each form's near miss, pooled --
+fixed: 1418; e frame px min 0.500054 p10 0.574624 p50 1.37264 p90 4.1394 max 4.99297; target px min 1.15986 p10 2.70785 p50 9.14545 p90 19.9883 max 32.8629
+scaled: threshold t (0.45 / s_fit)^gamma: 1418; e frame px min 0.500054 p10 0.574624 p50 1.37264 p90 4.1394 max 4.99297; target px min 1.15986 p10 2.70785 p50 9.14545 p90 19.9883 max 32.8629
+beside the residual: rms <= tau and the candidate: 832; e frame px min 0.500054 p10 0.545589 p50 0.881269 p90 3.34889 max 4.88213; target px min 1.15986 p10 2.2632 p50 6.29708 p90 14.423 max 30.3353
+-- information only, no part of the criterion --
+(a) beside the residual at tau 0.915431, the largest right RMS: none (largest right 0.0961206, smallest large 0.000140184); near miss 231 = 6 + 225 at t 0.0776642; per scale 0.1 0+8, 0.15 0+2, 0.2 0+10, 0.235 0+29, 0.275 1+26, 0.305 2+21, 0.33 3+25, 0.35 0+17, 0.38 0+21, 0.41 0+29, 0.45 0+37
+
+== M_t: refuse when high ==
+-- the values, pooled --
+0.1 right: min 0.494423 p10 2.11971 p50 4.14048 p90 10.7174 max 12.4222
+0.1 large: min 4.57026 p10 7.40918 p50 16.1532 p90 28.2298 max 44.5105
+0.15 right: min 0.191736 p10 0.833347 p50 6.16452 p90 13.1286 max 14.8715
+0.15 large: min 0.882974 p10 3.83568 p50 9.19305 p90 28.4737 max 28.4737
+0.2 right: min 0.0383759 p10 0.541284 p50 5.20272 p90 14.022 max 16.283
+0.2 large: min 1.42105 p10 3.1873 p50 9.10593 p90 16.3627 max 17.1078
+0.235 right: min 0.0318742 p10 0.413618 p50 7.69476 p90 12.5711 max 13.868
+0.235 large: min 0.577987 p10 1.18865 p50 4.04598 p90 9.50397 max 16.1785
+0.275 right: min 0.00890689 p10 0.203922 p50 6.94106 p90 10.971 max 14.9539
+0.275 large: min 0.410477 p10 0.88226 p50 6.09037 p90 14.5323 max 27.9164
+0.305 right: min 0.020169 p10 0.178332 p50 6.39997 p90 12.4532 max 13.9584
+0.305 large: min 0.627506 p10 1.83394 p50 3.84772 p90 12.2653 max 25.5906
+0.33 right: min 0.00762914 p10 0.129581 p50 5.98741 p90 11.7799 max 12.6303
+0.33 large: min 0.697457 p10 1.91646 p50 4.37573 p90 13.225 max 13.3873
+0.35 right: min 0.00927976 p10 0.114728 p50 5.68571 p90 11.2044 max 11.8708
+0.35 large: min 0.186871 p10 0.601129 p50 3.8091 p90 9.14324 max 12.5704
+0.38 right: min 0.0173713 p10 0.162789 p50 5.25811 p90 10.3822 max 10.8363
+0.38 large: min 0.018277 p10 0.315609 p50 0.705901 p90 3.38043 max 7.301
+0.41 right: min 0.0213782 p10 0.156082 p50 4.87617 p90 9.64917 max 10.0292
+0.41 large: min 0.0382073 p10 0.0814769 p50 0.660565 p90 3.56732 max 4.70557
+0.45 right: min 0.00298347 p10 0.138241 p50 4.43692 p90 8.80828 max 9.13816
+0.45 large: min 0.0371188 p10 0.215392 p50 0.667013 p90 1.21007 max 3.43972
+-- 1. fixed: the separating set of t --
+0.1: pooled none (largest right 12.4222, smallest large 4.57026) | shipped none (largest right 12.3118, smallest large 4.57026) | m2 none (largest right 12.4222, smallest large 9.23307)
+0.15: pooled none (largest right 14.8715, smallest large 0.882974) | shipped none (largest right 14.2408, smallest large 3.83568) | m2 none (largest right 14.8715, smallest large 0.882974)
+0.2: pooled none (largest right 16.283, smallest large 1.42105) | shipped none (largest right 16.2094, smallest large 3.1873) | m2 none (largest right 16.283, smallest large 1.42105)
+0.235: pooled none (largest right 13.868, smallest large 0.577987) | shipped none (largest right 13.6987, smallest large 1.18809) | m2 none (largest right 13.868, smallest large 0.577987)
+0.275: pooled none (largest right 14.9539, smallest large 0.410477) | shipped none (largest right 14.8113, smallest large 0.410477) | m2 none (largest right 14.9539, smallest large 1.23327)
+0.305: pooled none (largest right 13.9584, smallest large 0.627506) | shipped none (largest right 13.4113, smallest large 0.627506) | m2 none (largest right 13.9584, smallest large 1.47297)
+0.33: pooled none (largest right 12.6303, smallest large 0.697457) | shipped none (largest right 12.4456, smallest large 0.697457) | m2 none (largest right 12.6303, smallest large 1.91646)
+0.35: pooled none (largest right 11.8708, smallest large 0.186871) | shipped none (largest right 11.6194, smallest large 0.186871) | m2 none (largest right 11.8708, smallest large 2.33137)
+0.38: pooled none (largest right 10.8363, smallest large 0.018277) | shipped none (largest right 10.6792, smallest large 0.018277) | m2 none (largest right 10.8363, smallest large 0.705901)
+0.41: pooled none (largest right 10.0292, smallest large 0.0382073) | shipped none (largest right 9.83848, smallest large 0.0382073) | m2 none (largest right 10.0292, smallest large 0.532166)
+0.45: pooled none (largest right 9.13816, smallest large 0.0371188) | shipped none (largest right 9.01976, smallest large 0.0371188) | m2 none (largest right 9.13816, smallest large 0.215392)
+all, 0.1-0.45 (11 scales): pooled none (largest right 16.283, smallest large 0.018277) | shipped none (largest right 16.2094, smallest large 0.018277) | m2 none (largest right 16.283, smallest large 0.215392)
+-- 2. scaled: threshold t (0.45 / s_fit)^gamma --
+gamma 0.00: pooled none (largest right 16.283, smallest large 0.018277) | shipped none (largest right 16.2094, smallest large 0.018277) | m2 none (largest right 16.283, smallest large 0.215392)
+gamma 0.05: pooled none (largest right 15.6343, smallest large 0.0181451) | shipped none (largest right 15.5636, smallest large 0.0181451) | m2 none (largest right 15.6343, smallest large 0.215685)
+gamma 0.10: pooled none (largest right 15.0115, smallest large 0.0180142) | shipped none (largest right 14.9435, smallest large 0.0180142) | m2 none (largest right 15.0115, smallest large 0.215978)
+gamma 0.15: pooled none (largest right 14.4135, smallest large 0.0178843) | shipped none (largest right 14.3481, smallest large 0.0178843) | m2 none (largest right 14.4135, smallest large 0.216272)
+gamma 0.20: pooled none (largest right 13.8393, smallest large 0.0177552) | shipped none (largest right 13.7765, smallest large 0.0177552) | m2 none (largest right 13.8393, smallest large 0.216566)
+gamma 0.25: pooled none (largest right 13.288, smallest large 0.0176271) | shipped none (largest right 13.2276, smallest large 0.0176271) | m2 none (largest right 13.288, smallest large 0.21686)
+gamma 0.30: pooled none (largest right 12.898, smallest large 0.0174999) | shipped none (largest right 12.7831, smallest large 0.0174999) | m2 none (largest right 12.898, smallest large 0.217155)
+gamma 0.35: pooled none (largest right 12.5839, smallest large 0.0173737) | shipped none (largest right 12.4743, smallest large 0.0173737) | m2 none (largest right 12.5839, smallest large 0.21745)
+gamma 0.40: pooled none (largest right 12.2775, smallest large 0.0172483) | shipped none (largest right 12.173, smallest large 0.0172483) | m2 none (largest right 12.2775, smallest large 0.217746)
+gamma 0.45: pooled none (largest right 11.9786, smallest large 0.0171239) | shipped none (largest right 11.8789, smallest large 0.0171239) | m2 none (largest right 11.9786, smallest large 0.218042)
+gamma 0.50: pooled none (largest right 11.6869, smallest large 0.0170004) | shipped none (largest right 11.5919, smallest large 0.0170004) | m2 none (largest right 11.6869, smallest large 0.218338)
+gamma 0.55: pooled none (largest right 11.4023, smallest large 0.0168777) | shipped none (largest right 11.3119, smallest large 0.0168777) | m2 none (largest right 11.4023, smallest large 0.218635)
+gamma 0.60: pooled none (largest right 11.1247, smallest large 0.0167559) | shipped none (largest right 11.0386, smallest large 0.0167559) | m2 none (largest right 11.1247, smallest large 0.218932)
+gamma 0.65: pooled none (largest right 10.8538, smallest large 0.016635) | shipped none (largest right 10.7719, smallest large 0.016635) | m2 none (largest right 10.8538, smallest large 0.21923)
+gamma 0.70: pooled none (largest right 10.6377, smallest large 0.016515) | shipped none (largest right 10.5117, smallest large 0.016515) | m2 none (largest right 10.6377, smallest large 0.219528)
+gamma 0.75: pooled none (largest right 10.4332, smallest large 0.0163959) | shipped none (largest right 10.2578, smallest large 0.0163959) | m2 none (largest right 10.4332, smallest large 0.219826)
+gamma 0.80: pooled none (largest right 10.2327, smallest large 0.0162776) | shipped none (largest right 10.01, smallest large 0.0162776) | m2 none (largest right 10.2327, smallest large 0.220125)
+gamma 0.85: pooled none (largest right 10.036, smallest large 0.0161601) | shipped none (largest right 9.76813, smallest large 0.0161601) | m2 none (largest right 10.036, smallest large 0.220424)
+gamma 0.90: pooled none (largest right 9.84315, smallest large 0.0160435) | shipped none (largest right 9.53215, smallest large 0.0160435) | m2 none (largest right 9.84315, smallest large 0.220724)
+gamma 0.95: pooled none (largest right 9.65398, smallest large 0.0159278) | shipped none (largest right 9.30187, smallest large 0.0159278) | m2 none (largest right 9.65398, smallest large 0.221024)
+gamma 1.00: pooled none (largest right 9.46844, smallest large 0.0158129) | shipped none (largest right 9.1309, smallest large 0.0158129) | m2 none (largest right 9.46844, smallest large 0.221324)
+gamma 1.05: pooled none (largest right 9.28647, smallest large 0.0156988) | shipped none (largest right 9.02377, smallest large 0.0156988) | m2 none (largest right 9.28647, smallest large 0.221625)
+gamma 1.10: pooled none (largest right 9.14101, smallest large 0.0155855) | shipped none (largest right 9.02396, smallest large 0.0155855) | m2 none (largest right 9.14101, smallest large 0.221926)
+gamma 1.15: pooled none (largest right 9.14114, smallest large 0.0154731) | shipped none (largest right 9.02415, smallest large 0.0154731) | m2 none (largest right 9.14114, smallest large 0.221357)
+gamma 1.20: pooled none (largest right 9.14127, smallest large 0.0153615) | shipped none (largest right 9.02434, smallest large 0.0153615) | m2 none (largest right 9.14127, smallest large 0.208434)
+gamma 1.25: pooled none (largest right 9.14139, smallest large 0.0152506) | shipped none (largest right 9.02453, smallest large 0.0152506) | m2 none (largest right 9.14139, smallest large 0.196266)
+gamma 1.30: pooled none (largest right 9.14152, smallest large 0.0151406) | shipped none (largest right 9.02473, smallest large 0.0151406) | m2 none (largest right 9.14152, smallest large 0.184808)
+gamma 1.35: pooled none (largest right 9.14165, smallest large 0.0150314) | shipped none (largest right 9.02492, smallest large 0.0150314) | m2 none (largest right 9.14165, smallest large 0.174019)
+gamma 1.40: pooled none (largest right 9.14178, smallest large 0.0149229) | shipped none (largest right 9.02511, smallest large 0.0149229) | m2 none (largest right 9.14178, smallest large 0.16386)
+gamma 1.45: pooled none (largest right 9.14191, smallest large 0.0148152) | shipped none (largest right 9.0253, smallest large 0.0148152) | m2 none (largest right 9.14191, smallest large 0.154294)
+gamma 1.50: pooled none (largest right 9.14204, smallest large 0.0147084) | shipped none (largest right 9.02549, smallest large 0.0147084) | m2 none (largest right 9.14204, smallest large 0.145286)
+gamma 1.55: pooled none (largest right 9.14217, smallest large 0.0146022) | shipped none (largest right 9.02568, smallest large 0.0146022) | m2 none (largest right 9.14217, smallest large 0.136804)
+gamma 1.60: pooled none (largest right 9.1423, smallest large 0.0144969) | shipped none (largest right 9.02587, smallest large 0.0144969) | m2 none (largest right 9.1423, smallest large 0.128818)
+gamma 1.65: pooled none (largest right 9.14243, smallest large 0.0143923) | shipped none (largest right 9.02606, smallest large 0.0143923) | m2 none (largest right 9.14243, smallest large 0.121297)
+gamma 1.70: pooled none (largest right 9.14256, smallest large 0.0142885) | shipped none (largest right 9.02625, smallest large 0.0142885) | m2 none (largest right 9.14256, smallest large 0.114216)
+gamma 1.75: pooled none (largest right 9.14269, smallest large 0.0141854) | shipped none (largest right 9.02645, smallest large 0.0141854) | m2 none (largest right 9.14269, smallest large 0.107548)
+gamma 1.80: pooled none (largest right 9.14282, smallest large 0.014083) | shipped none (largest right 9.02664, smallest large 0.014083) | m2 none (largest right 9.14282, smallest large 0.10127)
+gamma 1.85: pooled none (largest right 9.14295, smallest large 0.0139814) | shipped none (largest right 9.02683, smallest large 0.0139814) | m2 none (largest right 9.14295, smallest large 0.0953576)
+gamma 1.90: pooled none (largest right 9.14308, smallest large 0.0138805) | shipped none (largest right 9.02702, smallest large 0.0138805) | m2 none (largest right 9.14308, smallest large 0.0897906)
+gamma 1.95: pooled none (largest right 9.14321, smallest large 0.0137804) | shipped none (largest right 9.02721, smallest large 0.0137804) | m2 none (largest right 9.14321, smallest large 0.0845487)
+gamma 2.00: pooled none (largest right 9.14334, smallest large 0.013681) | shipped none (largest right 9.0274, smallest large 0.013681) | m2 none (largest right 9.14334, smallest large 0.0796128)
+gamma 2.05: pooled none (largest right 9.14347, smallest large 0.0135823) | shipped none (largest right 9.02759, smallest large 0.0135823) | m2 none (largest right 9.14347, smallest large 0.074965)
+gamma 2.10: pooled none (largest right 9.1436, smallest large 0.0134843) | shipped none (largest right 9.02778, smallest large 0.0134843) | m2 none (largest right 9.1436, smallest large 0.0705886)
+gamma 2.15: pooled none (largest right 9.14372, smallest large 0.013387) | shipped none (largest right 9.02797, smallest large 0.013387) | m2 none (largest right 9.14372, smallest large 0.0664677)
+gamma 2.20: pooled none (largest right 9.14385, smallest large 0.0132904) | shipped none (largest right 9.02817, smallest large 0.0132904) | m2 none (largest right 9.14385, smallest large 0.0625873)
+gamma 2.25: pooled none (largest right 9.14398, smallest large 0.0131945) | shipped none (largest right 9.02836, smallest large 0.0131945) | m2 none (largest right 9.14398, smallest large 0.0589335)
+gamma 2.30: pooled none (largest right 9.14411, smallest large 0.0130993) | shipped none (largest right 9.02855, smallest large 0.0130993) | m2 none (largest right 9.14411, smallest large 0.055493)
+gamma 2.35: pooled none (largest right 9.14424, smallest large 0.0130048) | shipped none (largest right 9.02874, smallest large 0.0130048) | m2 none (largest right 9.14424, smallest large 0.0522533)
+gamma 2.40: pooled none (largest right 9.14437, smallest large 0.012911) | shipped none (largest right 9.02893, smallest large 0.012911) | m2 none (largest right 9.14437, smallest large 0.0492028)
+gamma 2.45: pooled none (largest right 9.1445, smallest large 0.0128178) | shipped none (largest right 9.02912, smallest large 0.0128178) | m2 none (largest right 9.1445, smallest large 0.0463303)
+gamma 2.50: pooled none (largest right 9.14463, smallest large 0.0127254) | shipped none (largest right 9.02931, smallest large 0.0127254) | m2 none (largest right 9.14463, smallest large 0.0436256)
+gamma 2.55: pooled none (largest right 9.14476, smallest large 0.0126336) | shipped none (largest right 9.0295, smallest large 0.0126336) | m2 none (largest right 9.14476, smallest large 0.0410788)
+gamma 2.60: pooled none (largest right 9.14489, smallest large 0.0125424) | shipped none (largest right 9.0297, smallest large 0.0125424) | m2 none (largest right 9.14489, smallest large 0.0386806)
+gamma 2.65: pooled none (largest right 9.14502, smallest large 0.0124519) | shipped none (largest right 9.02989, smallest large 0.0124519) | m2 none (largest right 9.14502, smallest large 0.0364224)
+gamma 2.70: pooled none (largest right 9.14515, smallest large 0.0123621) | shipped none (largest right 9.03008, smallest large 0.0123621) | m2 none (largest right 9.14515, smallest large 0.0342961)
+gamma 2.75: pooled none (largest right 9.14528, smallest large 0.0122729) | shipped none (largest right 9.03027, smallest large 0.0122729) | m2 none (largest right 9.14528, smallest large 0.0322939)
+gamma 2.80: pooled none (largest right 9.14541, smallest large 0.0121843) | shipped none (largest right 9.03046, smallest large 0.0121843) | m2 none (largest right 9.14541, smallest large 0.0304086)
+gamma 2.85: pooled none (largest right 9.14554, smallest large 0.0120964) | shipped none (largest right 9.03065, smallest large 0.0120964) | m2 none (largest right 9.14554, smallest large 0.0286334)
+gamma 2.90: pooled none (largest right 9.14567, smallest large 0.0120092) | shipped none (largest right 9.03084, smallest large 0.0120092) | m2 none (largest right 9.14567, smallest large 0.0269618)
+gamma 2.95: pooled none (largest right 9.1458, smallest large 0.0119225) | shipped none (largest right 9.03103, smallest large 0.0119225) | m2 none (largest right 9.1458, smallest large 0.0253877)
+gamma 3.00: pooled none (largest right 9.14593, smallest large 0.0118365) | shipped none (largest right 9.03123, smallest large 0.0118365) | m2 none (largest right 9.14593, smallest large 0.0239056)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+gamma with a separating set at 0.1: pooled none | shipped none | m2 none
+gamma with a separating set at 0.15: pooled none | shipped none | m2 none
+gamma with a separating set at 0.2: pooled none | shipped none | m2 none
+gamma with a separating set at 0.235: pooled none | shipped none | m2 none
+gamma with a separating set at 0.275: pooled none | shipped none | m2 none
+gamma with a separating set at 0.305: pooled none | shipped none | m2 none
+gamma with a separating set at 0.33: pooled none | shipped none | m2 none
+gamma with a separating set at 0.35: pooled none | shipped none | m2 none
+gamma with a separating set at 0.38: pooled none | shipped none | m2 none
+gamma with a separating set at 0.41: pooled none | shipped none | m2 none
+gamma with a separating set at 0.45: pooled none | shipped none | m2 none
+-- 3. beside the residual: rms <= tau and the candidate --
+tau 0.300: pooled none (4168 right fits refused by the residual) | shipped none (1648 right fits refused by the residual) | m2 none (2520 right fits refused by the residual)
+tau 0.900: pooled none (2 right fits refused by the residual) | shipped none (1 right fits refused by the residual) | m2 none (1 right fits refused by the residual)
+tau with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+tau with a separating set at 0.1: pooled none | shipped none | m2 none
+tau with a separating set at 0.15: pooled 0.755-0.900 | shipped 0.755-0.900 | m2 0.725-0.900
+tau with a separating set at 0.2: pooled none | shipped none | m2 none
+tau with a separating set at 0.235: pooled none | shipped none | m2 none
+tau with a separating set at 0.275: pooled none | shipped none | m2 0.580-0.635
+tau with a separating set at 0.305: pooled none | shipped 0.450-0.520 | m2 none
+tau with a separating set at 0.33: pooled 0.495-0.555 | shipped 0.470-0.555 | m2 0.495-0.735
+tau with a separating set at 0.35: pooled 0.515-0.555 | shipped 0.515-0.555 | m2 0.515-0.845
+tau with a separating set at 0.38: pooled 0.465-0.505 | shipped 0.445-0.555 | m2 0.465-0.505
+tau with a separating set at 0.41: pooled 0.410-0.635 | shipped 0.375-0.635 | m2 0.410-0.670
+tau with a separating set at 0.45: pooled 0.395-0.420 | shipped 0.395-0.675 | m2 0.375-0.420
+-- 4. the near miss over all, 0.1-0.45 (11 scales), pooled: errors = refused right + kept large; then per scale --
+fixed: 398 = 2 + 396 at t 16.0932; per scale 0.1 0+6, 0.15 0+9, 0.2 2+22, 0.235 0+48, 0.275 0+56, 0.305 0+66, 0.33 0+37, 0.35 0+31, 0.38 0+29, 0.41 0+42, 0.45 0+50
+scaled: threshold t (0.45 / s_fit)^gamma: 396 = 0 + 396 at gamma 0.15 (3 of 61 grid values tie), t 14.4135; per scale 0.1 0+7, 0.15 0+9, 0.2 0+23, 0.235 0+48, 0.275 0+55, 0.305 0+65, 0.33 0+37, 0.35 0+31, 0.38 0+29, 0.41 0+42, 0.45 0+50
+beside the residual: rms <= tau and the candidate: 100 = 29 + 71 at tau 0.690 (1 of 121 grid values tie), t 16.283; per scale 0.1 14+0, 0.15 7+0, 0.2 1+4, 0.235 7+7, 0.275 0+10, 0.305 0+6, 0.33 0+2, 0.35 0+6, 0.38 0+15, 0.41 0+8, 0.45 0+13
+-- 5. small fits kept at each form's near miss, pooled --
+fixed: 1397; e frame px min 0.500054 p10 0.574131 p50 1.36162 p90 4.15778 max 4.99297; target px min 1.15986 p10 2.70596 p50 9.08677 p90 19.8743 max 39.2982
+scaled: threshold t (0.45 / s_fit)^gamma: 1404; e frame px min 0.500054 p10 0.574624 p50 1.37264 p90 4.14858 max 4.99297; target px min 1.15986 p10 2.70785 p50 9.11942 p90 19.9125 max 39.2982
+beside the residual: rms <= tau and the candidate: 828; e frame px min 0.500054 p10 0.545269 p50 0.872491 p90 3.35506 max 4.88213; target px min 1.15986 p10 2.26314 p50 6.27334 p90 14.3545 max 30.3353
+-- information only, no part of the criterion --
+(a) beside the residual at tau 0.915431, the largest right RMS: none (largest right 16.283, smallest large 0.018277); near miss 239 = 0 + 239 at t 16.283; per scale 0.1 0+6, 0.15 0+3, 0.2 0+10, 0.235 0+30, 0.275 0+29, 0.305 0+18, 0.33 0+25, 0.35 0+17, 0.38 0+23, 0.41 0+34, 0.45 0+44
+
+== A_in: refuse when low ==
+-- the values, pooled --
+0.1 right: min 0.44223 p10 0.474372 p50 0.638627 p90 0.757503 max 0.811668
+0.1 large: min 0.260984 p10 0.280014 p50 0.448627 p90 0.603609 max 0.708337
+0.15 right: min 0.583184 p10 0.685357 p50 0.72807 p90 0.786 max 0.857754
+0.15 large: min 0.331136 p10 0.387061 p50 0.52272 p90 0.690622 max 0.690622
+0.2 right: min 0.700421 p10 0.74147 p50 0.811646 p90 0.856057 max 0.928037
+0.2 large: min 0.217025 p10 0.434738 p50 0.617599 p90 0.823407 max 0.882632
+0.235 right: min 0.724346 p10 0.772437 p50 0.832197 p90 0.887835 max 0.940406
+0.235 large: min 0.556301 p10 0.582432 p50 0.713342 p90 0.792523 max 0.836601
+0.275 right: min 0.770893 p10 0.793118 p50 0.848481 p90 0.908705 max 0.951293
+0.275 large: min 0.528879 p10 0.586631 p50 0.69992 p90 0.827811 max 0.930882
+0.305 right: min 0.787756 p10 0.805931 p50 0.861916 p90 0.91514 max 0.963098
+0.305 large: min 0.416631 p10 0.574442 p50 0.725874 p90 0.818255 max 0.865108
+0.33 right: min 0.80882 p10 0.825601 p50 0.868752 p90 0.920631 max 0.965144
+0.33 large: min 0.56469 p10 0.589961 p50 0.719252 p90 0.852489 max 0.876489
+0.35 right: min 0.823972 p10 0.838635 p50 0.88015 p90 0.925006 max 0.973893
+0.35 large: min 0.587013 p10 0.664912 p50 0.789549 p90 0.86113 max 0.883761
+0.38 right: min 0.840263 p10 0.853335 p50 0.889298 p90 0.93024 max 0.964796
+0.38 large: min 0.623783 p10 0.65549 p50 0.769972 p90 0.814531 max 0.817562
+0.41 right: min 0.84107 p10 0.869596 p50 0.89617 p90 0.926607 max 0.96795
+0.41 large: min 0.556386 p10 0.631914 p50 0.761691 p90 0.802194 max 0.814107
+0.45 right: min 0.838741 p10 0.886037 p50 0.906803 p90 0.928286 max 0.966138
+0.45 large: min 0.526808 p10 0.705897 p50 0.776981 p90 0.829487 max 0.84804
+-- 1. fixed: the separating set of t --
+0.1: pooled none (smallest right 0.44223, largest large 0.708337) | shipped none (smallest right 0.44223, largest large 0.708337) | m2 none (smallest right 0.576893, largest large 0.603609)
+0.15: pooled none (smallest right 0.583184, largest large 0.690622) | shipped none (smallest right 0.583184, largest large 0.690622) | m2 (0.605192, 0.613727]
+0.2: pooled none (smallest right 0.700421, largest large 0.882632) | shipped none (smallest right 0.719934, largest large 0.882632) | m2 none (smallest right 0.700421, largest large 0.837631)
+0.235: pooled none (smallest right 0.724346, largest large 0.836601) | shipped none (smallest right 0.790487, largest large 0.792523) | m2 none (smallest right 0.724346, largest large 0.836601)
+0.275: pooled none (smallest right 0.770893, largest large 0.930882) | shipped none (smallest right 0.800805, largest large 0.930882) | m2 none (smallest right 0.770893, largest large 0.885879)
+0.305: pooled none (smallest right 0.787756, largest large 0.865108) | shipped none (smallest right 0.816337, largest large 0.865108) | m2 none (smallest right 0.787756, largest large 0.822114)
+0.33: pooled none (smallest right 0.80882, largest large 0.876489) | shipped none (smallest right 0.809552, largest large 0.876489) | m2 (0.740395, 0.80882]
+0.35: pooled none (smallest right 0.823972, largest large 0.883761) | shipped none (smallest right 0.830048, largest large 0.883761) | m2 (0.746411, 0.823972]
+0.38: pooled (0.817562, 0.840263] | shipped (0.817562, 0.849795] | m2 (0.814531, 0.840263]
+0.41: pooled (0.814107, 0.84107] | shipped (0.814107, 0.84107] | m2 (0.798238, 0.854613]
+0.45: pooled none (smallest right 0.838741, largest large 0.84804) | shipped none (smallest right 0.838741, largest large 0.839334) | m2 (0.84804, 0.877439]
+all, 0.1-0.45 (11 scales): pooled none (smallest right 0.44223, largest large 0.930882) | shipped none (smallest right 0.44223, largest large 0.930882) | m2 none (smallest right 0.576893, largest large 0.885879)
+-- 2. scaled: threshold t (0.45 / s_fit)^gamma --
+gamma 0.00: pooled none (smallest right 0.44223, largest large 0.930882) | shipped none (smallest right 0.44223, largest large 0.930882) | m2 none (smallest right 0.576893, largest large 0.885879)
+gamma 0.05: pooled none (smallest right 0.410378, largest large 0.911148) | shipped none (smallest right 0.410378, largest large 0.911148) | m2 none (smallest right 0.535411, largest large 0.866936)
+gamma 0.10: pooled none (smallest right 0.380819, largest large 0.891831) | shipped none (smallest right 0.380819, largest large 0.891831) | m2 none (smallest right 0.496912, largest large 0.850772)
+gamma 0.15: pooled none (smallest right 0.353389, largest large 0.872924) | shipped none (smallest right 0.353389, largest large 0.872924) | m2 none (smallest right 0.461181, largest large 0.852142)
+gamma 0.20: pooled none (smallest right 0.327936, largest large 0.854418) | shipped none (smallest right 0.327936, largest large 0.854418) | m2 none (smallest right 0.42802, largest large 0.853514)
+gamma 0.25: pooled none (smallest right 0.304315, largest large 0.854888) | shipped none (smallest right 0.304315, largest large 0.848178) | m2 none (smallest right 0.397243, largest large 0.854888)
+gamma 0.30: pooled none (smallest right 0.282396, largest large 0.856264) | shipped none (smallest right 0.282396, largest large 0.849958) | m2 none (smallest right 0.368679, largest large 0.856264)
+gamma 0.35: pooled none (smallest right 0.262056, largest large 0.857643) | shipped none (smallest right 0.262056, largest large 0.851742) | m2 none (smallest right 0.342169, largest large 0.857643)
+gamma 0.40: pooled none (smallest right 0.243181, largest large 0.859023) | shipped none (smallest right 0.243181, largest large 0.85353) | m2 none (smallest right 0.317565, largest large 0.859023)
+gamma 0.45: pooled none (smallest right 0.225665, largest large 0.860406) | shipped none (smallest right 0.225665, largest large 0.855321) | m2 none (smallest right 0.294731, largest large 0.860406)
+gamma 0.50: pooled none (smallest right 0.209411, largest large 0.861792) | shipped none (smallest right 0.209411, largest large 0.857116) | m2 none (smallest right 0.273538, largest large 0.861792)
+gamma 0.55: pooled none (smallest right 0.194327, largest large 0.863179) | shipped none (smallest right 0.194327, largest large 0.858915) | m2 none (smallest right 0.253869, largest large 0.863179)
+gamma 0.60: pooled none (smallest right 0.18033, largest large 0.864569) | shipped none (smallest right 0.18033, largest large 0.860717) | m2 none (smallest right 0.235614, largest large 0.864569)
+gamma 0.65: pooled none (smallest right 0.167342, largest large 0.865961) | shipped none (smallest right 0.167342, largest large 0.862524) | m2 none (smallest right 0.218673, largest large 0.865961)
+gamma 0.70: pooled none (smallest right 0.155288, largest large 0.867355) | shipped none (smallest right 0.155288, largest large 0.864334) | m2 none (smallest right 0.202949, largest large 0.867355)
+gamma 0.75: pooled none (smallest right 0.144103, largest large 0.868751) | shipped none (smallest right 0.144103, largest large 0.866148) | m2 none (smallest right 0.188356, largest large 0.868751)
+gamma 0.80: pooled none (smallest right 0.133724, largest large 0.87015) | shipped none (smallest right 0.133724, largest large 0.867966) | m2 none (smallest right 0.174812, largest large 0.87015)
+gamma 0.85: pooled none (smallest right 0.124092, largest large 0.871551) | shipped none (smallest right 0.124092, largest large 0.869787) | m2 none (smallest right 0.162242, largest large 0.871551)
+gamma 0.90: pooled none (smallest right 0.115154, largest large 0.872954) | shipped none (smallest right 0.115154, largest large 0.871613) | m2 none (smallest right 0.150576, largest large 0.872954)
+gamma 0.95: pooled none (smallest right 0.10686, largest large 0.874359) | shipped none (smallest right 0.10686, largest large 0.873442) | m2 none (smallest right 0.139749, largest large 0.874359)
+gamma 1.00: pooled none (smallest right 0.0991629, largest large 0.875767) | shipped none (smallest right 0.0991629, largest large 0.875275) | m2 none (smallest right 0.1297, largest large 0.875767)
+gamma 1.05: pooled none (smallest right 0.0920204, largest large 0.877177) | shipped none (smallest right 0.0920204, largest large 0.877112) | m2 none (smallest right 0.120374, largest large 0.877177)
+gamma 1.10: pooled none (smallest right 0.0853924, largest large 0.878953) | shipped none (smallest right 0.0853924, largest large 0.878953) | m2 none (smallest right 0.111718, largest large 0.878589)
+gamma 1.15: pooled none (smallest right 0.0792418, largest large 0.880797) | shipped none (smallest right 0.0792418, largest large 0.880797) | m2 none (smallest right 0.103685, largest large 0.880003)
+gamma 1.20: pooled none (smallest right 0.0735342, largest large 0.882646) | shipped none (smallest right 0.0735342, largest large 0.882646) | m2 none (smallest right 0.0962297, largest large 0.88142)
+gamma 1.25: pooled none (smallest right 0.0682377, largest large 0.884498) | shipped none (smallest right 0.0682377, largest large 0.884498) | m2 none (smallest right 0.0893102, largest large 0.882839)
+gamma 1.30: pooled none (smallest right 0.0633227, largest large 0.886354) | shipped none (smallest right 0.0633227, largest large 0.886354) | m2 none (smallest right 0.0828883, largest large 0.88426)
+gamma 1.35: pooled none (smallest right 0.0587617, largest large 0.888214) | shipped none (smallest right 0.0587617, largest large 0.888214) | m2 none (smallest right 0.0769282, largest large 0.885684)
+gamma 1.40: pooled none (smallest right 0.0545292, largest large 0.890079) | shipped none (smallest right 0.0545292, largest large 0.890079) | m2 none (smallest right 0.0713967, largest large 0.88711)
+gamma 1.45: pooled none (smallest right 0.0506016, largest large 0.891947) | shipped none (smallest right 0.0506016, largest large 0.891947) | m2 none (smallest right 0.0662629, largest large 0.888538)
+gamma 1.50: pooled none (smallest right 0.0469569, largest large 0.893818) | shipped none (smallest right 0.0469569, largest large 0.893818) | m2 none (smallest right 0.0614982, largest large 0.889969)
+gamma 1.55: pooled none (smallest right 0.0435747, largest large 0.895694) | shipped none (smallest right 0.0435747, largest large 0.895694) | m2 none (smallest right 0.0570762, largest large 0.891401)
+gamma 1.60: pooled none (smallest right 0.0404361, largest large 0.897574) | shipped none (smallest right 0.0404361, largest large 0.897574) | m2 none (smallest right 0.0529721, largest large 0.892836)
+gamma 1.65: pooled none (smallest right 0.0375236, largest large 0.899458) | shipped none (smallest right 0.0375236, largest large 0.899458) | m2 none (smallest right 0.0491631, largest large 0.894274)
+gamma 1.70: pooled none (smallest right 0.0348209, largest large 0.901345) | shipped none (smallest right 0.0348209, largest large 0.901345) | m2 none (smallest right 0.045628, largest large 0.895714)
+gamma 1.75: pooled none (smallest right 0.0323128, largest large 0.903237) | shipped none (smallest right 0.0323128, largest large 0.903237) | m2 none (smallest right 0.0423471, largest large 0.897156)
+gamma 1.80: pooled none (smallest right 0.0299854, largest large 0.905133) | shipped none (smallest right 0.0299854, largest large 0.905133) | m2 none (smallest right 0.0393021, largest large 0.8986)
+gamma 1.85: pooled none (smallest right 0.0278256, largest large 0.907032) | shipped none (smallest right 0.0278256, largest large 0.907032) | m2 none (smallest right 0.0364761, largest large 0.900047)
+gamma 1.90: pooled none (smallest right 0.0258214, largest large 0.908936) | shipped none (smallest right 0.0258214, largest large 0.908936) | m2 none (smallest right 0.0338533, largest large 0.901496)
+gamma 1.95: pooled none (smallest right 0.0239615, largest large 0.910843) | shipped none (smallest right 0.0239615, largest large 0.910843) | m2 none (smallest right 0.031419, largest large 0.902947)
+gamma 2.00: pooled none (smallest right 0.0222356, largest large 0.912755) | shipped none (smallest right 0.0222356, largest large 0.912755) | m2 none (smallest right 0.0291598, largest large 0.904401)
+gamma 2.05: pooled none (smallest right 0.0206341, largest large 0.91467) | shipped none (smallest right 0.0206341, largest large 0.91467) | m2 none (smallest right 0.0270631, largest large 0.905857)
+gamma 2.10: pooled none (smallest right 0.0191478, largest large 0.91659) | shipped none (smallest right 0.0191478, largest large 0.91659) | m2 none (smallest right 0.0251171, largest large 0.907315)
+gamma 2.15: pooled none (smallest right 0.0177687, largest large 0.918514) | shipped none (smallest right 0.0177687, largest large 0.918514) | m2 none (smallest right 0.023311, largest large 0.908776)
+gamma 2.20: pooled none (smallest right 0.0164888, largest large 0.920441) | shipped none (smallest right 0.0164888, largest large 0.920441) | m2 none (smallest right 0.0216349, largest large 0.910239)
+gamma 2.25: pooled none (smallest right 0.0153012, largest large 0.922373) | shipped none (smallest right 0.0153012, largest large 0.922373) | m2 none (smallest right 0.0200792, largest large 0.911704)
+gamma 2.30: pooled none (smallest right 0.0141991, largest large 0.924309) | shipped none (smallest right 0.0141991, largest large 0.924309) | m2 none (smallest right 0.0186354, largest large 0.913172)
+gamma 2.35: pooled none (smallest right 0.0131763, largest large 0.926249) | shipped none (smallest right 0.0131763, largest large 0.926249) | m2 none (smallest right 0.0172954, largest large 0.914642)
+gamma 2.40: pooled none (smallest right 0.0122273, largest large 0.928192) | shipped none (smallest right 0.0122273, largest large 0.928192) | m2 none (smallest right 0.0160518, largest large 0.916115)
+gamma 2.45: pooled none (smallest right 0.0113466, largest large 0.93014) | shipped none (smallest right 0.0113466, largest large 0.93014) | m2 none (smallest right 0.0148976, largest large 0.917589)
+gamma 2.50: pooled none (smallest right 0.0105293, largest large 0.932093) | shipped none (smallest right 0.0105293, largest large 0.932093) | m2 none (smallest right 0.0138263, largest large 0.919067)
+gamma 2.55: pooled none (smallest right 0.00977091, largest large 0.934049) | shipped none (smallest right 0.00977091, largest large 0.934049) | m2 none (smallest right 0.0128322, largest large 0.920546)
+gamma 2.60: pooled none (smallest right 0.00906713, largest large 0.936009) | shipped none (smallest right 0.00906713, largest large 0.936009) | m2 none (smallest right 0.0119095, largest large 0.922028)
+gamma 2.65: pooled none (smallest right 0.00841405, largest large 0.937973) | shipped none (smallest right 0.00841405, largest large 0.937973) | m2 none (smallest right 0.0110531, largest large 0.923513)
+gamma 2.70: pooled none (smallest right 0.007808, largest large 0.939942) | shipped none (smallest right 0.007808, largest large 0.939942) | m2 none (smallest right 0.0102583, largest large 0.925)
+gamma 2.75: pooled none (smallest right 0.00724561, largest large 0.941914) | shipped none (smallest right 0.00724561, largest large 0.941914) | m2 none (smallest right 0.0095207, largest large 0.926489)
+gamma 2.80: pooled none (smallest right 0.00672373, largest large 0.943891) | shipped none (smallest right 0.00672373, largest large 0.943891) | m2 none (smallest right 0.00883611, largest large 0.92798)
+gamma 2.85: pooled none (smallest right 0.00623943, largest large 0.945872) | shipped none (smallest right 0.00623943, largest large 0.945872) | m2 none (smallest right 0.00820074, largest large 0.929474)
+gamma 2.90: pooled none (smallest right 0.00579002, largest large 0.947857) | shipped none (smallest right 0.00579002, largest large 0.947857) | m2 none (smallest right 0.00761107, largest large 0.930971)
+gamma 2.95: pooled none (smallest right 0.00537298, largest large 0.949846) | shipped none (smallest right 0.00537298, largest large 0.949846) | m2 none (smallest right 0.00706379, largest large 0.932469)
+gamma 3.00: pooled none (smallest right 0.00498597, largest large 0.95184) | shipped none (smallest right 0.00498597, largest large 0.95184) | m2 none (smallest right 0.00655586, largest large 0.933971)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+gamma with a separating set at 0.1: pooled none | shipped none | m2 none
+gamma with a separating set at 0.15: pooled none | shipped none | m2 0.00-3.00
+gamma with a separating set at 0.2: pooled none | shipped none | m2 none
+gamma with a separating set at 0.235: pooled none | shipped 0.10-0.60 | m2 none
+gamma with a separating set at 0.275: pooled none | shipped none | m2 none
+gamma with a separating set at 0.305: pooled none | shipped none | m2 none
+gamma with a separating set at 0.33: pooled none | shipped none | m2 0.00-3.00
+gamma with a separating set at 0.35: pooled none | shipped none | m2 0.00-3.00
+gamma with a separating set at 0.38: pooled 0.00-1.30 | shipped 0.00-1.75 | m2 0.00-3.00
+gamma with a separating set at 0.41: pooled 0.00-1.25 | shipped 0.00-1.25 | m2 0.00-2.95
+gamma with a separating set at 0.45: pooled none | shipped none | m2 0.00-1.10
+-- 3. beside the residual: rms <= tau and the candidate --
+tau 0.300: pooled none (4168 right fits refused by the residual) | shipped none (1648 right fits refused by the residual) | m2 none (2520 right fits refused by the residual)
+tau 0.900: pooled none (2 right fits refused by the residual) | shipped none (1 right fits refused by the residual) | m2 none (1 right fits refused by the residual)
+tau with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+tau with a separating set at 0.1: pooled none | shipped none | m2 none
+tau with a separating set at 0.15: pooled 0.755-0.900 | shipped 0.755-0.900 | m2 0.725-0.900
+tau with a separating set at 0.2: pooled none | shipped none | m2 none
+tau with a separating set at 0.235: pooled none | shipped 0.725-0.835 | m2 none
+tau with a separating set at 0.275: pooled none | shipped none | m2 0.580-0.635
+tau with a separating set at 0.305: pooled none | shipped 0.450-0.715 | m2 0.620-0.650
+tau with a separating set at 0.33: pooled 0.495-0.850 | shipped 0.470-0.850 | m2 0.495-0.900
+tau with a separating set at 0.35: pooled 0.515-0.855 | shipped 0.515-0.855 | m2 0.515-0.900
+tau with a separating set at 0.38: pooled 0.465-0.900 | shipped 0.445-0.900 | m2 0.465-0.900
+tau with a separating set at 0.41: pooled 0.410-0.900 | shipped 0.375-0.900 | m2 0.410-0.900
+tau with a separating set at 0.45: pooled 0.395-0.505 | shipped 0.395-0.840 | m2 0.375-0.900
+-- 4. the near miss over all, 0.1-0.45 (11 scales), pooled: errors = refused right + kept large; then per scale --
+fixed: 334 = 48 + 286 at t 0.668802; per scale 0.1 27+1, 0.15 21+1, 0.2 0+10, 0.235 0+30, 0.275 0+37, 0.305 0+50, 0.33 0+27, 0.35 0+27, 0.38 0+24, 0.41 0+33, 0.45 0+46
+scaled: threshold t (0.45 / s_fit)^gamma: 334 = 48 + 286 at gamma 0.00 (1 of 61 grid values tie), t 0.668802; per scale 0.1 27+1, 0.15 21+1, 0.2 0+10, 0.235 0+30, 0.275 0+37, 0.305 0+50, 0.33 0+27, 0.35 0+27, 0.38 0+24, 0.41 0+33, 0.45 0+46
+beside the residual: rms <= tau and the candidate: 101 = 29 + 72 at tau 0.690 (1 of 121 grid values tie), t 0.49545; per scale 0.1 14+1, 0.15 7+0, 0.2 1+4, 0.235 7+7, 0.275 0+10, 0.305 0+6, 0.33 0+2, 0.35 0+6, 0.38 0+15, 0.41 0+8, 0.45 0+13
+-- 5. small fits kept at each form's near miss, pooled --
+fixed: 967; e frame px min 0.500054 p10 0.559766 p50 1.38044 p90 4.24676 max 4.99297; target px min 1.15986 p10 2.44635 p50 7.44388 p90 17.7512 max 29.9184
+scaled: threshold t (0.45 / s_fit)^gamma: 967; e frame px min 0.500054 p10 0.559766 p50 1.38044 p90 4.24676 max 4.99297; target px min 1.15986 p10 2.44635 p50 7.44388 p90 17.7512 max 29.9184
+beside the residual: rms <= tau and the candidate: 826; e frame px min 0.500054 p10 0.545269 p50 0.874099 p90 3.35506 max 4.88213; target px min 1.15986 p10 2.26314 p50 6.20221 p90 14.2838 max 30.3353
+-- information only, no part of the criterion --
+(a) beside the residual at tau 0.915431, the largest right RMS: none (smallest right 0.44223, largest large 0.930882); near miss 234 = 21 + 213 at t 0.632383; per scale 0.1 17+1, 0.15 4+0, 0.2 0+8, 0.235 0+26, 0.275 0+24, 0.305 0+20, 0.33 0+20, 0.35 0+17, 0.38 0+23, 0.41 0+31, 0.45 0+43
+-- (b) scaled with gamma below 0 --
+gamma -3.00: pooled none (smallest right 0.833751, largest large 64.2303)
+gamma -2.95: pooled none (smallest right 0.833834, largest large 59.5819)
+gamma -2.90: pooled none (smallest right 0.833917, largest large 55.27)
+gamma -2.85: pooled none (smallest right 0.834, largest large 51.2702)
+gamma -2.80: pooled none (smallest right 0.834083, largest large 47.5598)
+gamma -2.75: pooled none (smallest right 0.834166, largest large 44.1179)
+gamma -2.70: pooled none (smallest right 0.834249, largest large 40.9251)
+gamma -2.65: pooled none (smallest right 0.834332, largest large 37.9634)
+gamma -2.60: pooled none (smallest right 0.834415, largest large 35.216)
+gamma -2.55: pooled none (smallest right 0.834498, largest large 32.6674)
+gamma -2.50: pooled none (smallest right 0.834581, largest large 30.3033)
+gamma -2.45: pooled none (smallest right 0.834664, largest large 28.1103)
+gamma -2.40: pooled none (smallest right 0.834747, largest large 26.0759)
+gamma -2.35: pooled none (smallest right 0.83483, largest large 24.1888)
+gamma -2.30: pooled none (smallest right 0.834913, largest large 22.4383)
+gamma -2.25: pooled none (smallest right 0.834996, largest large 20.8144)
+gamma -2.20: pooled none (smallest right 0.835079, largest large 19.3081)
+gamma -2.15: pooled none (smallest right 0.835162, largest large 17.9108)
+gamma -2.10: pooled none (smallest right 0.835245, largest large 16.6146)
+gamma -2.05: pooled none (smallest right 0.835328, largest large 15.4122)
+gamma -2.00: pooled none (smallest right 0.835411, largest large 14.2968)
+gamma -1.95: pooled none (smallest right 0.835494, largest large 13.2622)
+gamma -1.90: pooled none (smallest right 0.835577, largest large 12.3024)
+gamma -1.85: pooled none (smallest right 0.83566, largest large 11.4121)
+gamma -1.80: pooled none (smallest right 0.835743, largest large 10.5862)
+gamma -1.75: pooled none (smallest right 0.835826, largest large 9.82007)
+gamma -1.70: pooled none (smallest right 0.83591, largest large 9.1094)
+gamma -1.65: pooled none (smallest right 0.835993, largest large 8.45016)
+gamma -1.60: pooled none (smallest right 0.836076, largest large 7.83862)
+gamma -1.55: pooled none (smallest right 0.836159, largest large 7.27135)
+gamma -1.50: pooled none (smallest right 0.836242, largest large 6.74512)
+gamma -1.45: pooled none (smallest right 0.836325, largest large 6.25698)
+gamma -1.40: pooled none (smallest right 0.836409, largest large 5.80417)
+gamma -1.35: pooled none (smallest right 0.836492, largest large 5.38412)
+gamma -1.30: pooled none (smallest right 0.836575, largest large 4.99447)
+gamma -1.25: pooled none (smallest right 0.836658, largest large 4.63303)
+gamma -1.20: pooled none (smallest right 0.836741, largest large 4.29774)
+gamma -1.15: pooled none (smallest right 0.836825, largest large 3.98671)
+gamma -1.10: pooled none (smallest right 0.836908, largest large 3.69819)
+gamma -1.05: pooled none (smallest right 0.836991, largest large 3.43056)
+gamma -1.00: pooled none (smallest right 0.837074, largest large 3.18229)
+gamma -0.95: pooled none (smallest right 0.837157, largest large 2.95199)
+gamma -0.90: pooled none (smallest right 0.837241, largest large 2.73836)
+gamma -0.85: pooled none (smallest right 0.837324, largest large 2.54018)
+gamma -0.80: pooled none (smallest right 0.837407, largest large 2.35635)
+gamma -0.75: pooled none (smallest right 0.837491, largest large 2.18582)
+gamma -0.70: pooled none (smallest right 0.837574, largest large 2.02764)
+gamma -0.65: pooled none (smallest right 0.837657, largest large 1.8809)
+gamma -0.60: pooled none (smallest right 0.83774, largest large 1.74478)
+gamma -0.55: pooled none (smallest right 0.837824, largest large 1.61851)
+gamma -0.50: pooled none (smallest right 0.837907, largest large 1.50138)
+gamma -0.45: pooled none (smallest right 0.83799, largest large 1.39272)
+gamma -0.40: pooled none (smallest right 0.804208, largest large 1.29193)
+gamma -0.35: pooled none (smallest right 0.746283, largest large 1.19844)
+gamma -0.30: pooled none (smallest right 0.69253, largest large 1.11171)
+gamma -0.25: pooled none (smallest right 0.642648, largest large 1.06142)
+gamma -0.20: pooled none (smallest right 0.59636, largest large 1.02298)
+gamma -0.15: pooled none (smallest right 0.553406, largest large 0.992689)
+gamma -0.10: pooled none (smallest right 0.513545, largest large 0.971644)
+gamma -0.05: pooled none (smallest right 0.476556, largest large 0.951045)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none
+gamma with a separating set at 0.1: pooled none
+gamma with a separating set at 0.15: pooled none
+gamma with a separating set at 0.2: pooled none
+gamma with a separating set at 0.235: pooled none
+gamma with a separating set at 0.275: pooled none
+gamma with a separating set at 0.305: pooled none
+gamma with a separating set at 0.33: pooled none
+gamma with a separating set at 0.35: pooled none
+gamma with a separating set at 0.38: pooled -1.85--0.05
+gamma with a separating set at 0.41: pooled -3.00--0.05
+gamma with a separating set at 0.45: pooled -3.00--0.40
+(b) near miss 108 = 29 + 79 at gamma -0.25 (1 of 60 grid values tie), t 0.860451; per scale 0.1 11+2, 0.15 11+1, 0.2 3+7, 0.235 1+16, 0.275 0+19, 0.305 0+17, 0.33 0+8, 0.35 0+9, 0.38 0+0, 0.41 0+0, 0.45 3+0
+
+== A_all: refuse when low ==
+-- the values, pooled --
+0.1 right: min 0.274498 p10 0.283788 p50 0.315491 p90 0.349722 max 0.379361
+0.1 large: min -0.0756738 p10 -0.07237 p50 0.0648377 p90 0.138482 max 0.161124
+0.15 right: min 0.439841 p10 0.479277 p50 0.51832 p90 0.538995 max 0.551619
+0.15 large: min -0.0375453 p10 -0.0229813 p50 0.0261577 p90 0.0868647 max 0.0868647
+0.2 right: min 0.535988 p10 0.58061 p50 0.605784 p90 0.639415 max 0.668784
+0.2 large: min -0.0582406 p10 -0.00897687 p50 0.060888 p90 0.198879 max 0.241254
+0.235 right: min 0.581526 p10 0.638686 p50 0.665514 p90 0.708197 max 0.7232
+0.235 large: min -0.0249082 p10 0.000487555 p50 0.0504575 p90 0.247696 max 0.330377
+0.275 right: min 0.678709 p10 0.707291 p50 0.73081 p90 0.765224 max 0.769997
+0.275 large: min -0.0096003 p10 0.00705231 p50 0.119559 p90 0.28224 max 0.455646
+0.305 right: min 0.684622 p10 0.746584 p50 0.764616 p90 0.789388 max 0.800065
+0.305 large: min -0.0945716 p10 0.00172146 p50 0.104035 p90 0.184482 max 0.49684
+0.33 right: min 0.733736 p10 0.770047 p50 0.789116 p90 0.820223 max 0.829875
+0.33 large: min 0.0449812 p10 0.0863367 p50 0.161973 p90 0.268982 max 0.524214
+0.35 right: min 0.761539 p10 0.793587 p50 0.805988 p90 0.83561 max 0.846557
+0.35 large: min 0.0446198 p10 0.0821612 p50 0.240843 p90 0.513894 max 0.525801
+0.38 right: min 0.796506 p10 0.826969 p50 0.838951 p90 0.859121 max 0.862955
+0.38 large: min 0.0491923 p10 0.0521525 p50 0.39778 p90 0.536622 max 0.539011
+0.41 right: min 0.782178 p10 0.848871 p50 0.858329 p90 0.880902 max 0.886389
+0.41 large: min -0.0406341 p10 0.0111947 p50 0.351811 p90 0.482282 max 0.528147
+0.45 right: min 0.817426 p10 0.871108 p50 0.879937 p90 0.89899 max 0.90217
+0.45 large: min 0.104471 p10 0.152134 p50 0.362791 p90 0.477767 max 0.553439
+-- 1. fixed: the separating set of t --
+0.1: pooled (0.161124, 0.274498] | shipped (0.161124, 0.274498] | m2 (0.138482, 0.280559]
+0.15: pooled (0.0868647, 0.439841] | shipped (0.0267582, 0.461052] | m2 (0.0868647, 0.439841]
+0.2: pooled (0.241254, 0.535988] | shipped (0.241254, 0.538857] | m2 (0.104513, 0.535988]
+0.235: pooled (0.330377, 0.581526] | shipped (0.330377, 0.615504] | m2 (0.268422, 0.581526]
+0.275: pooled (0.455646, 0.678709] | shipped (0.455646, 0.68798] | m2 (0.292485, 0.678709]
+0.305: pooled (0.49684, 0.684622] | shipped (0.49684, 0.734828] | m2 (0.232518, 0.684622]
+0.33: pooled (0.524214, 0.733736] | shipped (0.524214, 0.77668] | m2 (0.221468, 0.733736]
+0.35: pooled (0.525801, 0.761539] | shipped (0.525801, 0.778484] | m2 (0.240843, 0.761539]
+0.38: pooled (0.539011, 0.796506] | shipped (0.539011, 0.802634] | m2 (0.39778, 0.796506]
+0.41: pooled (0.528147, 0.782178] | shipped (0.528147, 0.857774] | m2 (0.352195, 0.782178]
+0.45: pooled (0.553439, 0.817426] | shipped (0.553439, 0.869967] | m2 (0.401543, 0.817426]
+all, 0.1-0.45 (11 scales): pooled none (smallest right 0.274498, largest large 0.553439) | shipped none (smallest right 0.274498, largest large 0.553439) | m2 none (smallest right 0.280559, largest large 0.401543)
+-- 2. scaled: threshold t (0.45 / s_fit)^gamma --
+gamma 0.00: pooled none (smallest right 0.274498, largest large 0.553439) | shipped none (smallest right 0.274498, largest large 0.553439) | m2 none (smallest right 0.280559, largest large 0.401543)
+gamma 0.05: pooled none (smallest right 0.254758, largest large 0.554048) | shipped none (smallest right 0.254758, largest large 0.554048) | m2 none (smallest right 0.260325, largest large 0.402255)
+gamma 0.10: pooled none (smallest right 0.236438, largest large 0.554657) | shipped none (smallest right 0.236438, largest large 0.554657) | m2 none (smallest right 0.24155, largest large 0.402968)
+gamma 0.15: pooled none (smallest right 0.219435, largest large 0.555267) | shipped none (smallest right 0.219435, largest large 0.555267) | m2 none (smallest right 0.22413, largest large 0.403683)
+gamma 0.20: pooled none (smallest right 0.203655, largest large 0.555878) | shipped none (smallest right 0.203655, largest large 0.555878) | m2 none (smallest right 0.207965, largest large 0.404399)
+gamma 0.25: pooled none (smallest right 0.18901, largest large 0.556489) | shipped none (smallest right 0.18901, largest large 0.556489) | m2 none (smallest right 0.192967, largest large 0.405116)
+gamma 0.30: pooled none (smallest right 0.175417, largest large 0.557101) | shipped none (smallest right 0.175417, largest large 0.557101) | m2 none (smallest right 0.17905, largest large 0.405834)
+gamma 0.35: pooled none (smallest right 0.162803, largest large 0.557714) | shipped none (smallest right 0.162803, largest large 0.557714) | m2 none (smallest right 0.166137, largest large 0.406554)
+gamma 0.40: pooled none (smallest right 0.151095, largest large 0.558327) | shipped none (smallest right 0.151095, largest large 0.558327) | m2 none (smallest right 0.154155, largest large 0.407275)
+gamma 0.45: pooled none (smallest right 0.140229, largest large 0.558942) | shipped none (smallest right 0.140229, largest large 0.558942) | m2 none (smallest right 0.143037, largest large 0.407997)
+gamma 0.50: pooled none (smallest right 0.130145, largest large 0.559556) | shipped none (smallest right 0.130145, largest large 0.559556) | m2 none (smallest right 0.132721, largest large 0.40872)
+gamma 0.55: pooled none (smallest right 0.120786, largest large 0.560172) | shipped none (smallest right 0.120786, largest large 0.560172) | m2 none (smallest right 0.123149, largest large 0.409445)
+gamma 0.60: pooled none (smallest right 0.1121, largest large 0.560788) | shipped none (smallest right 0.1121, largest large 0.560788) | m2 none (smallest right 0.114268, largest large 0.410171)
+gamma 0.65: pooled none (smallest right 0.104039, largest large 0.561405) | shipped none (smallest right 0.104039, largest large 0.561405) | m2 none (smallest right 0.106027, largest large 0.410898)
+gamma 0.70: pooled none (smallest right 0.0965569, largest large 0.562022) | shipped none (smallest right 0.0965569, largest large 0.562022) | m2 none (smallest right 0.09838, largest large 0.411627)
+gamma 0.75: pooled none (smallest right 0.0896133, largest large 0.56264) | shipped none (smallest right 0.0896133, largest large 0.56264) | m2 none (smallest right 0.0912848, largest large 0.412357)
+gamma 0.80: pooled none (smallest right 0.0831689, largest large 0.563259) | shipped none (smallest right 0.0831689, largest large 0.563259) | m2 none (smallest right 0.0847013, largest large 0.413088)
+gamma 0.85: pooled none (smallest right 0.077188, largest large 0.563879) | shipped none (smallest right 0.077188, largest large 0.563879) | m2 none (smallest right 0.0785926, largest large 0.41382)
+gamma 0.90: pooled none (smallest right 0.0716372, largest large 0.564499) | shipped none (smallest right 0.0716372, largest large 0.564499) | m2 none (smallest right 0.0729245, largest large 0.414554)
+gamma 0.95: pooled none (smallest right 0.0664856, largest large 0.56512) | shipped none (smallest right 0.0664856, largest large 0.56512) | m2 none (smallest right 0.0676652, largest large 0.415289)
+gamma 1.00: pooled none (smallest right 0.0617044, largest large 0.565741) | shipped none (smallest right 0.0617044, largest large 0.565741) | m2 none (smallest right 0.0627851, largest large 0.416026)
+gamma 1.05: pooled none (smallest right 0.0572671, largest large 0.566363) | shipped none (smallest right 0.0572671, largest large 0.566363) | m2 none (smallest right 0.058257, largest large 0.416763)
+gamma 1.10: pooled none (smallest right 0.0531489, largest large 0.566986) | shipped none (smallest right 0.0531489, largest large 0.566986) | m2 none (smallest right 0.0540555, largest large 0.417502)
+gamma 1.15: pooled none (smallest right 0.0493268, largest large 0.56761) | shipped none (smallest right 0.0493268, largest large 0.56761) | m2 none (smallest right 0.050157, largest large 0.418243)
+gamma 1.20: pooled none (smallest right 0.0457796, largest large 0.568234) | shipped none (smallest right 0.0457796, largest large 0.568234) | m2 none (smallest right 0.0465397, largest large 0.418984)
+gamma 1.25: pooled none (smallest right 0.0424874, largest large 0.568859) | shipped none (smallest right 0.0424874, largest large 0.568859) | m2 none (smallest right 0.0431832, largest large 0.419727)
+gamma 1.30: pooled none (smallest right 0.0394321, largest large 0.569485) | shipped none (smallest right 0.0394321, largest large 0.569485) | m2 none (smallest right 0.0400688, largest large 0.420471)
+gamma 1.35: pooled none (smallest right 0.0365964, largest large 0.570111) | shipped none (smallest right 0.0365964, largest large 0.570111) | m2 none (smallest right 0.037179, largest large 0.421217)
+gamma 1.40: pooled none (smallest right 0.0339646, largest large 0.570738) | shipped none (smallest right 0.0339646, largest large 0.570738) | m2 none (smallest right 0.0344977, largest large 0.421964)
+gamma 1.45: pooled none (smallest right 0.0315222, largest large 0.571366) | shipped none (smallest right 0.0315222, largest large 0.571366) | m2 none (smallest right 0.0320097, largest large 0.422712)
+gamma 1.50: pooled none (smallest right 0.0292553, largest large 0.571994) | shipped none (smallest right 0.0292553, largest large 0.571994) | m2 none (smallest right 0.0297011, largest large 0.423462)
+gamma 1.55: pooled none (smallest right 0.0271515, largest large 0.572624) | shipped none (smallest right 0.0271515, largest large 0.572624) | m2 none (smallest right 0.0275591, largest large 0.424212)
+gamma 1.60: pooled none (smallest right 0.0251989, largest large 0.573253) | shipped none (smallest right 0.0251989, largest large 0.573253) | m2 none (smallest right 0.0255715, largest large 0.424965)
+gamma 1.65: pooled none (smallest right 0.0233868, largest large 0.573884) | shipped none (smallest right 0.0233868, largest large 0.573884) | m2 none (smallest right 0.0237273, largest large 0.425718)
+gamma 1.70: pooled none (smallest right 0.021705, largest large 0.574515) | shipped none (smallest right 0.021705, largest large 0.574515) | m2 none (smallest right 0.0220161, largest large 0.426473)
+gamma 1.75: pooled none (smallest right 0.0201441, largest large 0.575147) | shipped none (smallest right 0.0201441, largest large 0.575147) | m2 none (smallest right 0.0204283, largest large 0.427229)
+gamma 1.80: pooled none (smallest right 0.0186955, largest large 0.57578) | shipped none (smallest right 0.0186955, largest large 0.57578) | m2 none (smallest right 0.018955, largest large 0.427987)
+gamma 1.85: pooled none (smallest right 0.0173511, largest large 0.576413) | shipped none (smallest right 0.0173511, largest large 0.576413) | m2 none (smallest right 0.0175879, largest large 0.428746)
+gamma 1.90: pooled none (smallest right 0.0161033, largest large 0.577047) | shipped none (smallest right 0.0161033, largest large 0.577047) | m2 none (smallest right 0.0163195, largest large 0.429506)
+gamma 1.95: pooled none (smallest right 0.0149453, largest large 0.577681) | shipped none (smallest right 0.0149453, largest large 0.577681) | m2 none (smallest right 0.0151425, largest large 0.430268)
+gamma 2.00: pooled none (smallest right 0.0138705, largest large 0.578317) | shipped none (smallest right 0.0138705, largest large 0.578317) | m2 none (smallest right 0.0140504, largest large 0.43103)
+gamma 2.05: pooled none (smallest right 0.0128731, largest large 0.578953) | shipped none (smallest right 0.0128731, largest large 0.578953) | m2 none (smallest right 0.0130371, largest large 0.431795)
+gamma 2.10: pooled none (smallest right 0.0119473, largest large 0.57959) | shipped none (smallest right 0.0119473, largest large 0.57959) | m2 none (smallest right 0.0120969, largest large 0.43256)
+gamma 2.15: pooled none (smallest right 0.0110882, largest large 0.580227) | shipped none (smallest right 0.0110882, largest large 0.580227) | m2 none (smallest right 0.0112244, largest large 0.433327)
+gamma 2.20: pooled none (smallest right 0.0102908, largest large 0.580865) | shipped none (smallest right 0.0102908, largest large 0.580865) | m2 none (smallest right 0.0104149, largest large 0.434096)
+gamma 2.25: pooled none (smallest right 0.00955074, largest large 0.581504) | shipped none (smallest right 0.00955074, largest large 0.581504) | m2 none (smallest right 0.00966379, largest large 0.434865)
+gamma 2.30: pooled none (smallest right 0.00886392, largest large 0.582144) | shipped none (smallest right 0.00886392, largest large 0.582144) | m2 none (smallest right 0.00896684, largest large 0.435637)
+gamma 2.35: pooled none (smallest right 0.0082265, largest large 0.582784) | shipped none (smallest right 0.0082265, largest large 0.582784) | m2 none (smallest right 0.00832014, largest large 0.436409)
+gamma 2.40: pooled none (smallest right 0.00763491, largest large 0.583425) | shipped none (smallest right 0.00763491, largest large 0.583425) | m2 none (smallest right 0.00772009, largest large 0.437183)
+gamma 2.45: pooled none (smallest right 0.00708586, largest large 0.584067) | shipped none (smallest right 0.00708586, largest large 0.584067) | m2 none (smallest right 0.00716332, largest large 0.437958)
+gamma 2.50: pooled none (smallest right 0.0065763, largest large 0.584709) | shipped none (smallest right 0.0065763, largest large 0.584709) | m2 none (smallest right 0.0066467, largest large 0.438735)
+gamma 2.55: pooled none (smallest right 0.00610338, largest large 0.585352) | shipped none (smallest right 0.00610338, largest large 0.585352) | m2 none (smallest right 0.00616733, largest large 0.439513)
+gamma 2.60: pooled none (smallest right 0.00566447, largest large 0.585996) | shipped none (smallest right 0.00566447, largest large 0.585996) | m2 none (smallest right 0.00572254, largest large 0.440292)
+gamma 2.65: pooled none (smallest right 0.00525712, largest large 0.586641) | shipped none (smallest right 0.00525712, largest large 0.586641) | m2 none (smallest right 0.00530983, largest large 0.441073)
+gamma 2.70: pooled none (smallest right 0.00487907, largest large 0.587286) | shipped none (smallest right 0.00487907, largest large 0.587286) | m2 none (smallest right 0.00492688, largest large 0.441855)
+gamma 2.75: pooled none (smallest right 0.0045282, largest large 0.587932) | shipped none (smallest right 0.0045282, largest large 0.587932) | m2 none (smallest right 0.00457155, largest large 0.442638)
+gamma 2.80: pooled none (smallest right 0.00420256, largest large 0.588578) | shipped none (smallest right 0.00420256, largest large 0.588578) | m2 none (smallest right 0.00424185, largest large 0.443423)
+gamma 2.85: pooled none (smallest right 0.00390035, largest large 0.589226) | shipped none (smallest right 0.00390035, largest large 0.589226) | m2 none (smallest right 0.00393593, largest large 0.444209)
+gamma 2.90: pooled none (smallest right 0.00361986, largest large 0.589874) | shipped none (smallest right 0.00361986, largest large 0.589874) | m2 none (smallest right 0.00365207, largest large 0.444997)
+gamma 2.95: pooled none (smallest right 0.00335955, largest large 0.590523) | shipped none (smallest right 0.00335955, largest large 0.590523) | m2 none (smallest right 0.00338868, largest large 0.445786)
+gamma 3.00: pooled none (smallest right 0.00311795, largest large 0.591172) | shipped none (smallest right 0.00311795, largest large 0.591172) | m2 none (smallest right 0.00314429, largest large 0.446577)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+gamma with a separating set at 0.1: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.15: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.2: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.235: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.275: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.305: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.33: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.35: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.38: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.41: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.45: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+-- 3. beside the residual: rms <= tau and the candidate --
+tau 0.300: pooled none (4168 right fits refused by the residual) | shipped none (1648 right fits refused by the residual) | m2 none (2520 right fits refused by the residual)
+tau 0.900: pooled none (2 right fits refused by the residual) | shipped none (1 right fits refused by the residual) | m2 none (1 right fits refused by the residual)
+tau with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+tau with a separating set at 0.1: pooled none | shipped none | m2 none
+tau with a separating set at 0.15: pooled 0.755-0.900 | shipped 0.755-0.900 | m2 0.725-0.900
+tau with a separating set at 0.2: pooled 0.735-0.900 | shipped 0.645-0.900 | m2 0.735-0.900
+tau with a separating set at 0.235: pooled 0.775-0.900 | shipped 0.725-0.900 | m2 0.775-0.900
+tau with a separating set at 0.275: pooled 0.580-0.900 | shipped 0.545-0.900 | m2 0.580-0.900
+tau with a separating set at 0.305: pooled 0.620-0.900 | shipped 0.450-0.900 | m2 0.620-0.900
+tau with a separating set at 0.33: pooled 0.495-0.900 | shipped 0.470-0.900 | m2 0.495-0.900
+tau with a separating set at 0.35: pooled 0.515-0.900 | shipped 0.515-0.900 | m2 0.515-0.900
+tau with a separating set at 0.38: pooled 0.465-0.900 | shipped 0.445-0.900 | m2 0.465-0.900
+tau with a separating set at 0.41: pooled 0.410-0.900 | shipped 0.375-0.900 | m2 0.410-0.900
+tau with a separating set at 0.45: pooled 0.395-0.900 | shipped 0.395-0.900 | m2 0.375-0.900
+-- 4. the near miss over all, 0.1-0.45 (11 scales), pooled: errors = refused right + kept large; then per scale --
+fixed: 83 = 40 + 43 at t 0.451234; per scale 0.1 39+0, 0.15 1+0, 0.2 0+0, 0.235 0+0, 0.275 0+1, 0.305 0+2, 0.33 0+2, 0.35 0+7, 0.38 0+9, 0.41 0+12, 0.45 0+10
+scaled: threshold t (0.45 / s_fit)^gamma: 83 = 40 + 43 at gamma 0.00 (1 of 61 grid values tie), t 0.451234; per scale 0.1 39+0, 0.15 1+0, 0.2 0+0, 0.235 0+0, 0.275 0+1, 0.305 0+2, 0.33 0+2, 0.35 0+7, 0.38 0+9, 0.41 0+12, 0.45 0+10
+beside the residual: rms <= tau and the candidate: 71 = 48 + 23 at tau 0.710 (4 of 121 grid values tie), t 0.451234; per scale 0.1 39+0, 0.15 3+0, 0.2 1+0, 0.235 5+0, 0.275 0+1, 0.305 0+2, 0.33 0+2, 0.35 0+7, 0.38 0+4, 0.41 0+5, 0.45 0+2
+-- 5. small fits kept at each form's near miss, pooled --
+fixed: 477; e frame px min 0.500054 p10 0.525596 p50 0.75596 p90 2.83621 max 4.84582; target px min 1.15986 p10 1.84891 p50 3.5166 p90 8.60079 max 13.8891
+scaled: threshold t (0.45 / s_fit)^gamma: 477; e frame px min 0.500054 p10 0.525596 p50 0.75596 p90 2.83621 max 4.84582; target px min 1.15986 p10 1.84891 p50 3.5166 p90 8.60079 max 13.8891
+beside the residual: rms <= tau and the candidate: 393; e frame px min 0.500054 p10 0.520307 p50 0.691171 p90 2.40397 max 4.84582; target px min 1.15986 p10 1.78083 p50 3.32178 p90 7.58998 max 13.8891
+-- information only, no part of the criterion --
+(a) beside the residual at tau 0.915431, the largest right RMS: none (smallest right 0.274498, largest large 0.553439); near miss 83 = 40 + 43 at t 0.451234; per scale 0.1 39+0, 0.15 1+0, 0.2 0+0, 0.235 0+0, 0.275 0+1, 0.305 0+2, 0.33 0+2, 0.35 0+7, 0.38 0+9, 0.41 0+12, 0.45 0+10
+-- (b) scaled with gamma below 0 --
+gamma -3.00: pooled none (smallest right 0.81202, largest large 15.5234)
+gamma -2.95: pooled none (smallest right 0.81211, largest large 14.3855)
+gamma -2.90: pooled none (smallest right 0.8122, largest large 13.3309)
+gamma -2.85: pooled none (smallest right 0.81229, largest large 12.3537)
+gamma -2.80: pooled none (smallest right 0.812379, largest large 11.4481)
+gamma -2.75: pooled none (smallest right 0.812469, largest large 10.6089)
+gamma -2.70: pooled none (smallest right 0.812559, largest large 9.83117)
+gamma -2.65: pooled none (smallest right 0.812649, largest large 9.11049)
+gamma -2.60: pooled none (smallest right 0.812739, largest large 8.44263)
+gamma -2.55: pooled none (smallest right 0.812829, largest large 7.82373)
+gamma -2.50: pooled none (smallest right 0.812919, largest large 7.2502)
+gamma -2.45: pooled none (smallest right 0.813009, largest large 6.71872)
+gamma -2.40: pooled none (smallest right 0.813098, largest large 6.22619)
+gamma -2.35: pooled none (smallest right 0.813188, largest large 5.76977)
+gamma -2.30: pooled none (smallest right 0.813278, largest large 5.34681)
+gamma -2.25: pooled none (smallest right 0.813368, largest large 4.95486)
+gamma -2.20: pooled none (smallest right 0.813458, largest large 4.59164)
+gamma -2.15: pooled none (smallest right 0.813548, largest large 4.25504)
+gamma -2.10: pooled none (smallest right 0.813638, largest large 3.94312)
+gamma -2.05: pooled none (smallest right 0.813728, largest large 3.65406)
+gamma -2.00: pooled none (smallest right 0.813818, largest large 3.3862)
+gamma -1.95: pooled none (smallest right 0.813908, largest large 3.13797)
+gamma -1.90: pooled none (smallest right 0.813998, largest large 2.90793)
+gamma -1.85: pooled none (smallest right 0.814088, largest large 2.69476)
+gamma -1.80: pooled none (smallest right 0.814178, largest large 2.49722)
+gamma -1.75: pooled none (smallest right 0.814268, largest large 2.31416)
+gamma -1.70: pooled none (smallest right 0.814358, largest large 2.14452)
+gamma -1.65: pooled none (smallest right 0.814448, largest large 1.98731)
+gamma -1.60: pooled none (smallest right 0.814538, largest large 1.84163)
+gamma -1.55: pooled none (smallest right 0.814629, largest large 1.70662)
+gamma -1.50: pooled none (smallest right 0.814719, largest large 1.58152)
+gamma -1.45: pooled none (smallest right 0.814809, largest large 1.46558)
+gamma -1.40: pooled none (smallest right 0.814899, largest large 1.35815)
+gamma -1.35: pooled none (smallest right 0.814989, largest large 1.25859)
+gamma -1.30: pooled none (smallest right 0.815079, largest large 1.16632)
+gamma -1.25: pooled none (smallest right 0.815169, largest large 1.08082)
+gamma -1.20: pooled none (smallest right 0.815259, largest large 1.00159)
+gamma -1.15: pooled none (smallest right 0.81535, largest large 0.92817)
+gamma -1.10: pooled none (smallest right 0.81544, largest large 0.860129)
+gamma -1.05: pooled (0.797076, 0.81553]
+gamma -1.00: pooled (0.738646, 0.81562]
+gamma -0.95: pooled (0.712856, 0.81571]
+gamma -0.90: pooled (0.69626, 0.815801]
+gamma -0.85: pooled (0.680051, 0.815891]
+gamma -0.80: pooled (0.666549, 0.815981]
+gamma -0.75: pooled (0.65442, 0.816071]
+gamma -0.70: pooled (0.642511, 0.780362]
+gamma -0.65: pooled (0.632359, 0.724244]
+gamma -0.60: pooled (0.623301, 0.672162]
+gamma -0.55: pooled (0.614373, 0.623825]
+gamma -0.50: pooled none (smallest right 0.578964, largest large 0.605573)
+gamma -0.45: pooled none (smallest right 0.537329, largest large 0.596899)
+gamma -0.40: pooled none (smallest right 0.498688, largest large 0.588349)
+gamma -0.35: pooled none (smallest right 0.462826, largest large 0.579921)
+gamma -0.30: pooled none (smallest right 0.429543, largest large 0.571615)
+gamma -0.25: pooled none (smallest right 0.398654, largest large 0.563427)
+gamma -0.20: pooled none (smallest right 0.369985, largest large 0.555356)
+gamma -0.15: pooled none (smallest right 0.343379, largest large 0.551617)
+gamma -0.10: pooled none (smallest right 0.318685, largest large 0.552224)
+gamma -0.05: pooled none (smallest right 0.295768, largest large 0.552831)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled -1.05--0.55
+gamma with a separating set at 0.1: pooled -3.00--0.05
+gamma with a separating set at 0.15: pooled -3.00--0.05
+gamma with a separating set at 0.2: pooled -3.00--0.05
+gamma with a separating set at 0.235: pooled -3.00--0.05
+gamma with a separating set at 0.275: pooled -3.00--0.05
+gamma with a separating set at 0.305: pooled -3.00--0.05
+gamma with a separating set at 0.33: pooled -3.00--0.05
+gamma with a separating set at 0.35: pooled -3.00--0.05
+gamma with a separating set at 0.38: pooled -3.00--0.05
+gamma with a separating set at 0.41: pooled -3.00--0.05
+gamma with a separating set at 0.45: pooled -3.00--0.05
+(b) near miss 0 = 0 + 0 at gamma -1.05 (11 of 60 grid values tie), t 0.81553; per scale 0.1 0+0, 0.15 0+0, 0.2 0+0, 0.235 0+0, 0.275 0+0, 0.305 0+0, 0.33 0+0, 0.35 0+0, 0.38 0+0, 0.41 0+0, 0.45 0+0
+
+== F (residual alone): refuse when high (the baseline) ==
+-- the values, pooled --
+0.1 right: min 0.254519 p10 0.41025 p50 0.644089 p90 0.857242 max 0.915431
+0.1 large: min 0.665762 p10 0.733911 p50 0.795555 p90 0.927653 max 0.953513
+0.15 right: min 0.247176 p10 0.378569 p50 0.462939 p90 0.567078 max 0.75143
+0.15 large: min 0.904818 p10 0.9095 p50 0.991183 p90 1.14221 max 1.14221
+0.2 right: min 0.131031 p10 0.290766 p50 0.374841 p90 0.480635 max 0.733588
+0.2 large: min 0.514704 p10 0.602171 p50 0.956643 p90 1.1674 max 1.23974
+0.235 right: min 0.157688 p10 0.262717 p50 0.351783 p90 0.456264 max 0.772901
+0.235 large: min 0.365019 p10 0.628372 p50 0.862273 p90 1.10895 max 1.20677
+0.275 right: min 0.099977 p10 0.223755 p50 0.295593 p90 0.360863 max 0.57563
+0.275 large: min 0.425042 p10 0.496964 p50 0.918757 p90 1.17611 max 1.23141
+0.305 right: min 0.0791697 p10 0.189939 p50 0.269399 p90 0.338063 max 0.616372
+0.305 large: min 0.523927 p10 0.710704 p50 1.02259 p90 1.13468 max 1.27338
+0.33 right: min 0.115831 p10 0.176609 p50 0.254159 p90 0.323078 max 0.494775
+0.33 large: min 0.556781 p10 0.794388 p50 0.893454 p90 1.09101 max 1.18571
+0.35 right: min 0.115386 p10 0.169132 p50 0.238096 p90 0.298955 max 0.511112
+0.35 large: min 0.55539 p10 0.571521 p50 0.899399 p90 1.05182 max 1.27821
+0.38 right: min 0.12537 p10 0.162919 p50 0.224958 p90 0.279662 max 0.461849
+0.38 large: min 0.509826 p10 0.577503 p50 0.657191 p90 1.26003 max 1.27726
+0.41 right: min 0.12039 p10 0.15696 p50 0.210963 p90 0.265298 max 0.406574
+0.41 large: min 0.639469 p10 0.653372 p50 0.778128 p90 0.967617 max 1.05953
+0.45 right: min 0.106981 p10 0.14532 p50 0.205486 p90 0.255366 max 0.390556
+0.45 large: min 0.423608 p10 0.527016 p50 0.722569 p90 0.999906 max 1.20047
+-- 1. fixed: the separating set of t --
+0.1: pooled none (largest right 0.915431, smallest large 0.665762) | shipped none (largest right 0.915431, smallest large 0.736171) | m2 none (largest right 0.913219, smallest large 0.665762)
+0.15: pooled [0.75143, 0.904818) | shipped [0.75143, 0.904818) | m2 [0.720475, 0.9095)
+0.2: pooled none (largest right 0.733588, smallest large 0.514704) | shipped none (largest right 0.64394, smallest large 0.581693) | m2 none (largest right 0.733588, smallest large 0.514704)
+0.235: pooled none (largest right 0.772901, smallest large 0.365019) | shipped none (largest right 0.724197, smallest large 0.582294) | m2 none (largest right 0.772901, smallest large 0.365019)
+0.275: pooled none (largest right 0.57563, smallest large 0.425042) | shipped none (largest right 0.541164, smallest large 0.425042) | m2 [0.57563, 0.636439)
+0.305: pooled none (largest right 0.616372, smallest large 0.523927) | shipped [0.44797, 0.523927) | m2 none (largest right 0.616372, smallest large 0.595788)
+0.33: pooled [0.494775, 0.556781) | shipped [0.469362, 0.556781) | m2 [0.494775, 0.737252)
+0.35: pooled [0.511112, 0.55539) | shipped [0.511112, 0.55539) | m2 [0.511046, 0.845964)
+0.38: pooled [0.461849, 0.509826) | shipped [0.441481, 0.558023) | m2 [0.461849, 0.509826)
+0.41: pooled [0.406574, 0.639469) | shipped [0.373725, 0.639469) | m2 [0.406574, 0.673033)
+0.45: pooled [0.390556, 0.423608) | shipped [0.390556, 0.679521) | m2 [0.37032, 0.423608)
+all, 0.1-0.45 (11 scales): pooled none (largest right 0.915431, smallest large 0.365019) | shipped none (largest right 0.915431, smallest large 0.425042) | m2 none (largest right 0.913219, smallest large 0.365019)
+-- 2. scaled: threshold t (0.45 / s_fit)^gamma --
+gamma 0.00: pooled none (largest right 0.915431, smallest large 0.365019) | shipped none (largest right 0.915431, smallest large 0.425042) | m2 none (largest right 0.913219, smallest large 0.365019)
+gamma 0.05: pooled none (largest right 0.849596, smallest large 0.353923) | shipped none (largest right 0.849596, smallest large 0.415391) | m2 none (largest right 0.847554, smallest large 0.353923)
+gamma 0.10: pooled none (largest right 0.788495, smallest large 0.343165) | shipped none (largest right 0.788495, smallest large 0.405958) | m2 none (largest right 0.78661, smallest large 0.343165)
+gamma 0.15: pooled none (largest right 0.731788, smallest large 0.332734) | shipped none (largest right 0.731788, smallest large 0.39674) | m2 none (largest right 0.730049, smallest large 0.332734)
+gamma 0.20: pooled none (largest right 0.67916, smallest large 0.322619) | shipped none (largest right 0.67916, smallest large 0.387731) | m2 none (largest right 0.67906, smallest large 0.322619)
+gamma 0.25: pooled none (largest right 0.657437, smallest large 0.312813) | shipped none (largest right 0.630317, smallest large 0.378927) | m2 none (largest right 0.657437, smallest large 0.312813)
+gamma 0.30: pooled none (largest right 0.636503, smallest large 0.303304) | shipped none (largest right 0.596493, smallest large 0.370323) | m2 none (largest right 0.636503, smallest large 0.303304)
+gamma 0.35: pooled none (largest right 0.616235, smallest large 0.294084) | shipped none (largest right 0.577515, smallest large 0.361914) | m2 none (largest right 0.616235, smallest large 0.294084)
+gamma 0.40: pooled none (largest right 0.596613, smallest large 0.285145) | shipped none (largest right 0.559141, smallest large 0.353696) | m2 none (largest right 0.596613, smallest large 0.285145)
+gamma 0.45: pooled none (largest right 0.577615, smallest large 0.276477) | shipped none (largest right 0.541352, smallest large 0.345665) | m2 none (largest right 0.577615, smallest large 0.276477)
+gamma 0.50: pooled none (largest right 0.559222, smallest large 0.268073) | shipped none (largest right 0.524128, smallest large 0.336399) | m2 none (largest right 0.559222, smallest large 0.268073)
+gamma 0.55: pooled none (largest right 0.541415, smallest large 0.259925) | shipped none (largest right 0.507453, smallest large 0.311059) | m2 none (largest right 0.541415, smallest large 0.259925)
+gamma 0.60: pooled none (largest right 0.524175, smallest large 0.252024) | shipped none (largest right 0.491308, smallest large 0.287627) | m2 none (largest right 0.524175, smallest large 0.252024)
+gamma 0.65: pooled none (largest right 0.507484, smallest large 0.244363) | shipped none (largest right 0.475677, smallest large 0.265961) | m2 none (largest right 0.507484, smallest large 0.244363)
+gamma 0.70: pooled none (largest right 0.491325, smallest large 0.236935) | shipped none (largest right 0.460543, smallest large 0.245927) | m2 none (largest right 0.491325, smallest large 0.236935)
+gamma 0.75: pooled none (largest right 0.47568, smallest large 0.220714) | shipped none (largest right 0.44589, smallest large 0.227401) | m2 none (largest right 0.47568, smallest large 0.220714)
+gamma 0.80: pooled none (largest right 0.460533, smallest large 0.205052) | shipped none (largest right 0.431704, smallest large 0.210272) | m2 none (largest right 0.460533, smallest large 0.205052)
+gamma 0.85: pooled none (largest right 0.445869, smallest large 0.190098) | shipped none (largest right 0.417969, smallest large 0.194432) | m2 none (largest right 0.445869, smallest large 0.190098)
+gamma 0.90: pooled none (largest right 0.435427, smallest large 0.174706) | shipped none (largest right 0.40753, smallest large 0.179786) | m2 none (largest right 0.435427, smallest large 0.174706)
+gamma 0.95: pooled none (largest right 0.427101, smallest large 0.160561) | shipped none (largest right 0.402435, smallest large 0.166243) | m2 none (largest right 0.427101, smallest large 0.160561)
+gamma 1.00: pooled none (largest right 0.418934, smallest large 0.147561) | shipped none (largest right 0.397403, smallest large 0.15372) | m2 none (largest right 0.418934, smallest large 0.147561)
+gamma 1.05: pooled none (largest right 0.410923, smallest large 0.135614) | shipped none (largest right 0.392435, smallest large 0.142141) | m2 none (largest right 0.410923, smallest large 0.135614)
+gamma 1.10: pooled none (largest right 0.403066, smallest large 0.124633) | shipped none (largest right 0.39052, smallest large 0.131434) | m2 none (largest right 0.403066, smallest large 0.124633)
+gamma 1.15: pooled none (largest right 0.395359, smallest large 0.114542) | shipped none (largest right 0.390518, smallest large 0.121533) | m2 none (largest right 0.395359, smallest large 0.114542)
+gamma 1.20: pooled none (largest right 0.390516, smallest large 0.105268) | shipped none (largest right 0.390516, smallest large 0.112378) | m2 none (largest right 0.387799, smallest large 0.105268)
+gamma 1.25: pooled none (largest right 0.390514, smallest large 0.0967449) | shipped none (largest right 0.390514, smallest large 0.103913) | m2 none (largest right 0.380383, smallest large 0.0967449)
+gamma 1.30: pooled none (largest right 0.390513, smallest large 0.0889118) | shipped none (largest right 0.390513, smallest large 0.0960853) | m2 none (largest right 0.37311, smallest large 0.0889118)
+gamma 1.35: pooled none (largest right 0.390511, smallest large 0.0817129) | shipped none (largest right 0.390511, smallest large 0.0888473) | m2 none (largest right 0.371536, smallest large 0.0817129)
+gamma 1.40: pooled none (largest right 0.390509, smallest large 0.0750969) | shipped none (largest right 0.390509, smallest large 0.0821546) | m2 none (largest right 0.371581, smallest large 0.0750969)
+gamma 1.45: pooled none (largest right 0.390508, smallest large 0.0690166) | shipped none (largest right 0.390508, smallest large 0.0759661) | m2 none (largest right 0.371626, smallest large 0.0690166)
+gamma 1.50: pooled none (largest right 0.390506, smallest large 0.0634285) | shipped none (largest right 0.390506, smallest large 0.0702437) | m2 none (largest right 0.371671, smallest large 0.0634285)
+gamma 1.55: pooled none (largest right 0.390504, smallest large 0.0582929) | shipped none (largest right 0.390504, smallest large 0.0649523) | m2 none (largest right 0.371716, smallest large 0.0582929)
+gamma 1.60: pooled none (largest right 0.390503, smallest large 0.0535732) | shipped none (largest right 0.390503, smallest large 0.0600596) | m2 none (largest right 0.371761, smallest large 0.0535732)
+gamma 1.65: pooled none (largest right 0.390501, smallest large 0.0492355) | shipped none (largest right 0.390501, smallest large 0.0555354) | m2 none (largest right 0.371806, smallest large 0.0492355)
+gamma 1.70: pooled none (largest right 0.390499, smallest large 0.0452491) | shipped none (largest right 0.390499, smallest large 0.051352) | m2 none (largest right 0.371851, smallest large 0.0452491)
+gamma 1.75: pooled none (largest right 0.390498, smallest large 0.0415854) | shipped none (largest right 0.390498, smallest large 0.0474838) | m2 none (largest right 0.371897, smallest large 0.0415854)
+gamma 1.80: pooled none (largest right 0.390496, smallest large 0.0382184) | shipped none (largest right 0.390496, smallest large 0.0439069) | m2 none (largest right 0.371942, smallest large 0.0382184)
+gamma 1.85: pooled none (largest right 0.390494, smallest large 0.035124) | shipped none (largest right 0.390494, smallest large 0.0405995) | m2 none (largest right 0.371987, smallest large 0.035124)
+gamma 1.90: pooled none (largest right 0.390493, smallest large 0.0322801) | shipped none (largest right 0.390493, smallest large 0.0375412) | m2 none (largest right 0.372032, smallest large 0.0322801)
+gamma 1.95: pooled none (largest right 0.390491, smallest large 0.0296665) | shipped none (largest right 0.390491, smallest large 0.0347133) | m2 none (largest right 0.372077, smallest large 0.0296665)
+gamma 2.00: pooled none (largest right 0.390489, smallest large 0.0272645) | shipped none (largest right 0.390489, smallest large 0.0320984) | m2 none (largest right 0.372122, smallest large 0.0272645)
+gamma 2.05: pooled none (largest right 0.390488, smallest large 0.025057) | shipped none (largest right 0.390488, smallest large 0.0296805) | m2 none (largest right 0.372168, smallest large 0.025057)
+gamma 2.10: pooled none (largest right 0.390486, smallest large 0.0230282) | shipped none (largest right 0.390486, smallest large 0.0274447) | m2 none (largest right 0.372213, smallest large 0.0230282)
+gamma 2.15: pooled none (largest right 0.390484, smallest large 0.0211637) | shipped none (largest right 0.390484, smallest large 0.0253773) | m2 none (largest right 0.372258, smallest large 0.0211637)
+gamma 2.20: pooled none (largest right 0.390483, smallest large 0.0194502) | shipped none (largest right 0.390483, smallest large 0.0234657) | m2 none (largest right 0.372303, smallest large 0.0194502)
+gamma 2.25: pooled none (largest right 0.390481, smallest large 0.0178753) | shipped none (largest right 0.390481, smallest large 0.0216981) | m2 none (largest right 0.372348, smallest large 0.0178753)
+gamma 2.30: pooled none (largest right 0.390479, smallest large 0.016428) | shipped none (largest right 0.390479, smallest large 0.0200636) | m2 none (largest right 0.372394, smallest large 0.016428)
+gamma 2.35: pooled none (largest right 0.390478, smallest large 0.0150979) | shipped none (largest right 0.390478, smallest large 0.0185523) | m2 none (largest right 0.372439, smallest large 0.0150979)
+gamma 2.40: pooled none (largest right 0.390476, smallest large 0.0138755) | shipped none (largest right 0.390476, smallest large 0.0171547) | m2 none (largest right 0.372484, smallest large 0.0138755)
+gamma 2.45: pooled none (largest right 0.390474, smallest large 0.012752) | shipped none (largest right 0.390474, smallest large 0.0158625) | m2 none (largest right 0.372529, smallest large 0.012752)
+gamma 2.50: pooled none (largest right 0.390473, smallest large 0.0117195) | shipped none (largest right 0.390473, smallest large 0.0146676) | m2 none (largest right 0.372574, smallest large 0.0117195)
+gamma 2.55: pooled none (largest right 0.390471, smallest large 0.0107707) | shipped none (largest right 0.390471, smallest large 0.0135627) | m2 none (largest right 0.37262, smallest large 0.0107707)
+gamma 2.60: pooled none (largest right 0.390469, smallest large 0.00989859) | shipped none (largest right 0.390469, smallest large 0.0125411) | m2 none (largest right 0.372665, smallest large 0.00989859)
+gamma 2.65: pooled none (largest right 0.390468, smallest large 0.00909714) | shipped none (largest right 0.390468, smallest large 0.0115964) | m2 none (largest right 0.37271, smallest large 0.00909714)
+gamma 2.70: pooled none (largest right 0.390466, smallest large 0.00836057) | shipped none (largest right 0.390466, smallest large 0.0107228) | m2 none (largest right 0.372755, smallest large 0.00836057)
+gamma 2.75: pooled none (largest right 0.390464, smallest large 0.00768365) | shipped none (largest right 0.390464, smallest large 0.00991511) | m2 none (largest right 0.372801, smallest large 0.00768365)
+gamma 2.80: pooled none (largest right 0.390463, smallest large 0.00706153) | shipped none (largest right 0.390463, smallest large 0.00916822) | m2 none (largest right 0.372846, smallest large 0.00706153)
+gamma 2.85: pooled none (largest right 0.390461, smallest large 0.00648978) | shipped none (largest right 0.390461, smallest large 0.0084776) | m2 none (largest right 0.372891, smallest large 0.00648978)
+gamma 2.90: pooled none (largest right 0.390459, smallest large 0.00596432) | shipped none (largest right 0.390459, smallest large 0.007839) | m2 none (largest right 0.372937, smallest large 0.00596432)
+gamma 2.95: pooled none (largest right 0.390458, smallest large 0.00548141) | shipped none (largest right 0.390458, smallest large 0.0072485) | m2 none (largest right 0.372982, smallest large 0.00548141)
+gamma 3.00: pooled none (largest right 0.390456, smallest large 0.0050376) | shipped none (largest right 0.390456, smallest large 0.00670248) | m2 none (largest right 0.373027, smallest large 0.0050376)
+gamma with a separating set over all, 0.1-0.45 (11 scales): pooled none | shipped none | m2 none
+gamma with a separating set at 0.1: pooled none | shipped none | m2 none
+gamma with a separating set at 0.15: pooled 0.00-1.85 | shipped 0.00-3.00 | m2 0.00-2.30
+gamma with a separating set at 0.2: pooled none | shipped none | m2 none
+gamma with a separating set at 0.235: pooled none | shipped none | m2 none
+gamma with a separating set at 0.275: pooled none | shipped none | m2 0.00-3.00
+gamma with a separating set at 0.305: pooled none | shipped 0.00-3.00 | m2 1.30-2.65
+gamma with a separating set at 0.33: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.35: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.38: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.41: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+gamma with a separating set at 0.45: pooled 0.00-3.00 | shipped 0.00-3.00 | m2 0.00-3.00
+-- 4. the near miss over all, 0.1-0.45 (11 scales), pooled: errors = refused right + kept large; then per scale --
+fixed: 99 = 27 + 72 at t 0.693183; per scale 0.1 14+1, 0.15 5+0, 0.2 1+4, 0.235 7+7, 0.275 0+10, 0.305 0+6, 0.33 0+2, 0.35 0+6, 0.38 0+15, 0.41 0+8, 0.45 0+13
+scaled: threshold t (0.45 / s_fit)^gamma: 44 = 8 + 36 at gamma 0.60 (2 of 61 grid values tie), t 0.45377; per scale 0.1 0+13, 0.15 0+1, 0.2 0+5, 0.235 7+5, 0.275 0+9, 0.305 1+2, 0.33 0+0, 0.35 0+0, 0.38 0+0, 0.41 0+0, 0.45 0+1
+-- 5. small fits kept at each form's near miss, pooled --
+fixed: 842; e frame px min 0.500054 p10 0.545717 p50 0.887133 p90 3.34889 max 4.88213; target px min 1.15986 p10 2.28143 p50 6.27575 p90 14.423 max 30.3353
+scaled: threshold t (0.45 / s_fit)^gamma: 966; e frame px min 0.500054 p10 0.55093 p50 0.944812 p90 3.11776 max 4.88213; target px min 1.15986 p10 2.49283 p50 7.27185 p90 20.0041 max 41.7929
+
+== 6. Cost, for information: mean added time per lifted fit, this run's machine ==
+Q: 0.20 us
+C: 56.63 us
+Ms: 1.02 us
+Mt: 1.47 us
+Ain: 487.15 us
+Aall: 1071.47 us
+(A_all's includes A_in's patches; over 15140 lifted fits; a step without a fit adds nothing. The lifted step itself: 8177.52 us mean over 30140 steps.)
+
+== The criterion: a form with a separating set over every scale, pooled, in both readings ==
+Q: no pass; primary: fixed none, scaled none, beside the residual none; sensitivity: fixed none, scaled none, beside the residual none
+C: no pass; primary: fixed none, scaled none, beside the residual none; sensitivity: fixed none, scaled none, beside the residual none
+M_s: no pass; primary: fixed none, scaled none, beside the residual none; sensitivity: fixed none, scaled none, beside the residual none
+M_t: no pass; primary: fixed none, scaled none, beside the residual none; sensitivity: fixed none, scaled none, beside the residual none
+A_in: no pass; primary: fixed none, scaled none, beside the residual none; sensitivity: fixed none, scaled none, beside the residual none
+A_all: no pass; primary: fixed none, scaled none, beside the residual none; sensitivity: fixed none, scaled none, beside the residual none
