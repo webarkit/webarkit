@@ -316,6 +316,25 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     second direction, has not been measured.
 
   This entry changes no decision of this ADR.
+- What M14's Stage 1 — six step-verdict signals beyond the residual, on
+  #90's sweep at the clips' apparent scales (30,140 steps) — found,
+  recorded on 2026-12-18
+  ([the record](../benchmarks/2026-12-18-300-m14-stage1-signals.md),
+  [#300](https://github.com/webarkit/webarkit/issues/300)). Three facts:
+  - None separates right fits from wrong ones (11 target px or more off)
+    at every scale from 0.10 to 0.45, alone, scaled or beside the
+    residual, so #92's reopening condition is not met. `maxFitRms` stays
+    at 0.6 px.
+  - The implied motion's plausibility, #92's second direction, is now
+    measured on the sweep: it separates at no scale, and beside the
+    residual it changes almost nothing.
+  - The patches' appearance at the fit (the median ZNCC over all the
+    attempted patches) separates at every scale but 0.10, with a
+    threshold that has to fall with the scale. That form was read after
+    the results, so it is tested next on frames it has not been read on,
+    by the maintainer's ruling of 2026-12-18.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 

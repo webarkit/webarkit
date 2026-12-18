@@ -1,0 +1,53 @@
+ok   hull: a 10 x 10 square, with an inner and an edge point, is 100
+ok   hull: a 3-4-5 triangle is 6, in any order
+ok   hull: two points, three collinear points and repeated points are 0
+ok   C: the triangle that is half the square is 0.5, the whole is 1
+ok   C: degenerate inliers, or degenerate attempted patches, are 0
+ok   M at H = start is 0
+ok   M on a known scale and shift: ln 2, and (3, 4) frame px at s 0.5 = 10 target px
+ok   M_s is the same both ways; M_t divides by the fit's scale
+ok   M has no value on a collapsed fit
+ok   A: a patch read from its own image at the identity is 1
+ok   A: the inverted image gives -1, a flat one 0
+ok   A: a window half outside, behind the camera or beyond the frame has no value
+ok   A: a window on the frame's last column is inside
+ok   A: the median is #294's percentile rule, -1 with no value
+ok   A: the copied sampling reproduces alignPatch's own residual on the toy patches
+ok   signals: Q is L.quality
+ok   signals: C reads the weights above 0 over the attempted patches (a triangle of their square: 0.5)
+ok   signals: the culled patch is not attempted, the lost one is; A is 1 at the truth
+ok   signals: the cost is gathered once per fit
+ok   signals: a fit with no window inside the frame has A = -1
+ok   signals: a window seen past its own scale is counted as read otherwise
+ok   signals: correspondences out of patch order are refused
+ok   fixed, refuse high: [largest right, smallest large)
+ok   fixed, refuse low: (largest large, smallest right]
+ok   a tie between a right and a large fit does not separate
+ok   an empty class constrains nothing
+ok   a right fit with no value: none; a large one: no bound
+ok   scaled, refuse high: gamma 0 none, gamma 1 [2, 3)
+ok   scaled, refuse low: gamma 1 (1.5, 2]
+ok   beside the residual: tau 0.6 drops the large fit at 0.7: [1, 2)
+ok   beside the residual: a right fit refused by tau leaves no set
+ok   the near miss equals a count at every distinct threshold, at the strictest, and is 0 exactly where a set exists, on 300 random toy sets
+ok   the near miss: 0 for a separated pair, 1 for a tied one
+ok   schema: a whole row passes, with and without its signals, and a refused step
+ok   schema: a row that keeps its key but lacks a fit field is refused (rms, e, inliers, s, cls, clsSens, ok)
+ok   schema: a missing key field is refused
+ok   schema: a class that is not its error's is refused
+ok   schema: a non-finite value, null once written, is refused
+ok   schema: a missing signal, or one out of its range, is refused with the signal clause only
+ok   schema: M without a value passes only where s_fit is unusable
+ok   #294's rows: a whole file with its hash passes; another hash, a hole in a row, a missing row are refused
+ok   #294's rows: equal lines pass; a changed, a swapped and a missing line are refused
+ok   the fabricated rows pass the schema
+ok   the analysis runs on empty classes, a refused scale and fits without a value
+ok   fabricated: Q separates over all scales on (0.3, 0.5]
+ok   fabricated: the near miss of a separating candidate is 0, with the small fit it keeps counted
+ok   fabricated: a right fit at RMS 0.95 leaves no tau on the grid
+ok   fabricated: the criterion passes Q and refuses M_s
+ok   run arguments: a counted run refuses --scales
+ok   run arguments: a duplicated scale is refused, in a trial too
+ok   run arguments: none gives the eleven scales, a trial its own
+ok   the mirrored grid runs from -3 to -0.05
+self-test: passed

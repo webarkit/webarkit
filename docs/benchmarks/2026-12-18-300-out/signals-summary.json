@@ -1,0 +1,272 @@
+{
+  "header": {
+    "kind": "300-stage1-signals",
+    "trial": false,
+    "label": null,
+    "script": {
+      "path": "docs/benchmarks/2026-12-18-300-stage1-signals.mjs",
+      "commit": "70371e7b3be74602e277395bd1fffc881fa64da7"
+    },
+    "head": "62401a2989b3ca81abef7e79f97fc9bf738a142e",
+    "clean": true,
+    "scales": [
+      0.1,
+      0.15,
+      0.2,
+      0.235,
+      0.275,
+      0.305,
+      0.33,
+      0.35,
+      0.38,
+      0.41,
+      0.45
+    ],
+    "inputs": {
+      "docs/benchmarks/2026-12-11-294-sweep-scales.mjs": "caf8ffc6faddef82f6d6b923affc55d57941064ce380aa2cc1745cf968617626",
+      "docs/benchmarks/2026-12-10-290-stage1-sweep.mjs": "e21a3452bb430dd762e6f88bbb85c98e55509094f6beb2d56218131aaa9303e8",
+      "docs/benchmarks/2026-12-10-290-stage1-forms.mjs": "eabd5caf889a96ace5101ae35cfda5ff1981d691fc7003591fb8d643cb399c2a",
+      "packages/nft-tracker/ground-truth/tracking/track_frame_sweep.ts": "089491e0f52473dcc1527f4968de9ceea2cceee7a8bbb8491bd8bfd1fb6bab78",
+      "packages/nft-tracker/src/tracking/track_frame.ts": "160fc29f069243faa302ad9b6851f9365b5a3e152f223d27ab712ccf83486a5d",
+      "packages/nft-tracker/src/tracking/align_patch.ts": "8918ac9cf940737728909399410ac79b98b2a832cbc4a9504063f7be05b9d7c9",
+      "packages/nft-tracker/ground-truth/fixtures/warped_frames.ts": "0afb9e6dc0bbe7ebf1d9cf264926e837e6ad2bd8b94a4bee9d725afb3d886e97",
+      "examples/targets/pinball.wnft": "9e8eb4863b58b635ad7fc2bd9f937d924b369a9002580e52a35ef0db7b0d5282",
+      "packages/nft-tracker/ground-truth/fixtures/pinball-target-640.pgm": "1c82be7f22b00e04a9d878912955330e6f6a212f07da668f4ec7c94e760487e3",
+      "docs/benchmarks/2026-12-10-290-stage1-out/sweep.txt": "16d9f417280e883853f82ea891a27d8bdfc755e893f733b6069d9df693126505",
+      "_reports/2026-12-11-294-sweep-scales/run/sweep-scales.jsonl": "5d3e553cac9923ac6cb66302c187775b22f3c276acbb90d642f4200a4f4cb022"
+    },
+    "parameters": {
+      "RIGHT_PX": 0.5,
+      "GROSS_PX": 5,
+      "S_SWEEP": 0.45,
+      "LARGE_TARGET_PX": 11.11111111111111,
+      "TODAY": 0.6,
+      "RECORD": {
+        "shipped": {
+          "right": 788,
+          "wrong": 0
+        },
+        "m2": {
+          "right": 787,
+          "wrong": 24
+        }
+      },
+      "targetCentre": [
+        255.5,
+        319.5
+      ],
+      "targetArea": 327680,
+      "frame": {
+        "width": 270,
+        "height": 360
+      },
+      "render": {
+        "width": 270,
+        "height": 360,
+        "blurPasses": 1,
+        "noiseSigma": 2,
+        "gain": 0.9,
+        "bias": 10,
+        "seed": "1-5"
+      },
+      "candidates": [
+        "Q: refuse when low",
+        "C: refuse when low",
+        "M_s: refuse when high",
+        "M_t: refuse when high",
+        "A_in: refuse when low",
+        "A_all: refuse when low"
+      ]
+    },
+    "node": "v24.21.0",
+    "startedAt": "2026-12-18T17:09:35.510Z"
+  },
+  "summary": {
+    "perScale": {
+      "0.1": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 10,
+            "wrong": 88
+          },
+          "m2": {
+            "right": 3,
+            "wrong": 101
+          }
+        },
+        "seconds": 49.578
+      },
+      "0.15": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 364,
+            "wrong": 47
+          },
+          "m2": {
+            "right": 272,
+            "wrong": 91
+          }
+        },
+        "seconds": 47.028
+      },
+      "0.2": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 519,
+            "wrong": 32
+          },
+          "m2": {
+            "right": 489,
+            "wrong": 54
+          }
+        },
+        "seconds": 50.654
+      },
+      "0.235": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 592,
+            "wrong": 16
+          },
+          "m2": {
+            "right": 573,
+            "wrong": 21
+          }
+        },
+        "seconds": 45.315
+      },
+      "0.275": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 661,
+            "wrong": 12
+          },
+          "m2": {
+            "right": 645,
+            "wrong": 41
+          }
+        },
+        "seconds": 52.24
+      },
+      "0.305": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 694,
+            "wrong": 9
+          },
+          "m2": {
+            "right": 710,
+            "wrong": 22
+          }
+        },
+        "seconds": 50.778
+      },
+      "0.33": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 726,
+            "wrong": 7
+          },
+          "m2": {
+            "right": 741,
+            "wrong": 13
+          }
+        },
+        "seconds": 60.014
+      },
+      "0.35": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 749,
+            "wrong": 11
+          },
+          "m2": {
+            "right": 764,
+            "wrong": 13
+          }
+        },
+        "seconds": 44.527
+      },
+      "0.38": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 770,
+            "wrong": 10
+          },
+          "m2": {
+            "right": 766,
+            "wrong": 22
+          }
+        },
+        "seconds": 47.101
+      },
+      "0.41": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 783,
+            "wrong": 4
+          },
+          "m2": {
+            "right": 786,
+            "wrong": 21
+          }
+        },
+        "seconds": 40.197
+      },
+      "0.45": {
+        "steps": 2740,
+        "at06": {
+          "shipped": {
+            "right": 788,
+            "wrong": 0
+          },
+          "m2": {
+            "right": 787,
+            "wrong": 24
+          }
+        },
+        "seconds": 42.8
+      }
+    },
+    "steps": 30140,
+    "seconds": 531.802,
+    "fatalChecks": "passed",
+    "schema": {
+      "rows294Counted": 30140,
+      "thisRun": 30140,
+      "refused": 0
+    },
+    "rows294": {
+      "lines": 30140,
+      "sha256": "584f1ee5d2ad47fe87f2488dcf1ad9308c91d1314ed9f15252a3be9240018946",
+      "equalTo294": true
+    },
+    "signals": {
+      "lines": 30141,
+      "sha256": "6d0b5ac87ad6c57dd78470d3db5b5e53500b8ae7ba6c1664bc724e4bb39cf981"
+    },
+    "cost": {
+      "liftedFits": 15140,
+      "liftedSteps": 30140,
+      "liftedStepMeanUs": 8177.515600531051,
+      "addedMeanUsPerLiftedFit": {
+        "Q": 0.19910832211295668,
+        "C": 56.63457727889823,
+        "Ms": 1.0202774105632515,
+        "Mt": 1.4657397624108695,
+        "Ain": 487.14876486170726,
+        "Aall": 1071.4707463676539
+      }
+    }
+  }
+}
