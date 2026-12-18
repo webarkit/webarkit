@@ -1,0 +1,51 @@
+#303, A_all with a scaled threshold on new frames. Run: head 50f95fb767bff6fef9d890ed5987e9a76565aae6, clean true, script 57c5fa20753fc00426515789eb63bc7cc55d623b, registration 50f95fb767bff6fef9d890ed5987e9a76565aae6, node v24.21.0, started 2026-12-18T22:33:38.060Z.
+signals.jsonl: 60281 lines, SHA-256 d54f85aab347a4ee2ec2bd3196c0931135ae93d4bbdb52d8e9fc9703e6bf384f; its 60280 rows without the header line ef08e212d15b71e2a7bbbb54066d3082c68d8df730c9e21e3124e59f0cf1e011.
+
+VERDICT: FAIL
+
+condition 1, pinball-shipped: holds (right fits refused 0)
+condition 2, pinball-shipped: holds (large kept, sensitivity 0)
+condition 3, pinball-shipped: FAILS (large kept, primary, 0.15 up 12)
+condition 4, pinball-shipped: holds (large kept, primary, at 0.10 8 against today's 10)
+condition 1, pinball-m2: holds (right fits refused 0)
+condition 2, pinball-m2: holds (large kept, sensitivity 0)
+condition 3, pinball-m2: FAILS (large kept, primary, 0.15 up 1)
+condition 4, pinball-m2: holds (large kept, primary, at 0.10 2 against today's 27)
+condition 1, alterra-shipped: FAILS (right fits refused 2265)
+condition 2, alterra-shipped: holds (large kept, sensitivity 0)
+condition 3, alterra-shipped: holds (large kept, primary, 0.15 up 0)
+condition 4, alterra-shipped: holds (large kept, primary, at 0.10 0 against today's 0)
+condition 1, alterra-m2: FAILS (right fits refused 2175)
+condition 2, alterra-m2: holds (large kept, sensitivity 0)
+condition 3, alterra-m2: holds (large kept, primary, 0.15 up 0)
+condition 4, alterra-m2: holds (large kept, primary, at 0.10 0 against today's 0)
+condition 1, pooled: FAILS (right fits refused 4440)
+condition 2, pooled: holds (large kept, sensitivity 0)
+condition 3, pooled: FAILS (large kept, primary, 0.15 up 13)
+condition 4, pooled: holds (large kept, primary, at 0.10 10 against today's 37)
+
+floor, pinball at 0.1: 88 right, 181 large: met
+floor, pinball at 0.15: 623 right, 110 large: met
+floor, pinball at 0.2: 973 right, 100 large: met
+floor, pinball at 0.235: 1176 right, 93 large: met
+floor, pinball at 0.275: 1305 right, 96 large: met
+floor, pinball at 0.305: 1385 right, 82 large: met
+floor, pinball at 0.33: 1452 right, 66 large: met
+floor, pinball at 0.35: 1485 right, 31 large: met
+floor, pinball at 0.38: 1513 right, 32 large: met
+floor, pinball at 0.41: 1551 right, 43 large: met
+floor, pinball at 0.45: 1567 right, 33 large: met
+floor, alterra at 0.1: 0 right, 0 large: MISSED
+floor, alterra at 0.15: 2 right, 0 large: MISSED
+floor, alterra at 0.2: 171 right, 16 large: met
+floor, alterra at 0.235: 376 right, 53 large: met
+floor, alterra at 0.275: 628 right, 124 large: met
+floor, alterra at 0.305: 708 right, 108 large: met
+floor, alterra at 0.33: 935 right, 145 large: met
+floor, alterra at 0.35: 1002 right, 155 large: met
+floor, alterra at 0.38: 1153 right, 166 large: met
+floor, alterra at 0.41: 1229 right, 164 large: met
+floor, alterra at 0.45: 1379 right, 115 large: met
+
+conditions failed: 1 alterra-shipped; 1 alterra-m2; 1 pooled; 3 pinball-shipped; 3 pinball-m2; 3 pooled
+floor missed: alterra at 0.1: 0 right, 0 large; alterra at 0.15: 2 right, 0 large
