@@ -335,6 +335,24 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     by the maintainer's ruling of 2026-12-18.
 
   This entry changes no decision of this ADR.
+- What M14's second Stage 1 — the patches' appearance at the fit, with a
+  threshold that falls with the scale and one point fixed beforehand, on
+  new frames of two images (60,280 steps) — found, recorded on
+  2026-12-18
+  ([the record](../benchmarks/2026-12-18-303-m14-stage1b-aall.md),
+  [#303](https://github.com/webarkit/webarkit/issues/303)). Three facts:
+  - The rule fails. On the image it was set on it keeps wrong fits; on
+    the second image it refuses more than half of the right ones. A
+    threshold set on one image did not hold on the other. M14 closes on
+    its two Stage 1s, by the maintainer's ruling of 2026-12-19.
+  - The shipped limit, 0.6 px, is wrong both ways on the second image
+    too. It stays as shipped: no signal tried in M13 or M14 does better
+    on every target.
+  - #92 stays open with a new reopening condition: a step verdict that
+    says where its threshold comes from, and holds on at least two
+    images, one of them not used to set it.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 
