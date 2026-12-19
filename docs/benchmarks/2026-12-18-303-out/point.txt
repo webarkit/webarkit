@@ -1,0 +1,35 @@
+The point, from #300's counted run (signals.jsonl, SHA-256 6d0b5ac87ad6c57dd78470d3db5b5e53500b8ae7ba6c1664bc724e4bb39cf981, 30140 rows, both targets pooled).
+For each gamma from -1.50 to 0.00 by 0.01: the interval of t that refuses no right fit at any scale, keeps no large fit in the sensitivity reading at any scale, and none in the primary reading at 0.15 and above. The widest interval's gamma; t its midpoint, to three decimals.
+gammas with an interval: 11 of 151; the widest: gamma -0.73, (0.7780233808582817, 0.8160989525122485], width 0.0380755716539668, 1 of that width
+gamma -0.73, t 0.797, from (0.7780, 0.8161]
+
+At gamma -0.73, t 0.797 on #300's fits: right refused 0 of 13291; large kept, primary 20 of 982, of which at 0.10 20 (shipped 17, m2 3); large kept, sensitivity 0 of 415.
+
+IN-SAMPLE, no evidence for the rule: the registered conditions and floor on these same fits, to show that they can be met.
+condition 1, pinball-shipped: holds (right fits refused 0)
+condition 2, pinball-shipped: holds (large kept, sensitivity 0)
+condition 3, pinball-shipped: holds (large kept, primary, 0.15 up 0)
+condition 4, pinball-shipped: holds (large kept, primary, at 0.10 17 against today's 28)
+condition 1, pinball-m2: holds (right fits refused 0)
+condition 2, pinball-m2: holds (large kept, sensitivity 0)
+condition 3, pinball-m2: holds (large kept, primary, 0.15 up 0)
+condition 4, pinball-m2: holds (large kept, primary, at 0.10 3 against today's 35)
+condition 1, pooled: holds (right fits refused 0)
+condition 2, pooled: holds (large kept, sensitivity 0)
+condition 3, pooled: holds (large kept, primary, 0.15 up 0)
+condition 4, pooled: holds (large kept, primary, at 0.10 20 against today's 63)
+
+floor, pinball at 0.1: 39 right, 194 large: met
+floor, pinball at 0.15: 680 right, 112 large: met
+floor, pinball at 0.2: 1019 right, 131 large: met
+floor, pinball at 0.235: 1182 right, 106 large: met
+floor, pinball at 0.275: 1306 right, 112 large: met
+floor, pinball at 0.305: 1405 right, 92 large: met
+floor, pinball at 0.33: 1467 right, 58 large: met
+floor, pinball at 0.35: 1513 right, 49 large: met
+floor, pinball at 0.38: 1536 right, 36 large: met
+floor, pinball at 0.41: 1569 right, 42 large: met
+floor, pinball at 0.45: 1575 right, 50 large: met
+
+conditions failed: none
+floor missed: nowhere
