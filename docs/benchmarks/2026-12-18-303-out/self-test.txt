@@ -1,0 +1,38 @@
+ok   rule: a value exactly at t is kept, the next double below is refused
+ok   rule: a fit with no window read (A_all = -1) has no value and is refused
+ok   rule: a fit with no usable s_fit has no value and is refused, whatever its A_all
+ok   rule: the value is A_all / (0.45 / s_fit)^gamma: at s 0.225 and gamma -1, twice A_all
+ok   rule: the threshold falls with the scale: 0.4 is refused at 0.45 and kept at 0.1
+ok   point: a toy set whose values halve with the scale gives gamma -1, (0.5, 1], t 0.75
+ok   point: a large fit at 0.10 in the primary reading only does not bound t; at 0.15 it does; in the sensitivity reading it does at 0.10
+ok   point: a small fit bounds nothing; a refused step neither
+ok   point: a right fit with no value leaves no interval, a tie neither, and then no point
+ok   point: of equal widths the smallest gamma is given, and the ties counted
+ok   point: the grid runs from -1.50 to 0.00 by 0.01, -0.73 in it
+ok   verdict: a clean set passes
+ok   verdict: condition 1, one right fit refused at any scale fails, its target and pooled
+ok   verdict: condition 2, a fit large in the sensitivity reading kept at 0.10 fails, though today keeps it too
+ok   verdict: condition 3, a primary large fit kept at 0.15 fails; at 0.10 it is condition 4's
+ok   verdict: condition 4, more kept than today at 0.10 fails; on one target alone it fails though pooled holds
+ok   verdict: the floor is each image's, pooled over its targets: nine right or nine large fits are NOT READABLE, named
+ok   verdict: the floor is missed where an image has no fit at all at a scale
+ok   verdict: a failure stands before a missed floor
+ok   reading 6: the interval of t that meets the criterion, with condition 4's allowance
+ok   reading 6: every t in the interval meets the four conditions and no t outside does, on 200 random toy sets
+ok   schema: a whole row and a refused step pass, for each of the four targets
+ok   schema: lifted.eTarget missing, wrong by one bit, or null is refused
+ok   schema: a target that is not the run's is refused, #300's names among them
+ok   schema: #300's clauses still act: a class that is not its error's, a missing signal
+ok   completeness: a whole set passes; a missing, a doubled, and an extra row (seed 5, view 2) are refused
+ok   replay: equal rows pass; one changed in a key, the shipped verdict, the fit by one bit, A_all by one bit, or missing, is refused
+ok   readings: each of the six is printed for every target, image and pooled, at every scale and over all, in both readings
+ok   readings: an error is listed with its key and its figures
+ok   M2's steps on the pinball fixture give pinballPatches(), field for field; its spacing 54 is the formula's, and 640 x 480 gives 52
+ok   the geometry written for any image is the sweep's on pinball, bit for bit: views, start, error
+ok   landscape: the frames are 360 x 270 and the rows whole
+ok   landscape: at the identity prediction the fit is right on both views, kept by the rule and today's limit
+ok   landscape: the image's own centre lands at the frame's centre with scale 0.45; the portrait centre does not
+ok   landscape: the same target on a portrait descriptor (pinball's frame and pixels) is not right at the identity
+ok   the output folder must be inside the main checkout's _reports/
+ok   the second image is read from the history; another hash is refused
+self-test: passed
