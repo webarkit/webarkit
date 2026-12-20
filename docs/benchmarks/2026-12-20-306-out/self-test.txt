@@ -1,0 +1,56 @@
+ok   band: exactly at a band's own scale, that band: 1, 0.5, 0.25 and 0.125 give 0, 3, 6 and 9
+ok   band: a tie that rounding spoils, 0.275 / 1.1, is band 6; a relative 1e-6 above each band's scale is the next finer one
+ok   band: above 1 no band's scale is enough, band 0; far below 0.125, band 9
+ok   band: an unusable scale (NaN, 0, negative, infinite) is band 0
+ok   band: a band left out gives the next finer one that is there
+ok   grid: 64 points, the first, the second and the last of 640 x 480 at (39.5, 29.5), (119.5, 29.5) and (599.5, 449.5)
+ok   error: a known shift of (3, 4) frame px is 5, and none is 0
+ok   error: it is an RMS: a scaling about the origin by 1.01 gives 0.01 times the points' RMS distance from it
+ok   frames: 360 x 270 and 270 x 360 up to 0.45, 960 x 720 and 720 x 960 above
+ok   cut: from level 3, no patch below it, and the pixels are the level's own, not the zeros
+ok   cut: patches keep the spacing 0.75 sqrt(W H / n), rounded: 62 at 48 on 512 x 640
+ok   cut: the input image is not changed by the zeros
+ok   B's order: its first 24 patches are cut(24, 0, 2, 25)'s, its last 24 cut(24, 5, 7, 0.5)'s, field for field
+ok   the tables: S's band 0 is D's and its band 3 C3's; D is the shipped pinball table, by its hash
+ok   a refused table: on a small crop S's band 9 is left out, and the tables else stand
+ok   a refused table: on fine noise C3 and C5 have none, B has none though its fine half stands, and S keeps band 0 only
+ok   a refused table: on a flat image D is refused, and that stops the tool
+ok   loop: one whole row per arm, seed, view and prediction, in that order, and the schema holds on each as read back
+ok   loop: at the true pose every arm is right on both views
+ok   loop: S is band 3 at 0.45 and band 0 from a prediction 1.12 times too large; there its row is D's, at band 3 C3's
+ok   loop: S's step at band 0 is compared with D's, and a difference stops the run
+ok   loop: an arm with no table gives whole rows that say so, and S there steps with band 0 at any scale
+ok   schema: scale, image, arm, seed, view or prediction that is not one of this tool's is refused
+ok   schema: a label that is not its prediction's is refused, so that prediction 0 is the true pose
+ok   schema: ok that is not a boolean, or with a loss, or not ok with none, is refused
+ok   schema: an error that is missing, not finite or negative, or an e / scale one bit off, is refused
+ok   schema: a class that is not its error's is refused, in each reading
+ok   schema: a refused step with an error or a class is refused
+ok   schema: a band on another arm, none on S, or one that is no band, is refused
+ok   schema: outcomes that do not add up to the table's patches, or are negative, are refused; so is an RMS above 0.6 on an accepted fit
+ok   schema: no-table on an arm that has one is refused, and a missing or an extra key
+ok   schema, the time: a whole row passes; ms null, 0, negative or text, and another scale, image, arm or view, are refused
+ok   completeness: a whole set passes; a missing, a doubled and an extra row are refused
+ok   cells: the counts, the true pose's steps and the bands of a small set
+ok   times: p50 and p95 are the sorted values' elements at min(n - 1, floor(p n))
+ok   verdict: a clean set: the four arms pass, the control has no verdict, and C3, the simplest change, comes first
+ok   verdict: condition 1, one right fit fewer than D's at 0.45 fails, as many passes
+ok   verdict: condition 1 above 0.45, 27 fewer of 1,370 (under 2 points) passes and 28 fails, at 0.60, 0.80 and 1.00
+ok   verdict: condition 2 is summed over the scales: D's 14 allow 14 and not 15, in each reading on its own
+ok   verdict: condition 2's tolerance is 0.1% of the arm's accepted fits, rounded down: with D at 0, 9,999 accepted allow 9 and not 10, 10,000 allow 10
+ok   verdict: condition 3, nine of ten from the true pose at 0.15 fails, at 0.10 does not
+ok   verdict: condition 4, 1.10 times D's p50 passes and a little more fails, at every scale
+ok   verdict: an arm with no table on an image fails there, by name
+ok   verdict: with C3 and C5 failing, B comes first; with all failing, none
+ok   verdict: the held-out image beside the development ones: the same verdict when both pass or both fail, else not
+ok   verdict: a missing cell or time is an error, never a pass
+ok   readings: each of the eight is printed for every image and arm, at every scale and over all, with no hole
+ok   dev: the registered table is whole, 15 lines of 14 cells, and a changed cell is named
+ok   replay: equal rows pass; another ok, loss, error by one bit, or key is refused
+ok   hold-out: the flowers are refused while the registration is not committed, and no other image is
+ok   images: another SHA-256 is refused, for the file, the history and the fixture
+ok   images: the lake and Alterra are read at 640 x 480, and Alterra leaves no file behind
+ok   plans: the development ones use only #303's views and seeds up to 10 and no held-out image; the counted one is 383,600 steps of new ones
+ok   timing: the collection before a timed step frees what the step before it left
+ok   the output folder must be inside the main checkout's _reports/
+self-test: passed, 55 checks
