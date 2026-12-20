@@ -353,6 +353,26 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     images, one of them not used to set it.
 
   This entry changes no decision of this ADR.
+- What M15's Stage 1 — five ways to choose the pyramid levels of the
+  tracking patches, on synthetic frames of four images, one of them held
+  out (383,600 steps) — found, recorded on 2026-12-20
+  ([the record](../benchmarks/2026-12-20-306-m15-stage1-levels.md),
+  [#306](https://github.com/webarkit/webarkit/issues/306)). Three facts:
+  - No arm passes. Cutting every patch from a coarse level makes the
+    step up to 20 times slower when the target is close. S, a band of
+    patches chosen by the apparent scale, tracks from 0.10 on all four
+    images at the step's present speed, but on the held-out image it
+    keeps 28 large wrong fits where 12 were allowed. M15 closes on its
+    Stage 1, by the maintainer's ruling of 2026-12-20.
+  - Today's patches set where tracking starts, and it depends on the
+    image: from the true pose, every step is right from 0.15 on pinball,
+    0.235 on the flower bed, 0.305 on the frozen lake and 0.33 on the
+    Alterra ticket.
+  - The held-out image changed a verdict that three development images
+    agreed on. S's wrong fits there have 8 to 10 inliers and a residual
+    under 0.6 px: evidence for #92, not a reopening.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 

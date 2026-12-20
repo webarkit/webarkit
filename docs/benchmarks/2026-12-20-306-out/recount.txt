@@ -1,0 +1,30 @@
+rows.jsonl: 383600 rows, without their header line SHA-256 fc78a7849b8b130d2bc8c9f1049235d40beceac21d6b55961691d1f6c548e4e0
+timing.jsonl: 76720 rows, without their header line SHA-256 4451af005f1b357dd52aaec96e1bf74194148c8f2258569674c19d85d1a1e9e9
+
+Each line: 1, the scales where the right fits are too few; 2, large fits against those allowed, primary and sensitivity; 3, the scales where a step from the true pose is not right; 4, the scales where the p50 is above 1.10 times D's, and the largest ratio.
+C3 pinball: 1 holds; 2 primary 18 of 89, sensitivity 4 of 26, holds; 3 holds; 4 0.6, 0.8, 1, 6.551
+C3 alterra: 1 holds; 2 primary 33 of 76, sensitivity 14 of 62, holds; 3 holds; 4 0.6, 0.8, 1, 5.604
+C3 lake: 1 holds; 2 primary 56 of 10, sensitivity 7 of 10, FAILS; 3 holds; 4 0.6, 0.8, 1, 4.964
+C3 flowers: 1 holds; 2 primary 12 of 11, sensitivity 0 of 11, FAILS; 3 holds; 4 0.6, 0.8, 1, 4.698
+C5 pinball: 1 holds; 2 primary 6 of 89, sensitivity 1 of 26, holds; 3 holds; 4 0.33, 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1, 20.084
+C5 alterra: 1 holds; 2 primary 39 of 76, sensitivity 22 of 62, holds; 3 holds; 4 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1, 13.137
+C5 lake: 1 holds; 2 primary 25 of 11, sensitivity 0 of 11, FAILS; 3 holds; 4 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1, 9.838
+C5 flowers: 1 holds; 2 primary 15 of 11, sensitivity 1 of 11, FAILS; 3 holds; 4 0.38, 0.41, 0.45, 0.6, 0.8, 1, 10.715
+B pinball: 1 holds; 2 primary 14 of 89, sensitivity 6 of 26, holds; 3 holds; 4 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1, 9.114
+B alterra: 1 holds; 2 primary 10 of 76, sensitivity 0 of 62, holds; 3 holds; 4 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1, 8.099
+B lake: 1 holds; 2 primary 29 of 11, sensitivity 0 of 11, FAILS; 3 holds; 4 0.1, 0.15, 0.275, 0.305, 0.33, 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1, 7.851
+B flowers: 1 holds; 2 primary 3 of 11, sensitivity 2 of 11, holds; 3 holds; 4 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1, 6.814
+S pinball: 1 holds; 2 primary 6 of 89, sensitivity 6 of 26, holds; 3 holds; 4 holds, 1.010
+S alterra: 1 holds; 2 primary 20 of 76, sensitivity 16 of 62, holds; 3 holds; 4 holds, 1.008
+S lake: 1 holds; 2 primary 3 of 11, sensitivity 6 of 11, holds; 3 holds; 4 holds, 1.017
+S flowers: 1 holds; 2 primary 28 of 12, sensitivity 28 of 12, FAILS; 3 holds; 4 holds, 1.015
+
+C3: FAIL: 4 pinball (0.6, 0.8, 1); 4 alterra (0.6, 0.8, 1); 2 lake (primary); 4 lake (0.6, 0.8, 1); 2 flowers (primary); 4 flowers (0.6, 0.8, 1)
+C5: FAIL: 4 pinball (0.33, 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); 4 alterra (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); 2 lake (primary); 4 lake (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); 2 flowers (primary); 4 flowers (0.38, 0.41, 0.45, 0.6, 0.8, 1)
+B: FAIL: 4 pinball (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); 4 alterra (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); 2 lake (primary); 4 lake (0.1, 0.15, 0.275, 0.305, 0.33, 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); 4 flowers (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1)
+S: FAIL: 2 flowers (primary, sensitivity)
+first to pass, in the order C3, C5, B, S: none
+C3 on flowers: FAIL, on the others: FAIL
+C5 on flowers: FAIL, on the others: FAIL
+B on flowers: FAIL, on the others: FAIL
+S on flowers: FAIL, on the others: PASS

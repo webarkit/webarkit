@@ -1,0 +1,5 @@
+replay: 30140 steps of the control, pinball and Alterra, on #303's frames: ok and loss equal to #303's shipped step on every one, and on the 11062 accepted ones its error at the m2 centres equal to #303's, exactly.
+For information, the accepted fits whose class changes from #303's error to the grid's:
+pinball: of 6656 accepted, primary 26 (right to small 15, small to large 4, small to right 4, large to small 3); sensitivity 25 (right to small 15, small to right 4, small to large 6)
+alterra: of 4406 accepted, primary 124 (large to small 10, small to right 105, right to small 9); sensitivity 115 (small to right 105, right to small 9, large to small 1)
+script SHA-256 d062835e7c384bdc830d2eb65bdbe97efd3ea33b587a01995239066dd5a12541, node v24.21.0
