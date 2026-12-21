@@ -82,8 +82,8 @@ format: still **0.3**, in both codecs, so this tag freezes no new corpus.
 - **The selection of patches per grid cell,
   [#89](https://github.com/webarkit/webarkit/issues/89), is not measured.** It is another lever on
   the same function, and M15 left it to be measured alone, against today's defaults.
-- **F, V and TEBLID stay deferred,** each under its condition, as the `[0.9.2]` entry states them.
-  None is met.
+- **F, V and TEBLID stay deferred,** each under its condition: F's and V's in the `[0.9.2]` entry,
+  TEBLID's of 2026-11-14 in the `[0.9.1]` entry. None is met.
 - **No reference yet judges wrong fits of 6–9 px on real footage.**
   [#291](https://github.com/webarkit/webarkit/issues/291) stays open, waiting on
   `artoolkit-nft-bench`.
