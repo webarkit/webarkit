@@ -1054,10 +1054,11 @@ the page does not import it, so it is neither re-exported nor served.
   drove the multi-scale detection and per-level matching in `109caaf`: at the
   photo's real-world scale, ORB simply had nothing to match against a
   single-scale reference.
-- `images/fusine-frozen-lake.jpg` and `images/bluebells-flower-bed.jpg` — two
-  photographs for M15's benchmarks, under CC BY 4.0 and not the LGPL. No page
-  loads them, and the second is held out: read
-  [`images/README.md`](./images/README.md) before using either.
+- `images/fusine-frozen-lake.jpg`, `images/bluebells-flower-bed.jpg`,
+  `images/stone-bell-tower.jpg` and `images/harbour-lighthouse.jpg` — four
+  photographs for M15's and M16's benchmarks, under CC BY 4.0 and not the LGPL.
+  No page loads them, and `harbour-lighthouse.jpg` is held out: read
+  [`images/README.md`](./images/README.md) before using any of them.
 
 The target should be the flat, frontal reference; the scene image should show it
 from a different viewpoint, which is what makes the recovered homography
