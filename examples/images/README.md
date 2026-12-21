@@ -30,11 +30,11 @@ A benchmark that reads one of them must check its SHA-256 first. #306's tool doe
 
 **It was chosen by [#312](https://github.com/webarkit/webarkit/issues/312)'s rule,** fixed before either file existed: of M16's two processed files, the one whose SHA-256, as a lowercase hex string, sorts first is held out. `45f4…` sorts before `a08b…`.
 
-**Nobody decodes it, compiles it, renders it or tracks it before the registration of [#313](https://github.com/webarkit/webarkit/issues/313)'s Stage 1 is committed,** in this repository or outside it, not even in a trial. The same holds for any agent or subagent. Until now it has only been looked at, resized and hashed.
+**Nobody decodes it, compiles it, renders it or tracks it before the registration of the Stage 1 that uses it is committed,** in this repository or outside it, not even in a trial. The same holds for any agent or subagent. Until now it has only been looked at, resized and hashed. [#313](https://github.com/webarkit/webarkit/issues/313)'s Stage 1 stopped before its registration ([its record](../../docs/benchmarks/2026-12-21-313-m16-development.md)), so it did not read it.
 
-The reason: the Stage 1's options are set on the other images, and this one tells whether they hold on an image nobody has tuned on. Once #313's registration is committed, that document says how it is used.
+The reason: a Stage 1's options are set on the other images, and this one tells whether they hold on an image nobody has tuned on. The registration that first uses it says how.
 
-`stone-bell-tower.jpg` is a development image from the start. It has not been compiled or tracked yet.
+`stone-bell-tower.jpg` is a development image. [#313](https://github.com/webarkit/webarkit/issues/313)'s development run compiled and tracked it on synthetic frames.
 
 ## `bluebells-flower-bed.jpg` was held out until #306
 
