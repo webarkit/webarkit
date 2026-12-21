@@ -14,6 +14,82 @@ release pull request's body and the GitHub Release's notes.
 
 ## [Unreleased]
 
+## [0.9.3] - 2026-12-21
+
+A patch with no package change: the records of the two milestones that closed on their Stage 1s
+since 0.9.2, M14 and M15, and two benchmark photographs. It is
+[#309](https://github.com/webarkit/webarkit/issues/309), an item of no milestone: M14
+and M15 closed before it, so this release closes none. Nothing under `packages/` or `crates/`
+changed since 0.9.2, so every package and crate moves to 0.9.3 by
+[ADR-0002](docs/adr/0002-lockstep-versioning.md)'s lockstep alone, as 0.9.2, 0.9.1, 0.6.1 and 0.5.1
+did.
+
+The "M14 — a step verdict beyond the residual" milestone
+([milestone 16](https://github.com/webarkit/webarkit/milestone/16)) closed on two Stage 1s. The
+first, [#300](https://github.com/webarkit/webarkit/issues/300)
+([#302](https://github.com/webarkit/webarkit/pull/302)), placed six step-verdict signals beyond the
+residual on #90's sweep rendered at the clips' apparent scales (#294), 30,140 steps, with its
+registration committed before any counted run
+([the record](docs/benchmarks/2026-12-18-300-m14-stage1-signals.md)). None separates right fits
+from wrong ones at every scale from 0.10 to 0.45, so #92's reopening condition is not met. The
+plausibility of a step's implied motion, #92's second direction, is now measured: beside the
+residual it changes almost nothing. The patches' appearance over all the attempted patches, with a
+threshold that falls with the scale, came closest, so by the maintainer's ruling of 2026-12-18 it
+had one more test, on frames it had not been read on. That second Stage 1,
+[#303](https://github.com/webarkit/webarkit/issues/303)
+([#304](https://github.com/webarkit/webarkit/pull/304)), fixed its point beforehand and read it on
+new frames of two images, pinball and the Alterra ticket, 60,280 steps
+([the record](docs/benchmarks/2026-12-18-303-m14-stage1b-aall.md)). **The rule fails:** on pinball
+it keeps 13 large wrong fits at 0.15 and above, and on Alterra it refuses 4,440 right fits of 7,583.
+A threshold set on one image did not hold on the other. By the maintainer's ruling of 2026-12-19,
+M14 closed on its two Stage 1s, `maxFitRms` stays at 0.6 px, and #92 left the milestone, open, with
+its reopening condition restated.
+
+The "M15 — the tracker beyond pinball" milestone
+([milestone 18](https://github.com/webarkit/webarkit/milestone/18)) closed on
+[#306](https://github.com/webarkit/webarkit/issues/306)'s Stage 1
+([#308](https://github.com/webarkit/webarkit/pull/308)). It compared five ways to choose the
+pyramid levels of a target's tracking patches, from an apparent scale of 0.10 to 1.00, on synthetic
+frames of four images, one of them held out, 383,600 steps, with its registration committed before
+the held-out image was read
+([the record](docs/benchmarks/2026-12-20-306-m15-stage1-levels.md)). **No arm passes.** Cutting
+every patch from coarse levels makes the step up to 20 times slower when the target is close. S, a
+band of patches chosen by the apparent scale, passed on the three development images and failed on
+the held-out one: 28 large wrong fits at 0.10 and 0.15, where 12 were allowed, which the 0.6 px
+limit keeps. By the maintainer's ruling of 2026-12-20 nothing is adopted and there is no Stage 2.
+The record also gives where today's target starts tracking: from the true pose, every step is right
+from 0.15 on pinball, 0.235 on the flower bed, 0.305 on the frozen lake and 0.33 on the Alterra
+ticket. M15 also left two photographs in `examples/images/`
+([#305](https://github.com/webarkit/webarkit/issues/305), #307), a frozen lake and a flower bed,
+both © Walter Perdan under CC BY 4.0 and not under the repository's LGPL. The flower bed was held
+out until #306's registration, and is a development image since.
+
+The outcomes are recorded as measurements under "To revisit" in
+[ADR-0001](docs/adr/0001-nft-tracker-ts-reference-above-cvbackend.md), in three new entries, M14's
+two of 2026-12-18 and M15's of 2026-12-20, none of which changes a decision of the ADR. `.wnft`
+format: still **0.3**, in both codecs, so this tag freezes no new corpus.
+
+### What this release did not deliver
+
+- **No default changed, and no package changed behaviour.** `maxFitRms` stays 0.6 px, and
+  `compile-target`'s patch defaults and `examples/targets/pinball.wnft` are unchanged.
+- **The residual limit's question stays open** in
+  [#92](https://github.com/webarkit/webarkit/issues/92), with its reopening condition restated on
+  2026-12-19 ([its comment](https://github.com/webarkit/webarkit/issues/92#issuecomment-7869792783)):
+  a step verdict that says before its run where its threshold comes from, read on at least two
+  images, one of them not used to set it. M15's wrong fits were added to it as evidence, not as a
+  reopening ([its comment](https://github.com/webarkit/webarkit/issues/92#issuecomment-7896992108)).
+- **The selection of patches per grid cell,
+  [#89](https://github.com/webarkit/webarkit/issues/89), is not measured.** It is another lever on
+  the same function, and M15 left it to be measured alone, against today's defaults.
+- **F, V and TEBLID stay deferred,** each under its condition, as the `[0.9.2]` entry states them.
+  None is met.
+- **No reference yet judges wrong fits of 6–9 px on real footage.**
+  [#291](https://github.com/webarkit/webarkit/issues/291) stays open, waiting on
+  `artoolkit-nft-bench`.
+- **The bench page's `?poseFilter=one-euro` in the detection-only mode
+  ([#261](https://github.com/webarkit/webarkit/issues/261)) is still not fixed.**
+
 ## [0.9.2] - 2026-12-12
 
 A patch with no package change: the records of the two milestones that closed on their Stage 1
@@ -1229,7 +1305,8 @@ this entry is reconstructed from what the tag contains. No `.wnft` format existe
 - The original single-page jsartoolkitNFT demo the repository started as. It is kept at the tag
   `archive/original-nft-demo`.
 
-[Unreleased]: https://github.com/webarkit/webarkit/compare/v0.9.2...dev
+[Unreleased]: https://github.com/webarkit/webarkit/compare/v0.9.3...dev
+[0.9.3]: https://github.com/webarkit/webarkit/compare/v0.9.2...v0.9.3
 [0.9.2]: https://github.com/webarkit/webarkit/compare/v0.9.1...v0.9.2
 [0.9.1]: https://github.com/webarkit/webarkit/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/webarkit/webarkit/compare/v0.8.0...v0.9.0
