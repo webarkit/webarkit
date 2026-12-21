@@ -1,0 +1,7 @@
+replay: 76720 steps of the control on #306's counted frames (pinball, alterra, lake, flowers; views C and E, seeds 11 to 15, the fourteen scales): ok, loss and e equal to #306's D rows on every one, exactly; 24384 of them accepted.
+#306's rows.jsonl without its header line: SHA-256 fc78a7849b8b130d2bc8c9f1049235d40beceac21d6b55961691d1f6c548e4e0; its D rows, 76720 of 383600.
+pinball: the greedy walk with sp48 = 62 over the f = 25 candidate list (249993 windows) gives selectPatches' D table, and with 64 patches and spacing 54 its D64 table; D: 48 patches, 7dd323212455f592e2e84766dfce7d38906718fb0d21982245acd5ec25ec0c42, equal to #306's
+alterra: the greedy walk with sp48 = 60 over the f = 25 candidate list (328927 windows) gives selectPatches' D table, and with 64 patches and spacing 52 its D64 table; D: 48 patches, 07984ad4585744e84c8b3efc09636c66e3e4b79c5f58077fe37ef5f98d9868d1, equal to #306's
+lake: the greedy walk with sp48 = 60 over the f = 25 candidate list (160932 windows) gives selectPatches' D table, and with 64 patches and spacing 52 its D64 table; D: 39 patches, 4173b53de97e9a038edac9908dd9904257977b6a646885d146606fce1f16d543, equal to #306's
+flowers: the greedy walk with sp48 = 60 over the f = 25 candidate list (526270 windows) gives selectPatches' D table, and with 64 patches and spacing 52 its D64 table; D: 48 patches, 2f7888d5a1e638623c4569f89b0ee3d2d589601e966e756b0fcc428089cf6493, equal to #306's
+script SHA-256 3aa098aa32b198df10330fde530752565d7aee011a70ed506de0219880c9e940, node v24.21.0

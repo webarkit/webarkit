@@ -373,6 +373,27 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     under 0.6 px: evidence for #92, not a reopening.
 
   This entry changes no decision of this ADR.
+- What M16's Stage 1 — today's selection of the tracking patches against
+  the selection per grid cell that #89 proposes, on five development
+  images with views that put part of the target out of the frame
+  (822,000 steps) — found before its registration, recorded on
+  2026-12-21
+  ([the record](../benchmarks/2026-12-21-313-m16-development.md),
+  [#313](https://github.com/webarkit/webarkit/issues/313)). Three facts:
+  - None of eighteen options of the per-cell selection holds on the
+    development images, and the default one gives fewer right fits than
+    today's selection on partial views. The stage stopped there, by the
+    maintainer's ruling of 2026-12-21, and the held-out image was never
+    read.
+  - The large wrong fits follow the patches' spacing, not the coverage.
+    Over the five images today's selection accepts 40. The six options
+    that keep its spacing accept 25 to 31, and the twelve that let
+    patches lie closer accept 53 to 82. Why is not known.
+  - A 64-patch table gains the most on partial views, but in the
+    sensitivity reading it keeps twice as many large wrong fits, 80
+    against 40.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 
