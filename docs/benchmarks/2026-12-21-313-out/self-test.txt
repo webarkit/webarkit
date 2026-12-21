@@ -1,0 +1,68 @@
+ok   grid: 8 x 6 for 4:3 (640 x 480), 6 x 8 for 3:4 (480 x 640) and for 4:5 (512 x 640)
+ok   cell: a centre on a cell's left or top edge is in that cell, a hair before it in the one before; cells row by row
+ok   cell: at the image's far edge, and beyond it, the last column and row
+ok   sp: Math.round(0.75 sqrt(W H / n)): 62 for pinball at 48, 60 for 640 x 480 and 480 x 640 at 48, 52 at 64
+ok   greedy walk: in the list's order, a candidate closer than the spacing to a pick is skipped, one exactly at it is taken; it stops at the budget
+ok   G0 with c = 0: the first candidate of each cell, in the list's order, and no other
+ok   G0 with c > 0: a candidate of an empty cell closer than c to a pick is skipped; one at c or farther is taken
+ok   G0: a cell with no candidate gives up its slot: 2 picks from 2 cells of 48
+ok   G: G0's picks, then from the list's start the candidates not taken and at least sp from every patch taken, up to the budget
+ok   a table of some entries: those rows, in the list's order, pixels with them; fewer than 4 is none
+ok   empty cells: centres in three cells of 48 leave 45
+ok   farthest point: one centre at a corner of a 640 x 480 target is the diagonal away; on 40 random sets, at least a fine brute force and within its step
+ok   area: a 10 x 10 square is 100 either way round; a triangle of legs 10 is 50
+ok   clipping: inside, whole; half out on the left, half; out, 0; over the whole frame, the frame; across a corner, a quarter
+ok   visible fraction: a 100 x 100 target (its cells' corners at -0.5 and 99.5) straddling a 200 x 200 frame's left edge by half is 1/2; inside, 1
+ok   bisection: the offset where a falling fraction meets the target; rising then falling, the far crossing; starting below, refused
+ok   partial views on pinball, view A at 0.45: every fraction and direction within 1e-6 of its target, and the target moved that way
+ok   in-view error: the grid points inside the frame only; a fit off by (3, 4) frame px is 5 on them, and none is 0
+ok   hold-out: the lighthouse is refused while the registration is not committed, and no other image is
+ok   render: views F and G, and seeds 16 to 20, are refused while the registration is not committed; C and E at 11 to 15 are not
+ok   images: all six hash as registered, the held-out one by its bytes alone; another SHA-256 is refused, for a file, the history and the fixture
+ok   images: the tower is read at 480 x 640, Alterra at 640 x 480, and Alterra leaves no file behind
+ok   the candidate list on pinball at f = 25: every window scoring 25 or more, in selectPatches' order (score descending, then level, top, left)
+ok   the candidate list on pinball at f = 25: 249,993 windows in 46 cells, as the maintainer's look counted them
+ok   the tables on pinball: the greedy walk over the list is D's and D64's (tablesOf throws otherwise), and D is #306's
+ok   the tables on pinball: G0 holds one patch per cell at most and keeps c from its picks; G holds 48, in the list's order
+ok   the tables on pinball: D's 11 empty cells and its farthest point, 162 px and 2.61 sp48, as the maintainer's look found
+ok   the tables: another image's D hash is refused (pinball's pixels named the lake)
+ok   loop, full views: one whole row per arm, seed, view and prediction, in that order, the schema holding on each as read back
+ok   loop, full views: at the true pose every arm is right on both views
+ok   loop, partial views: a row per arm, fraction and direction, its visible fraction and in-view count beside it, the schema holding
+ok   loop: a counted view is refused before the registration
+ok   loop: an arm with no table gives whole rows that say so
+ok   schema: a scale, image, arm, seed, view or prediction that is not one of this tool's is refused
+ok   schema: a label that is not its prediction's is refused, so that prediction 0 is the true pose
+ok   schema: ok that is not a boolean, or with a loss, or not ok with none, is refused
+ok   schema: an error missing, not finite or negative, or an e / scale one bit off, is refused
+ok   schema: a class that is not its error's is refused, in each reading
+ok   schema: a refused step with an error, a class or an in-view error is refused
+ok   schema: a fraction without a direction, a direction without a fraction, one that is no fraction or no direction, is refused
+ok   schema: a partial row whose visible fraction is more than 0.002 off is refused, and a full row with one
+ok   schema: in-view figures on a full row, none on an accepted partial one, or a count outside 0 to 64, are refused
+ok   schema: outcomes that do not add up to the table's patches, or are negative, are refused; so is an RMS above 0.6 on an accepted fit
+ok   schema: no-table on an arm that has one is refused, and a missing or an extra key
+ok   schema, the time: a whole row passes; ms null, 0, negative or text, and another scale, image, arm, view or prediction, are refused
+ok   completeness: a whole set passes; a missing, a doubled and an extra row are refused, full and partial
+ok   cells: the counts, the true pose's steps and the partial errors of a small set
+ok   times: p50 and p95 are the sorted values' elements at min(n - 1, floor(p n))
+ok   verdict: a clean set: the three arms pass, the control has no verdict, and D64, the simplest change, comes first
+ok   verdict: condition 1, one right fit fewer than D's at 0.45 fails, as many passes
+ok   verdict: condition 1 above 0.45, 27 fewer of 1,370 passes and 28 fails, at 0.60, 0.80 and 1.00
+ok   verdict: condition 2 sums full and partial steps: D's 41 (above the 33 that 0.1% allows) allow 41 and not 42, in each reading on its own
+ok   verdict: condition 2's tolerance is 0.1% of the arm's accepted fits, full and partial together, rounded down
+ok   verdict: condition 3, the arm's smallest all-right scale larger than D's fails, as small passes, D with none holds, the arm with none where D has one fails
+ok   verdict: condition 4, one right fit fewer than D's at one fraction on one image fails; as many at every fraction but no more over all fails the clause over all the images
+ok   verdict: condition 5, 1.10 times D's p50 passes and a little more fails, at every scale
+ok   verdict: an arm with no table on an image fails there, by name, and its missing fits fail the clause over all the images
+ok   verdict: with D64 failing, G0 comes first; with D64 and G0, G; with all three, none
+ok   verdict: the held-out image beside the development ones: the same verdict when both pass or both fail, else not
+ok   verdict: a missing cell or time is an error, never a pass
+ok   the choice: dropped pairs left out; the most partial right fits; ties by the higher f, then the larger c; none left, f = 25 and c = sp48
+ok   arms: names parse to their rules; G0 and G need the chosen options
+ok   readings: each is printed for every image and arm, every column, with no hole
+ok   replay: equal rows pass; another ok, loss, error by one bit, a row #306 has not, or another count, is refused
+ok   plans: 52,060 steps per arm and image in the counted run, 1,249,440 in all; the replay 76,720; --dev 822,000, on views C and E, seed 11, without the lighthouse
+ok   timing: the collection before a timed step frees what the step before it left
+ok   the output folder must be inside the main checkout's _reports/
+self-test: passed, 67 checks
