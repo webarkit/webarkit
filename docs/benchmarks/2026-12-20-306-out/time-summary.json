@@ -1,0 +1,31 @@
+{
+  "header": {
+    "kind": "306-stage1-levels-time",
+    "plan": "counted",
+    "script": {
+      "path": "docs/benchmarks/2026-12-20-306-stage1-levels.mjs",
+      "commit": "f8d9943bfd9b11d61f5d9745196a20981f52728e",
+      "sha256": "d062835e7c384bdc830d2eb65bdbe97efd3ea33b587a01995239066dd5a12541"
+    },
+    "registration": {
+      "path": "docs/benchmarks/2026-12-20-306-m15-stage1-levels.md",
+      "commit": "637d54a1d86e37aebd303fd0ea05a59f0d992c0f"
+    },
+    "head": "637d54a1d86e37aebd303fd0ea05a59f0d992c0f",
+    "clean": true,
+    "node": "v24.21.0",
+    "cpu": "Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz",
+    "startedAt": "2026-12-20T19:40:29.509Z",
+    "seed": 11,
+    "rowsSha256": "fc78a7849b8b130d2bc8c9f1049235d40beceac21d6b55961691d1f6c548e4e0",
+    "threads": 1
+  },
+  "summary": {
+    "seconds": 1733.922,
+    "file": {
+      "rows": 76720,
+      "sha256": "7c37e8ac01e5640cb9a3c979b0d83202752f1903741195c85e8770bd16b1a37e",
+      "rowsSha256": "4451af005f1b357dd52aaec96e1bf74194148c8f2258569674c19d85d1a1e9e9"
+    }
+  }
+}

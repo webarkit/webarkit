@@ -1,0 +1,79 @@
+#306, the levels the tracking patches come from. The counted run: head 637d54a1d86e37aebd303fd0ea05a59f0d992c0f, clean true, script f8d9943bfd9b11d61f5d9745196a20981f52728e, registration 637d54a1d86e37aebd303fd0ea05a59f0d992c0f, node v24.21.0, started 2026-12-20T19:23:10.411Z.
+rows.jsonl: 383600 rows, without their header line SHA-256 fc78a7849b8b130d2bc8c9f1049235d40beceac21d6b55961691d1f6c548e4e0; timing.jsonl: 76720 rows, 4451af005f1b357dd52aaec96e1bf74194148c8f2258569674c19d85d1a1e9e9, one thread, Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz.
+
+C3: FAIL: condition 4 on pinball (0.6, 0.8, 1); condition 4 on alterra (0.6, 0.8, 1); condition 2 on lake (primary); condition 4 on lake (0.6, 0.8, 1); condition 2 on flowers (primary); condition 4 on flowers (0.6, 0.8, 1)
+C5: FAIL: condition 4 on pinball (0.33, 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); condition 4 on alterra (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); condition 2 on lake (primary); condition 4 on lake (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); condition 2 on flowers (primary); condition 4 on flowers (0.38, 0.41, 0.45, 0.6, 0.8, 1)
+B: FAIL: condition 4 on pinball (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); condition 4 on alterra (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); condition 2 on lake (primary); condition 4 on lake (0.1, 0.15, 0.275, 0.305, 0.33, 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); condition 4 on flowers (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1)
+S: FAIL: condition 2 on flowers (primary, sensitivity)
+
+No arm passes.
+
+on the held-out image, C3: FAIL; on the development images: FAIL; the same
+on the held-out image, C5: FAIL; on the development images: FAIL; the same
+on the held-out image, B: FAIL; on the development images: FAIL; the same
+on the held-out image, S: FAIL; on the development images: PASS; NOT the same
+
+C3 pinball condition 1: holds; right fits less D's, the lowest: +49 at 0.45 up to 0.45, -18 at 1 above
+C3 pinball condition 2: holds; large fits 18 of 89 allowed, primary (D 89); 4 of 26, sensitivity (D 26); 11212 accepted
+C3 pinball condition 3: holds; every step from the true pose is right from 0.15 up
+C3 pinball condition 4: FAILS (0.6, 0.8, 1); p50 over D's, the largest: 6.551 at 0.8
+C3 alterra condition 1: holds; right fits less D's, the lowest: +248 at 0.45 up to 0.45, +30 at 1 above
+C3 alterra condition 2: holds; large fits 33 of 76 allowed, primary (D 76); 14 of 62, sensitivity (D 62); 10944 accepted
+C3 alterra condition 3: holds; every step from the true pose is right from 0.15 up
+C3 alterra condition 4: FAILS (0.6, 0.8, 1); p50 over D's, the largest: 5.604 at 0.8
+C3 lake condition 1: holds; right fits less D's, the lowest: +6 at 0.1 up to 0.45, +36 at 1 above
+C3 lake condition 2: FAILS (primary); large fits 56 of 10 allowed, primary (D 0); 7 of 10, sensitivity (D 5); 10687 accepted
+C3 lake condition 3: holds; every step from the true pose is right from 0.15 up
+C3 lake condition 4: FAILS (0.6, 0.8, 1); p50 over D's, the largest: 4.964 at 0.8
+C3 flowers condition 1: holds; right fits less D's, the lowest: +197 at 0.1 up to 0.45, +35 at 1 above
+C3 flowers condition 2: FAILS (primary); large fits 12 of 11 allowed, primary (D 0); 0 of 11, sensitivity (D 0); 11505 accepted
+C3 flowers condition 3: holds; every step from the true pose is right from 0.15 up
+C3 flowers condition 4: FAILS (0.6, 0.8, 1); p50 over D's, the largest: 4.698 at 0.8
+C5 pinball condition 1: holds; right fits less D's, the lowest: +96 at 0.45 up to 0.45, +12 at 1 above
+C5 pinball condition 2: holds; large fits 6 of 89 allowed, primary (D 89); 1 of 26, sensitivity (D 26); 11926 accepted
+C5 pinball condition 3: holds; every step from the true pose is right from 0.15 up
+C5 pinball condition 4: FAILS (0.33, 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); p50 over D's, the largest: 20.084 at 0.8
+C5 alterra condition 1: holds; right fits less D's, the lowest: +307 at 0.45 up to 0.45, -10 at 1 above
+C5 alterra condition 2: holds; large fits 39 of 76 allowed, primary (D 76); 22 of 62, sensitivity (D 62); 12128 accepted
+C5 alterra condition 3: holds; every step from the true pose is right from 0.15 up
+C5 alterra condition 4: FAILS (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); p50 over D's, the largest: 13.137 at 0.8
+C5 lake condition 1: holds; right fits less D's, the lowest: +447 at 0.1 up to 0.45, +17 at 1 above
+C5 lake condition 2: FAILS (primary); large fits 25 of 11 allowed, primary (D 0); 0 of 11, sensitivity (D 5); 11786 accepted
+C5 lake condition 3: holds; every step from the true pose is right from 0.15 up
+C5 lake condition 4: FAILS (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); p50 over D's, the largest: 9.838 at 0.8
+C5 flowers condition 1: holds; right fits less D's, the lowest: +296 at 0.45 up to 0.45, +40 at 0.8 above
+C5 flowers condition 2: FAILS (primary); large fits 15 of 11 allowed, primary (D 0); 1 of 11, sensitivity (D 0); 11991 accepted
+C5 flowers condition 3: holds; every step from the true pose is right from 0.15 up
+C5 flowers condition 4: FAILS (0.38, 0.41, 0.45, 0.6, 0.8, 1); p50 over D's, the largest: 10.715 at 0.8
+B pinball condition 1: holds; right fits less D's, the lowest: +54 at 0.45 up to 0.45, -18 at 1 above
+B pinball condition 2: holds; large fits 14 of 89 allowed, primary (D 89); 6 of 26, sensitivity (D 26); 11416 accepted
+B pinball condition 3: holds; every step from the true pose is right from 0.15 up
+B pinball condition 4: FAILS (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); p50 over D's, the largest: 9.114 at 0.8
+B alterra condition 1: holds; right fits less D's, the lowest: +207 at 0.45 up to 0.45, -27 at 1 above
+B alterra condition 2: holds; large fits 10 of 76 allowed, primary (D 76); 0 of 62, sensitivity (D 62); 10609 accepted
+B alterra condition 3: holds; every step from the true pose is right from 0.15 up
+B alterra condition 4: FAILS (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); p50 over D's, the largest: 8.099 at 0.8
+B lake condition 1: holds; right fits less D's, the lowest: +279 at 0.1 up to 0.45, +17 at 1 above
+B lake condition 2: FAILS (primary); large fits 29 of 11 allowed, primary (D 0); 0 of 11, sensitivity (D 5); 11059 accepted
+B lake condition 3: holds; every step from the true pose is right from 0.15 up
+B lake condition 4: FAILS (0.1, 0.15, 0.275, 0.305, 0.33, 0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); p50 over D's, the largest: 7.851 at 0.8
+B flowers condition 1: holds; right fits less D's, the lowest: +257 at 0.45 up to 0.45, +35 at 1 above
+B flowers condition 2: holds; large fits 3 of 11 allowed, primary (D 0); 2 of 11, sensitivity (D 0); 11676 accepted
+B flowers condition 3: holds; every step from the true pose is right from 0.15 up
+B flowers condition 4: FAILS (0.35, 0.38, 0.41, 0.45, 0.6, 0.8, 1); p50 over D's, the largest: 6.814 at 0.8
+S pinball condition 1: holds; right fits less D's, the lowest: +49 at 0.45 up to 0.45, 0 at 0.6 above
+S pinball condition 2: holds; large fits 6 of 89 allowed, primary (D 89); 6 of 26, sensitivity (D 26); 11848 accepted
+S pinball condition 3: holds; every step from the true pose is right from 0.15 up
+S pinball condition 4: holds; p50 over D's, the largest: 1.010 at 0.6
+S alterra condition 1: holds; right fits less D's, the lowest: +248 at 0.45 up to 0.45, 0 at 0.6 above
+S alterra condition 2: holds; large fits 20 of 76 allowed, primary (D 76); 16 of 62, sensitivity (D 62); 11593 accepted
+S alterra condition 3: holds; every step from the true pose is right from 0.15 up
+S alterra condition 4: holds; p50 over D's, the largest: 1.008 at 0.8
+S lake condition 1: holds; right fits less D's, the lowest: +532 at 0.45 up to 0.45, 0 at 0.6 above
+S lake condition 2: holds; large fits 3 of 11 allowed, primary (D 0); 6 of 11, sensitivity (D 5); 11660 accepted
+S lake condition 3: holds; every step from the true pose is right from 0.15 up
+S lake condition 4: holds; p50 over D's, the largest: 1.017 at 0.8
+S flowers condition 1: holds; right fits less D's, the lowest: +287 at 0.45 up to 0.45, 0 at 0.6 above
+S flowers condition 2: FAILS (primary, sensitivity); large fits 28 of 12 allowed, primary (D 0); 28 of 12, sensitivity (D 0); 12038 accepted
+S flowers condition 3: holds; every step from the true pose is right from 0.15 up
+S flowers condition 4: holds; p50 over D's, the largest: 1.015 at 0.6

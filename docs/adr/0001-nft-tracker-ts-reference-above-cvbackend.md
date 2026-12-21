@@ -316,6 +316,63 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     second direction, has not been measured.
 
   This entry changes no decision of this ADR.
+- What M14's Stage 1 — six step-verdict signals beyond the residual, on
+  #90's sweep at the clips' apparent scales (30,140 steps) — found,
+  recorded on 2026-12-18
+  ([the record](../benchmarks/2026-12-18-300-m14-stage1-signals.md),
+  [#300](https://github.com/webarkit/webarkit/issues/300)). Three facts:
+  - None separates right fits from wrong ones (11 target px or more off)
+    at every scale from 0.10 to 0.45, alone, scaled or beside the
+    residual, so #92's reopening condition is not met. `maxFitRms` stays
+    at 0.6 px.
+  - The implied motion's plausibility, #92's second direction, is now
+    measured on the sweep: it separates at no scale, and beside the
+    residual it changes almost nothing.
+  - The patches' appearance at the fit (the median ZNCC over all the
+    attempted patches) separates at every scale but 0.10, with a
+    threshold that has to fall with the scale. That form was read after
+    the results, so it is tested next on frames it has not been read on,
+    by the maintainer's ruling of 2026-12-18.
+
+  This entry changes no decision of this ADR.
+- What M14's second Stage 1 — the patches' appearance at the fit, with a
+  threshold that falls with the scale and one point fixed beforehand, on
+  new frames of two images (60,280 steps) — found, recorded on
+  2026-12-18
+  ([the record](../benchmarks/2026-12-18-303-m14-stage1b-aall.md),
+  [#303](https://github.com/webarkit/webarkit/issues/303)). Three facts:
+  - The rule fails. On the image it was set on it keeps wrong fits; on
+    the second image it refuses more than half of the right ones. A
+    threshold set on one image did not hold on the other. M14 closes on
+    its two Stage 1s, by the maintainer's ruling of 2026-12-19.
+  - The shipped limit, 0.6 px, is wrong both ways on the second image
+    too. It stays as shipped: no signal tried in M13 or M14 does better
+    on every target.
+  - #92 stays open with a new reopening condition: a step verdict that
+    says where its threshold comes from, and holds on at least two
+    images, one of them not used to set it.
+
+  This entry changes no decision of this ADR.
+- What M15's Stage 1 — five ways to choose the pyramid levels of the
+  tracking patches, on synthetic frames of four images, one of them held
+  out (383,600 steps) — found, recorded on 2026-12-20
+  ([the record](../benchmarks/2026-12-20-306-m15-stage1-levels.md),
+  [#306](https://github.com/webarkit/webarkit/issues/306)). Three facts:
+  - No arm passes. Cutting every patch from a coarse level makes the
+    step up to 20 times slower when the target is close. S, a band of
+    patches chosen by the apparent scale, tracks from 0.10 on all four
+    images at the step's present speed, but on the held-out image it
+    keeps 28 large wrong fits where 12 were allowed. M15 closes on its
+    Stage 1, by the maintainer's ruling of 2026-12-20.
+  - Today's patches set where tracking starts, and it depends on the
+    image: from the true pose, every step is right from 0.15 on pinball,
+    0.235 on the flower bed, 0.305 on the frozen lake and 0.33 on the
+    Alterra ticket.
+  - The held-out image changed a verdict that three development images
+    agreed on. S's wrong fits there have 8 to 10 inliers and a residual
+    under 0.6 px: evidence for #92, not a reopening.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 

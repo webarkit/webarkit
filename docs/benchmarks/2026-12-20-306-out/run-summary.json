@@ -1,0 +1,400 @@
+{
+  "header": {
+    "kind": "306-stage1-levels",
+    "plan": "counted",
+    "script": {
+      "path": "docs/benchmarks/2026-12-20-306-stage1-levels.mjs",
+      "commit": "f8d9943bfd9b11d61f5d9745196a20981f52728e",
+      "sha256": "d062835e7c384bdc830d2eb65bdbe97efd3ea33b587a01995239066dd5a12541"
+    },
+    "registration": {
+      "path": "docs/benchmarks/2026-12-20-306-m15-stage1-levels.md",
+      "commit": "637d54a1d86e37aebd303fd0ea05a59f0d992c0f"
+    },
+    "head": "637d54a1d86e37aebd303fd0ea05a59f0d992c0f",
+    "clean": true,
+    "node": "v24.21.0",
+    "cpu": "Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz",
+    "startedAt": "2026-12-20T19:23:10.411Z",
+    "scales": [
+      0.1,
+      0.15,
+      0.2,
+      0.235,
+      0.275,
+      0.305,
+      0.33,
+      0.35,
+      0.38,
+      0.41,
+      0.45,
+      0.6,
+      0.8,
+      1
+    ],
+    "images": [
+      "pinball",
+      "alterra",
+      "lake",
+      "flowers"
+    ],
+    "arms": [
+      "D",
+      "C3",
+      "C5",
+      "B",
+      "S"
+    ],
+    "views": [
+      "C",
+      "E"
+    ],
+    "seeds": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "timeSeed": 11,
+    "viewsAre": {
+      "C": {
+        "deg": 18,
+        "perspective": [
+          0.0005,
+          -0.0002
+        ],
+        "shift": [
+          2.6,
+          3.1
+        ]
+      },
+      "E": {
+        "deg": -22,
+        "perspective": [
+          -0.0003,
+          -0.0005
+        ],
+        "shift": [
+          -3.4,
+          -2.3
+        ]
+      }
+    },
+    "predictions": 137,
+    "heldOut": "flowers",
+    "files": {
+      "pinball": {
+        "path": "packages/nft-tracker/ground-truth/fixtures/pinball-target-640.pgm",
+        "sha256": "1c82be7f22b00e04a9d878912955330e6f6a212f07da668f4ec7c94e760487e3",
+        "width": 512,
+        "height": 640
+      },
+      "alterra": {
+        "commit": "cdb130d0cdc62fdb0fd7b4e3efaf9724f37b1fa5",
+        "path": "trackables/Alterra_Ticket_1.jpg",
+        "sha256": "59e891a140418613f3c74b105c5cf1e227e111d55803f446862c1e6baff481db",
+        "width": 640,
+        "height": 480
+      },
+      "lake": {
+        "path": "examples/images/fusine-frozen-lake.jpg",
+        "sha256": "a47ace2d878b5a781462ea836fc058fa6047f8cbdde27fa2dca9eac485c9f5ac",
+        "width": 640,
+        "height": 480
+      },
+      "flowers": {
+        "path": "examples/images/bluebells-flower-bed.jpg",
+        "sha256": "f6147e485783185d5d2369eb6a934624c61b16befbcccaa73078a3aff540b7c6",
+        "width": 640,
+        "height": 480
+      }
+    },
+    "tables": {
+      "pinball": {
+        "D": {
+          "patches": 48,
+          "levels": {
+            "0": 47,
+            "1": 1
+          },
+          "sha": "7dd323212455f592e2e84766dfce7d38906718fb0d21982245acd5ec25ec0c42"
+        },
+        "C3": {
+          "patches": 48,
+          "levels": {
+            "3": 46,
+            "4": 1,
+            "5": 1
+          },
+          "sha": "93a756983d59b228dda2fb798487a5c3c07c56da8063061607610427a0ce7cf6"
+        },
+        "C5": {
+          "patches": 48,
+          "levels": {
+            "5": 48
+          },
+          "sha": "f22167255b0b8a9f57796a3c15395665f91d56f8da3aa18bf42ea8e4621c62a7"
+        },
+        "B": {
+          "patches": 48,
+          "levels": {
+            "0": 23,
+            "1": 1,
+            "5": 24
+          },
+          "sha": "bb0ac96cb5a78f5423b4719c18cc638f546f08b79c347f778ee35ba7903988bf"
+        },
+        "S0": {
+          "patches": 48,
+          "levels": {
+            "0": 47,
+            "1": 1
+          },
+          "sha": "7dd323212455f592e2e84766dfce7d38906718fb0d21982245acd5ec25ec0c42"
+        },
+        "S3": {
+          "patches": 48,
+          "levels": {
+            "3": 46,
+            "4": 1,
+            "5": 1
+          },
+          "sha": "93a756983d59b228dda2fb798487a5c3c07c56da8063061607610427a0ce7cf6"
+        },
+        "S6": {
+          "patches": 48,
+          "levels": {
+            "6": 46,
+            "7": 2
+          },
+          "sha": "24be593f5641f31d2130fe1df8f1e7c841f7b242c4f3a4644d3e626177215878"
+        },
+        "S9": {
+          "patches": 45,
+          "levels": {
+            "9": 43,
+            "10": 2
+          },
+          "sha": "c12bcdb91b716654411d795dfc51a2c23ba8429efe5e60a0b62875e6c697fdbf"
+        }
+      },
+      "alterra": {
+        "D": {
+          "patches": 48,
+          "levels": {
+            "0": 48
+          },
+          "sha": "07984ad4585744e84c8b3efc09636c66e3e4b79c5f58077fe37ef5f98d9868d1"
+        },
+        "C3": {
+          "patches": 48,
+          "levels": {
+            "3": 48
+          },
+          "sha": "8f3944aae0a02a9f665bc1b2788f3cee5b15ce22101ef02966d309f90eecf4bb"
+        },
+        "C5": {
+          "patches": 48,
+          "levels": {
+            "5": 47,
+            "6": 1
+          },
+          "sha": "e2e8cb1caff61e078a329ce2adaddf4387326f55061c2ec0acc409c8721fc795"
+        },
+        "B": {
+          "patches": 48,
+          "levels": {
+            "0": 24,
+            "5": 24
+          },
+          "sha": "5d5e8868fe19f54af223eff45acd25226067fb9aba7b7c6230ae8b4339e7d72f"
+        },
+        "S0": {
+          "patches": 48,
+          "levels": {
+            "0": 48
+          },
+          "sha": "07984ad4585744e84c8b3efc09636c66e3e4b79c5f58077fe37ef5f98d9868d1"
+        },
+        "S3": {
+          "patches": 48,
+          "levels": {
+            "3": 48
+          },
+          "sha": "8f3944aae0a02a9f665bc1b2788f3cee5b15ce22101ef02966d309f90eecf4bb"
+        },
+        "S6": {
+          "patches": 48,
+          "levels": {
+            "6": 45,
+            "7": 2,
+            "8": 1
+          },
+          "sha": "5f8eedc55d1f7883a09ceb67fb72a8ea09e64b933082b2b01c40db73e5742889"
+        },
+        "S9": {
+          "patches": 45,
+          "levels": {
+            "9": 43,
+            "10": 1,
+            "11": 1
+          },
+          "sha": "481bb53dd470c999553bb9f70e06aeaa0d8c07e101b9b0aa865b7c18eb2fa772"
+        }
+      },
+      "lake": {
+        "D": {
+          "patches": 39,
+          "levels": {
+            "0": 39
+          },
+          "sha": "4173b53de97e9a038edac9908dd9904257977b6a646885d146606fce1f16d543"
+        },
+        "C3": {
+          "patches": 39,
+          "levels": {
+            "3": 38,
+            "5": 1
+          },
+          "sha": "d5670bd18f47d214b320d0ab616f11e41bce3efc3ba7e9104d3c5aa2797c6d4b"
+        },
+        "C5": {
+          "patches": 35,
+          "levels": {
+            "5": 33,
+            "7": 2
+          },
+          "sha": "ff3561f73b75e83ee62d5730fa6645f3ad668d21e9a2e01837e3d60ae4c07f5b"
+        },
+        "B": {
+          "patches": 46,
+          "levels": {
+            "0": 24,
+            "5": 20,
+            "7": 2
+          },
+          "sha": "f0e8eb946ee65fa4d7f687d03508b35b07353e35d876a4700e144ad486b7ea39"
+        },
+        "S0": {
+          "patches": 39,
+          "levels": {
+            "0": 39
+          },
+          "sha": "4173b53de97e9a038edac9908dd9904257977b6a646885d146606fce1f16d543"
+        },
+        "S3": {
+          "patches": 39,
+          "levels": {
+            "3": 38,
+            "5": 1
+          },
+          "sha": "d5670bd18f47d214b320d0ab616f11e41bce3efc3ba7e9104d3c5aa2797c6d4b"
+        },
+        "S6": {
+          "patches": 35,
+          "levels": {
+            "6": 30,
+            "7": 2,
+            "8": 3
+          },
+          "sha": "12edb22192ae1a7d1b57d107a4fb13cc18682b4155470b29aacb1129e32ed808"
+        },
+        "S9": {
+          "patches": 22,
+          "levels": {
+            "9": 22
+          },
+          "sha": "79801229bc907eb965a12b0ed47ea5eaba1c21ce822cf8d24d141fd896b0e88b"
+        }
+      },
+      "flowers": {
+        "D": {
+          "patches": 48,
+          "levels": {
+            "0": 48
+          },
+          "sha": "2f7888d5a1e638623c4569f89b0ee3d2d589601e966e756b0fcc428089cf6493"
+        },
+        "C3": {
+          "patches": 48,
+          "levels": {
+            "3": 47,
+            "4": 1
+          },
+          "sha": "4a0d939b5c818c63fcec695338b72acc3ebb57a9c0d4bb57b912b4012e90ac3c"
+        },
+        "C5": {
+          "patches": 48,
+          "levels": {
+            "5": 47,
+            "6": 1
+          },
+          "sha": "e54f6ef24ec655676cf80c06c84d678bba932126009e9c51764f1bea5d8b4bae"
+        },
+        "B": {
+          "patches": 48,
+          "levels": {
+            "0": 24,
+            "5": 24
+          },
+          "sha": "fb921f6d0928529c3b69c491afee971ca54686bde87c3c1b078a75ca6b9066c0"
+        },
+        "S0": {
+          "patches": 48,
+          "levels": {
+            "0": 48
+          },
+          "sha": "2f7888d5a1e638623c4569f89b0ee3d2d589601e966e756b0fcc428089cf6493"
+        },
+        "S3": {
+          "patches": 48,
+          "levels": {
+            "3": 47,
+            "4": 1
+          },
+          "sha": "4a0d939b5c818c63fcec695338b72acc3ebb57a9c0d4bb57b912b4012e90ac3c"
+        },
+        "S6": {
+          "patches": 48,
+          "levels": {
+            "6": 48
+          },
+          "sha": "c49545735313477778ef87d840fa9d0d0611a7e8ac451f38e2111af017a126cd"
+        },
+        "S9": {
+          "patches": 45,
+          "levels": {
+            "9": 45
+          },
+          "sha": "7a69bbac23a00c43cfc61d3ddac990c49dfd0676e0b8a2e7f757af965c43862c"
+        }
+      }
+    },
+    "inputs": {
+      "docs/benchmarks/2026-12-11-294-sweep-scales.mjs": "caf8ffc6faddef82f6d6b923affc55d57941064ce380aa2cc1745cf968617626",
+      "docs/benchmarks/2026-12-10-290-stage1-sweep.mjs": "e21a3452bb430dd762e6f88bbb85c98e55509094f6beb2d56218131aaa9303e8",
+      "docs/benchmarks/2026-12-10-290-stage1-forms.mjs": "eabd5caf889a96ace5101ae35cfda5ff1981d691fc7003591fb8d643cb399c2a",
+      "packages/nft-tracker/ground-truth/tracking/track_frame_sweep.ts": "089491e0f52473dcc1527f4968de9ceea2cceee7a8bbb8491bd8bfd1fb6bab78",
+      "packages/nft-tracker/ground-truth/fixtures/warped_frames.ts": "0afb9e6dc0bbe7ebf1d9cf264926e837e6ad2bd8b94a4bee9d725afb3d886e97",
+      "packages/nft-tracker/src/tracking/track_frame.ts": "160fc29f069243faa302ad9b6851f9365b5a3e152f223d27ab712ccf83486a5d",
+      "packages/nft-tracker/src/tracking/align_patch.ts": "8918ac9cf940737728909399410ac79b98b2a832cbc4a9504063f7be05b9d7c9",
+      "packages/nft-tracker/src/tracking/frame_levels.ts": "6fb2a713118316eff859cbefdb2fe86cb4c81294aa6e1f89b5a6f4c6a1c5a306",
+      "packages/nft-tracker/src/tracking/frame_pyramid.ts": "f2b2650a418417a184571990add44dd2fc12989981e9bb698498f2005cbbe547",
+      "packages/nft-tracker/src/tracking/robust_homography.ts": "e83aa5dc2cd9bd6e88ca2a5780066d74b44629efe55e01d05e89f39874fcd485",
+      "packages/nft-tracker/src/tracking/select_patches.ts": "c2ceed16f4677521bb8108c71c3f4f925babcbf8e0d82e57892c865e5c50e0b6",
+      "packages/nft-tracker/src/tracker.ts": "dce24913a75711480c48fb97dcff71d5ce8956493da20813ba583ef504e8d046",
+      "packages/nft-tracker/bin/image.mjs": "606d1922d56fc7a079f9d5c4db8fd49455e0d2eed628c3e85f543e71c29179f8"
+    },
+    "threads": 6
+  },
+  "summary": {
+    "seconds": 1037.857,
+    "fatalChecks": "passed",
+    "file": {
+      "rows": 383600,
+      "sha256": "46b47663c858fb850b2c2743c090e57b65f0936d8aec776d4ba665531ae6d85d",
+      "rowsSha256": "fc78a7849b8b130d2bc8c9f1049235d40beceac21d6b55961691d1f6c548e4e0"
+    }
+  }
+}

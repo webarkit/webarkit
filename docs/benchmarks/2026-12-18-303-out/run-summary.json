@@ -1,0 +1,133 @@
+{
+  "header": {
+    "kind": "303-stage1b-aall",
+    "script": {
+      "path": "docs/benchmarks/2026-12-18-303-stage1b-aall.mjs",
+      "commit": "57c5fa20753fc00426515789eb63bc7cc55d623b",
+      "sha256": "1ce4cb176d159763df00a200e32743e166718a719637d669baa3714ca889bafe"
+    },
+    "registration": {
+      "path": "docs/benchmarks/2026-12-18-303-m14-stage1b-aall.md",
+      "commit": "50f95fb767bff6fef9d890ed5987e9a76565aae6"
+    },
+    "head": "50f95fb767bff6fef9d890ed5987e9a76565aae6",
+    "clean": true,
+    "scales": [
+      0.1,
+      0.15,
+      0.2,
+      0.235,
+      0.275,
+      0.305,
+      0.33,
+      0.35,
+      0.38,
+      0.41,
+      0.45
+    ],
+    "targets": {
+      "pinball-shipped": {
+        "patches": 48,
+        "table": "7dd323212455f592e2e84766dfce7d38906718fb0d21982245acd5ec25ec0c42"
+      },
+      "pinball-m2": {
+        "patches": 64,
+        "table": "2b3dc62943d591c65770fdce7b96d8d042e14b6e669fbe633568e8eaba4cd074"
+      },
+      "alterra-shipped": {
+        "patches": 48,
+        "table": "07984ad4585744e84c8b3efc09636c66e3e4b79c5f58077fe37ef5f98d9868d1"
+      },
+      "alterra-m2": {
+        "patches": 64,
+        "table": "0025ef60e9bef19898f0dea603b5e3a8c7b3e3f86f2c7198b3044063f1aae900"
+      }
+    },
+    "seeds": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "views": [
+      {
+        "deg": -10,
+        "perspective": [
+          -0.0004,
+          0.0003
+        ],
+        "shift": [
+          3.3,
+          -2.7
+        ]
+      },
+      {
+        "deg": 25,
+        "perspective": [
+          0.0002,
+          0.0006
+        ],
+        "shift": [
+          -4.6,
+          1.8
+        ]
+      }
+    ],
+    "predictions": 137,
+    "frames": {
+      "pinball": {
+        "width": 270,
+        "height": 360
+      },
+      "alterra": {
+        "width": 360,
+        "height": 270
+      }
+    },
+    "rule": {
+      "gamma": -0.73,
+      "t": 0.797
+    },
+    "floor": 10,
+    "image": {
+      "commit": "cdb130d0cdc62fdb0fd7b4e3efaf9724f37b1fa5",
+      "path": "trackables/Alterra_Ticket_1.jpg",
+      "sha256": "59e891a140418613f3c74b105c5cf1e227e111d55803f446862c1e6baff481db"
+    },
+    "inputs": {
+      "docs/benchmarks/2026-12-18-300-stage1-signals.mjs": "dbfcc4ce1347d9686da9b0e11a2880200986c67f0a4e66504901e59380b74f9c",
+      "docs/benchmarks/2026-12-11-294-sweep-scales.mjs": "caf8ffc6faddef82f6d6b923affc55d57941064ce380aa2cc1745cf968617626",
+      "docs/benchmarks/2026-12-10-290-stage1-sweep.mjs": "e21a3452bb430dd762e6f88bbb85c98e55509094f6beb2d56218131aaa9303e8",
+      "docs/benchmarks/2026-12-10-290-stage1-forms.mjs": "eabd5caf889a96ace5101ae35cfda5ff1981d691fc7003591fb8d643cb399c2a",
+      "packages/nft-tracker/ground-truth/tracking/track_frame_sweep.ts": "089491e0f52473dcc1527f4968de9ceea2cceee7a8bbb8491bd8bfd1fb6bab78",
+      "packages/nft-tracker/ground-truth/fixtures/tracking_target.ts": "9407d82ec31bb4c4510a1b230062d3ed09994de69c4101f4f0f98bca1348209a",
+      "packages/nft-tracker/ground-truth/fixtures/warped_frames.ts": "0afb9e6dc0bbe7ebf1d9cf264926e837e6ad2bd8b94a4bee9d725afb3d886e97",
+      "packages/nft-tracker/ground-truth/fixtures/pinball-target-640.pgm": "1c82be7f22b00e04a9d878912955330e6f6a212f07da668f4ec7c94e760487e3",
+      "packages/nft-tracker/src/tracking/track_frame.ts": "160fc29f069243faa302ad9b6851f9365b5a3e152f223d27ab712ccf83486a5d",
+      "packages/nft-tracker/src/tracking/align_patch.ts": "8918ac9cf940737728909399410ac79b98b2a832cbc4a9504063f7be05b9d7c9",
+      "packages/nft-tracker/src/tracking/frame_pyramid.ts": "f2b2650a418417a184571990add44dd2fc12989981e9bb698498f2005cbbe547",
+      "packages/nft-tracker/src/tracking/select_patches.ts": "c2ceed16f4677521bb8108c71c3f4f925babcbf8e0d82e57892c865e5c50e0b6",
+      "packages/nft-tracker/bin/compile-target.mjs": "742c7d7f5a083b7a5e2a200ac392da7924d06b0499e68df3bff93bc887d1e61b",
+      "packages/nft-tracker/bin/image.mjs": "606d1922d56fc7a079f9d5c4db8fd49455e0d2eed628c3e85f543e71c29179f8",
+      "examples/targets/pinball.wnft": "9e8eb4863b58b635ad7fc2bd9f937d924b369a9002580e52a35ef0db7b0d5282"
+    },
+    "compiled": {
+      "alterra-shipped.wnft": "d043583305555d03323e624d7b76b7fd8e0f2fbb80602a8c150b0e6fb1e54405",
+      "alterra-m2.wnft": "b1c1465dda9a3167c753a478e29c57e16c1078b4193939da510ebe29566b56d8"
+    },
+    "node": "v24.21.0",
+    "threads": 6,
+    "startedAt": "2026-12-18T22:33:38.060Z"
+  },
+  "summary": {
+    "steps": 60280,
+    "seconds": 444.58,
+    "fatalChecks": "passed",
+    "signals": {
+      "lines": 60281,
+      "sha256": "d54f85aab347a4ee2ec2bd3196c0931135ae93d4bbdb52d8e9fc9703e6bf384f",
+      "rowsSha256": "ef08e212d15b71e2a7bbbb54066d3082c68d8df730c9e21e3124e59f0cf1e011"
+    }
+  }
+}
