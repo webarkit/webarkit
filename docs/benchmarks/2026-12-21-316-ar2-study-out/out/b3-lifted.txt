@@ -1,0 +1,60 @@
+Arm D, full views, scales 0.1, 0.2, 0.305, 0.45, views C and E, seed 11, the residual limit lifted: 5480 steps, 1304 lifted fits, 1165 of them at or under today's 0.6 px (equal to fits.jsonl's D fits on these frames, key and error).
+Rule A keeps a fit when u <= t, with no residual limit. Rule B keeps it when rms <= 0.6 px and u <= t. t0 is the largest u among the right fits a rule must not refuse: the only threshold that refuses none of them and keeps the fewest others.
+
+image | scale | lifted: right, large sens., large primary | today's 0.6 px: right refused, large sens. kept, large primary kept | rule A at t0: t0, large sens. kept, large primary kept | rule B at its t0 (right fits under 0.6 px): t0, right refused (by the limit), large sens. kept, large primary kept | a t separates right from sens.-large under rule A
+pinball | 0.1 | 16, 0, 15 | 16, 0, 5 | 0.986, 0, 7 | -, 16, 0, 0 | nothing to separate
+pinball | 0.2 | 109, 4, 16 | 5, 0, 0 | 1.103, 0, 3 | 0.622, 5, 0, 0 | yes: (1.103, 2.500)
+pinball | 0.305 | 143, 7, 10 | 0, 0, 0 | 0.813, 0, 0 | 0.813, 0, 0, 0 | yes: (0.813, 0.903)
+pinball | 0.45 | 156, 6, 6 | 0, 0, 0 | 0.590, 0, 0 | 0.590, 0, 0, 0 | yes: (0.590, 1.445)
+pinball | all | 424, 17, 47 | 21, 0, 5 | 1.103, 1, 12 | 0.813, 21, 0, 5 | no: the smallest sens.-large u is 0.903
+alterra | 0.1 | 0, 0, 0 | 0, 0, 0 | -, 0, 0 | -, 0, 0, 0 | nothing to separate
+alterra | 0.2 | 0, 0, 0 | 0, 0, 0 | -, 0, 0 | -, 0, 0, 0 | nothing to separate
+alterra | 0.305 | 58, 6, 9 | 0, 1, 1 | 0.987, 0, 0 | 0.987, 0, 0, 0 | yes: (0.987, 1.377)
+alterra | 0.45 | 113, 17, 17 | 0, 0, 0 | 0.497, 0, 0 | 0.497, 0, 0, 0 | yes: (0.497, 1.235)
+alterra | all | 171, 23, 26 | 0, 1, 1 | 0.987, 0, 0 | 0.987, 0, 0, 0 | yes: (0.987, 1.235)
+lake | 0.1 | 0, 0, 0 | 0, 0, 0 | -, 0, 0 | -, 0, 0, 0 | nothing to separate
+lake | 0.2 | 0, 0, 0 | 0, 0, 0 | -, 0, 0 | -, 0, 0, 0 | nothing to separate
+lake | 0.305 | 17, 0, 0 | 0, 0, 0 | 0.804, 0, 0 | 0.804, 0, 0, 0 | nothing to separate
+lake | 0.45 | 66, 0, 0 | 1, 0, 0 | 0.716, 0, 0 | 0.490, 1, 0, 0 | nothing to separate
+lake | all | 83, 0, 0 | 1, 0, 0 | 0.804, 0, 0 | 0.804, 1, 0, 0 | nothing to separate
+flowers | 0.1 | 0, 0, 0 | 0, 0, 0 | -, 0, 0 | -, 0, 0, 0 | nothing to separate
+flowers | 0.2 | 1, 0, 0 | 0, 0, 0 | 0.299, 0, 0 | 0.299, 0, 0, 0 | nothing to separate
+flowers | 0.305 | 75, 0, 0 | 0, 0, 0 | 0.691, 0, 0 | 0.691, 0, 0, 0 | nothing to separate
+flowers | 0.45 | 119, 0, 0 | 0, 0, 0 | 0.758, 0, 0 | 0.758, 0, 0, 0 | nothing to separate
+flowers | all | 195, 0, 0 | 0, 0, 0 | 0.758, 0, 0 | 0.758, 0, 0, 0 | nothing to separate
+tower | 0.1 | 0, 0, 0 | 0, 0, 0 | -, 0, 0 | -, 0, 0, 0 | nothing to separate
+tower | 0.2 | 1, 0, 0 | 0, 0, 0 | 0.612, 0, 0 | 0.612, 0, 0, 0 | nothing to separate
+tower | 0.305 | 78, 0, 0 | 0, 0, 0 | 0.623, 0, 0 | 0.623, 0, 0, 0 | nothing to separate
+tower | 0.45 | 128, 0, 0 | 0, 0, 0 | 0.819, 0, 0 | 0.819, 0, 0, 0 | nothing to separate
+tower | all | 207, 0, 0 | 0, 0, 0 | 0.819, 0, 0 | 0.819, 0, 0, 0 | nothing to separate
+pooled | 0.1 | 16, 0, 15 | 16, 0, 5 | 0.986, 0, 7 | -, 16, 0, 0 | nothing to separate
+pooled | 0.2 | 111, 4, 16 | 5, 0, 0 | 1.103, 0, 3 | 0.622, 5, 0, 0 | yes: (1.103, 2.500)
+pooled | 0.305 | 371, 13, 19 | 0, 1, 1 | 0.987, 1, 1 | 0.987, 0, 0, 0 | no: the smallest sens.-large u is 0.903
+pooled | 0.45 | 582, 23, 23 | 1, 0, 0 | 0.819, 0, 0 | 0.819, 1, 0, 0 | yes: (0.819, 1.235)
+pooled | all | 1080, 40, 73 | 22, 1, 6 | 1.103, 1, 13 | 0.987, 22, 0, 5 | no: the smallest sens.-large u is 0.903
+
+One threshold, not one per scale. Rule A (u <= t, no residual limit) at each image's own t0 over its four scales, and at the one t0 of all five images (1.103), per scale, beside today's 0.6 px:
+image | its t0 | scale | lifted: right, large sens., large primary | today's: right refused, sens. kept, primary kept | rule A at the image's t0: right refused, sens. kept, primary kept | rule A at the pooled t0: right refused, sens. kept, primary kept
+pinball | 1.103 | 0.1 | 16, 0, 15 | 16, 0, 5 | 0, 0, 8 | 0, 0, 8
+pinball | 1.103 | 0.2 | 109, 4, 16 | 5, 0, 0 | 0, 0, 3 | 0, 0, 3
+pinball | 1.103 | 0.305 | 143, 7, 10 | 0, 0, 0 | 0, 1, 1 | 0, 1, 1
+pinball | 1.103 | 0.45 | 156, 6, 6 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+alterra | 0.987 | 0.1 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+alterra | 0.987 | 0.2 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+alterra | 0.987 | 0.305 | 58, 6, 9 | 0, 1, 1 | 0, 0, 0 | 0, 0, 1
+alterra | 0.987 | 0.45 | 113, 17, 17 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+lake | 0.804 | 0.1 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+lake | 0.804 | 0.2 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+lake | 0.804 | 0.305 | 17, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+lake | 0.804 | 0.45 | 66, 0, 0 | 1, 0, 0 | 0, 0, 0 | 0, 0, 0
+flowers | 0.758 | 0.1 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+flowers | 0.758 | 0.2 | 1, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+flowers | 0.758 | 0.305 | 75, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+flowers | 0.758 | 0.45 | 119, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+tower | 0.819 | 0.1 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+tower | 0.819 | 0.2 | 1, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+tower | 0.819 | 0.305 | 78, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+tower | 0.819 | 0.45 | 128, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0
+The development run has 4 of #294's 11 scales from 0.10 to 0.45 and no held-out image: these figures can show which of the condition's clauses u already fails, not that it meets any.
+
+rows SHA-256 7f196e66f4554feb72c5e88fe95b2dfbe58692e167ceb5f6728bf3e6a861f78f; script SHA-256 c35b703bce99fd9672aea967808034b695b75fa0911bfe774663056dc76e0f43; node v24.21.0.

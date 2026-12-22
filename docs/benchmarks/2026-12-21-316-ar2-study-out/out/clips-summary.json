@@ -1,0 +1,81 @@
+{
+  "worktree": "D:/kalwalt-github/webarkit-wt/ar2-study",
+  "head": "3e8a234afa75a01b8c6e5ea18a95777752dcbe9f",
+  "node": "v24.21.0",
+  "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "target": {
+    "path": "examples/targets/pinball.wnft",
+    "sha256": "9e8eb4863b58b635ad7fc2bd9f937d924b369a9002580e52a35ef0db7b0d5282",
+    "width": 512,
+    "height": 640,
+    "patches": 48
+  },
+  "seed": 1,
+  "seedPolicy": "frame",
+  "schedule": "every frame",
+  "clips": [
+    {
+      "clip": "pinball-edge.mp4",
+      "sha256": "515139010d011957f3a306156494518981877962b1814ce60115fd6f6f41aa02",
+      "source": "1280x720",
+      "processing": "480x270",
+      "framesPerLoop": 1136,
+      "loops": 6,
+      "counted": {
+        "firstLoop": 1,
+        "loopCount": 4
+      },
+      "clipSeconds": 37.8549,
+      "processed": 6816,
+      "stepsRun": 6815,
+      "acceptedSteps": 6810,
+      "states": {
+        "DETECT": 6,
+        "TRACK": 6810
+      }
+    },
+    {
+      "clip": "pinball-distance.mp4",
+      "sha256": "5fd99a80a1a00c654c1b00ecf7d173141b08361ec75f0efe2692886b5a47e040",
+      "source": "1280x720",
+      "processing": "480x270",
+      "framesPerLoop": 1486,
+      "loops": 6,
+      "counted": {
+        "firstLoop": 1,
+        "loopCount": 4
+      },
+      "clipSeconds": 49.517989,
+      "processed": 8916,
+      "stepsRun": 8915,
+      "acceptedSteps": 8910,
+      "states": {
+        "DETECT": 6,
+        "TRACK": 8910
+      }
+    },
+    {
+      "clip": "pinball-fast.mp4",
+      "sha256": "af8d3cfe9d6256bab13d3688284033b4591d49e54158427ea1882e9958aa3dbb",
+      "source": "1280x720",
+      "processing": "480x270",
+      "framesPerLoop": 898,
+      "loops": 6,
+      "counted": {
+        "firstLoop": 1,
+        "loopCount": 4
+      },
+      "clipSeconds": 29.923678000000002,
+      "processed": 5388,
+      "stepsRun": 5387,
+      "acceptedSteps": 4998,
+      "states": {
+        "DETECT": 390,
+        "TRACK": 4998
+      }
+    }
+  ],
+  "steps": 20718,
+  "stepsSha256": "cb61e5d531f3274dcd7ee098a1446b9e522af2be1bf3eb28d87c76a362d7c765",
+  "scriptSha256": "8d2059ba985d0684dc221be5e31b52ae09de5ccff62b530fb58eb5b72b0c5603"
+}

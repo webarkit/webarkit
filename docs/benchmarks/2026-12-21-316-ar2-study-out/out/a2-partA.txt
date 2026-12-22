@@ -1,0 +1,490 @@
+Part A, read from out/fits.jsonl: 329471 accepted fits of 822000 steps. Extraction: rows SHA-256 a10c32f2958c7a4c706fcad9cae077da07af6390d402bfad5b730c8ef5b86215 = dev.txt's, 0 differences in the counts; worktree head 3e8a234afa75a01b8c6e5ea18a95777752dcbe9f; node v24.21.0.
+Classes fixed beforehand (00-definizioni-fissate.md). large = large in at least one reading unless a column says primary or sensitivity. E: >= 80% of the inliers within 1 frame px of the truth; W: every other large fit.
+"distinct tables": an image's arms that share a tableSha track the same table on the same frames and give the same fits; they are counted once, under the first arm of DEV_ARMS that has that table.
+distinct tables per image: pinball 13, alterra 5, lake 18, flowers 6, tower 20 of 20.
+
+== 1a. The chat probe's subset (arms D, D64, G0/5/0, G0/5/1; pinball, lake, flowers, tower), every right fit, not a sample ==
+                                                   large, partial  large, full  right, partial  right, full
+fits                                                          130           39           29180         8231
+inliers, median                                                 9            8              21           30
+inliers' hull / target's area, median                        0.06         0.36            0.34         0.58
+share of inliers within 1 px of the truth, median            0.90         0.63            1.00         1.00
+the fit's RMS, median, px                                    0.33         0.51            0.19         0.24
+u, median, px                                                3.59         0.71            0.29         0.15
+  of those 130 large fits on partial views, 122 have at least 80% of the inliers within 1 px of the truth (the chat: 122 of 130).
+  the chat's counts were 130 large partial and 39 large full (169), and a 5% sample of 1,433 and 413 right fits.
+
+== 1b. The same table, D alone, the five images ==
+                                                   large, partial  large, full  right, partial  right, full
+fits                                                           36            9            9160         2488
+inliers, median                                                 8            9              19           30
+inliers' hull / target's area, median                        0.11         0.37            0.34         0.60
+share of inliers within 1 px of the truth, median            0.88         0.63            1.00         1.00
+the fit's RMS, median, px                                    0.49         0.57            0.19         0.24
+u, median, px                                                4.29         0.73            0.28         0.16
+
+== 1b. The same table, all 20 arms, the five images ==
+                                                   large, partial  large, full  right, partial  right, full
+fits                                                         1098          285          188552        51522
+inliers, median                                                 9            8              21           31
+inliers' hull / target's area, median                        0.10         0.32            0.35         0.59
+share of inliers within 1 px of the truth, median            0.89         0.63            1.00         1.00
+the fit's RMS, median, px                                    0.39         0.50            0.19         0.24
+u, median, px                                                3.16         0.85            0.28         0.15
+
+== 1b. The same table, distinct tables, the five images ==
+                                                   large, partial  large, full  right, partial  right, full
+fits                                                          613          150          109370        31469
+inliers, median                                                 9            8              20           30
+inliers' hull / target's area, median                        0.08         0.35            0.34         0.56
+share of inliers within 1 px of the truth, median            0.88         0.63            1.00         1.00
+the fit's RMS, median, px                                    0.37         0.50            0.20         0.25
+u, median, px                                                3.59         0.75            0.30         0.16
+
+== 2a. E / W among the large fits, per image and kind of view, D alone ==
+image       kind  accepted  right  E / W, either  E / W, primary  E / W, sensitivity
+pinball  partial      3307   2791          3 / 0           3 / 0               3 / 0
+pinball     full       720    705          1 / 5           1 / 5               1 / 0
+pinball     both      4027   3496          4 / 5           4 / 5               4 / 0
+alterra  partial      2896   2216         10 / 8          10 / 8              10 / 8
+alterra     full       517    462          1 / 2           1 / 1               1 / 2
+alterra     both      3413   2678        11 / 10          11 / 9             11 / 10
+lake     partial      1685   1095          5 / 0           2 / 0               5 / 0
+lake        full       356    334          0 / 0           0 / 0               0 / 0
+lake        both      2041   1429          5 / 0           2 / 0               5 / 0
+flowers  partial      2776   1768          8 / 0           8 / 0               8 / 0
+flowers     full       508    490          0 / 0           0 / 0               0 / 0
+flowers     both      3284   2258          8 / 0           8 / 0               8 / 0
+tower    partial      2461   1290          2 / 0           1 / 0               2 / 0
+tower       full       517    497          0 / 0           0 / 0               0 / 0
+tower       both      2978   1787          2 / 0           1 / 0               2 / 0
+all      partial     13125   9160         28 / 8          24 / 8              28 / 8
+all         full      2618   2488          2 / 7           2 / 6               2 / 2
+all         both     15743  11648        30 / 15         26 / 14             30 / 10
+
+== 2a. E / W among the large fits, per image and kind of view, all 20 arms ==
+image       kind  accepted   right  E / W, either  E / W, primary  E / W, sensitivity
+pinball  partial     66174   55537        17 / 12         17 / 12             17 / 12
+pinball     full     14355   13806       57 / 158        57 / 158              10 / 3
+pinball     both     80529   69343       74 / 170        74 / 170             27 / 15
+alterra  partial     59318   40754       372 / 93        294 / 87            372 / 93
+alterra     full     10972   10023         7 / 51          1 / 50              7 / 33
+alterra     both     70290   50777      379 / 144       295 / 137           379 / 126
+lake     partial     34168   20357         79 / 0          22 / 0              79 / 0
+lake        full      6985    6504          0 / 0           0 / 0               0 / 0
+lake        both     41153   26861         79 / 0          22 / 0              79 / 0
+flowers  partial     57701   39611        123 / 1          87 / 1             123 / 1
+flowers     full     10736   10095          2 / 0           2 / 0               0 / 0
+flowers     both     68437   49706        125 / 1          89 / 1             123 / 1
+tower    partial     57128   32293       356 / 45        223 / 45            356 / 45
+tower       full     11934   11094          4 / 6           4 / 6               3 / 0
+tower       both     69062   43387       360 / 51        227 / 51            359 / 45
+all      partial    274489  188552      947 / 151       643 / 145           947 / 151
+all         full     54982   51522       70 / 215        64 / 214             20 / 36
+all         both    329471  240074     1017 / 366       707 / 359           967 / 187
+
+== 2a. E / W among the large fits, per image and kind of view, distinct tables ==
+image       kind  accepted   right  E / W, either  E / W, primary  E / W, sensitivity
+pinball  partial     43009   36186         14 / 6          14 / 6              14 / 6
+pinball     full      9323    8991        30 / 95         30 / 95               7 / 3
+pinball     both     52332   45177       44 / 101        44 / 101              21 / 9
+alterra  partial     14973   10749        72 / 33         59 / 32             72 / 33
+alterra     full      2742    2503         2 / 11          1 / 10               2 / 8
+alterra     both     17715   13252        74 / 44         60 / 42             74 / 41
+lake     partial     30734   18436         55 / 0          16 / 0              55 / 0
+lake        full      6299    5870          0 / 0           0 / 0               0 / 0
+lake        both     37033   24306         55 / 0          16 / 0              55 / 0
+flowers  partial     17287   11706         31 / 1          25 / 1              31 / 1
+flowers     full      3226    3011          2 / 0           2 / 0               0 / 0
+flowers     both     20513   14717         33 / 1          27 / 1              31 / 1
+tower    partial     57128   32293       356 / 45        223 / 45            356 / 45
+tower       full     11934   11094          4 / 6           4 / 6               3 / 0
+tower       both     69062   43387       360 / 51        227 / 51            359 / 45
+all      partial    163131  109370       528 / 85        337 / 84            528 / 85
+all         full     33524   31469       38 / 112        37 / 111             12 / 11
+all         both    196655  140839      566 / 197       374 / 195            540 / 96
+
+== 2b. E / W among the large fits, per kind of view and scale, D alone ==
+kind     scale  accepted  right  E / W, either  E / W, primary  E / W, sensitivity
+full       0.1         6      0          0 / 5           0 / 5               0 / 0
+full       0.2       121    106          0 / 0           0 / 0               0 / 0
+full     0.305       423    371          0 / 1           0 / 1               0 / 1
+full      0.45       615    581          0 / 0           0 / 0               0 / 0
+full       0.6       720    701          1 / 1           1 / 0               1 / 1
+full         1       733    729          1 / 0           1 / 0               1 / 0
+partial   0.45      5302   3413         16 / 8          16 / 8              16 / 8
+partial    0.8      7823   5747         12 / 0           8 / 0              12 / 0
+
+== 2b. E / W among the large fits, per kind of view and scale, all 20 arms ==
+kind     scale  accepted   right  E / W, either  E / W, primary  E / W, sensitivity
+full       0.1       352       2        0 / 150         0 / 150               0 / 1
+full       0.2      3623    2675        52 / 17         52 / 17               4 / 2
+full     0.305      8672    7712         3 / 40          3 / 40              1 / 25
+full      0.45     13088   12356          5 / 7           5 / 7               5 / 7
+full       0.6     14681   14268          9 / 1           3 / 0               9 / 1
+full         1     14566   14509          1 / 0           1 / 0               1 / 0
+partial   0.45    115046   71182      548 / 145       548 / 145           548 / 145
+partial    0.8    159443  117370        399 / 6          95 / 0             399 / 6
+
+== 2b. E / W among the large fits, per kind of view and scale, distinct tables ==
+kind     scale  accepted  right  E / W, either  E / W, primary  E / W, sensitivity
+full       0.1       212      2         0 / 90          0 / 90               0 / 1
+full       0.2      2357   1701         25 / 9          25 / 9               1 / 2
+full     0.305      5221   4740         3 / 10          3 / 10               1 / 5
+full      0.45      7806   7402          5 / 2           5 / 2               5 / 2
+full       0.6      8901   8650          4 / 1           3 / 0               4 / 1
+full         1      9027   8974          1 / 0           1 / 0               1 / 0
+partial   0.45     66699  41750       303 / 84        303 / 84            303 / 84
+partial    0.8     96432  67620        225 / 1          34 / 0             225 / 1
+
+== 2c. Partial views: E / W per visible fraction and scale ==
+set              fraction  scale  accepted  right  E / W, either  E / W, primary  E / W, sensitivity
+D alone               3/4   0.45      2305   1937          1 / 1           1 / 1               1 / 1
+all 20 arms           3/4   0.45     49179  43881        21 / 53         21 / 53             21 / 53
+distinct tables       3/4   0.45     29309  25754        21 / 22         21 / 22             21 / 22
+D alone               3/4    0.8      2937   2799         10 / 0           7 / 0              10 / 0
+all 20 arms           3/4    0.8     59001  56879        157 / 6          70 / 0             157 / 6
+distinct tables       3/4    0.8     36330  34769         42 / 1          20 / 0              42 / 1
+D alone               1/2   0.45      1874   1111          6 / 3           6 / 3               6 / 3
+all 20 arms           1/2   0.45     40316  22729       114 / 32        114 / 32            114 / 32
+distinct tables       1/2   0.45     23413  12814        69 / 17         69 / 17             69 / 17
+D alone               1/2    0.8      2702   2091          1 / 0           0 / 0               1 / 0
+all 20 arms           1/2    0.8     54834  42495         29 / 0          13 / 0              29 / 0
+distinct tables       1/2    0.8     33591  23601          9 / 0           3 / 0               9 / 0
+D alone               1/3   0.45      1123    365          9 / 4           9 / 4               9 / 4
+all 20 arms           1/3   0.45     25551   4572       413 / 60        413 / 60            413 / 60
+distinct tables       1/3   0.45     13977   3182       213 / 45        213 / 45            213 / 45
+D alone               1/3    0.8      2184    857          1 / 0           1 / 0               1 / 0
+all 20 arms           1/3    0.8     45608  17996        213 / 0          12 / 0             213 / 0
+distinct tables       1/3    0.8     26511   9250        174 / 0          11 / 0             174 / 0
+
+== 2d. Per arm, the five images together: accepted, large in each reading, and E / W (either reading) on partial and full views, then per image (pinball, alterra, lake, flowers, tower) ==
+arm        accepted  large, primary  large, sensitivity  E / W, partial  E / W, full                             E / W per image
+D             15743              40                  40          28 / 8        2 / 7     4 / 5   11 / 10   5 / 0   8 / 0   2 / 0
+D64           17362              38                  80         61 / 16        4 / 4     5 / 3   2 / 14   6 / 0   3 / 1   49 / 2
+G0/25/0       16327              53                  41          33 / 5       5 / 18     5 / 16   21 / 6   0 / 0   6 / 0   6 / 1
+G0/25/0.5     16422              54                  56          51 / 3        4 / 8     4 / 6   33 / 5   2 / 0   10 / 0   6 / 0
+G0/25/1       15064              26                  22          12 / 8        1 / 9       0 / 8   7 / 9   0 / 0   3 / 0   3 / 0
+G0/5/0        16560              73                  70          60 / 8       6 / 17   6 / 15   21 / 6   10 / 0   6 / 0   23 / 4
+G0/5/0.5      16700              74                  78          69 / 6        3 / 8    4 / 6   33 / 5   2 / 0   10 / 0   23 / 3
+G0/5/1        15849              25                  21          12 / 7        1 / 8       0 / 6   7 / 9   0 / 0   3 / 0   3 / 0
+G0/1/0        16612              82                  78          66 / 9       8 / 17   6 / 15   21 / 6   10 / 0   6 / 0   31 / 5
+G0/1/0.5      16723              75                  81          71 / 6        4 / 9    4 / 6   33 / 5   5 / 0   10 / 0   23 / 4
+G0/1/1        16053              25                  21          12 / 7        1 / 8       0 / 6   7 / 9   0 / 0   3 / 0   3 / 0
+G/25/0        16951              57                  50          39 / 7       2 / 17    2 / 14   21 / 6   1 / 0   6 / 0   11 / 4
+G/25/0.5      16850              69                  72          67 / 3        3 / 7    5 / 5   33 / 5   2 / 0   10 / 0   20 / 0
+G/25/1        15500              31                  30          18 / 7        5 / 7       8 / 5   7 / 9   2 / 0   3 / 0   3 / 0
+G/5/0         16958              71                  67          56 / 9       6 / 18   6 / 15   21 / 6   14 / 0   6 / 0   15 / 6
+G/5/0.5       17052              70                 112         102 / 7        3 / 8    4 / 6   33 / 5   0 / 0   10 / 0   58 / 4
+G/5/1         16349              27                  24          15 / 7        1 / 8       1 / 6   7 / 9   1 / 0   3 / 0   4 / 0
+G/1/0         16991              75                  71         55 / 14       6 / 18  6 / 15   21 / 6   14 / 0   6 / 0   14 / 11
+G/1/0.5       16970              73                 116         106 / 7       3 / 10    4 / 6   33 / 5   4 / 0   10 / 0   58 / 6
+G/1/1         16435              28                  24          14 / 7        2 / 9       0 / 6   7 / 9   1 / 0   3 / 0   5 / 1
+
+== 2e. Which predictions the large fits start from, all 20 arms (either reading) ==
+prediction                         accepted  right  E, partial  W, partial  E, full  W, full
+identity                               5471   3990           9           3        0       12
+shift 1 px                            85207  60469         176          26        0       59
+shift 2 px                            79792  58027         173           1        0       19
+shift 3 px                            71024  52468         178          25       28        7
+shift 4 px                            49193  38858         106          50       22       20
+shift 5 px                               46      6           0          12        0       24
+shift 6 px                                8      5           0           2        0        1
+shift 8 px                                3      0           0           1        0        2
+roll                                  20792  13952          77           7        1       27
+scale up (prediction too large)        8418   5447         158          19       18        5
+scale down (prediction too small)      9517   6852          70           5        1       39
+
+== 3a. The spacing c (as a share of sp48), per family and floor, the five images: accepted fits, their inliers and hull, and the fits with 12 inliers or fewer ==
+arm      c     kind  accepted  right    E   W  inliers, median  hull, median  fits with <= 12 inliers  their hull, median  patches in the table, median
+G0/25    0  partial     13567   9216   33   5               17         0.266                     3706               0.137                            46
+G0/25    0     full      2760   2606    5  18               29         0.563                      317               0.339                            46
+G0/25  0.5  partial     13642   9541   51   3               17         0.273                     3870               0.143                            45
+G0/25  0.5     full      2780   2629    4   8               29         0.569                      335               0.339                            45
+G0/25    1  partial     12479   8734   12   8               16         0.283                     3804               0.144                            43
+G0/25    1     full      2585   2429    1   9               26         0.571                      304               0.361                            43
+G0/5     0  partial     13789   9130   60   8               17         0.270                     3480               0.127                            48
+G0/5     0     full      2771   2608    6  17               31         0.568                      317               0.339                            48
+G0/5   0.5  partial     13913   9818   69   6               17         0.276                     3597               0.133                            48
+G0/5   0.5     full      2787   2635    3   8               30         0.570                      323               0.343                            48
+G0/5     1  partial     13185   9271   12   7               16         0.291                     3836               0.143                            47
+G0/5     1     full      2664   2488    1   8               28         0.590                      306               0.346                            47
+G0/1     0  partial     13847   9201   66   9               17         0.270                     3484               0.124                            48
+G0/1     0     full      2765   2601    8  17               31         0.568                      307               0.341                            48
+G0/1   0.5  partial     13939   9769   71   6               17         0.277                     3528               0.132                            48
+G0/1   0.5     full      2784   2627    4   9               31         0.571                      313               0.341                            48
+G0/1     1  partial     13376   9333   12   7               17         0.291                     3821               0.141                            47
+G0/1     1     full      2677   2493    1   8               29         0.594                      310               0.345                            47
+G/25     0  partial     14129   9482   39   7               18         0.269                     3410               0.130                            48
+G/25     0     full      2822   2640    2  17               31         0.565                      330               0.347                            48
+G/25   0.5  partial     14019   9543   67   3               18         0.273                     3565               0.134                            48
+G/25   0.5     full      2831   2668    3   7               30         0.562                      333               0.330                            48
+G/25     1  partial     12891   8791   18   7               16         0.286                     3712               0.143                            48
+G/25     1     full      2609   2441    5   7               28         0.576                      301               0.351                            48
+G/5      0  partial     14143   9351   56   9               18         0.270                     3045               0.126                            48
+G/5      0     full      2815   2628    6  18               32         0.570                      314               0.347                            48
+G/5    0.5  partial     14222   9795  102   7               18         0.277                     3196               0.129                            48
+G/5    0.5     full      2830   2651    3   8               32         0.570                      317               0.331                            48
+G/5      1  partial     13626   9546   15   7               17         0.291                     3602               0.141                            48
+G/5      1     full      2723   2511    1   8               29         0.587                      315               0.330                            48
+G/1      0  partial     14185   9352   55  14               18         0.270                     3080               0.124                            48
+G/1      0     full      2806   2620    6  18               33         0.570                      298               0.347                            48
+G/1    0.5  partial     14158   9731  106   7               18         0.277                     3182               0.130                            48
+G/1    0.5     full      2812   2632    3  10               32         0.570                      314               0.336                            48
+G/1      1  partial     13717   9408   14   7               17         0.294                     3535               0.141                            48
+G/1      1     full      2718   2504    2   9               30         0.613                      311               0.338                            48
+
+== 3b. Paired at the same image, scale, view, fraction and direction (cells with accepted fits at all three spacings): the mean over the cells of each cell's median hull and median inliers at c = 0, sp48/2, sp48; the cells whose median is lower than at sp48; E/W there ==
+arm       kind  cells  hull c=0  c=0.5    c=1  inliers c=0  c=0.5   c=1  cells with a lower hull than at c=1: c=0 / c=0.5  cells with fewer inliers: c=0 / c=0.5  E/W at c=0, 0.5, 1
+G0/25  partial    217     0.287  0.294  0.295         18.6   18.5  17.2                                         120 / 109                                17 / 16    30/4  50/3  12/8
+G0/25     full     50     0.544  0.551  0.557         25.7   25.6  23.5                                           28 / 26                                  4 / 4      5/18  4/8  1/9
+G0/5   partial    222     0.286  0.297  0.302         18.9   18.9  17.8                                         153 / 126                                28 / 16    44/4  51/3  12/7
+G0/5      full     50     0.546  0.560  0.567         26.4   26.5  24.7                                           37 / 30                                  7 / 6      6/17  3/8  1/8
+G0/1   partial    225     0.283  0.295  0.302         18.9   18.9  17.9                                         161 / 138                                33 / 19    50/5  53/3  12/7
+G0/1      full     50     0.547  0.560  0.570         26.6   26.6  25.1                                           38 / 30                                  7 / 6      8/17  4/8  1/8
+G/25   partial    221     0.289  0.293  0.297         19.5   19.0  17.8                                         110 / 112                                31 / 27    32/3  50/3  18/7
+G/25      full     50     0.551  0.553  0.563         27.2   26.8  24.6                                           26 / 28                                  6 / 5      2/17  3/7  5/7
+G/5    partial    226     0.286  0.296  0.303         19.7   19.6  18.4                                         153 / 128                                31 / 24   51/4  102/7  15/7
+G/5       full     50     0.553  0.560  0.573         27.8   27.7  25.9                                           35 / 32                                  4 / 7      6/18  3/8  1/8
+G/1    partial    228     0.284  0.294  0.306         19.7   19.5  18.6                                         163 / 143                                35 / 33   50/9  105/7  14/7
+G/1       full     50     0.554  0.561  0.580         27.9   27.6  26.2                                           35 / 34                                  4 / 6      6/18  3/9  2/9
+
+== 3c. D (spacing sp48, 48 patches) beside D64 (spacing sp64, 64 patches) ==
+arm     kind  accepted  right   E   W  inliers, median  hull, median  fits with <= 12 inliers  their hull, median
+D    partial     13125   9160  28   8               17         0.284                     3823               0.143
+D       full      2618   2488   2   7               29         0.576                      284               0.360
+D64  partial     14537  10380  61  16               20         0.282                     3022               0.128
+D64     full      2825   2623   4   4               34         0.610                      302               0.322
+
+== 3d. The large fits by spacing (all floors, G0 and G together), D and D64: inliers, hull, the attempted patches' hull, the hull of the patches truly in the frame, u and e ==
+arms           kind  class  fits  inliers p50  p90  hull p50    p90  attempted hull p50  in-frame hull p50  u p50  e p50
+c = 0       partial      E   309            9   11     0.091  0.153               0.231              0.259   3.54   6.63
+c = 0       partial      W    52            8   13     0.070  0.193               0.187              0.218   4.80   7.72
+c = 0          full      E    33            9   10     0.382  0.383               0.794              0.794   0.71   2.74
+c = 0          full      W   105            8    9     0.345  0.397               0.794              0.794   0.73   1.35
+c = sp48/2  partial      E   466           10   12     0.101  0.180               0.179              0.199   3.09   6.46
+c = sp48/2  partial      W    32            8   13     0.115  0.193               0.279              0.318   2.26   7.72
+c = sp48/2     full      E    20            9   11     0.196  0.403               0.850              0.850   1.23   3.24
+c = sp48/2     full      W    50            9   10     0.221  0.393               0.787              0.787   1.08   2.07
+c = sp48    partial      E    83            8   12     0.123  0.222               0.232              0.246   2.46   9.98
+c = sp48    partial      W    43            8    9     0.153  0.167               0.532              0.554   2.29  13.23
+c = sp48       full      E    11           10   10     0.160  0.160               0.792              0.792   1.45   5.17
+c = sp48       full      W    49            8   10     0.363  0.403               0.792              0.792   0.70   1.48
+D           partial      E    28            8   10     0.107  0.176               0.226              0.245   3.22  10.81
+D           partial      W     8            9   10     0.164  0.179               0.290              0.349   4.70  13.87
+D              full      E     2           10   10     0.134  0.134               0.802              0.802   3.53  14.87
+D              full      W     7            9   10     0.462  0.462               0.789              0.789   0.71   1.15
+D64         partial      E    61            9    9     0.062  0.137               0.062              0.062   3.59   5.39
+D64         partial      W    16            8    9     0.113  0.161               0.472              0.498   4.01  14.98
+D64            full      E     4           10   10     0.114  0.127               0.858              0.858   3.01   6.04
+D64            full      W     4            8    8     0.366  0.555               0.787              0.787   1.17   3.58
+
+== 4. Partial views, the large fits: the whole-target error e beside the in-view error eIn, frame px ==
+set              class  fits  e p10    p50    p90    max  eIn p10   p50    p90    max  eIn < 0.5  eIn < 1  eIn < 2
+D alone              E    28   5.49  10.81  15.25  18.79     0.96  3.17  10.50  14.31          0        3       10
+D alone              W     8   6.09  13.87  22.26  22.26     1.92  3.21   6.90   6.90          0        0        1
+all 20 arms          E   947   5.19   6.55  11.67  26.13     0.62  1.04   6.55  24.69          1      438      629
+all 20 arms          W   151   5.53  11.69  17.35  41.45     1.03  4.99  12.34  35.72          0       14       39
+distinct tables      E   528   5.14   6.39  10.99  26.13     0.80  0.99   6.07  24.69          1      269      380
+distinct tables      W    85   5.09   8.72  19.21  41.45     0.95  2.86  10.86  35.72          0       14       34
+  for comparison, the 188552 right fits on partial views (all arms): eIn p50 0.12, p90 0.23, max 0.59.
+
+== 5a. The misplaced inliers (more than 1 px off) of the large fits, by the first cause that holds ==
+set                 kind  class  fits  inliers  misplaced  1 did not move  2 look-alike  look-alike within 8 level px / farther  3 along an edge  4 none  fits with a look-alike  fits where look-alikes are half or more of the misplaced  fits where 'did not move' is half or more
+D alone          partial      W     8       70         25               4            14                                  11 / 3                0       7                       7                                                         5                                          2
+D alone          partial      E    28      242         28              19             1                                   1 / 0                0       8                       1                                                         1                                         19
+D alone             full      W     7       61         25               2             6                                   1 / 5                0      17                       2                                                         2                                          0
+D alone             full      E     2       18          2               2             0                                   0 / 0                0       0                       0                                                         0                                          2
+D alone             both      W    15      131         50               6            20                                  12 / 8                0      24                       9                                                         7                                          2
+D alone             both      E    30      260         30              21             1                                   1 / 0                0       8                       1                                                         1                                         21
+all 20 arms      partial      W   151     1326        455             174           176                                58 / 118                0     105                      94                                                        75                                         74
+all 20 arms      partial      E   947     9033        896             331           127                                113 / 14                0     438                     127                                                       127                                        330
+all 20 arms         full      W   215     1833        824             242            27                                  2 / 25                0     555                      11                                                         8                                         67
+all 20 arms         full      E    70      632         88              58            28                                  0 / 28                0       2                      26                                                        26                                         42
+all 20 arms         both      W   366     3159       1279             416           203                                60 / 143                0     660                     105                                                        83                                        141
+all 20 arms         both      E  1017     9665        984             389           155                                113 / 42                0     440                     153                                                       153                                        372
+distinct tables  partial      W    85      723        220              92            66                                 38 / 28                0      62                      44                                                        35                                         48
+distinct tables  partial      E   528     4943        503             148           101                                  92 / 9                0     254                     101                                                       101                                        147
+distinct tables     full      W   112      954        410              97            12                                  2 / 10                0     301                       6                                                         3                                         30
+distinct tables     full      E    38      339         45              27            16                                  0 / 16                0       2                      14                                                        14                                         22
+distinct tables     both      W   197     1677        630             189            78                                 40 / 38                0     363                      50                                                        38                                         78
+distinct tables     both      E   566     5282        548             175           117                                 92 / 25                0     256                     115                                                       115                                        169
+
+== 5b. The same for the W fits, per image and kind, all 20 arms ==
+image       kind  W fits  misplaced  1 did not move  2 look-alike  3 along an edge  4 none
+pinball  partial      12         33              24             2                0       7
+pinball     full     158        561             106             2                0     453
+alterra  partial      93        330             106           162                0      62
+alterra     full      51        251             127            25                0      99
+lake     partial       0          0               0             0                0       0
+lake        full       0          0               0             0                0       0
+flowers  partial       1          2               2             0                0       0
+flowers     full       0          0               0             0                0       0
+tower    partial      45         90              42            12                0      36
+tower       full       6         12               9             0                0       3
+
+5c. The W fits' 1279 misplaced inliers, all 20 arms, each condition on its own: did not move 416; look-alike 447 (244 of them also did not move); along an edge 3 (0 of them also look-alikes); none of the three 660.
+    the ZNCC of the patch with the target's own image at the settled place: among those that moved, p10 -0.08, p50 0.28, p90 0.95; among those that did not move, p10 -0.05, p50 0.71, p90 0.95 (the step's minPatchZncc is 0.6).
+
+== 6. The large fits by class: medians ==
+set                 kind  class  fits  inliers   hull  share within 1 px    RMS     u  e p50  e p90
+D alone          partial      E    28        8  0.107               0.88  0.472  3.22  10.81  15.25
+D alone          partial      W     8        9  0.164               0.70  0.535  4.70  13.87  22.26
+D alone             full      E     2       10  0.134               0.90  0.588  3.53  14.87  14.87
+D alone             full      W     7        9  0.462               0.63  0.565  0.71   1.15   7.85
+all 20 arms      partial      E   947        9  0.101               0.89  0.377  3.16   6.55  11.67
+all 20 arms      partial      W   151        8  0.115               0.75  0.504  3.32  11.69  17.35
+all 20 arms         full      E    70        9  0.264               0.88  0.489  0.97   3.19  11.12
+all 20 arms         full      W   215        8  0.322               0.56  0.514  0.85   1.48   9.89
+distinct tables  partial      E   528        9  0.079               0.88  0.366  3.58   6.39  10.99
+distinct tables  partial      W    85        8  0.079               0.75  0.490  5.33   8.72  19.21
+distinct tables     full      E    38        9  0.256               0.88  0.503  1.23   3.24  13.07
+distinct tables     full      W   112        8  0.355               0.56  0.514  0.73   1.46   3.93
+
+== 7a. Added 2026-12-22. E with no misplaced inlier (E0), E with at least one (E1), W: e / u, and the same homography refitted on the inliers within 1 px only (weighted least squares, the fit's weights) ==
+set                 kind  class  fits  inliers p50  hull p50  e p50  u p50  e/u p10  e/u p50  e/u p90  refit right  refit small  refit still large  no refit (< 4 left or singular)  refit e p50
+D alone          partial     E0     0            -         -      -      -        -        -        -            -            -                  -                                -            -
+D alone          partial     E1    28            8     0.107  10.81   3.22     1.05     2.82     4.45            4           18                  6                                0         1.67
+D alone          partial      W     8            9     0.164  13.87   4.70     1.64     2.81     5.19            0            8                  0                                0         1.84
+D alone             full     E0     0            -         -      -      -        -        -        -            -            -                  -                                -            -
+D alone             full     E1     2           10     0.134  14.87   3.53     4.21     4.76     4.76            0            2                  0                                0         1.67
+D alone             full      W     7            9     0.462   1.15   0.71     1.60     1.82     5.70            0            4                  2                                1         1.42
+D alone             both     E0     0            -         -      -      -        -        -        -            -            -                  -                                -            -
+D alone             both     E1    30            8     0.107  11.15   3.22     1.67     2.88     4.45            4           20                  6                                0         1.67
+D alone             both      W    15            9     0.179   7.85   3.09     1.64     2.65     5.19            0           12                  2                                1         1.43
+all 20 arms      partial     E0   127            9     0.062   6.05   3.76     1.08     1.50     2.11            -            -                  -                                -            -
+all 20 arms      partial     E1   820            9     0.106   6.63   3.03     0.98     2.07     5.13           94          654                 72                                0         2.67
+all 20 arms      partial      W   151            8     0.115  11.69   3.32     0.94     3.42     6.34            1           98                 30                               22         2.86
+all 20 arms         full     E0     0            -         -      -      -        -        -        -            -            -                  -                                -            -
+all 20 arms         full     E1    70            9     0.264   3.19   0.97     2.42     3.87     4.97            0           67                  3                                0         0.71
+all 20 arms         full      W   215            8     0.322   1.48   0.85     1.57     2.05     3.50            4           42                134                               35         2.81
+all 20 arms         both     E0   127            9     0.062   6.05   3.76     1.08     1.50     2.11            -            -                  -                                -            -
+all 20 arms         both     E1   890            9     0.109   6.54   3.02     0.98     2.14     5.10           94          721                 75                                0         2.46
+all 20 arms         both      W   366            8     0.193   5.03   1.72     1.04     2.16     5.80            5          140                164                               57         2.85
+distinct tables  partial     E0   101            9     0.062   5.53   3.59     1.20     1.50     2.14            -            -                  -                                -            -
+distinct tables  partial     E1   427            9     0.091   6.51   3.49     0.82     1.70     4.16           29          338                 60                                0         2.70
+distinct tables  partial      W    85            8     0.079   8.72   5.33     0.85     2.45     5.79            1           60                 17                                7         2.90
+distinct tables     full     E0     0            -         -      -      -        -        -        -            -            -                  -                                -            -
+distinct tables     full     E1    38            9     0.256   3.24   1.23     2.02     3.87     4.97            0           35                  3                                0         0.96
+distinct tables     full      W   112            8     0.355   1.46   0.73     1.57     2.05     3.20            1           26                 75                               10         2.46
+distinct tables     both     E0   101            9     0.062   5.53   3.59     1.20     1.50     2.14            -            -                  -                                -            -
+distinct tables     both     E1   465            9     0.091   6.47   3.48     0.85     1.70     4.40           29          373                 63                                0         2.53
+distinct tables     both      W   197            8     0.220   3.74   1.37     0.94     2.05     4.97            2           86                 92                               17         2.81
+  for comparison, e / u over the 240074 right fits (all arms): p10 0.38, p50 0.71, p90 1.18, p99 1.71, max 2.78.
+  and over the 88014 small wrong fits (all arms): p10 0.57, p50 1.12, p90 1.95.
+
+== 7b. Arm D's large fits per image, kind and scale (rows with none left out): E0 / E1 / W in each reading ==
+image       kind  scale     either    primary  sensitivity
+pinball     full    0.1  0 / 0 / 5  0 / 0 / 5    0 / 0 / 0
+pinball     full    0.6  0 / 1 / 0  0 / 1 / 0    0 / 1 / 0
+pinball  partial   0.45  0 / 2 / 0  0 / 2 / 0    0 / 2 / 0
+pinball  partial    0.8  0 / 1 / 0  0 / 1 / 0    0 / 1 / 0
+alterra     full  0.305  0 / 0 / 1  0 / 0 / 1    0 / 0 / 1
+alterra     full    0.6  0 / 0 / 1  0 / 0 / 0    0 / 0 / 1
+alterra     full      1  0 / 1 / 0  0 / 1 / 0    0 / 1 / 0
+alterra  partial   0.45  0 / 5 / 8  0 / 5 / 8    0 / 5 / 8
+alterra  partial    0.8  0 / 5 / 0  0 / 5 / 0    0 / 5 / 0
+lake     partial    0.8  0 / 5 / 0  0 / 2 / 0    0 / 5 / 0
+flowers  partial   0.45  0 / 8 / 0  0 / 8 / 0    0 / 8 / 0
+tower    partial   0.45  0 / 1 / 0  0 / 1 / 0    0 / 1 / 0
+tower    partial    0.8  0 / 1 / 0  0 / 0 / 0    0 / 1 / 0
+
+== 7c. Arm D's large fits, every one (P: large in the primary reading, S: in the sensitivity one; causes of the misplaced inliers 1/2/3/4; the last column, e after the refit without them) ==
+image       kind  scale  view  fraction  direction            prediction  P  S  class      e    eIn    RMS  within 1 px   hull     u   causes        refit e
+pinball     full    0.1     E         -          -              roll +1°  P  -      W   1.13      -  0.565          6/9  0.462  0.62  0/0/0/3           0.70
+pinball     full    0.1     E         -          -              roll +2°  P  -      W   1.15      -  0.578          5/8  0.462  0.65  0/0/0/3           0.72
+pinball     full    0.1     E         -          -         scale x1/1.02  P  -      W   1.14      -  0.594          5/8  0.462  0.71  0/0/0/3           1.42
+pinball     full    0.1     E         -          -         scale x1/1.04  P  -      W   1.15      -  0.562         7/10  0.462  0.60  0/0/0/3           0.92
+pinball     full    0.1     E         -          -         scale x1/1.06  P  -      W   1.25      -  0.548          5/8  0.368  0.73  0/0/0/3           2.14
+pinball     full    0.6     E         -          -           scale x1.08  P  S     E1  11.80      -  0.546         9/10  0.134  2.48  1/0/0/0           1.67
+pinball  partial   0.45     E       1/3      right  shift 3 px at 247.5°  P  S     E1   7.40   0.96  0.472          8/9  0.168  2.94  1/0/0/0           0.45
+pinball  partial   0.45     E       1/3      right  shift 3 px at 270.0°  P  S     E1   6.83   0.90  0.438        10/11  0.193  2.37  1/0/0/0           0.71
+pinball  partial    0.8     C       3/4      right           scale x1.06  P  S     E1  11.74  12.57  0.563          7/8  0.075  2.75  1/0/0/0           1.60
+alterra     full  0.305     C         -          -   shift 3 px at 45.0°  P  S      W   7.85      -  0.483          5/9  0.204  1.38  0/2/0/2           2.23
+alterra     full    0.6     E         -          -  shift 6 px at 135.0°  -  S      W   6.19      -  0.594          3/9  0.370  1.24  2/4/0/0  none (3 left)
+alterra     full      1     C         -          -           scale x1.06  P  S     E1  14.87      -  0.588          7/8  0.078  3.53  1/0/0/0           0.84
+alterra  partial   0.45     C       3/4       down   shift 4 px at 67.5°  P  S      W  12.36   6.88  0.490          4/8  0.113  4.41  0/3/0/1           1.85
+alterra  partial   0.45     C       1/2       left  shift 4 px at 157.5°  P  S      W   6.09   4.82  0.509          4/8  0.150  3.09  0/3/0/1           4.96
+alterra  partial   0.45     C       1/2      right    shift 3 px at 0.0°  P  S     E1  18.79   3.91  0.394          7/8  0.107  4.92  0/1/0/0           1.03
+alterra  partial   0.45     C       1/2      right   shift 3 px at 22.5°  P  S     E1  15.25   3.16  0.525          8/9  0.107  5.68  1/0/0/0           1.65
+alterra  partial   0.45     C       1/2      right   shift 3 px at 45.0°  P  S     E1  15.30   3.17  0.555          7/8  0.107  6.07  1/0/0/0           1.68
+alterra  partial   0.45     C       1/2      right  shift 3 px at 247.5°  P  S     E1  11.96   3.58  0.530          7/8  0.097  5.30  1/0/0/0           0.87
+alterra  partial   0.45     C       1/2      right  shift 3 px at 337.5°  P  S     E1   5.27   1.40  0.269          8/9  0.123  1.93  0/0/0/1           0.90
+alterra  partial   0.45     C       1/2       down   shift 4 px at 67.5°  P  S      W  11.99   3.21  0.506          4/8  0.113  4.52  0/3/0/1           1.84
+alterra  partial   0.45     E       1/2      right  shift 4 px at 337.5°  P  S      W  22.26   6.90  0.550          5/8  0.179  4.29  1/1/0/1           2.49
+alterra  partial   0.45     E       1/3      right    shift 2 px at 0.0°  P  S      W  13.99   2.81  0.535         7/10  0.164  4.79  2/1/0/0           1.03
+alterra  partial   0.45     E       1/3      right    shift 3 px at 0.0°  P  S      W  13.87   2.61  0.518          7/9  0.164  4.70  1/0/0/1           1.01
+alterra  partial   0.45     E       1/3      right   shift 3 px at 90.0°  P  S      W   9.66   1.92  0.578          7/9  0.155  5.88  0/1/0/1           1.43
+alterra  partial   0.45     E       1/3      right  shift 3 px at 315.0°  P  S      W  14.08   2.86  0.562         7/10  0.164  5.03  0/2/0/1           1.01
+alterra  partial    0.8     C       3/4       left           scale x1.06  P  S     E1  11.55   8.12  0.483          8/9  0.098  2.60  1/0/0/0           0.69
+alterra  partial    0.8     C       3/4      right           scale x1.04  P  S     E1  12.90  14.31  0.548          8/9  0.106  2.90  1/0/0/0           0.48
+alterra  partial    0.8     C       3/4         up           scale x1.06  P  S     E1  12.03  10.50  0.501          7/8  0.078  2.98  1/0/0/0           0.73
+alterra  partial    0.8     C       3/4         up         scale x1/1.06  P  S     E1   9.94   8.28  0.583          7/8  0.074  3.22  1/0/0/0           0.34
+alterra  partial    0.8     E       3/4         up         scale x1/1.06  P  S     E1   9.47  10.37  0.552          7/8  0.074  3.81  1/0/0/0           0.27
+lake     partial    0.8     C       3/4      right           scale x1.04  -  S     E1   7.33   8.25  0.245          7/8  0.125  1.20  1/0/0/0           4.68
+lake     partial    0.8     C       3/4       down           scale x1.04  -  S     E1   5.37   5.11  0.375          8/9  0.141  1.50  1/0/0/0           1.76
+lake     partial    0.8     C       1/2       left   shift 4 px at 90.0°  -  S     E1   6.38   1.59  0.476         9/10  0.190  2.14  1/0/0/0           0.52
+lake     partial    0.8     C       1/3       left   shift 4 px at 90.0°  P  S     E1  10.81   1.84  0.311          8/9  0.135  3.11  1/0/0/0           2.09
+lake     partial    0.8     E       3/4       left   shift 4 px at 90.0°  P  S     E1  11.15   6.70  0.512          7/8  0.115  3.95  0/0/0/1           1.67
+flowers  partial   0.45     C       1/2       down  shift 3 px at 112.5°  P  S     E1   6.19   1.58  0.372          7/8  0.066  6.36  0/0/0/1           4.53
+flowers  partial   0.45     C       1/3       down  shift 2 px at 112.5°  P  S     E1  11.38   2.03  0.344          7/8  0.052  6.08  0/0/0/1           7.66
+flowers  partial   0.45     C       1/3       down  shift 2 px at 135.0°  P  S     E1  11.35   2.03  0.343          7/8  0.052  6.06  0/0/0/1           7.66
+flowers  partial   0.45     C       1/3       down  shift 2 px at 157.5°  P  S     E1  11.42   2.04  0.342          7/8  0.052  6.06  1/0/0/0           7.76
+flowers  partial   0.45     C       1/3       down  shift 2 px at 180.0°  P  S     E1  10.33   1.29  0.408          7/8  0.073  9.85  1/0/0/0           5.84
+flowers  partial   0.45     C       1/3       down  shift 2 px at 202.5°  P  S     E1  10.30   1.28  0.408          7/8  0.073  9.86  0/0/0/1           5.82
+flowers  partial   0.45     C       1/3       down              roll -1°  P  S     E1  11.40   1.39  0.388          8/9  0.074  6.81  1/0/0/0           6.28
+flowers  partial   0.45     E       1/3      right   shift 2 px at 90.0°  P  S     E1   5.49   0.58  0.370        11/12  0.176  2.16  0/0/0/1           2.64
+tower    partial   0.45     C       3/4       down           scale x1.04  P  S     E1   6.51   6.52  0.474          7/8  0.143  1.73  0/0/0/1           1.91
+tower    partial    0.8     C       3/4       down         scale x1/1.04  -  S     E1   8.40   8.19  0.567          8/9  0.110  2.18  1/0/0/0           0.53
+
+== 7d. The misplaced inliers' offsets from the truth, all 20 arms: in px of the patch's own level (percentiles, then counts per bin), in target level-0 px, and in frame px ==
+cause            class  inliers  level px p10   p50   p90   max  < 2  2-4  4-8  8-16  16-32  >= 32  level-0 px p50   p90  frame px p50  p90
+2 look-alike         W      203           2.3  14.5  17.1  37.8    0   47   13    60     81      2            14.5  17.1           6.3  7.8
+2 look-alike        E1      155           1.6   1.7  23.4  24.3   81   17   15    13     29      0             1.7  23.4           1.1  5.2
+1 did not move       W      416           6.1  14.2  21.2  91.3    0   32   31   188    153     12            14.2  21.2           4.3  6.7
+1 did not move      E1      389           2.8   6.1  19.6  30.7   10   58  182    91     48      0             6.1  19.6           4.4  8.7
+3 along an edge      W        0             -     -     -     -    0    0    0     0      0      0               -     -             -    -
+3 along an edge     E1        0             -     -     -     -    0    0    0     0      0      0               -     -             -    -
+4 none               W      660           3.1  13.0  18.2  59.4    0  124   67   370     89     10            13.0  18.2           1.3  2.1
+4 none              E1      440           1.4   2.7   3.3  23.9   71  342   14    11      2      0             2.7   3.3           1.3  1.4
+
+== 7e. Every inlier's distance from its true place and from its predicted place, frame px, all 20 arms ==
+fits             count  inliers  from the truth p50    p90    p99  share more than 1 px off  from the prediction p50   p90
+right, partial  188552  4107801               0.132  0.378  0.892                    0.0072                     2.04  3.98
+right, full      51522  1594933               0.144  0.441  1.010                    0.0101                     2.03  3.99
+E0                 127     1126               0.208  0.848  0.940                    0.0000                     1.41  3.14
+E1                 890     8539               0.222  1.073  5.803                    0.1152                     2.55  4.14
+W                  366     3159               0.719  4.669  7.871                    0.4049                     1.74  4.09
+
+8a. The 2263 misplaced inliers of the large fits (all 20 arms): their patch's smaller / larger tensor eigenvalue: min 0.011, p10 0.195, p50 0.621, p90 0.906; under 0.1: 44; under 0.2: 346. Their patch's pyramid level: level 0: 2260, level 1: 3.
+
+== 8b. Partial views: accepted fits per bin of the inliers' hull / target's area, and the large ones among them (share of the bin), by spacing (the nine G0 and G arms of each spacing together, an image's identical tables counted once), D and D64 ==
+hull                                    c = 0               c = sp48/2                c = sp48                      D                     D64
+0 <= hull < 0.04        43: 15 E, 0 W (34.9%)      5: 3 E, 0 W (60.0%)        0: 0 E, 0 W (-%)       0: 0 E, 0 W (-%)      7: 0 E, 0 W (0.0%)
+0.04 <= hull < 0.06    361: 46 E, 4 W (13.9%)    430: 28 E, 3 W (7.2%)    214: 0 E, 0 W (0.0%)   23: 3 E, 0 W (13.0%)     82: 4 E, 1 W (6.1%)
+0.06 <= hull < 0.08   1519: 35 E, 25 W (3.9%)  876: 78 E, 11 W (10.2%)    590: 6 E, 0 W (1.0%)   160: 8 E, 0 W (5.0%)  273: 41 E, 2 W (15.8%)
+0.08 <= hull < 0.1     1817: 20 E, 0 W (1.1%)   2013: 51 E, 0 W (2.5%)   1817: 3 E, 0 W (0.2%)   286: 2 E, 0 W (0.7%)    596: 5 E, 4 W (1.5%)
+0.1 <= hull < 0.125     1919: 7 E, 1 W (0.4%)   2125: 58 E, 2 W (2.8%)  2337: 11 E, 2 W (0.6%)   665: 7 E, 2 W (1.4%)    612: 3 E, 4 W (1.1%)
+0.125 <= hull < 0.15   3618: 13 E, 1 W (0.4%)    3680: 9 E, 1 W (0.3%)  4174: 13 E, 1 W (0.3%)  1168: 4 E, 0 W (0.3%)    907: 2 E, 2 W (0.4%)
+0.15 <= hull < 0.2     5728: 10 E, 3 W (0.2%)   6905: 13 E, 2 W (0.2%)   6914: 3 E, 4 W (0.1%)  1582: 4 E, 6 W (0.6%)   2004: 5 E, 3 W (0.4%)
+0.2 <= hull < 0.3       9718: 4 E, 0 W (0.0%)   10138: 8 E, 0 W (0.1%)  11923: 5 E, 1 W (0.1%)  3274: 0 E, 0 W (0.0%)   3413: 1 E, 0 W (0.0%)
+0.3 <= hull < 1        16049: 0 E, 0 W (0.0%)   17859: 0 E, 0 W (0.0%)  22697: 0 E, 0 W (0.0%)  5967: 0 E, 0 W (0.0%)   6643: 0 E, 0 W (0.0%)
+all                        40772: 150 E, 34 W       44031: 248 E, 19 W        50666: 41 E, 8 W       13125: 28 E, 8 W       14537: 61 E, 16 W
+
+== 8c. Partial views: accepted fits per number of inliers, the large ones among them and the median hull, by spacing (identical tables counted once) ==
+inliers                                     c = 0                              c = sp48/2                               c = sp48                                     D                                   D64
+8           1771: 97 large (5.5%), hull p50 0.094  2044: 115 large (5.6%), hull p50 0.091  3269: 34 large (1.0%), hull p50 0.114  742: 20 large (2.7%), hull p50 0.125  498: 34 large (6.8%), hull p50 0.104
+9           2048: 42 large (2.1%), hull p50 0.102   2429: 37 large (1.5%), hull p50 0.111   3249: 8 large (0.2%), hull p50 0.132  762: 11 large (1.4%), hull p50 0.123  643: 39 large (6.1%), hull p50 0.105
+10          2124: 14 large (0.7%), hull p50 0.128   2513: 19 large (0.8%), hull p50 0.137   3391: 3 large (0.1%), hull p50 0.149   786: 3 large (0.4%), hull p50 0.144   744: 2 large (0.3%), hull p50 0.118
+11          2598: 19 large (0.7%), hull p50 0.139   2849: 17 large (0.6%), hull p50 0.148   3129: 2 large (0.1%), hull p50 0.157   748: 1 large (0.1%), hull p50 0.162   613: 2 large (0.3%), hull p50 0.149
+12-13       4710: 12 large (0.3%), hull p50 0.159   5498: 79 large (1.4%), hull p50 0.164   5969: 2 large (0.0%), hull p50 0.189  1522: 1 large (0.1%), hull p50 0.187  1182: 0 large (0.0%), hull p50 0.166
+14-16        6386: 0 large (0.0%), hull p50 0.200    6592: 0 large (0.0%), hull p50 0.215   8095: 0 large (0.0%), hull p50 0.240  1928: 0 large (0.0%), hull p50 0.236  1690: 0 large (0.0%), hull p50 0.191
+17-20        6325: 0 large (0.0%), hull p50 0.258    6997: 0 large (0.0%), hull p50 0.273   7837: 0 large (0.0%), hull p50 0.302  2206: 0 large (0.0%), hull p50 0.295  2029: 0 large (0.0%), hull p50 0.247
+21 or more  14810: 0 large (0.0%), hull p50 0.382   15109: 0 large (0.0%), hull p50 0.404  15727: 0 large (0.0%), hull p50 0.454  4431: 0 large (0.0%), hull p50 0.463  7138: 0 large (0.0%), hull p50 0.415
+
+8d. The chat probe's subset, large fits on full views: the median share of inliers within 1 px is 0.625 (39 fits; the two middle values 0.625 and 0.625).
+
+8e. u_geom, the factor by which the fit's geometry multiplies one inlier's error over the grid, median: right, partial 1.36 (188552 fits); right, full 0.61 (51522 fits); E, all 20 arms 8.89 (1017 fits); W, all 20 arms 3.27 (366 fits); E, D alone 6.89 (30 fits).
+    Partial views, identical tables counted once. c = 0: 1923 of 40772 accepted fits with a hull under 0.08 (4.7%), 125 of them large (6.5%); hull of 0.30 or more: 0 large of 16049; 14 inliers or more: 0 large of 27521. c = sp48/2: 1311 of 44031 accepted fits with a hull under 0.08 (3.0%), 123 of them large (9.4%); hull of 0.30 or more: 0 large of 17859; 14 inliers or more: 0 large of 28698. c = sp48: 804 of 50666 accepted fits with a hull under 0.08 (1.6%), 6 of them large (0.7%); hull of 0.30 or more: 0 large of 22697; 14 inliers or more: 0 large of 31659. D: 183 of 13125 accepted fits with a hull under 0.08 (1.4%), 11 of them large (6.0%); hull of 0.30 or more: 0 large of 5967; 14 inliers or more: 0 large of 8565. D64: 362 of 14537 accepted fits with a hull under 0.08 (2.5%), 48 of them large (13.3%); hull of 0.30 or more: 0 large of 6643; 14 inliers or more: 0 large of 10857.
+    All 20 arms: partial views with a hull of 0.30 or more: 0 large of 122317; with 14 inliers or more: 0 large of 188997; full views with 14 inliers or more: 0 large of 47706; the most inliers of any large fit: 13.
+    Large fits with at least one look-alike inlier: D 9 W and 1 E of 45; all 20 arms 105 W and 153 E of 1383. W fits of pinball on full views at 0.1: 148 of 158.

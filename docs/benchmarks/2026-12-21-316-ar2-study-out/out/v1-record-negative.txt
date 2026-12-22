@@ -1,0 +1,4 @@
+953 figures of 2026-12-21-316-ar2-study.md computed again from the saved rows.
+2 DIFFERENCE(S):
+Table 7, u all 1%, number 4: the report says 944, the rows give 943
+the prose does not say: **D:** 30 E and 15 W. On the partial views 28 and 8, on the full ones 2 and 7.

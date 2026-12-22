@@ -1,0 +1,41 @@
+The clips' accepted TRACK steps (20718 over six loops; every frame; the shipped target, 48 patches; seed 1, policy frame; processing 480x270), read on the counted loops 1 to 4. No ground truth: nothing here says which steps are right.
+B1's thresholds at 0, 0.1% and 1% of the right fits refused: u above 2.786, 2.291, 1.388 px (arm D) and 3.802, 2.251, 1.204 px (all 20 arms); hull below 0.0654, 0.0886, 0.1044 (arm D) and 0.0442, 0.0688, 0.0914 (all 20 arms).
+
+== pinball-edge.mp4: 1136 frames a loop, 6816 processed, 6815 steps run, 6810 accepted (per loop 1135, 1135, 1135, 1135, 1135, 1135); loops 1 to 4: 4540 accepted steps; states {"DETECT":6,"TRACK":6810} ==
+inliers: min 21, p01 22, p05 24, p25 32, p50 34, p75 36, p95 38, p99 38, max 38
+inliers' hull / target's area: min 0.477, p01 0.578, p05 0.581, p25 0.596, p50 0.596, p75 0.649, p95 0.649, p99 0.649, max 0.655
+u, px: min 0.148, p01 0.156, p05 0.166, p25 0.185, p50 0.199, p75 0.212, p95 0.236, p99 0.265, max 0.283
+the fit's RMS, px: min 0.251, p01 0.266, p05 0.282, p25 0.310, p50 0.330, p75 0.351, p95 0.382, p99 0.405, max 0.422
+apparent scale of the fit at the target's centre: min 0.181, p01 0.182, p05 0.184, p25 0.216, p50 0.272, p75 0.320, p95 0.349, p99 0.366, max 0.371
+attempted patches: min 47, p01 47, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+u above B1's values, arm D (2.786, 2.291, 1.388): 0 (0.00%), 0 (0.00%), 0 (0.00%); all 20 arms (3.802, 2.251, 1.204): 0 (0.00%), 0 (0.00%), 0 (0.00%)
+hull below B1's values, arm D (0.0654, 0.0886, 0.1044): 0 (0.00%), 0 (0.00%), 0 (0.00%); all 20 arms (0.0442, 0.0688, 0.0914): 0 (0.00%), 0 (0.00%), 0 (0.00%)
+inliers under 9, under 11, under 14: 0 (0.00%), 0 (0.00%), 0 (0.00%)
+steps with 13 inliers or fewer AND a hull under 0.2: 0 (0.00%); with u above 1 px: 0 (0.00%)
+u above 1.388 px per loop 0 to 5: 0, 0, 0, 0, 0, 0
+
+== pinball-distance.mp4: 1486 frames a loop, 8916 processed, 8915 steps run, 8910 accepted (per loop 1485, 1485, 1485, 1485, 1485, 1485); loops 1 to 4: 5940 accepted steps; states {"DETECT":6,"TRACK":8910} ==
+inliers: min 23, p01 25, p05 27, p25 32, p50 35, p75 38, p95 40, p99 41, max 42
+inliers' hull / target's area: min 0.578, p01 0.581, p05 0.593, p25 0.596, p50 0.649, p75 0.649, p95 0.698, p99 0.742, max 0.744
+u, px: min 0.089, p01 0.099, p05 0.104, p25 0.116, p50 0.128, p75 0.162, p95 0.188, p99 0.203, max 0.219
+the fit's RMS, px: min 0.164, p01 0.176, p05 0.187, p25 0.205, p50 0.225, p75 0.266, p95 0.302, p99 0.320, max 0.335
+apparent scale of the fit at the target's centre: min 0.190, p01 0.191, p05 0.192, p25 0.216, p50 0.277, p75 0.354, p95 0.392, p99 0.398, max 0.400
+attempted patches: min 48, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+u above B1's values, arm D (2.786, 2.291, 1.388): 0 (0.00%), 0 (0.00%), 0 (0.00%); all 20 arms (3.802, 2.251, 1.204): 0 (0.00%), 0 (0.00%), 0 (0.00%)
+hull below B1's values, arm D (0.0654, 0.0886, 0.1044): 0 (0.00%), 0 (0.00%), 0 (0.00%); all 20 arms (0.0442, 0.0688, 0.0914): 0 (0.00%), 0 (0.00%), 0 (0.00%)
+inliers under 9, under 11, under 14: 0 (0.00%), 0 (0.00%), 0 (0.00%)
+steps with 13 inliers or fewer AND a hull under 0.2: 0 (0.00%); with u above 1 px: 0 (0.00%)
+u above 1.388 px per loop 0 to 5: 0, 0, 0, 0, 0, 0
+
+== pinball-fast.mp4: 898 frames a loop, 5388 processed, 5387 steps run, 4998 accepted (per loop 833, 833, 833, 833, 833, 833); loops 1 to 4: 3332 accepted steps; states {"DETECT":390,"TRACK":4998} ==
+inliers: min 11, p01 22, p05 24, p25 31, p50 32, p75 33, p95 33, p99 33, max 33
+inliers' hull / target's area: min 0.337, p01 0.562, p05 0.592, p25 0.596, p50 0.596, p75 0.596, p95 0.596, p99 0.596, max 0.596
+u, px: min 0.183, p01 0.193, p05 0.198, p25 0.216, p50 0.261, p75 0.346, p95 0.369, p99 0.396, max 0.715
+the fit's RMS, px: min 0.307, p01 0.322, p05 0.330, p25 0.359, p50 0.420, p75 0.545, p95 0.589, p99 0.597, max 0.600
+apparent scale of the fit at the target's centre: min 0.308, p01 0.308, p05 0.309, p25 0.318, p50 0.334, p75 0.344, p95 0.357, p99 0.362, max 0.363
+attempted patches: min 48, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+u above B1's values, arm D (2.786, 2.291, 1.388): 0 (0.00%), 0 (0.00%), 0 (0.00%); all 20 arms (3.802, 2.251, 1.204): 0 (0.00%), 0 (0.00%), 0 (0.00%)
+hull below B1's values, arm D (0.0654, 0.0886, 0.1044): 0 (0.00%), 0 (0.00%), 0 (0.00%); all 20 arms (0.0442, 0.0688, 0.0914): 0 (0.00%), 0 (0.00%), 0 (0.00%)
+inliers under 9, under 11, under 14: 0 (0.00%), 0 (0.00%), 4 (0.12%)
+steps with 13 inliers or fewer AND a hull under 0.2: 0 (0.00%); with u above 1 px: 0 (0.00%)
+u above 1.388 px per loop 0 to 5: 0, 0, 0, 0, 0, 0

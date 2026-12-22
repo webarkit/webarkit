@@ -1,0 +1,271 @@
+INDEPENDENT CHECK OF fits.jsonl  (check/check.mjs; reads that one file and nothing else)
+NEGATIVE CONTROL: ONE DEFINITION IS ALTERED ON PURPOSE (CHECK_NEGATIVE=grid-no-half). THESE ARE NOT THE CHECK'S FIGURES.
+
+INPUT
+  file                       D:/kalwalt-github/webarkit/_reports/2026-12-21-ar2-study/out/fits.jsonl
+  bytes read                 342741997
+  bytes on disk              342741997
+  SHA-256 of the bytes read  9fa51107e791a274e5dbe1fb96f5cdfaf00236da10756ce085d4b3869a85c90b
+  lines (non-empty)          329471
+  empty lines                0
+  arms (20)                  D  D64  G0/25/0  G0/25/0.5  G0/25/1  G0/5/0  G0/5/0.5  G0/5/1  G0/1/0  G0/1/0.5  G0/1/1  G/25/0  G/25/0.5  G/25/1  G/5/0  G/5/0.5  G/5/1  G/1/0  G/1/0.5  G/1/1
+  fits carrying H, Htrue and inl: 1383 large in at least one reading, 4819 right with sample: true
+  over all 329471 lines: stored u null: 0; stored ug null: 0; u not a finite number > 0 (null apart): 0; ug likewise: 0; rms not a finite number > 0: 0
+  over all 329471 lines: stored u other than stored rms x stored ug to the last bit: 0
+  other things checked on every line (listed in the notes at the end), and how often each was found:
+    none found
+
+D. PLAIN COUNTS
+  arm set               accepted fits     right  large primary  large sensitivity  large either  (small, primary)
+  arm "D" alone                 15743     11648             40                 40            45              4055
+  all arms together            329471    240074           1066               1154          1383             88331
+  accepted fits = lines; right = cls is right; large primary = cls is large; large sensitivity = clsSens is large; either = at least one of the two.
+
+A. INLIERS WITHIN 1 PX OF THEIR TRUE PLACE, AND THE CLASSES E AND W, FOR EVERY LARGE FIT
+  large fits (either reading) recomputed: 1383
+  fits whose recomputed count differs from the stored within1: 0
+  the test is sqrt(ex^2 + ey^2) <= 1. Fits whose count changes with Math.hypot(ex, ey) <= 1: 0; with ex^2 + ey^2 <= 1^2: 0
+  the inlier nearest the 1 px line, over all large fits, is 2.273e-3 px from it
+  large fits whose inl has a length other than the stored inliers: 0 (the share below is count / inl.length)
+  E is count / inliers >= 0.8 in floating point. Fits whose class changes when the test is 5 x count >= 4 x inliers in integers: 0
+  fits whose class would differ if the stored within1 and inliers were used: 0
+  fits exactly on the 80% line (they are E): 17
+
+  arm "D" alone; reading: either
+    image         E partial   E full      E  W partial   W full      W   large
+    pinball               3        1      4          0        5      5       9
+    alterra              10        1     11          8        2     10      21
+    lake                  5        0      5          0        0      0       5
+    flowers               8        0      8          0        0      0       8
+    tower                 2        0      2          0        0      0       2
+    all five             28        2     30          8        7     15      45
+
+  arm "D" alone; reading: primary (cls is large)
+    image         E partial   E full      E  W partial   W full      W   large
+    pinball               3        1      4          0        5      5       9
+    alterra              10        1     11          8        1      9      20
+    lake                  2        0      2          0        0      0       2
+    flowers               8        0      8          0        0      0       8
+    tower                 1        0      1          0        0      0       1
+    all five             24        2     26          8        6     14      40
+
+  arm "D" alone; reading: sensitivity (clsSens is large)
+    image         E partial   E full      E  W partial   W full      W   large
+    pinball               3        1      4          0        0      0       4
+    alterra              10        1     11          8        2     10      21
+    lake                  5        0      5          0        0      0       5
+    flowers               8        0      8          0        0      0       8
+    tower                 2        0      2          0        0      0       2
+    all five             28        2     30          8        2     10      40
+
+  all arms together; reading: either
+    image         E partial   E full      E  W partial   W full      W   large
+    pinball              17       57     74         12      158    170     244
+    alterra             372        7    379         93       51    144     523
+    lake                 79        0     79          0        0      0      79
+    flowers             123        2    125          1        0      1     126
+    tower               356        4    360         45        6     51     411
+    all five            947       70   1017        151      215    366    1383
+
+  all arms together; reading: primary (cls is large)
+    image         E partial   E full      E  W partial   W full      W   large
+    pinball              17       57     74         12      158    170     244
+    alterra             294        1    295         87       50    137     432
+    lake                 22        0     22          0        0      0      22
+    flowers              87        2     89          1        0      1      90
+    tower               223        4    227         45        6     51     278
+    all five            643       64    707        145      214    359    1066
+
+  all arms together; reading: sensitivity (clsSens is large)
+    image         E partial   E full      E  W partial   W full      W   large
+    pinball              17       10     27         12        3     15      42
+    alterra             372        7    379         93       33    126     505
+    lake                 79        0     79          0        0      0      79
+    flowers             123        0    123          1        0      1     124
+    tower               356        3    359         45        0     45     404
+    all five            947       20    967        151       36    187    1154
+
+B. u_geom AND u = rms x u_geom, RECOMPUTED
+  'mine' is method (1): QR in plain doubles on normalised coordinates, with an orthonormal basis of the
+  complement of H as the eight parameters. The relative difference is |mine - stored| / stored.
+  u (mine) = the stored rms x u_geom (mine).
+
+  LARGE FITS (large in at least one reading)
+    recomputed: 1383
+    of them with a stored ug of null (taken as +Infinity): 0; with a stored u of null: 0
+    fits where one of my three computations is not finite: 0
+    u_geom: mine against stored ug
+      compared: 1383; identical to the last bit: 0
+      largest relative difference: 5.062e-3
+      median relative difference:  1.744e-3
+      differing by more than 1e-6 relative: 1383   (more than 1e-3: 1011; more than 1e-9: 1383; more than 1e-12: 1383)
+    u: mine (stored rms x my u_geom) against stored u
+      compared: 1383; identical to the last bit: 0
+      largest relative difference: 5.062e-3
+      median relative difference:  1.744e-3
+      differing by more than 1e-6 relative: 1383   (more than 1e-3: 1011; more than 1e-9: 1383; more than 1e-12: 1383)
+    u with nothing stored (my sqrt(sum wt d^2 / sum wt) x my u_geom) against stored u
+      compared: 1383; identical to the last bit: 0
+      largest relative difference: 5.062e-3
+      median relative difference:  1.744e-3
+      differing by more than 1e-6 relative: 1383   (more than 1e-3: 1011; more than 1e-9: 1383; more than 1e-12: 1383)
+    the file against itself: stored rms x stored ug against stored u
+      compared: 1383; identical to the last bit: 1383
+      largest relative difference: 0
+      median relative difference:  0
+      differing by more than 1e-6 relative: 0   (more than 1e-3: 0; more than 1e-9: 0; more than 1e-12: 0)
+    my own three computations against each other (how far my arithmetic can be trusted):
+    u_geom: (1) QR in doubles against (2) double-double normal equations
+      compared: 1383; identical to the last bit: 165
+      largest relative difference: 2.423e-15
+      median relative difference:  3.816e-16
+      differing by more than 1e-6 relative: 0   (more than 1e-3: 0; more than 1e-9: 0; more than 1e-12: 0)
+    u_geom: (3) finite-difference Jacobian, other parameters, against (2)
+      compared: 1383; identical to the last bit: 1377
+      largest relative difference: 1.725e-16
+      median relative difference:  0
+      differing by more than 1e-6 relative: 0   (more than 1e-3: 0; more than 1e-9: 0; more than 1e-12: 0)
+    u_geom: (2) double-double against stored ug
+      compared: 1383; identical to the last bit: 0
+      largest relative difference: 5.062e-3
+      median relative difference:  1.744e-3
+      differing by more than 1e-6 relative: 1383   (more than 1e-3: 1011; more than 1e-9: 1383; more than 1e-12: 1383)
+    the 5 worst of the 1011 differing by more than 1e-3 (image, arm, kind, scale, inliers, mine, stored, relative difference; then my (2) and (3)):
+      line 274470: tower, D64, partial, 0.45, 8, 35.54899803639406, 35.36994997214392, 5.062e-3; DD 35.548998036394075, FD 35.548998036394075
+      line 274456: tower, D64, partial, 0.45, 8, 35.52313984170086, 35.34431048812861, 5.060e-3; DD 35.523139841700846, FD 35.523139841700846
+      line 93902: alterra, D64, partial, 0.45, 8, 8.152444424418254, 8.112953529180649, 4.868e-3; DD 8.152444424418254, FD 8.152444424418254
+      line 2680: pinball, D64, full, 0.305, 8, 5.614589709199187, 5.64201211984855, 4.860e-3; DD 5.614589709199192, FD 5.614589709199192
+      line 164263: lake, G/1/0.5, partial, 0.45, 8, 45.866945200198884, 46.09079298338303, 4.857e-3; DD 45.866945200198884, FD 45.866945200198884
+    range of u_geom (mine): 1.0236685970315573 to 47.75322347900856 px
+
+  RIGHT FITS WITH sample: true
+    recomputed: 4819
+    of them with a stored ug of null (taken as +Infinity): 0; with a stored u of null: 0
+    fits where one of my three computations is not finite: 0
+    u_geom: mine against stored ug
+      compared: 4819; identical to the last bit: 0
+      largest relative difference: 4.204e-3
+      median relative difference:  1.275e-3
+      differing by more than 1e-6 relative: 4818   (more than 1e-3: 2953; more than 1e-9: 4819; more than 1e-12: 4819)
+    u: mine (stored rms x my u_geom) against stored u
+      compared: 4819; identical to the last bit: 0
+      largest relative difference: 4.204e-3
+      median relative difference:  1.275e-3
+      differing by more than 1e-6 relative: 4818   (more than 1e-3: 2953; more than 1e-9: 4819; more than 1e-12: 4819)
+    u with nothing stored (my sqrt(sum wt d^2 / sum wt) x my u_geom) against stored u
+      compared: 4819; identical to the last bit: 0
+      largest relative difference: 4.204e-3
+      median relative difference:  1.275e-3
+      differing by more than 1e-6 relative: 4818   (more than 1e-3: 2953; more than 1e-9: 4819; more than 1e-12: 4819)
+    the file against itself: stored rms x stored ug against stored u
+      compared: 4819; identical to the last bit: 4819
+      largest relative difference: 0
+      median relative difference:  0
+      differing by more than 1e-6 relative: 0   (more than 1e-3: 0; more than 1e-9: 0; more than 1e-12: 0)
+    my own three computations against each other (how far my arithmetic can be trusted):
+    u_geom: (1) QR in doubles against (2) double-double normal equations
+      compared: 4819; identical to the last bit: 728
+      largest relative difference: 2.100e-15
+      median relative difference:  2.794e-16
+      differing by more than 1e-6 relative: 0   (more than 1e-3: 0; more than 1e-9: 0; more than 1e-12: 0)
+    u_geom: (3) finite-difference Jacobian, other parameters, against (2)
+      compared: 4819; identical to the last bit: 4811
+      largest relative difference: 1.701e-16
+      median relative difference:  0
+      differing by more than 1e-6 relative: 0   (more than 1e-3: 0; more than 1e-9: 0; more than 1e-12: 0)
+    u_geom: (2) double-double against stored ug
+      compared: 4819; identical to the last bit: 0
+      largest relative difference: 4.204e-3
+      median relative difference:  1.275e-3
+      differing by more than 1e-6 relative: 4818   (more than 1e-3: 2953; more than 1e-9: 4819; more than 1e-12: 4819)
+    the 5 worst of the 2953 differing by more than 1e-3 (image, arm, kind, scale, inliers, mine, stored, relative difference; then my (2) and (3)):
+      line 61761: pinball, G0/1/0, partial, 0.8, 15, 4.008311079470126, 3.9915317698095607, 4.204e-3; DD 4.008311079470125, FD 4.008311079470125
+      line 66861: pinball, G/25/0, partial, 0.8, 16, 3.7318182115555905, 3.716249855051607, 4.189e-3; DD 3.731818211555588, FD 3.731818211555588
+      line 28439: pinball, G0/1/0, partial, 0.45, 8, 3.513980301226035, 3.4994446038256735, 4.154e-3; DD 3.5139803012260336, FD 3.5139803012260336
+      line 56672: pinball, G0/5/0, partial, 0.8, 18, 3.568521317616747, 3.5538145090375703, 4.138e-3; DD 3.568521317616746, FD 3.568521317616746
+      line 49968: pinball, D64, partial, 0.8, 17, 4.515549031588149, 4.49695143424431, 4.136e-3; DD 4.515549031588148, FD 4.515549031588148
+    range of u_geom (mine): 0.3426136897618088 to 17.918443074749586 px
+
+  self-checks of method (1), over all the fits above:
+    largest component of a Jacobian row along H itself, relative to the row (zero in exact arithmetic): 3.224e-15
+    largest ratio of the diagonal of R (a rough condition number of the normalised weighted Jacobian): 2.601e+1
+    double-double arithmetic: (1/3) x 3 - 1 = 0; sqrt(2)^2 - 2 = -9.861e-32
+
+C. THE CURVE OF u AS A VERDICT (a fit is refused when its u is above t)
+  t comes from the right fits (cls is right) of the arm set, pooled over the five images and both kinds,
+  with their STORED u: sorted descending, t is the element at index floor(s x N).
+  The large fits (either reading) are tested with MY recomputed u (stored rms x my u_geom); E and W are by my counts from A.
+
+  arm "D" alone: N = 11648 right fits (of them with a stored u of +Infinity: 0); large fits (either): 45: E partial 28, E full 2, W partial 8, W full 7
+    s = 0: index floor(s x N) = 0; t = 2.7862135745666703
+      right fits refused: 0 of 11648
+      large fits refused: 27 of 45: E partial 18, E full 1, W partial 8, W full 0
+      not asked, for comparison:
+        with the STORED u of the large fits: 27 refused: E partial 18, E full 1, W partial 8, W full 0; fits whose verdict differs between my u and the stored u: 0
+        with my own rms as well (nothing stored in a large fit's u): fits whose verdict differs from the line above "not asked": 0
+        the right fit that sets t: line 165494, lake, D, partial, scale 0.8; right fits with exactly this u: 1; it carries H and inl, and my u for it is 2.7951983506003955
+        right fits of this arm set that carry H and inl: 249; refused by their stored u: 0; by my u: 1; verdict differs: 1
+        arm "D"'s large fits under the all-arms t for this share (3.8017877888116822): 20 of 45 refused: E partial 13, E full 0, W partial 7, W full 0
+    s = 0.001: index floor(s x N) = 11; t = 2.291089026960801
+      right fits refused: 11 of 11648
+      large fits refused: 31 of 45: E partial 21, E full 2, W partial 8, W full 0
+      not asked, for comparison:
+        with the STORED u of the large fits: 31 refused: E partial 21, E full 2, W partial 8, W full 0; fits whose verdict differs between my u and the stored u: 0
+        with my own rms as well (nothing stored in a large fit's u): fits whose verdict differs from the line above "not asked": 0
+        the right fit that sets t: line 203249, flowers, D, partial, scale 0.45; right fits with exactly this u: 1; it carries no H or inl, so its u cannot be recomputed from this file
+        right fits of this arm set that carry H and inl: 249; refused by their stored u: 1; by my u: 1; verdict differs: 0
+        arm "D"'s large fits under the all-arms t for this share (2.2513444225953854): 31 of 45 refused: E partial 21, E full 2, W partial 8, W full 0
+    s = 0.01: index floor(s x N) = 116; t = 1.3876784189828169
+      right fits refused: 116 of 11648
+      large fits refused: 37 of 45: E partial 27, E full 2, W partial 8, W full 0
+      not asked, for comparison:
+        with the STORED u of the large fits: 37 refused: E partial 27, E full 2, W partial 8, W full 0; fits whose verdict differs between my u and the stored u: 0
+        with my own rms as well (nothing stored in a large fit's u): fits whose verdict differs from the line above "not asked": 0
+        the right fit that sets t: line 91975, alterra, D, partial, scale 0.45; right fits with exactly this u: 1; it carries no H or inl, so its u cannot be recomputed from this file
+        right fits of this arm set that carry H and inl: 249; refused by their stored u: 3; by my u: 3; verdict differs: 0
+        arm "D"'s large fits under the all-arms t for this share (1.2043841265955575): 39 of 45 refused: E partial 27, E full 2, W partial 8, W full 2
+
+  all arms together: N = 240074 right fits (of them with a stored u of +Infinity: 0); large fits (either): 1383: E partial 947, E full 70, W partial 151, W full 215
+    s = 0: index floor(s x N) = 0; t = 3.8017877888116822
+      right fits refused: 0 of 240074
+      large fits refused: 373 of 1383: E partial 295, E full 1, W partial 71, W full 6
+      not asked, for comparison:
+        with the STORED u of the large fits: 374 refused: E partial 296, E full 1, W partial 71, W full 6; fits whose verdict differs between my u and the stored u: 1
+        with my own rms as well (nothing stored in a large fit's u): fits whose verdict differs from the line above "not asked": 0
+        the right fit that sets t: line 168228, lake, G0/25/0, partial, scale 0.8; right fits with exactly this u: 3; it carries no H or inl, so its u cannot be recomputed from this file
+        right fits of this arm set that carry H and inl: 4819; refused by their stored u: 0; by my u: 0; verdict differs: 0
+    s = 0.001: index floor(s x N) = 240; t = 2.2513444225953854
+      right fits refused: 240 of 240074
+      large fits refused: 926 of 1383: E partial 757, E full 8, W partial 119, W full 42
+      not asked, for comparison:
+        with the STORED u of the large fits: 926 refused: E partial 757, E full 8, W partial 119, W full 42; fits whose verdict differs between my u and the stored u: 0
+        with my own rms as well (nothing stored in a large fit's u): fits whose verdict differs from the line above "not asked": 0
+        the right fit that sets t: line 183420, lake, G/25/1, partial, scale 0.8; right fits with exactly this u: 3; it carries H and inl, and my u for it is 2.2593570044674567
+        right fits of this arm set that carry H and inl: 4819; refused by their stored u: 3; by my u: 4; verdict differs: 1
+    s = 0.01: index floor(s x N) = 2400; t = 1.2043841265955575
+      right fits refused: 2400 of 240074
+      large fits refused: 1188 of 1383: E partial 943, E full 33, W partial 150, W full 62
+      not asked, for comparison:
+        with the STORED u of the large fits: 1188 refused: E partial 943, E full 33, W partial 150, W full 62; fits whose verdict differs between my u and the stored u: 0
+        with my own rms as well (nothing stored in a large fit's u): fits whose verdict differs from the line above "not asked": 0
+        the right fit that sets t: line 93381, alterra, D64, partial, scale 0.45; right fits with exactly this u: 1; it carries no H or inl, so its u cannot be recomputed from this file
+        right fits of this arm set that carry H and inl: 4819; refused by their stored u: 47; by my u: 47; verdict differs: 0
+
+NOTES ON THE FILE (not asked; each is a check that could have failed)
+  per inlier, my distance to the true place against the inlier's own stored dT, over 6202 fits: largest difference 1.776e-15 px; inliers without a dT: 0
+  sampled right fits whose recomputed within-1 count differs from the stored within1: 0 of 4819
+  the stored rms against four forms of the RMS of the inliers' residuals under H (d = distance from (dx, dy) to (sx, sy) under H), over 6202 fits:
+    sqrt(sum d^2 / n)              largest relative difference from the stored rms: 7.634e+0
+    sqrt(sum wt d^2 / sum wt)      largest relative difference from the stored rms: 6.230e-16
+    sqrt(sum d^2 / 2n)             largest relative difference from the stored rms: 5.105e+0
+    sqrt(sum wt d^2 / (2 sum wt))  largest relative difference from the stored rms: 2.929e-1
+  the sum of the inliers' wt against the stored sumW: largest relative difference 0
+  fits with H[8] other than exactly 1: 0 of 6202
+  the 1383 large fits hold 538 distinct H (the nine numbers, per image); 1130 of the fits have an H that another large fit also has; the most fits on one H: 12
+  arm "D"'s 45 large fits hold 45 distinct H
+  the 240074 right fits hold 118701 distinct stored u (per image); 159904 of the fits have a u that another right fit also has; the most fits on one u: 12
+  arm "D"'s 11648 right fits hold 11648 distinct stored u
+  checked on every line and listed under INPUT when found: an image, kind or class outside the given values; a fit
+  right in one reading and not in the other; a large fit or a sample: true fit without H, Htrue or inl; sample: true
+  on a fit that is not right; sample present and not true; geometry on a fit neither large nor sampled; H or Htrue
+  not 9 numbers; inl.length other than inliers; an inlier's sx, sy, dx, dy or wt not a finite number; wt not > 0.
