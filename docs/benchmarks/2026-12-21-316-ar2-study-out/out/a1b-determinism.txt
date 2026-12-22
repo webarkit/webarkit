@@ -1,0 +1,1 @@
+329471 fits in each run; 0 with a field of run 1 that run 2 does not repeat; 4819 right fits of run 2 carry their whole geometry.

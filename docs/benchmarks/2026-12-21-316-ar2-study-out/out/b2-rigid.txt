@@ -1,0 +1,86 @@
+Part B2: views P1 and P2, arm D, seed 11, scales 0.45 and 0.8, full and partial (3 fractions x 4 directions): 35620 steps, 13429 accepted.
+P1: tilt 25 deg about the in-plane axis at 30 deg from the target's x axis, then a roll of 12 deg, the centre shown 2.4, -3.2 px from the frame's centre; P2: tilt -35 deg about the axis at 110 deg, roll -20 deg, shift -3.1, 2.7 px. Depth of the centre f / scale; K = intrinsics(frame width, frame height). A partial view moves the target parallel to the image plane at that depth.
+pinball P1 at 0.45: frame 270x360, f 233.827, visible fraction of the full view 0.9204
+pinball P2 at 0.45: frame 270x360, f 233.827, visible fraction of the full view 0.8765
+pinball P1 at 0.8: frame 720x960, f 623.538, visible fraction of the full view 1.0000
+pinball P2 at 0.8: frame 720x960, f 623.538, visible fraction of the full view 1.0000
+alterra P1 at 0.45: frame 360x270, f 311.769, visible fraction of the full view 0.9886
+alterra P2 at 0.45: frame 360x270, f 311.769, visible fraction of the full view 0.9361
+alterra P1 at 0.8: frame 960x720, f 831.384, visible fraction of the full view 1.0000
+alterra P2 at 0.8: frame 960x720, f 831.384, visible fraction of the full view 1.0000
+lake P1 at 0.45: frame 360x270, f 311.769, visible fraction of the full view 0.9886
+lake P2 at 0.45: frame 360x270, f 311.769, visible fraction of the full view 0.9361
+lake P1 at 0.8: frame 960x720, f 831.384, visible fraction of the full view 1.0000
+lake P2 at 0.8: frame 960x720, f 831.384, visible fraction of the full view 1.0000
+flowers P1 at 0.45: frame 360x270, f 311.769, visible fraction of the full view 0.9886
+flowers P2 at 0.45: frame 360x270, f 311.769, visible fraction of the full view 0.9361
+flowers P1 at 0.8: frame 960x720, f 831.384, visible fraction of the full view 1.0000
+flowers P2 at 0.8: frame 960x720, f 831.384, visible fraction of the full view 1.0000
+tower P1 at 0.45: frame 270x360, f 233.827, visible fraction of the full view 0.9411
+tower P2 at 0.45: frame 270x360, f 233.827, visible fraction of the full view 0.9082
+tower P1 at 0.8: frame 720x960, f 623.538, visible fraction of the full view 1.0000
+tower P2 at 0.8: frame 720x960, f 623.538, visible fraction of the full view 1.0000
+
+large fits (either reading): 36 (primary 30, sensitivity 36); E 23, W 13; right 9655; small 3738.
+20 large fits or more: the comparison on E and W fits is read below.
+
+class | kind | fits | e of the step's homography: p50, p90 | e of the rigid refit: p50, p90 | refits with a lower e | refits right (e < 0.5) | refits still large | no refit
+-- the fit is given the true f --
+E | partial | 22 | 7.167, 13.786 | 2.445, 8.068 | 20 | 5 | 3 | 0
+E | full | 1 | 9.764, 9.764 | 4.014, 4.014 | 1 | 0 | 0 | 0
+E | both | 23 | 7.167, 13.786 | 2.445, 8.068 | 21 | 5 | 3 | 0
+W | partial | 13 | 9.008, 13.109 | 5.544, 8.227 | 12 | 0 | 7 | 0
+W | full | 0 | -, - | -, - | 0 | 0 | 0 | 0
+W | both | 13 | 9.008, 13.109 | 5.544, 8.227 | 12 | 0 | 7 | 0
+right | partial | 8381 | 0.229, 0.416 | 0.160, 0.354 | 6491 | 8141 | 0 | 0
+right | full | 1274 | 0.146, 0.310 | 0.099, 0.248 | 1108 | 1274 | 0 | 0
+right | both | 9655 | 0.214, 0.409 | 0.149, 0.342 | 7599 | 9415 | 0 | 0
+small | partial | 3692 | 0.851, 1.811 | 0.431, 0.837 | 3335 | 2260 | 1 | 0
+small | full | 46 | 0.740, 2.722 | 0.434, 1.511 | 41 | 31 | 0 | 0
+small | both | 3738 | 0.848, 1.816 | 0.431, 0.839 | 3376 | 2291 | 1 | 0
+-- the fit is given f x 0.9 --
+E | partial | 22 | 7.167, 13.786 | 4.756, 8.740 | 16 | 0 | 9 | 0
+E | full | 1 | 9.764, 9.764 | 4.625, 4.625 | 1 | 0 | 0 | 0
+E | both | 23 | 7.167, 13.786 | 4.625, 8.740 | 17 | 0 | 9 | 0
+W | partial | 13 | 9.008, 13.109 | 5.237, 8.661 | 12 | 0 | 7 | 0
+W | full | 0 | -, - | -, - | 0 | 0 | 0 | 0
+W | both | 13 | 9.008, 13.109 | 5.237, 8.661 | 12 | 0 | 7 | 0
+right | partial | 8381 | 0.229, 0.416 | 1.694, 4.286 | 0 | 5 | 711 | 0
+right | full | 1274 | 0.146, 0.310 | 1.361, 1.921 | 0 | 0 | 0 | 0
+right | both | 9655 | 0.214, 0.409 | 1.610, 4.042 | 0 | 5 | 711 | 0
+small | partial | 3692 | 0.851, 1.811 | 2.141, 5.997 | 559 | 1 | 537 | 0
+small | full | 46 | 0.740, 2.722 | 1.489, 2.688 | 6 | 0 | 0 | 0
+small | both | 3738 | 0.848, 1.816 | 2.109, 5.997 | 565 | 1 | 537 | 0
+-- the fit is given f x 1.1 --
+E | partial | 22 | 7.167, 13.786 | 4.612, 7.168 | 20 | 0 | 8 | 0
+E | full | 1 | 9.764, 9.764 | 3.820, 3.820 | 1 | 0 | 0 | 0
+E | both | 23 | 7.167, 13.786 | 4.241, 7.168 | 21 | 0 | 8 | 0
+W | partial | 13 | 9.008, 13.109 | 5.236, 8.247 | 12 | 0 | 8 | 0
+W | full | 0 | -, - | -, - | 0 | 0 | 0 | 0
+W | both | 13 | 9.008, 13.109 | 5.236, 8.247 | 12 | 0 | 8 | 0
+right | partial | 8381 | 0.229, 0.416 | 1.546, 3.971 | 2 | 17 | 512 | 0
+right | full | 1274 | 0.146, 0.310 | 1.210, 1.648 | 0 | 0 | 0 | 0
+right | both | 9655 | 0.214, 0.409 | 1.470, 3.638 | 2 | 17 | 512 | 0
+small | partial | 3692 | 0.851, 1.811 | 2.177, 4.643 | 616 | 10 | 240 | 0
+small | full | 46 | 0.740, 2.722 | 1.395, 2.203 | 8 | 0 | 1 | 0
+small | both | 3738 | 0.848, 1.816 | 2.150, 4.636 | 624 | 10 | 241 | 0
+
+per image and view, the true f: accepted | right | E | W | right fits whose refit is not right | large fits whose refit is right
+pinball P1 | 1676 | 1520 | 1 | 1 | 69 | 0
+pinball P2 | 1695 | 1303 | 2 | 0 | 2 | 0
+alterra P1 | 1532 | 1218 | 4 | 4 | 14 | 0
+alterra P2 | 1448 | 960 | 5 | 8 | 26 | 0
+lake P1 | 864 | 548 | 3 | 0 | 1 | 0
+lake P2 | 826 | 563 | 4 | 0 | 2 | 3
+flowers P1 | 1497 | 998 | 3 | 0 | 23 | 2
+flowers P2 | 1434 | 981 | 0 | 0 | 21 | 0
+tower P1 | 1195 | 709 | 0 | 0 | 49 | 0
+tower P2 | 1262 | 855 | 1 | 0 | 33 | 0
+
+right fits, the true f: e_rigid / e_homography p10 0.404, p50 0.788, p90 1.133; the largest e_rigid 1.492; rotation error of the refit, degrees, p50 0.086, p90 0.267.
+large fits, the true f: rotation error of the pose of the step's homography, degrees, p50 7.620; of the refit, p50 1.986, p90 5.360; the refit's weighted RMS on its inliers p50 0.801 px against the homography's 0.473 px.
+partial views, E: the in-view error, homography p50 2.954, rigid refit p50 1.048 (22 fits).
+partial views, W: the in-view error, homography p50 6.492, rigid refit p50 3.291 (13 fits).
+partial views, right: the in-view error, homography p50 0.131, rigid refit p50 0.103 (8381 fits).
+
+rows SHA-256 d12208348b8de84aa29945f0f9278244e115604b983caf55b9fec61ce2f62f57; script SHA-256 584ba3a6f17ff3ac5533e77927e32c74f3c41003c8f5cdad103e020b94375442; node v24.21.0; 148 s.

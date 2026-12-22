@@ -1,0 +1,29 @@
+image kind scale view fraction direction prediction | class inliers u_geom | (b) sigma 0.02, 0.2 | (a) equal noise: registered form, sandwich form | (c) the tracker's IRLS, equal noise 0.2
+pinball full 0.45 C - - 0 | right 37 0.558 | 0.999, 0.988 | 1.003, 1.005 | 1.016 (2000 of 2000 refits)
+pinball partial 0.8 C 3/4 left 0 | right 33 0.744 | 1.021, 0.996 | 0.995, 0.999 | 0.998 (2000 of 2000 refits)
+pinball full 0.1 E - - 113 | large W 9 1.098 | 0.993, 0.987 | 0.982, 0.998 | 1.005 (2000 of 2000 refits)
+pinball full 0.1 E - - 115 | large W 8 1.128 | 1.000, 1.006 | 0.989, 1.005 | 0.998 (2000 of 2000 refits)
+alterra full 0.45 C - - 0 | right 35 0.508 | 1.004, 1.001 | 0.981, 0.989 | 1.003 (2000 of 2000 refits)
+alterra partial 0.8 C 3/4 left 0 | right 38 0.640 | 1.021, 0.987 | 1.005, 1.007 | 1.007 (2000 of 2000 refits)
+alterra full 0.305 C - - 35 | large W 9 2.853 | 0.977, 1.009 | 1.004, 1.016 | 0.992 (2000 of 2000 refits)
+alterra full 0.6 E - - 87 | large W 9 2.094 | 0.984, 0.992 | 0.985, 1.007 | 1.593 (2000 of 2000 refits)
+lake full 0.45 C - - 0 | right 23 0.711 | 0.984, 0.998 | 1.003, 1.008 | 0.992 (2000 of 2000 refits)
+lake partial 0.8 C 3/4 left 0 | right 28 0.968 | 1.011, 1.010 | 0.999, 1.003 | 0.992 (2000 of 2000 refits)
+lake partial 0.8 C 3/4 right 127 | large E 8 4.909 | 0.985, 0.991 | 0.993, 0.995 | 1.016 (2000 of 2000 refits)
+lake partial 0.8 C 3/4 down 127 | large E 9 4.013 | 0.986, 0.996 | 0.989, 0.997 | 0.992 (2000 of 2000 refits)
+flowers full 0.45 C - - 0 | right 38 0.488 | 0.993, 1.005 | 1.005, 1.011 | 1.009 (2000 of 2000 refits)
+flowers partial 0.8 C 3/4 left 0 | right 39 0.572 | 0.998, 0.984 | 0.988, 0.993 | 1.012 (2000 of 2000 refits)
+flowers partial 0.45 C 1/2 down 38 | large E 8 17.110 | 0.998, 1.028 | 0.976, 0.983 | 0.971 (2000 of 2000 refits)
+flowers partial 0.45 C 1/3 down 22 | large E 8 17.698 | 1.004, 0.996 | 0.992, 1.003 | 0.984 (2000 of 2000 refits)
+tower full 0.45 C - - 0 | right 24 0.754 | 1.002, 0.999 | 0.992, 1.001 | 0.997 (2000 of 2000 refits)
+tower partial 0.8 C 3/4 left 33 | right 20 1.460 | 1.004, 1.015 | 1.004, 1.009 | 1.009 (2000 of 2000 refits)
+tower partial 0.45 C 3/4 down 127 | large E 8 3.652 | 0.971, 0.996 | 1.002, 1.015 | 1.469 (2000 of 2000 refits)
+tower partial 0.8 C 3/4 down 128 | large E 9 3.838 | 0.997, 0.993 | 0.964, 0.989 | 2.097 (2000 of 2000 refits)
+
+Monte Carlo RMS over the grid / (sigma x u_geom), 20 fits, 2000 trials each:
+(b) the formula's own noise model, sigma 0.02 px: median 0.998, min 0.971, max 1.021
+(b) the formula's own noise model, sigma 0.2 px:  median 0.996, min 0.984, max 1.028
+(a) equal noise on every inlier, sigma 0.02 px, against the registered form: median 0.993, min 0.964, max 1.005
+(a) the same against the sandwich form: median 1.003, min 0.983, max 1.016
+(c) the tracker's robustHomography from the fit, equal noise 0.2 px on the observed places, against the registered form: median 1.005, min 0.971, max 2.097
+script SHA-256 dcc6bd0b9bfb7580ae55b9113cc63104c799e1d88edb1b3a5c442eb6e0134f1f; node v24.21.0; fits.jsonl as read by a2-analyse.mjs.

@@ -1,0 +1,64 @@
+bytes 342741997; lines 329471; SHA-256 9fa51107e791a274e5dbe1fb96f5cdfaf00236da10756ce085d4b3869a85c90b
+largest relative difference of the textbook u_geom from the stored ug, over 1383 large fits: 3.222e-10
+  arm "D" alone                 15743     11648             40                 40            45              4055
+  all arms together            329471    240074           1066               1154          1383             88331
+  arm "D" alone; reading: either
+    pinball               3        1      4          0        5      5       9
+    alterra              10        1     11          8        2     10      21
+    lake                  5        0      5          0        0      0       5
+    flowers               8        0      8          0        0      0       8
+    tower                 2        0      2          0        0      0       2
+    all five             28        2     30          8        7     15      45
+  arm "D" alone; reading: primary (cls is large)
+    pinball               3        1      4          0        5      5       9
+    alterra              10        1     11          8        1      9      20
+    lake                  2        0      2          0        0      0       2
+    flowers               8        0      8          0        0      0       8
+    tower                 1        0      1          0        0      0       1
+    all five             24        2     26          8        6     14      40
+  arm "D" alone; reading: sensitivity (clsSens is large)
+    pinball               3        1      4          0        0      0       4
+    alterra              10        1     11          8        2     10      21
+    lake                  5        0      5          0        0      0       5
+    flowers               8        0      8          0        0      0       8
+    tower                 2        0      2          0        0      0       2
+    all five             28        2     30          8        2     10      40
+  all arms together; reading: either
+    pinball              17       57     74         12      158    170     244
+    alterra             372        7    379         93       51    144     523
+    lake                 79        0     79          0        0      0      79
+    flowers             123        2    125          1        0      1     126
+    tower               356        4    360         45        6     51     411
+    all five            947       70   1017        151      215    366    1383
+  all arms together; reading: primary (cls is large)
+    pinball              17       57     74         12      158    170     244
+    alterra             294        1    295         87       50    137     432
+    lake                 22        0     22          0        0      0      22
+    flowers              87        2     89          1        0      1      90
+    tower               223        4    227         45        6     51     278
+    all five            643       64    707        145      214    359    1066
+  all arms together; reading: sensitivity (clsSens is large)
+    pinball              17       10     27         12        3     15      42
+    alterra             372        7    379         93       33    126     505
+    lake                 79        0     79          0        0      0      79
+    flowers             123        0    123          1        0      1     124
+    tower               356        3    359         45        0     45     404
+    all five            947       20    967        151       36    187    1154
+    s = 0: index floor(s x N) = 0; t = 2.7862135745666703
+      right fits refused: 0 of 11648
+      large fits refused: 27 of 45: E partial 18, E full 1, W partial 8, W full 0
+    s = 0.001: index floor(s x N) = 11; t = 2.291089026960801
+      right fits refused: 11 of 11648
+      large fits refused: 31 of 45: E partial 21, E full 2, W partial 8, W full 0
+    s = 0.01: index floor(s x N) = 116; t = 1.3876784189828169
+      right fits refused: 116 of 11648
+      large fits refused: 37 of 45: E partial 27, E full 2, W partial 8, W full 0
+    s = 0: index floor(s x N) = 0; t = 3.8017877888116822
+      right fits refused: 0 of 240074
+      large fits refused: 374 of 1383: E partial 296, E full 1, W partial 71, W full 6
+    s = 0.001: index floor(s x N) = 240; t = 2.2513444225953854
+      right fits refused: 240 of 240074
+      large fits refused: 926 of 1383: E partial 757, E full 8, W partial 119, W full 42
+    s = 0.01: index floor(s x N) = 2400; t = 1.2043841265955575
+      right fits refused: 2400 of 240074
+      large fits refused: 1188 of 1383: E partial 943, E full 33, W partial 150, W full 62

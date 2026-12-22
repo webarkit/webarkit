@@ -1,0 +1,323 @@
+Part B1, from out/fits.jsonl: 329471 accepted fits. Every figure is exploratory: no threshold is proposed.
+A threshold "at share s" is the most refusing one that refuses at most floor(s x right fits) right fits. large = large in at least one reading; E and W are Part A's fixed classes. "small" = accepted fits that are neither right nor large in either reading.
+
+######## D alone: 15743 accepted, 11648 right, 45 large (E partial 28, E full 2, W partial 8, W full 7), 4050 small ########
+
+== D alone | u (refused when high): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | u > 2.786 px | 0 of 11648 | 18 of 28 | 1 of 2 | 8 of 8 | 0 of 7 | 27 of 45 | 27 of 40 | 27 of 40 | 143 of 4050
+<= 0.01% | u > 2.533 px | 1 of 11648 | 20 of 28 | 1 of 2 | 8 of 8 | 0 of 7 | 29 of 45 | 29 of 40 | 29 of 40 | 164 of 4050
+<= 0.03% | u > 2.519 px | 3 of 11648 | 20 of 28 | 1 of 2 | 8 of 8 | 0 of 7 | 29 of 45 | 29 of 40 | 29 of 40 | 164 of 4050
+<= 0.10% | u > 2.291 px | 11 of 11648 | 21 of 28 | 2 of 2 | 8 of 8 | 0 of 7 | 31 of 45 | 31 of 40 | 31 of 40 | 202 of 4050
+<= 0.30% | u > 1.678 px | 34 of 11648 | 26 of 28 | 2 of 2 | 8 of 8 | 0 of 7 | 36 of 45 | 34 of 40 | 36 of 40 | 558 of 4050
+<= 1.00% | u > 1.388 px | 116 of 11648 | 27 of 28 | 2 of 2 | 8 of 8 | 0 of 7 | 37 of 45 | 34 of 40 | 37 of 40 | 927 of 4050
+<= 3.00% | u > 0.950 px | 349 of 11648 | 28 of 28 | 2 of 2 | 8 of 8 | 2 of 7 | 40 of 45 | 35 of 40 | 40 of 40 | 1820 of 4050
+<= 10.00% | u > 0.642 px | 1164 of 11648 | 28 of 28 | 2 of 2 | 8 of 8 | 5 of 7 | 43 of 45 | 38 of 40 | 40 of 40 | 2891 of 4050
+<= 30.00% | u > 0.357 px | 3494 of 11648 | 28 of 28 | 2 of 2 | 8 of 8 | 7 of 7 | 45 of 45 | 40 of 40 | 40 of 40 | 3848 of 4050
+  partial views alone (threshold from their own right fits): at <= 0.0%: u > 2.786 px, right 0 of 9160, E 18 of 28, W 8 of 8; at <= 0.1%: u > 2.440 px, right 9 of 9160, E 20 of 28, W 8 of 8; at <= 1.0%: u > 1.482 px, right 91 of 9160, E 27 of 28, W 8 of 8
+  full views alone (threshold from their own right fits): at <= 0.0%: u > 0.987 px, right 0 of 2488, E 2 of 2, W 2 of 7; at <= 0.1%: u > 0.819 px, right 2 of 2488, E 2 of 2, W 2 of 7; at <= 1.0%: u > 0.590 px, right 24 of 2488, E 2 of 2, W 7 of 7
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (u > 2.786 px) --
+  pinball: 3496 right, 9 large; own u > 2.246 px: large refused 4 (E partial 3/3, E full 1/1, W partial 0/0, W full 0/5); pooled: 1 (E partial 1/3, E full 0/1, W partial 0/0, W full 0/5); own at <= 0.1% (u > 2.243 px): 4, right 3; own at <= 1% (u > 1.132 px): 4, right 34; does not separate
+  alterra: 2678 right, 21 large; own u > 2.533 px: large refused 18 (E partial 9/10, E full 1/1, W partial 8/8, W full 0/2); pooled: 17 (E partial 8/10, E full 1/1, W partial 8/8, W full 0/2); own at <= 0.1% (u > 2.519 px): 18, right 2; own at <= 1% (u > 1.413 px): 19, right 26; does not separate
+  lake: 1429 right, 5 large; own u > 2.786 px: large refused 2 (E partial 2/5, E full 0/0, W partial 0/0, W full 0/0); pooled: 2 (E partial 2/5, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (u > 2.440 px): 2, right 1; own at <= 1% (u > 1.138 px): 5, right 14; does not separate
+  flowers: 2258 right, 8 large; own u > 2.291 px: large refused 7 (E partial 7/8, E full 0/0, W partial 0/0, W full 0/0); pooled: 7 (E partial 7/8, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (u > 2.288 px): 7, right 2; own at <= 1% (u > 1.066 px): 8, right 22; does not separate
+  tower: 1787 right, 2 large; own u > 1.729 px: large refused 2 (E partial 2/2, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/2, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (u > 1.567 px): 2, right 1; own at <= 1% (u > 1.536 px): 2, right 17; SEPARATES (every large fit above every right one)
+
+== D alone | the inliers' hull / the target's area (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | hull < 0.0654 | 0 of 11648 | 3 of 28 | 0 of 2 | 0 of 8 | 0 of 7 | 3 of 45 | 3 of 40 | 3 of 40 | 126 of 4050
+<= 0.01% | hull < 0.0802 | 1 of 11648 | 11 of 28 | 1 of 2 | 0 of 8 | 0 of 7 | 12 of 45 | 12 of 40 | 12 of 40 | 177 of 4050
+<= 0.03% | hull < 0.0802 | 2 of 11648 | 11 of 28 | 1 of 2 | 0 of 8 | 0 of 7 | 12 of 45 | 12 of 40 | 12 of 40 | 177 of 4050
+<= 0.10% | hull < 0.0886 | 9 of 11648 | 11 of 28 | 1 of 2 | 0 of 8 | 0 of 7 | 12 of 45 | 12 of 40 | 12 of 40 | 267 of 4050
+<= 0.30% | hull < 0.0907 | 14 of 11648 | 11 of 28 | 1 of 2 | 0 of 8 | 0 of 7 | 12 of 45 | 12 of 40 | 12 of 40 | 281 of 4050
+<= 1.00% | hull < 0.1044 | 111 of 11648 | 13 of 28 | 1 of 2 | 0 of 8 | 0 of 7 | 14 of 45 | 14 of 40 | 14 of 40 | 423 of 4050
+<= 3.00% | hull < 0.1326 | 312 of 11648 | 21 of 28 | 1 of 2 | 2 of 8 | 0 of 7 | 24 of 45 | 22 of 40 | 24 of 40 | 1030 of 4050
+<= 10.00% | hull < 0.1856 | 1164 of 11648 | 26 of 28 | 2 of 2 | 8 of 8 | 0 of 7 | 36 of 45 | 33 of 40 | 36 of 40 | 2359 of 4050
+<= 30.00% | hull < 0.2921 | 3494 of 11648 | 28 of 28 | 2 of 2 | 8 of 8 | 1 of 7 | 39 of 45 | 35 of 40 | 39 of 40 | 3428 of 4050
+  partial views alone (threshold from their own right fits): at <= 0.0%: hull < 0.0654, right 0 of 9160, E 3 of 28, W 0 of 8; at <= 0.1%: hull < 0.0886, right 9 of 9160, E 11 of 28, W 0 of 8; at <= 1.0%: hull < 0.0962, right 75 of 9160, E 11 of 28, W 0 of 8
+  full views alone (threshold from their own right fits): at <= 0.0%: hull < 0.1223, right 0 of 2488, E 1 of 2, W 0 of 7; at <= 0.1%: hull < 0.1385, right 1 of 2488, E 2 of 2, W 0 of 7; at <= 1.0%: hull < 0.2525, right 24 of 2488, E 2 of 2, W 1 of 7
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (hull < 0.0654) --
+  pinball: 3496 right, 9 large; own hull < 0.0802: large refused 1 (E partial 1/3, E full 0/1, W partial 0/0, W full 0/5); pooled: 0 (E partial 0/3, E full 0/1, W partial 0/0, W full 0/5); own at <= 0.1% (hull < 0.0880): 1, right 3; own at <= 1% (hull < 0.0962): 1, right 13; does not separate
+  alterra: 2678 right, 21 large; own hull < 0.0654: large refused 0 (E partial 0/10, E full 0/1, W partial 0/8, W full 0/2); pooled: 0 (E partial 0/10, E full 0/1, W partial 0/8, W full 0/2); own at <= 0.1% (hull < 0.0802): 4, right 1; own at <= 1% (hull < 0.1088): 10, right 11; does not separate
+  lake: 1429 right, 5 large; own hull < 0.0949: large refused 0 (E partial 0/5, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/5, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (hull < 0.1069): 0, right 1; own at <= 1% (hull < 0.1209): 1, right 7; does not separate
+  flowers: 2258 right, 8 large; own hull < 0.1005: large refused 7 (E partial 7/8, E full 0/0, W partial 0/0, W full 0/0); pooled: 3 (E partial 3/8, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (hull < 0.1149): 7, right 2; own at <= 1% (hull < 0.1387): 7, right 22; does not separate
+  tower: 1787 right, 2 large; own hull < 0.0907: large refused 0 (E partial 0/2, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/2, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (hull < 0.0907): 0, right 0; own at <= 1% (hull < 0.0907): 0, right 0; does not separate
+
+== D alone | the number of inliers (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | inliers < 8 | 0 of 11648 | 0 of 28 | 0 of 2 | 0 of 8 | 0 of 7 | 0 of 45 | 0 of 40 | 0 of 40 | 0 of 4050
+<= 0.01% | inliers < 8 | 0 of 11648 | 0 of 28 | 0 of 2 | 0 of 8 | 0 of 7 | 0 of 45 | 0 of 40 | 0 of 40 | 0 of 4050
+<= 0.03% | inliers < 8 | 0 of 11648 | 0 of 28 | 0 of 2 | 0 of 8 | 0 of 7 | 0 of 45 | 0 of 40 | 0 of 40 | 0 of 4050
+<= 0.10% | inliers < 8 | 0 of 11648 | 0 of 28 | 0 of 2 | 0 of 8 | 0 of 7 | 0 of 45 | 0 of 40 | 0 of 40 | 0 of 4050
+<= 0.30% | inliers < 8 | 0 of 11648 | 0 of 28 | 0 of 2 | 0 of 8 | 0 of 7 | 0 of 45 | 0 of 40 | 0 of 40 | 0 of 4050
+<= 1.00% | inliers < 8 | 0 of 11648 | 0 of 28 | 0 of 2 | 0 of 8 | 0 of 7 | 0 of 45 | 0 of 40 | 0 of 40 | 0 of 4050
+<= 3.00% | inliers < 9 | 249 of 11648 | 16 of 28 | 1 of 2 | 4 of 8 | 3 of 7 | 24 of 45 | 23 of 40 | 21 of 40 | 527 of 4050
+<= 10.00% | inliers < 11 | 800 of 11648 | 26 of 28 | 2 of 2 | 8 of 8 | 7 of 7 | 43 of 45 | 38 of 40 | 38 of 40 | 1627 of 4050
+<= 30.00% | inliers < 16 | 3084 of 11648 | 28 of 28 | 2 of 2 | 8 of 8 | 7 of 7 | 45 of 45 | 40 of 40 | 40 of 40 | 3097 of 4050
+  partial views alone (threshold from their own right fits): at <= 0.0%: inliers < 8, right 0 of 9160, E 0 of 28, W 0 of 8; at <= 0.1%: inliers < 8, right 0 of 9160, E 0 of 28, W 0 of 8; at <= 1.0%: inliers < 8, right 0 of 9160, E 0 of 28, W 0 of 8
+  full views alone (threshold from their own right fits): at <= 0.0%: inliers < 8, right 0 of 2488, E 0 of 2, W 0 of 7; at <= 0.1%: inliers < 8, right 0 of 2488, E 0 of 2, W 0 of 7; at <= 1.0%: inliers < 8, right 0 of 2488, E 0 of 2, W 0 of 7
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (inliers < 8) --
+  pinball: 3496 right, 9 large; own inliers < 8: large refused 0 (E partial 0/3, E full 0/1, W partial 0/0, W full 0/5); pooled: 0 (E partial 0/3, E full 0/1, W partial 0/0, W full 0/5); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 9): 4, right 33; does not separate
+  alterra: 2678 right, 21 large; own inliers < 8: large refused 0 (E partial 0/10, E full 0/1, W partial 0/8, W full 0/2); pooled: 0 (E partial 0/10, E full 0/1, W partial 0/8, W full 0/2); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 9): 11, right 19; does not separate
+  lake: 1429 right, 5 large; own inliers < 8: large refused 0 (E partial 0/5, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/5, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 8): 0, right 0; does not separate
+  flowers: 2258 right, 8 large; own inliers < 8: large refused 0 (E partial 0/8, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/8, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 9): 6, right 22; does not separate
+  tower: 1787 right, 2 large; own inliers < 8: large refused 0 (E partial 0/2, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/2, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 8): 0, right 0; does not separate
+
+== D alone | M14's C, the inliers' hull / the attempted patches' hull (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | C < 0.1500 | 0 of 11648 | 3 of 28 | 1 of 2 | 0 of 8 | 0 of 7 | 4 of 45 | 4 of 40 | 4 of 40 | 20 of 4050
+<= 0.01% | C < 0.1530 | 1 of 11648 | 3 of 28 | 1 of 2 | 0 of 8 | 0 of 7 | 4 of 45 | 4 of 40 | 4 of 40 | 21 of 4050
+<= 0.03% | C < 0.1617 | 2 of 11648 | 4 of 28 | 1 of 2 | 0 of 8 | 0 of 7 | 5 of 45 | 5 of 40 | 5 of 40 | 22 of 4050
+<= 0.10% | C < 0.2181 | 11 of 11648 | 6 of 28 | 2 of 2 | 1 of 8 | 0 of 7 | 9 of 45 | 9 of 40 | 9 of 40 | 58 of 4050
+<= 0.30% | C < 0.2948 | 34 of 11648 | 8 of 28 | 2 of 2 | 1 of 8 | 1 of 7 | 12 of 45 | 11 of 40 | 12 of 40 | 125 of 4050
+<= 1.00% | C < 0.3747 | 116 of 11648 | 15 of 28 | 2 of 2 | 2 of 8 | 1 of 7 | 20 of 45 | 19 of 40 | 20 of 40 | 210 of 4050
+<= 3.00% | C < 0.4779 | 349 of 11648 | 18 of 28 | 2 of 2 | 4 of 8 | 3 of 7 | 27 of 45 | 23 of 40 | 26 of 40 | 371 of 4050
+<= 10.00% | C < 0.6666 | 1161 of 11648 | 25 of 28 | 2 of 2 | 5 of 8 | 7 of 7 | 39 of 45 | 34 of 40 | 34 of 40 | 873 of 4050
+<= 30.00% | C < 0.8492 | 3493 of 11648 | 27 of 28 | 2 of 2 | 8 of 8 | 7 of 7 | 44 of 45 | 39 of 40 | 39 of 40 | 1681 of 4050
+  partial views alone (threshold from their own right fits): at <= 0.0%: C < 0.1500, right 0 of 9160, E 3 of 28, W 0 of 8; at <= 0.1%: C < 0.2392, right 9 of 9160, E 7 of 28, W 1 of 8; at <= 1.0%: C < 0.3945, right 91 of 9160, E 16 of 28, W 3 of 8
+  full views alone (threshold from their own right fits): at <= 0.0%: C < 0.1530, right 0 of 2488, E 1 of 2, W 0 of 7; at <= 0.1%: C < 0.1617, right 1 of 2488, E 1 of 2, W 0 of 7; at <= 1.0%: C < 0.3442, right 24 of 2488, E 2 of 2, W 1 of 7
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (C < 0.1500) --
+  pinball: 3496 right, 9 large; own C < 0.1500: large refused 0 (E partial 0/3, E full 0/1, W partial 0/0, W full 0/5); pooled: 0 (E partial 0/3, E full 0/1, W partial 0/0, W full 0/5); own at <= 0.1% (C < 0.2319): 2, right 3; own at <= 1% (C < 0.3924): 2, right 34; does not separate
+  alterra: 2678 right, 21 large; own C < 0.1999: large refused 5 (E partial 4/10, E full 1/1, W partial 0/8, W full 0/2); pooled: 4 (E partial 3/10, E full 1/1, W partial 0/8, W full 0/2); own at <= 0.1% (C < 0.2404): 7, right 2; own at <= 1% (C < 0.4084): 10, right 26; does not separate
+  lake: 1429 right, 5 large; own C < 0.2988: large refused 1 (E partial 1/5, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/5, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (C < 0.3155): 1, right 1; own at <= 1% (C < 0.4231): 3, right 14; does not separate
+  flowers: 2258 right, 8 large; own C < 0.1530: large refused 0 (E partial 0/8, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/8, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (C < 0.1617): 0, right 1; own at <= 1% (C < 0.3339): 4, right 22; does not separate
+  tower: 1787 right, 2 large; own C < 0.3293: large refused 0 (E partial 0/2, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/2, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (C < 0.3664): 0, right 1; own at <= 1% (C < 0.5331): 2, right 17; does not separate
+
+######## all 20 arms: 329471 accepted, 240074 right, 1383 large (E partial 947, E full 70, W partial 151, W full 215), 88014 small ########
+
+== all 20 arms | u (refused when high): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | u > 3.802 px | 0 of 240074 | 296 of 947 | 1 of 70 | 71 of 151 | 6 of 215 | 374 of 1383 | 327 of 1066 | 374 of 1154 | 826 of 88014
+<= 0.01% | u > 3.628 px | 19 of 240074 | 325 of 947 | 1 of 70 | 71 of 151 | 12 of 215 | 409 of 1383 | 343 of 1066 | 409 of 1154 | 933 of 88014
+<= 0.03% | u > 2.498 px | 72 of 240074 | 710 of 947 | 6 of 70 | 82 of 151 | 36 of 215 | 834 of 1383 | 648 of 1066 | 821 of 1154 | 4811 of 88014
+<= 0.10% | u > 2.251 px | 240 of 240074 | 757 of 947 | 8 of 70 | 119 of 151 | 42 of 215 | 926 of 1383 | 728 of 1066 | 912 of 1154 | 6745 of 88014
+<= 0.30% | u > 1.637 px | 720 of 240074 | 876 of 947 | 17 of 70 | 132 of 151 | 51 of 215 | 1076 of 1383 | 813 of 1066 | 1052 of 1154 | 13237 of 88014
+<= 1.00% | u > 1.204 px | 2400 of 240074 | 943 of 947 | 33 of 70 | 150 of 151 | 62 of 215 | 1188 of 1383 | 872 of 1066 | 1146 of 1154 | 26202 of 88014
+<= 3.00% | u > 0.933 px | 7202 of 240074 | 947 of 947 | 35 of 70 | 151 of 151 | 82 of 215 | 1215 of 1383 | 898 of 1066 | 1151 of 1154 | 39410 of 88014
+<= 10.00% | u > 0.593 px | 24005 of 240074 | 947 of 947 | 65 of 70 | 151 of 151 | 198 of 215 | 1361 of 1383 | 1044 of 1066 | 1154 of 1154 | 67736 of 88014
+<= 30.00% | u > 0.360 px | 72019 of 240074 | 947 of 947 | 70 of 70 | 151 of 151 | 215 of 215 | 1383 of 1383 | 1066 of 1066 | 1154 of 1154 | 84942 of 88014
+  partial views alone (threshold from their own right fits): at <= 0.0%: u > 3.802 px, right 0 of 188552, E 296 of 947, W 71 of 151; at <= 0.1%: u > 2.299 px, right 188 of 188552, E 750 of 947, W 89 of 151; at <= 1.0%: u > 1.288 px, right 1885 of 188552, E 937 of 947, W 150 of 151
+  full views alone (threshold from their own right fits): at <= 0.0%: u > 1.562 px, right 0 of 51522, E 17 of 70, W 51 of 215; at <= 0.1%: u > 0.917 px, right 51 of 51522, E 35 of 70, W 82 of 215; at <= 1.0%: u > 0.663 px, right 515 of 51522, E 54 of 70, W 161 of 215
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (u > 3.802 px) --
+  pinball: 69343 right, 244 large; own u > 2.941 px: large refused 9 (E partial 7/17, E full 2/57, W partial 0/12, W full 0/158); pooled: 7 (E partial 6/17, E full 1/57, W partial 0/12, W full 0/158); own at <= 0.1% (u > 1.623 px): 32, right 69; own at <= 1% (u > 1.095 px): 57, right 693; does not separate
+  alterra: 50777 right, 523 large; own u > 3.251 px: large refused 142 (E partial 95/372, E full 1/7, W partial 34/93, W full 12/51); pooled: 80 (E partial 41/372, E full 0/7, W partial 33/93, W full 6/51); own at <= 0.1% (u > 2.285 px): 347, right 47; own at <= 1% (u > 1.302 px): 510, right 507; does not separate
+  lake: 26861 right, 79 large; own u > 3.802 px: large refused 43 (E partial 43/79, E full 0/0, W partial 0/0, W full 0/0); pooled: 43 (E partial 43/79, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (u > 2.490 px): 66, right 25; own at <= 1% (u > 1.560 px): 76, right 267; does not separate
+  flowers: 49706 right, 126 large; own u > 3.635 px: large refused 37 (E partial 37/123, E full 0/2, W partial 0/1, W full 0/0); pooled: 37 (E partial 37/123, E full 0/2, W partial 0/1, W full 0/0); own at <= 0.1% (u > 2.067 px): 113, right 49; own at <= 1% (u > 0.986 px): 126, right 496; does not separate
+  tower: 43387 right, 411 large; own u > 3.630 px: large refused 217 (E partial 179/356, E full 0/4, W partial 38/45, W full 0/6); pooled: 207 (E partial 169/356, E full 0/4, W partial 38/45, W full 0/6); own at <= 0.1% (u > 2.311 px): 367, right 43; own at <= 1% (u > 1.323 px): 407, right 433; does not separate
+
+== all 20 arms | the inliers' hull / the target's area (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | hull < 0.0442 | 0 of 240074 | 30 of 947 | 0 of 70 | 1 of 151 | 0 of 215 | 31 of 1383 | 11 of 1066 | 31 of 1154 | 114 of 88014
+<= 0.01% | hull < 0.0596 | 24 of 240074 | 125 of 947 | 1 of 70 | 8 of 151 | 0 of 215 | 134 of 1383 | 112 of 1066 | 134 of 1154 | 1439 of 88014
+<= 0.03% | hull < 0.0628 | 68 of 240074 | 253 of 947 | 2 of 70 | 9 of 151 | 0 of 215 | 264 of 1383 | 173 of 1066 | 264 of 1154 | 2027 of 88014
+<= 0.10% | hull < 0.0688 | 198 of 240074 | 262 of 947 | 2 of 70 | 29 of 151 | 0 of 215 | 293 of 1383 | 200 of 1066 | 293 of 1154 | 3079 of 88014
+<= 0.30% | hull < 0.0740 | 671 of 240074 | 318 of 947 | 2 of 70 | 40 of 151 | 0 of 215 | 360 of 1383 | 267 of 1066 | 360 of 1154 | 4267 of 88014
+<= 1.00% | hull < 0.0914 | 2338 of 240074 | 431 of 947 | 5 of 70 | 46 of 151 | 0 of 215 | 482 of 1383 | 333 of 1066 | 481 of 1154 | 8802 of 88014
+<= 3.00% | hull < 0.1224 | 7076 of 240074 | 599 of 947 | 7 of 70 | 81 of 151 | 6 of 215 | 693 of 1383 | 489 of 1066 | 691 of 1154 | 21125 of 88014
+<= 10.00% | hull < 0.1886 | 23977 of 240074 | 881 of 947 | 25 of 70 | 137 of 151 | 46 of 215 | 1089 of 1383 | 793 of 1066 | 1069 of 1154 | 55396 of 88014
+<= 30.00% | hull < 0.2959 | 71999 of 240074 | 947 of 947 | 37 of 70 | 151 of 151 | 88 of 215 | 1223 of 1383 | 907 of 1066 | 1150 of 1154 | 79176 of 88014
+  partial views alone (threshold from their own right fits): at <= 0.0%: hull < 0.0442, right 0 of 188552, E 30 of 947, W 1 of 151; at <= 0.1%: hull < 0.0675, right 188 of 188552, E 262 of 947, W 23 of 151; at <= 1.0%: hull < 0.0886, right 1881 of 188552, E 369 of 947, W 46 of 151
+  full views alone (threshold from their own right fits): at <= 0.0%: hull < 0.0668, right 0 of 51522, E 2 of 70, W 0 of 215; at <= 0.1%: hull < 0.1336, right 50 of 51522, E 9 of 70, W 7 of 215; at <= 1.0%: hull < 0.2224, right 515 of 51522, E 33 of 70, W 56 of 215
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (hull < 0.0442) --
+  pinball: 69343 right, 244 large; own hull < 0.0641: large refused 1 (E partial 1/17, E full 0/57, W partial 0/12, W full 0/158); pooled: 1 (E partial 1/17, E full 0/57, W partial 0/12, W full 0/158); own at <= 0.1% (hull < 0.0710): 5, right 6; own at <= 1% (hull < 0.0870): 8, right 449; does not separate
+  alterra: 50777 right, 523 large; own hull < 0.0654: large refused 1 (E partial 0/372, E full 0/7, W partial 1/93, W full 0/51); pooled: 1 (E partial 0/372, E full 0/7, W partial 1/93, W full 0/51); own at <= 0.1% (hull < 0.0802): 7, right 31; own at <= 1% (hull < 0.0926): 38, right 133; does not separate
+  lake: 26861 right, 79 large; own hull < 0.0628: large refused 45 (E partial 45/79, E full 0/0, W partial 0/0, W full 0/0); pooled: 19 (E partial 19/79, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (hull < 0.0652): 45, right 15; own at <= 1% (hull < 0.1185): 53, right 247; does not separate
+  flowers: 49706 right, 126 large; own hull < 0.0442: large refused 0 (E partial 0/123, E full 0/2, W partial 0/1, W full 0/0); pooled: 0 (E partial 0/123, E full 0/2, W partial 0/1, W full 0/0); own at <= 0.1% (hull < 0.0736): 42, right 38; own at <= 1% (hull < 0.1106): 89, right 428; does not separate
+  tower: 43387 right, 411 large; own hull < 0.0596: large refused 84 (E partial 76/356, E full 1/4, W partial 7/45, W full 0/6); pooled: 10 (E partial 10/356, E full 0/4, W partial 0/45, W full 0/6); own at <= 0.1% (hull < 0.0632): 190, right 43; own at <= 1% (hull < 0.0829): 261, right 385; does not separate
+
+== all 20 arms | the number of inliers (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | inliers < 8 | 0 of 240074 | 0 of 947 | 0 of 70 | 0 of 151 | 0 of 215 | 0 of 1383 | 0 of 1066 | 0 of 1154 | 0 of 88014
+<= 0.01% | inliers < 8 | 0 of 240074 | 0 of 947 | 0 of 70 | 0 of 151 | 0 of 215 | 0 of 1383 | 0 of 1066 | 0 of 1154 | 0 of 88014
+<= 0.03% | inliers < 8 | 0 of 240074 | 0 of 947 | 0 of 70 | 0 of 151 | 0 of 215 | 0 of 1383 | 0 of 1066 | 0 of 1154 | 0 of 88014
+<= 0.10% | inliers < 8 | 0 of 240074 | 0 of 947 | 0 of 70 | 0 of 151 | 0 of 215 | 0 of 1383 | 0 of 1066 | 0 of 1154 | 0 of 88014
+<= 0.30% | inliers < 8 | 0 of 240074 | 0 of 947 | 0 of 70 | 0 of 151 | 0 of 215 | 0 of 1383 | 0 of 1066 | 0 of 1154 | 0 of 88014
+<= 1.00% | inliers < 8 | 0 of 240074 | 0 of 947 | 0 of 70 | 0 of 151 | 0 of 215 | 0 of 1383 | 0 of 1066 | 0 of 1154 | 0 of 88014
+<= 3.00% | inliers < 9 | 2904 of 240074 | 374 of 947 | 24 of 70 | 101 of 151 | 123 of 215 | 622 of 1383 | 560 of 1066 | 501 of 1154 | 9568 of 88014
+<= 10.00% | inliers < 12 | 20976 of 240074 | 766 of 947 | 70 of 70 | 133 of 151 | 215 of 215 | 1184 of 1383 | 969 of 1066 | 955 of 1154 | 39150 of 88014
+<= 30.00% | inliers < 17 | 65112 of 240074 | 947 of 947 | 70 of 70 | 151 of 151 | 215 of 215 | 1383 of 1383 | 1066 of 1066 | 1154 of 1154 | 70693 of 88014
+  partial views alone (threshold from their own right fits): at <= 0.0%: inliers < 8, right 0 of 188552, E 0 of 947, W 0 of 151; at <= 0.1%: inliers < 8, right 0 of 188552, E 0 of 947, W 0 of 151; at <= 1.0%: inliers < 8, right 0 of 188552, E 0 of 947, W 0 of 151
+  full views alone (threshold from their own right fits): at <= 0.0%: inliers < 8, right 0 of 51522, E 0 of 70, W 0 of 215; at <= 0.1%: inliers < 8, right 0 of 51522, E 0 of 70, W 0 of 215; at <= 1.0%: inliers < 8, right 0 of 51522, E 0 of 70, W 0 of 215
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (inliers < 8) --
+  pinball: 69343 right, 244 large; own inliers < 8: large refused 0 (E partial 0/17, E full 0/57, W partial 0/12, W full 0/158); pooled: 0 (E partial 0/17, E full 0/57, W partial 0/12, W full 0/158); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 9): 128, right 594; does not separate
+  alterra: 50777 right, 523 large; own inliers < 8: large refused 0 (E partial 0/372, E full 0/7, W partial 0/93, W full 0/51); pooled: 0 (E partial 0/372, E full 0/7, W partial 0/93, W full 0/51); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 9): 204, right 301; does not separate
+  lake: 26861 right, 79 large; own inliers < 8: large refused 0 (E partial 0/79, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/79, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 8): 0, right 0; does not separate
+  flowers: 49706 right, 126 large; own inliers < 8: large refused 0 (E partial 0/123, E full 0/2, W partial 0/1, W full 0/0); pooled: 0 (E partial 0/123, E full 0/2, W partial 0/1, W full 0/0); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 8): 0, right 0; does not separate
+  tower: 43387 right, 411 large; own inliers < 8: large refused 0 (E partial 0/356, E full 0/4, W partial 0/45, W full 0/6); pooled: 0 (E partial 0/356, E full 0/4, W partial 0/45, W full 0/6); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 8): 0, right 0; does not separate
+
+== all 20 arms | M14's C, the inliers' hull / the attempted patches' hull (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | C < 0.0779 | 0 of 240074 | 0 of 947 | 0 of 70 | 0 of 151 | 0 of 215 | 0 of 1383 | 0 of 1066 | 0 of 1154 | 6 of 88014
+<= 0.01% | C < 0.1647 | 24 of 240074 | 31 of 947 | 7 of 70 | 6 of 151 | 6 of 215 | 50 of 1383 | 38 of 1066 | 48 of 1154 | 512 of 88014
+<= 0.03% | C < 0.1761 | 71 of 240074 | 56 of 947 | 8 of 70 | 8 of 151 | 7 of 215 | 79 of 1383 | 55 of 1066 | 77 of 1154 | 727 of 88014
+<= 0.10% | C < 0.2175 | 235 of 240074 | 98 of 947 | 20 of 70 | 31 of 151 | 43 of 215 | 192 of 1383 | 156 of 1066 | 176 of 1154 | 1415 of 88014
+<= 0.30% | C < 0.2737 | 720 of 240074 | 157 of 947 | 32 of 70 | 50 of 151 | 48 of 215 | 287 of 1383 | 227 of 1066 | 259 of 1154 | 2447 of 88014
+<= 1.00% | C < 0.3763 | 2399 of 240074 | 231 of 947 | 37 of 70 | 68 of 151 | 94 of 215 | 430 of 1383 | 353 of 1066 | 351 of 1154 | 4928 of 88014
+<= 3.00% | C < 0.4856 | 7202 of 240074 | 338 of 947 | 68 of 70 | 85 of 151 | 190 of 215 | 681 of 1383 | 561 of 1066 | 479 of 1154 | 8737 of 88014
+<= 10.00% | C < 0.6565 | 24005 of 240074 | 629 of 947 | 70 of 70 | 96 of 151 | 213 of 215 | 1008 of 1383 | 864 of 1066 | 781 of 1154 | 19073 of 88014
+<= 30.00% | C < 0.8345 | 71956 of 240074 | 794 of 947 | 70 of 70 | 125 of 151 | 215 of 215 | 1204 of 1383 | 1019 of 1066 | 975 of 1154 | 37057 of 88014
+  partial views alone (threshold from their own right fits): at <= 0.0%: C < 0.1011, right 0 of 188552, E 1 of 947, W 0 of 151; at <= 0.1%: C < 0.2295, right 184 of 188552, E 113 of 947, W 33 of 151; at <= 1.0%: C < 0.3932, right 1880 of 188552, E 242 of 947, W 70 of 151
+  full views alone (threshold from their own right fits): at <= 0.0%: C < 0.0779, right 0 of 51522, E 0 of 70, W 0 of 215; at <= 0.1%: C < 0.1862, right 48 of 51522, E 9 of 70, W 13 of 215; at <= 1.0%: C < 0.3303, right 515 of 51522, E 35 of 70, W 62 of 215
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (C < 0.0779) --
+  pinball: 69343 right, 244 large; own C < 0.1500: large refused 4 (E partial 2/17, E full 2/57, W partial 0/12, W full 0/158); pooled: 0 (E partial 0/17, E full 0/57, W partial 0/12, W full 0/158); own at <= 0.1% (C < 0.2871): 32, right 66; own at <= 1% (C < 0.4584): 169, right 693; does not separate
+  alterra: 50777 right, 523 large; own C < 0.1773: large refused 57 (E partial 46/372, E full 1/7, W partial 3/93, W full 7/51); pooled: 0 (E partial 0/372, E full 0/7, W partial 0/93, W full 0/51); own at <= 0.1% (C < 0.2746): 197, right 48; own at <= 1% (C < 0.3993): 250, right 503; does not separate
+  lake: 26861 right, 79 large; own C < 0.1450: large refused 0 (E partial 0/79, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/79, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (C < 0.2408): 0, right 26; own at <= 1% (C < 0.3920): 7, right 268; does not separate
+  flowers: 49706 right, 126 large; own C < 0.0779: large refused 0 (E partial 0/123, E full 0/2, W partial 0/1, W full 0/0); pooled: 0 (E partial 0/123, E full 0/2, W partial 0/1, W full 0/0); own at <= 0.1% (C < 0.1707): 2, right 45; own at <= 1% (C < 0.2732): 16, right 497; does not separate
+  tower: 43387 right, 411 large; own C < 0.2117: large refused 21 (E partial 12/356, E full 3/4, W partial 6/45, W full 0/6); pooled: 0 (E partial 0/356, E full 0/4, W partial 0/45, W full 0/6); own at <= 0.1% (C < 0.2640): 43, right 43; own at <= 1% (C < 0.4329): 76, right 433; does not separate
+
+######## distinct tables: 196655 accepted, 140839 right, 763 large (E partial 528, E full 38, W partial 85, W full 112), 55053 small ########
+
+== distinct tables | u (refused when high): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | u > 3.802 px | 0 of 140839 | 224 of 528 | 1 of 38 | 56 of 85 | 1 of 112 | 282 of 763 | 247 of 569 | 282 of 636 | 677 of 55053
+<= 0.01% | u > 3.445 px | 14 of 140839 | 308 of 528 | 2 of 38 | 58 of 85 | 2 of 112 | 370 of 763 | 267 of 569 | 370 of 636 | 837 of 55053
+<= 0.03% | u > 2.490 px | 40 of 140839 | 436 of 528 | 6 of 38 | 67 of 85 | 6 of 112 | 515 of 763 | 357 of 569 | 512 of 636 | 3183 of 55053
+<= 0.10% | u > 2.296 px | 140 of 140839 | 446 of 528 | 8 of 38 | 69 of 85 | 7 of 112 | 530 of 763 | 370 of 569 | 526 of 636 | 3858 of 55053
+<= 0.30% | u > 1.697 px | 420 of 140839 | 486 of 528 | 14 of 38 | 79 of 85 | 11 of 112 | 590 of 763 | 410 of 569 | 581 of 636 | 7403 of 55053
+<= 1.00% | u > 1.264 px | 1408 of 140839 | 523 of 528 | 16 of 38 | 84 of 85 | 18 of 112 | 641 of 763 | 450 of 569 | 626 of 636 | 15415 of 55053
+<= 3.00% | u > 0.925 px | 4225 of 140839 | 528 of 528 | 21 of 38 | 85 of 85 | 30 of 112 | 664 of 763 | 470 of 569 | 633 of 636 | 25931 of 55053
+<= 10.00% | u > 0.596 px | 14083 of 140839 | 528 of 528 | 36 of 38 | 85 of 85 | 101 of 112 | 750 of 763 | 556 of 569 | 636 of 636 | 41831 of 55053
+<= 30.00% | u > 0.368 px | 42250 of 140839 | 528 of 528 | 38 of 38 | 85 of 85 | 112 of 112 | 763 of 763 | 569 of 569 | 636 of 636 | 53143 of 55053
+  partial views alone (threshold from their own right fits): at <= 0.0%: u > 3.802 px, right 0 of 109370, E 224 of 528, W 56 of 85; at <= 0.1%: u > 2.311 px, right 108 of 109370, E 446 of 528, W 69 of 85; at <= 1.0%: u > 1.324 px, right 1093 of 109370, E 522 of 528, W 84 of 85
+  full views alone (threshold from their own right fits): at <= 0.0%: u > 1.562 px, right 0 of 31469, E 14 of 38, W 11 of 112; at <= 0.1%: u > 0.936 px, right 31 of 31469, E 21 of 38, W 30 of 112; at <= 1.0%: u > 0.628 px, right 314 of 31469, E 34 of 38, W 92 of 112
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (u > 3.802 px) --
+  pinball: 45177 right, 145 large; own u > 2.941 px: large refused 6 (E partial 4/14, E full 2/30, W partial 0/6, W full 0/95); pooled: 4 (E partial 3/14, E full 1/30, W partial 0/6, W full 0/95); own at <= 0.1% (u > 1.751 px): 20, right 45; own at <= 1% (u > 1.119 px): 34, right 450; does not separate
+  alterra: 13252 right, 118 large; own u > 3.251 px: large refused 42 (E partial 20/72, E full 1/2, W partial 19/33, W full 2/11); pooled: 30 (E partial 11/72, E full 0/2, W partial 18/33, W full 1/11); own at <= 0.1% (u > 2.369 px): 78, right 13; own at <= 1% (u > 1.382 px): 111, right 132; does not separate
+  lake: 24306 right, 55 large; own u > 3.802 px: large refused 26 (E partial 26/55, E full 0/0, W partial 0/0, W full 0/0); pooled: 26 (E partial 26/55, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (u > 2.316 px): 42, right 24; own at <= 1% (u > 1.501 px): 53, right 243; does not separate
+  flowers: 14717 right, 34 large; own u > 3.635 px: large refused 15 (E partial 15/31, E full 0/2, W partial 0/1, W full 0/0); pooled: 15 (E partial 15/31, E full 0/2, W partial 0/1, W full 0/0); own at <= 0.1% (u > 2.288 px): 28, right 14; own at <= 1% (u > 1.130 px): 34, right 146; does not separate
+  tower: 43387 right, 411 large; own u > 3.630 px: large refused 217 (E partial 179/356, E full 0/4, W partial 38/45, W full 0/6); pooled: 207 (E partial 169/356, E full 0/4, W partial 38/45, W full 0/6); own at <= 0.1% (u > 2.311 px): 367, right 43; own at <= 1% (u > 1.323 px): 407, right 433; does not separate
+
+== distinct tables | the inliers' hull / the target's area (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | hull < 0.0442 | 0 of 140839 | 24 of 528 | 0 of 38 | 1 of 85 | 0 of 112 | 25 of 763 | 11 of 569 | 25 of 636 | 78 of 55053
+<= 0.01% | hull < 0.0596 | 5 of 140839 | 99 of 528 | 1 of 38 | 8 of 85 | 0 of 112 | 108 of 763 | 92 of 569 | 108 of 636 | 1008 of 55053
+<= 0.03% | hull < 0.0596 | 5 of 140839 | 99 of 528 | 1 of 38 | 8 of 85 | 0 of 112 | 108 of 763 | 92 of 569 | 108 of 636 | 1008 of 55053
+<= 0.10% | hull < 0.0657 | 140 of 140839 | 219 of 528 | 2 of 38 | 21 of 85 | 0 of 112 | 242 of 763 | 167 of 569 | 242 of 636 | 2139 of 55053
+<= 0.30% | hull < 0.0715 | 422 of 140839 | 233 of 528 | 2 of 38 | 34 of 85 | 0 of 112 | 269 of 763 | 194 of 569 | 269 of 636 | 2728 of 55053
+<= 1.00% | hull < 0.0870 | 1242 of 140839 | 281 of 528 | 5 of 38 | 46 of 85 | 0 of 112 | 332 of 763 | 255 of 569 | 331 of 636 | 5048 of 55053
+<= 3.00% | hull < 0.1184 | 4225 of 140839 | 416 of 528 | 7 of 38 | 60 of 85 | 1 of 112 | 484 of 763 | 321 of 569 | 482 of 636 | 11756 of 55053
+<= 10.00% | hull < 0.1848 | 14082 of 140839 | 505 of 528 | 16 of 38 | 81 of 85 | 11 of 112 | 613 of 763 | 425 of 569 | 603 of 636 | 35658 of 55053
+<= 30.00% | hull < 0.2912 | 42222 of 140839 | 528 of 528 | 23 of 38 | 85 of 85 | 33 of 112 | 669 of 763 | 476 of 569 | 632 of 636 | 49219 of 55053
+  partial views alone (threshold from their own right fits): at <= 0.0%: hull < 0.0442, right 0 of 109370, E 24 of 528, W 1 of 85; at <= 0.1%: hull < 0.0656, right 107 of 109370, E 219 of 528, W 21 of 85; at <= 1.0%: hull < 0.0846, right 1015 of 109370, E 279 of 528, W 46 of 85
+  full views alone (threshold from their own right fits): at <= 0.0%: hull < 0.0668, right 0 of 31469, E 2 of 38, W 0 of 112; at <= 0.1%: hull < 0.1336, right 30 of 31469, E 9 of 38, W 2 of 112; at <= 1.0%: hull < 0.2163, right 314 of 31469, E 19 of 38, W 12 of 112
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (hull < 0.0442) --
+  pinball: 45177 right, 145 large; own hull < 0.0641: large refused 1 (E partial 1/14, E full 0/30, W partial 0/6, W full 0/95); pooled: 1 (E partial 1/14, E full 0/30, W partial 0/6, W full 0/95); own at <= 0.1% (hull < 0.0710): 2, right 3; own at <= 1% (hull < 0.0870): 5, right 266; does not separate
+  alterra: 13252 right, 118 large; own hull < 0.0654: large refused 1 (E partial 0/72, E full 0/2, W partial 1/33, W full 0/11); pooled: 1 (E partial 0/72, E full 0/2, W partial 1/33, W full 0/11); own at <= 0.1% (hull < 0.0802): 7, right 6; own at <= 1% (hull < 0.0937): 13, right 132; does not separate
+  lake: 24306 right, 55 large; own hull < 0.0628: large refused 27 (E partial 27/55, E full 0/0, W partial 0/0, W full 0/0); pooled: 13 (E partial 13/55, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (hull < 0.0652): 27, right 12; own at <= 1% (hull < 0.1191): 34, right 243; does not separate
+  flowers: 14717 right, 34 large; own hull < 0.0442: large refused 0 (E partial 0/31, E full 0/2, W partial 0/1, W full 0/0); pooled: 0 (E partial 0/31, E full 0/2, W partial 0/1, W full 0/0); own at <= 0.1% (hull < 0.0715): 8, right 13; own at <= 1% (hull < 0.1106): 27, right 126; does not separate
+  tower: 43387 right, 411 large; own hull < 0.0596: large refused 84 (E partial 76/356, E full 1/4, W partial 7/45, W full 0/6); pooled: 10 (E partial 10/356, E full 0/4, W partial 0/45, W full 0/6); own at <= 0.1% (hull < 0.0632): 190, right 43; own at <= 1% (hull < 0.0829): 261, right 385; does not separate
+
+== distinct tables | the number of inliers (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | inliers < 8 | 0 of 140839 | 0 of 528 | 0 of 38 | 0 of 85 | 0 of 112 | 0 of 763 | 0 of 569 | 0 of 636 | 0 of 55053
+<= 0.01% | inliers < 8 | 0 of 140839 | 0 of 528 | 0 of 38 | 0 of 85 | 0 of 112 | 0 of 763 | 0 of 569 | 0 of 636 | 0 of 55053
+<= 0.03% | inliers < 8 | 0 of 140839 | 0 of 528 | 0 of 38 | 0 of 85 | 0 of 112 | 0 of 763 | 0 of 569 | 0 of 636 | 0 of 55053
+<= 0.10% | inliers < 8 | 0 of 140839 | 0 of 528 | 0 of 38 | 0 of 85 | 0 of 112 | 0 of 763 | 0 of 569 | 0 of 636 | 0 of 55053
+<= 0.30% | inliers < 8 | 0 of 140839 | 0 of 528 | 0 of 38 | 0 of 85 | 0 of 112 | 0 of 763 | 0 of 569 | 0 of 636 | 0 of 55053
+<= 1.00% | inliers < 8 | 0 of 140839 | 0 of 528 | 0 of 38 | 0 of 85 | 0 of 112 | 0 of 763 | 0 of 569 | 0 of 636 | 0 of 55053
+<= 3.00% | inliers < 9 | 2072 of 140839 | 245 of 528 | 15 of 38 | 55 of 85 | 64 of 112 | 379 of 763 | 345 of 569 | 313 of 636 | 6797 of 55053
+<= 10.00% | inliers < 12 | 14016 of 140839 | 437 of 528 | 38 of 38 | 82 of 85 | 112 of 112 | 669 of 763 | 547 of 569 | 542 of 636 | 25672 of 55053
+<= 30.00% | inliers < 17 | 41549 of 140839 | 528 of 528 | 38 of 38 | 85 of 85 | 112 of 112 | 763 of 763 | 569 of 569 | 636 of 636 | 45172 of 55053
+  partial views alone (threshold from their own right fits): at <= 0.0%: inliers < 8, right 0 of 109370, E 0 of 528, W 0 of 85; at <= 0.1%: inliers < 8, right 0 of 109370, E 0 of 528, W 0 of 85; at <= 1.0%: inliers < 8, right 0 of 109370, E 0 of 528, W 0 of 85
+  full views alone (threshold from their own right fits): at <= 0.0%: inliers < 8, right 0 of 31469, E 0 of 38, W 0 of 112; at <= 0.1%: inliers < 8, right 0 of 31469, E 0 of 38, W 0 of 112; at <= 1.0%: inliers < 8, right 0 of 31469, E 0 of 38, W 0 of 112
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (inliers < 8) --
+  pinball: 45177 right, 145 large; own inliers < 8: large refused 0 (E partial 0/14, E full 0/30, W partial 0/6, W full 0/95); pooled: 0 (E partial 0/14, E full 0/30, W partial 0/6, W full 0/95); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 9): 76, right 424; does not separate
+  alterra: 13252 right, 118 large; own inliers < 8: large refused 0 (E partial 0/72, E full 0/2, W partial 0/33, W full 0/11); pooled: 0 (E partial 0/72, E full 0/2, W partial 0/33, W full 0/11); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 9): 54, right 71; does not separate
+  lake: 24306 right, 55 large; own inliers < 8: large refused 0 (E partial 0/55, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/55, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 8): 0, right 0; does not separate
+  flowers: 14717 right, 34 large; own inliers < 8: large refused 0 (E partial 0/31, E full 0/2, W partial 0/1, W full 0/0); pooled: 0 (E partial 0/31, E full 0/2, W partial 0/1, W full 0/0); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 8): 0, right 0; does not separate
+  tower: 43387 right, 411 large; own inliers < 8: large refused 0 (E partial 0/356, E full 0/4, W partial 0/45, W full 0/6); pooled: 0 (E partial 0/356, E full 0/4, W partial 0/45, W full 0/6); own at <= 0.1% (inliers < 8): 0, right 0; own at <= 1% (inliers < 8): 0, right 0; does not separate
+
+== distinct tables | M14's C, the inliers' hull / the attempted patches' hull (refused when low): pooled over the five images and both kinds of view ==
+right refused, share | threshold | right refused | E partial refused | E full refused | W partial refused | W full refused | large refused | large primary refused | large sensitivity refused | small refused
+<= 0.00% | C < 0.0779 | 0 of 140839 | 0 of 528 | 0 of 38 | 0 of 85 | 0 of 112 | 0 of 763 | 0 of 569 | 0 of 636 | 6 of 55053
+<= 0.01% | C < 0.1608 | 14 of 140839 | 16 of 528 | 7 of 38 | 5 of 85 | 1 of 112 | 29 of 763 | 27 of 569 | 27 of 636 | 228 of 55053
+<= 0.03% | C < 0.1847 | 42 of 140839 | 25 of 528 | 9 of 38 | 8 of 85 | 2 of 112 | 44 of 763 | 40 of 569 | 42 of 636 | 383 of 55053
+<= 0.10% | C < 0.2331 | 140 of 140839 | 38 of 528 | 17 of 38 | 19 of 85 | 8 of 112 | 82 of 763 | 74 of 569 | 75 of 636 | 739 of 55053
+<= 0.30% | C < 0.2924 | 422 of 140839 | 73 of 528 | 18 of 38 | 28 of 85 | 17 of 112 | 136 of 763 | 121 of 569 | 120 of 636 | 1301 of 55053
+<= 1.00% | C < 0.3935 | 1408 of 140839 | 104 of 528 | 23 of 38 | 34 of 85 | 39 of 112 | 200 of 763 | 179 of 569 | 157 of 636 | 2672 of 55053
+<= 3.00% | C < 0.5082 | 4224 of 140839 | 151 of 528 | 37 of 38 | 39 of 85 | 104 of 112 | 331 of 763 | 294 of 569 | 213 of 636 | 5170 of 55053
+<= 10.00% | C < 0.6811 | 14059 of 140839 | 286 of 528 | 38 of 38 | 48 of 85 | 110 of 112 | 482 of 763 | 428 of 569 | 357 of 636 | 11252 of 55053
+<= 30.00% | C < 0.8491 | 42237 of 140839 | 387 of 528 | 38 of 38 | 59 of 85 | 112 of 112 | 596 of 763 | 527 of 569 | 469 of 636 | 21693 of 55053
+  partial views alone (threshold from their own right fits): at <= 0.0%: C < 0.1011, right 0 of 109370, E 1 of 528, W 0 of 85; at <= 0.1%: C < 0.2510, right 108 of 109370, E 50 of 528, W 21 of 85; at <= 1.0%: C < 0.4202, right 1093 of 109370, E 123 of 528, W 35 of 85
+  full views alone (threshold from their own right fits): at <= 0.0%: C < 0.0779, right 0 of 31469, E 0 of 38, W 0 of 112; at <= 0.1%: C < 0.2045, right 31 of 31469, E 13 of 38, W 5 of 112; at <= 1.0%: C < 0.3427, right 314 of 31469, E 23 of 38, W 20 of 112
+  -- per image, at 0 right fits refused: the image's own threshold, and the pooled one (C < 0.0779) --
+  pinball: 45177 right, 145 large; own C < 0.1500: large refused 4 (E partial 2/14, E full 2/30, W partial 0/6, W full 0/95); pooled: 0 (E partial 0/14, E full 0/30, W partial 0/6, W full 0/95); own at <= 0.1% (C < 0.2838): 20, right 45; own at <= 1% (C < 0.4542): 84, right 451; does not separate
+  alterra: 13252 right, 118 large; own C < 0.1773: large refused 17 (E partial 11/72, E full 1/2, W partial 3/33, W full 2/11); pooled: 0 (E partial 0/72, E full 0/2, W partial 0/33, W full 0/11); own at <= 0.1% (C < 0.2568): 45, right 13; own at <= 1% (C < 0.4100): 63, right 132; does not separate
+  lake: 24306 right, 55 large; own C < 0.1450: large refused 0 (E partial 0/55, E full 0/0, W partial 0/0, W full 0/0); pooled: 0 (E partial 0/55, E full 0/0, W partial 0/0, W full 0/0); own at <= 0.1% (C < 0.2404): 0, right 24; own at <= 1% (C < 0.3901): 6, right 243; does not separate
+  flowers: 14717 right, 34 large; own C < 0.0779: large refused 0 (E partial 0/31, E full 0/2, W partial 0/1, W full 0/0); pooled: 0 (E partial 0/31, E full 0/2, W partial 0/1, W full 0/0); own at <= 0.1% (C < 0.1617): 2, right 13; own at <= 1% (C < 0.2643): 6, right 147; does not separate
+  tower: 43387 right, 411 large; own C < 0.2117: large refused 21 (E partial 12/356, E full 3/4, W partial 6/45, W full 0/6); pooled: 0 (E partial 0/356, E full 0/4, W partial 0/45, W full 0/6); own at <= 0.1% (C < 0.2640): 43, right 43; own at <= 1% (C < 0.4329): 76, right 433; does not separate
+
+######## M14's C beside the hull, on partial views (all 20 arms) ########
+class | fits | hull median | attempted patches' hull median | hull of the patches truly in the frame, median | C median | C p10 | C p90
+right | 188552 | 0.347 | 0.402 | 0.426 | 0.931 | 0.681 | 1.000
+E | 947 | 0.101 | 0.205 | 0.235 | 0.564 | 0.216 | 0.929
+W | 151 | 0.115 | 0.282 | 0.318 | 0.433 | 0.187 | 0.933
+visible fraction 3/4: 100760 right, 178 E; hull: at 0 right refused (hull < 0.0668) E refused 4 of 178; at <= 1% (hull < 0.1754) 158; C: at 0 right refused (C < 0.1011) E refused 0 of 178; at <= 1% (C < 0.3653) 145; u: at 0 right refused (u > 2.011 px) E refused 83 of 178; at <= 1% (u > 0.681 px) 178
+visible fraction 1/2: 65224 right, 143 E; hull: at 0 right refused (hull < 0.0442) E refused 7 of 143; at <= 1% (hull < 0.1133) 53; C: at 0 right refused (C < 0.1342) E refused 4 of 143; at <= 1% (C < 0.4337) 61; u: at 0 right refused (u > 3.630 px) E refused 28 of 143; at <= 1% (u > 1.129 px) 140
+visible fraction 1/3: 22568 right, 626 E; hull: at 0 right refused (hull < 0.0517) E refused 42 of 626; at <= 1% (hull < 0.0692) 242; C: at 0 right refused (C < 0.2070) E refused 0 of 626; at <= 1% (C < 0.5034) 104; u: at 0 right refused (u > 3.802 px) E refused 258 of 626; at <= 1% (u > 2.284 px) 603
+
+######## #92's condition, the full views at 0.1, 0.2, 0.305 and 0.45: u beside today's limit (these are fits today's limit accepted) ########
+-- D alone --
+image | scale | right | large sens. | large primary | largest right u | smallest sens.-large u | smallest primary-large u | at the scale's own 0-right threshold: sens.-large kept, primary-large kept
+pinball | 0.1 | 0 | 0 | 5 | - | - | 0.603 | 0 of 0, 0 of 5
+pinball | 0.2 | 104 | 0 | 0 | 0.622 | - | - | 0 of 0, 0 of 0
+pinball | 0.305 | 143 | 0 | 0 | 0.813 | - | - | 0 of 0, 0 of 0
+pinball | 0.45 | 156 | 0 | 0 | 0.590 | - | - | 0 of 0, 0 of 0
+pinball | all | 403 | 0 | 5 | 0.813 | - | 0.603 | 0 of 0, 5 of 5
+alterra | 0.1 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+alterra | 0.2 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+alterra | 0.305 | 58 | 1 | 1 | 0.987 | 1.377 | 1.377 | 0 of 1, 0 of 1
+alterra | 0.45 | 113 | 0 | 0 | 0.497 | - | - | 0 of 0, 0 of 0
+alterra | all | 171 | 1 | 1 | 0.987 | 1.377 | 1.377 | 0 of 1, 0 of 1
+lake | 0.1 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+lake | 0.2 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+lake | 0.305 | 17 | 0 | 0 | 0.804 | - | - | 0 of 0, 0 of 0
+lake | 0.45 | 65 | 0 | 0 | 0.490 | - | - | 0 of 0, 0 of 0
+lake | all | 82 | 0 | 0 | 0.804 | - | - | 0 of 0, 0 of 0
+flowers | 0.1 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+flowers | 0.2 | 1 | 0 | 0 | 0.299 | - | - | 0 of 0, 0 of 0
+flowers | 0.305 | 75 | 0 | 0 | 0.691 | - | - | 0 of 0, 0 of 0
+flowers | 0.45 | 119 | 0 | 0 | 0.758 | - | - | 0 of 0, 0 of 0
+flowers | all | 195 | 0 | 0 | 0.758 | - | - | 0 of 0, 0 of 0
+tower | 0.1 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+tower | 0.2 | 1 | 0 | 0 | 0.612 | - | - | 0 of 0, 0 of 0
+tower | 0.305 | 78 | 0 | 0 | 0.623 | - | - | 0 of 0, 0 of 0
+tower | 0.45 | 128 | 0 | 0 | 0.819 | - | - | 0 of 0, 0 of 0
+tower | all | 207 | 0 | 0 | 0.819 | - | - | 0 of 0, 0 of 0
+pooled | 0.1 | 0 | 0 | 5 | - | - | 0.603 | 0 of 0, 0 of 5
+pooled | 0.2 | 106 | 0 | 0 | 0.622 | - | - | 0 of 0, 0 of 0
+pooled | 0.305 | 371 | 1 | 1 | 0.987 | 1.377 | 1.377 | 0 of 1, 0 of 1
+pooled | 0.45 | 581 | 0 | 0 | 0.819 | - | - | 0 of 0, 0 of 0
+pooled | all | 1058 | 1 | 6 | 0.987 | 1.377 | 0.603 | 0 of 1, 5 of 6
+-- all 20 arms --
+image | scale | right | large sens. | large primary | largest right u | smallest sens.-large u | smallest primary-large u | at the scale's own 0-right threshold: sens.-large kept, primary-large kept
+pinball | 0.1 | 2 | 1 | 148 | 0.757 | 0.765 | 0.400 | 0 of 1, 99 of 148
+pinball | 0.2 | 1961 | 6 | 61 | 0.733 | 0.849 | 0.538 | 0 of 6, 33 of 61
+pinball | 0.305 | 2819 | 1 | 1 | 0.813 | 3.332 | 3.332 | 0 of 1, 0 of 1
+pinball | 0.45 | 3066 | 3 | 3 | 0.829 | 1.852 | 1.852 | 0 of 3, 0 of 3
+pinball | all | 7848 | 11 | 213 | 0.829 | 0.765 | 0.400 | 1 of 11, 138 of 213
+alterra | 0.1 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+alterra | 0.2 | 223 | 0 | 6 | 0.782 | - | 2.123 | 0 of 0, 0 of 6
+alterra | 0.305 | 1219 | 25 | 37 | 0.999 | 1.377 | 1.377 | 0 of 25, 0 of 37
+alterra | 0.45 | 2658 | 7 | 7 | 0.779 | 1.358 | 1.358 | 0 of 7, 0 of 7
+alterra | all | 4100 | 32 | 50 | 0.999 | 1.358 | 1.358 | 0 of 32, 0 of 50
+lake | 0.1 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+lake | 0.2 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+lake | 0.305 | 209 | 0 | 0 | 0.948 | - | - | 0 of 0, 0 of 0
+lake | 0.45 | 1247 | 0 | 0 | 0.932 | - | - | 0 of 0, 0 of 0
+lake | all | 1456 | 0 | 0 | 0.948 | - | - | 0 of 0, 0 of 0
+flowers | 0.1 | 0 | 0 | 0 | - | - | - | 0 of 0, 0 of 0
+flowers | 0.2 | 149 | 0 | 0 | 0.885 | - | - | 0 of 0, 0 of 0
+flowers | 0.305 | 1519 | 0 | 2 | 0.698 | - | 1.915 | 0 of 0, 0 of 2
+flowers | 0.45 | 2507 | 0 | 0 | 0.884 | - | - | 0 of 0, 0 of 0
+flowers | all | 4175 | 0 | 2 | 0.885 | - | 1.915 | 0 of 0, 0 of 2
+tower | 0.1 | 0 | 0 | 2 | - | - | 1.455 | 0 of 0, 0 of 2
+tower | 0.2 | 342 | 0 | 2 | 0.942 | - | 0.781 | 0 of 0, 1 of 2
+tower | 0.305 | 1946 | 0 | 3 | 1.112 | - | 1.783 | 0 of 0, 0 of 3
+tower | 0.45 | 2878 | 2 | 2 | 1.019 | 3.335 | 3.335 | 0 of 2, 0 of 2
+tower | all | 5166 | 2 | 9 | 1.112 | 3.335 | 0.781 | 0 of 2, 1 of 9
+pooled | 0.1 | 2 | 1 | 150 | 0.757 | 0.765 | 0.400 | 0 of 1, 99 of 150
+pooled | 0.2 | 2675 | 6 | 69 | 0.942 | 0.849 | 0.538 | 2 of 6, 39 of 69
+pooled | 0.305 | 7712 | 26 | 43 | 1.112 | 1.377 | 1.377 | 0 of 26, 0 of 43
+pooled | 0.45 | 12356 | 12 | 12 | 1.019 | 1.358 | 1.358 | 0 of 12, 0 of 12
+pooled | all | 22745 | 45 | 274 | 1.112 | 0.765 | 0.400 | 3 of 45, 189 of 274

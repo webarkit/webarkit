@@ -1,0 +1,5 @@
+953 figures of studio-ar2.md computed again from the saved rows.
+2 DIFFERENCE(S):
+the prose does not say: ferma 27 dei 45 fit large di D, e 37 rifiutando l'1% dei giusti
+Tabella 9, E, number 2: the report says 7,27, the rows give 7.167017102800572
+

@@ -1,0 +1,18 @@
+{
+  "worktree": "D:/kalwalt-github/webarkit-wt/ar2-study",
+  "head": "3e8a234afa75a01b8c6e5ea18a95777752dcbe9f",
+  "toolCopySha256": "28d13822d20364c70f59edbb20e204c8a0c0c7c42ad042c084138efb5ff9908d",
+  "toolSha256": "3aa098aa32b198df10330fde530752565d7aee011a70ed506de0219880c9e940",
+  "scriptSha256": "7239511245968122ee0e7787399be6d4081d296c7afd88bf2551cff2dc684287",
+  "libSha256": "c7bd0a6e67c25446d7a246f60486f02b78dbb5206736fe776dd482e13c05d5e5",
+  "node": "v24.21.0",
+  "only": null,
+  "steps": 822000,
+  "rowsSha256": "a10c32f2958c7a4c706fcad9cae077da07af6390d402bfad5b730c8ef5b86215",
+  "devRowsSha256": "a10c32f2958c7a4c706fcad9cae077da07af6390d402bfad5b730c8ef5b86215",
+  "fits": 329471,
+  "fitsSha256": "9fa51107e791a274e5dbe1fb96f5cdfaf00236da10756ce085d4b3869a85c90b",
+  "differences": 0,
+  "seconds": 886.76,
+  "finishedAt": "2026-12-21T23:21:24.740Z"
+}
