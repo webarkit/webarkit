@@ -1,0 +1,308 @@
+file	bytes	sha256	written by
+00-fissato.md	2227	8cff7883a7fcb3b5c6dc0e4212aae8fb24f766385426715e07e7ad664725d869	none: written by hand, in Italian
+out/bench-motion.txt	509	50ebb6917b774666792dbb26eadcf1c666270849ed46e01132beac7993d6e68b	none: an inline command; its figures are in out/reading-more.txt too
+out/build.log	1208	81760dc6e0389d5a45d63b3c343d61c0024ad56b74d8455e06533ce956a7f3bf	npm ci && npm run build
+out/runs/exit-board.D15.s1,2,3,4.log	757	2aedd3ad8c4b69414d099a01b8758d587cee861c82414b0bd5ebcdf51614564e	node a4-pace.mjs D15 exit-board 1,2,3,4 $M/exit-board.mp4 2> out/runs/exit-board.D15.s1,2,3,4.log
+out/runs/exit-board.D15.s1.frames.jsonl	464507	94caa36456977bc9566145a35ae041f752ac58f2995f4f0bab9ed2a7e445d4ef	node a4-pace.mjs D15 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D15.s1.steps.jsonl	1290264	e14cdb1a123493439413047f9893ae5b4d9672adbd156d4ed674344ce97c9a8d	node a4-pace.mjs D15 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D15.s1.summary.json	1310	8030139d94b39632ce67fa501a00d7ee6c4870f99a5af8b8a22e15883da1a914	node a4-pace.mjs D15 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D15.s2.frames.jsonl	464525	39cf3967e759384427746440f1aa08e6e26fc456bedb90155cb2eb0132e6dc5f	node a4-pace.mjs D15 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D15.s2.steps.jsonl	1291578	7378ef586aba6e80d6da49906a80ec2006b2b347c34ecfd6a0b0420ba9e52b44	node a4-pace.mjs D15 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D15.s2.summary.json	1310	c0320b67b0805189a1a9edc1c3e8768f7554cf6f2b31412bcdad4a34ef95ed04	node a4-pace.mjs D15 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D15.s3.frames.jsonl	442981	b9947aea3351ddcaed00debe1664915c52b07a2d6033e21dd6ab67e23b4a0e27	node a4-pace.mjs D15 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D15.s3.steps.jsonl	1048414	f33f6e4e8e4041f773e1c531d249b7b531c7f8f6995a0875fb404ac66f099f60	node a4-pace.mjs D15 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D15.s3.summary.json	1330	be64c1ede452fe9ba98982cbeebc13bb4b89e11a623ed0c04e6af1f99df07675	node a4-pace.mjs D15 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D15.s4.frames.jsonl	464525	39cf3967e759384427746440f1aa08e6e26fc456bedb90155cb2eb0132e6dc5f	node a4-pace.mjs D15 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D15.s4.steps.jsonl	1291578	7378ef586aba6e80d6da49906a80ec2006b2b347c34ecfd6a0b0420ba9e52b44	node a4-pace.mjs D15 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D15.s4.summary.json	1310	3858049faed8f749928b26f95a5ca46468e90d27c6a486230223f141d0e5428c	node a4-pace.mjs D15 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D15.s5,6,7,8.log	758	6c0289e3c6d5ab461dd56de003988e834dba283bcd61afc07533c3af4984960a	node a4-pace.mjs D15 exit-board 5,6,7,8 $M/exit-board.mp4 2> out/runs/exit-board.D15.s5,6,7,8.log
+out/runs/exit-board.D15.s5.frames.jsonl	464531	fef89346438c466cac64242d55c88aa537aac233ed8c515c83c511d7b7e87659	node a4-pace.mjs D15 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D15.s5.steps.jsonl	1291404	17d2aca5f0d72bc61a98ce6275680c377286c18adfa3e5a25f643adc62ddd444	node a4-pace.mjs D15 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D15.s5.summary.json	1310	50b7ba1c30be2bfc464b3d8e840f21705a244926bb90cd1dbeb47d1f7629d5db	node a4-pace.mjs D15 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D15.s6.frames.jsonl	464429	79adb4e3443b0740ed86203a117332fffe6df3bb9bdfaa1510ba99039096fefb	node a4-pace.mjs D15 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D15.s6.steps.jsonl	1290384	1a5d6e8045cc2e76752824a3f593155adda21b489fb1b8702bfa742db9d1b5ef	node a4-pace.mjs D15 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D15.s6.summary.json	1310	c169d36d2dbea066cb778791c7d80ab74394790a1f278f53c07bec29335d6571	node a4-pace.mjs D15 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D15.s7.frames.jsonl	464525	39cf3967e759384427746440f1aa08e6e26fc456bedb90155cb2eb0132e6dc5f	node a4-pace.mjs D15 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D15.s7.steps.jsonl	1291578	7378ef586aba6e80d6da49906a80ec2006b2b347c34ecfd6a0b0420ba9e52b44	node a4-pace.mjs D15 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D15.s7.summary.json	1310	34f148838a7a714a6334e52dd7d3dcfc7f466dff6904ded6a11d4539538b4c3b	node a4-pace.mjs D15 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D15.s8.frames.jsonl	425083	8078be0d76274228b52dd6ad554f653c1cc4e34ec1451e5bfcd5f927a0419315	node a4-pace.mjs D15 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.D15.s8.steps.jsonl	890721	51784f8e50001743ce962d931609e591df26c41d631cc4b47f14243c12296769	node a4-pace.mjs D15 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.D15.s8.summary.json	1331	cda273b00f57f74f0db24a7115ed1e6a444bdf6a9d7fac8cefe898845432d669	node a4-pace.mjs D15 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.D25.s1,2,3,4.log	757	2aedd3ad8c4b69414d099a01b8758d587cee861c82414b0bd5ebcdf51614564e	node a4-pace.mjs D25 exit-board 1,2,3,4 $M/exit-board.mp4 2> out/runs/exit-board.D25.s1,2,3,4.log
+out/runs/exit-board.D25.s1.frames.jsonl	464507	94caa36456977bc9566145a35ae041f752ac58f2995f4f0bab9ed2a7e445d4ef	node a4-pace.mjs D25 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D25.s1.steps.jsonl	1290264	e14cdb1a123493439413047f9893ae5b4d9672adbd156d4ed674344ce97c9a8d	node a4-pace.mjs D25 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D25.s1.summary.json	1310	a05992124b57a0ee4fbe77a10f11cdf1ca7d8a721d83ebca453bfbbd99a935d0	node a4-pace.mjs D25 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D25.s2.frames.jsonl	464525	39cf3967e759384427746440f1aa08e6e26fc456bedb90155cb2eb0132e6dc5f	node a4-pace.mjs D25 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D25.s2.steps.jsonl	1291578	7378ef586aba6e80d6da49906a80ec2006b2b347c34ecfd6a0b0420ba9e52b44	node a4-pace.mjs D25 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D25.s2.summary.json	1310	5a6196b72d76c6f542e3c57296d61e921238c9f5e612f33e62f3a206b7e045f8	node a4-pace.mjs D25 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D25.s3.frames.jsonl	442981	b9947aea3351ddcaed00debe1664915c52b07a2d6033e21dd6ab67e23b4a0e27	node a4-pace.mjs D25 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D25.s3.steps.jsonl	1048414	f33f6e4e8e4041f773e1c531d249b7b531c7f8f6995a0875fb404ac66f099f60	node a4-pace.mjs D25 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D25.s3.summary.json	1330	ad16f733a9d64e255b205dfa8bbdaa17ae4a7e8195c13a25bf45bce7c59b3e13	node a4-pace.mjs D25 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D25.s4.frames.jsonl	464525	39cf3967e759384427746440f1aa08e6e26fc456bedb90155cb2eb0132e6dc5f	node a4-pace.mjs D25 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D25.s4.steps.jsonl	1291578	7378ef586aba6e80d6da49906a80ec2006b2b347c34ecfd6a0b0420ba9e52b44	node a4-pace.mjs D25 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D25.s4.summary.json	1310	70ca094f215b0e8dabfa8fe571c823d97fc4638f8dd2f5728e359b8759201f98	node a4-pace.mjs D25 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D25.s5,6,7,8.log	758	6c0289e3c6d5ab461dd56de003988e834dba283bcd61afc07533c3af4984960a	node a4-pace.mjs D25 exit-board 5,6,7,8 $M/exit-board.mp4 2> out/runs/exit-board.D25.s5,6,7,8.log
+out/runs/exit-board.D25.s5.frames.jsonl	464531	fef89346438c466cac64242d55c88aa537aac233ed8c515c83c511d7b7e87659	node a4-pace.mjs D25 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D25.s5.steps.jsonl	1291404	17d2aca5f0d72bc61a98ce6275680c377286c18adfa3e5a25f643adc62ddd444	node a4-pace.mjs D25 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D25.s5.summary.json	1310	3debe667138c062ca62f7e73139ff14d8d5227da779a523b1455c8999da6629d	node a4-pace.mjs D25 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D25.s6.frames.jsonl	464429	79adb4e3443b0740ed86203a117332fffe6df3bb9bdfaa1510ba99039096fefb	node a4-pace.mjs D25 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D25.s6.steps.jsonl	1290384	1a5d6e8045cc2e76752824a3f593155adda21b489fb1b8702bfa742db9d1b5ef	node a4-pace.mjs D25 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D25.s6.summary.json	1310	6b70f259b17da66edb1aece9bceb7e5286797e3f1f91a601282734d1dc1ab94a	node a4-pace.mjs D25 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D25.s7.frames.jsonl	464525	39cf3967e759384427746440f1aa08e6e26fc456bedb90155cb2eb0132e6dc5f	node a4-pace.mjs D25 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D25.s7.steps.jsonl	1291578	7378ef586aba6e80d6da49906a80ec2006b2b347c34ecfd6a0b0420ba9e52b44	node a4-pace.mjs D25 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D25.s7.summary.json	1310	4ae7e031e8100dd5c55266962ab721044cb28356288b19d34b9db225fb84cbb0	node a4-pace.mjs D25 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D25.s8.frames.jsonl	425083	8078be0d76274228b52dd6ad554f653c1cc4e34ec1451e5bfcd5f927a0419315	node a4-pace.mjs D25 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.D25.s8.steps.jsonl	890721	51784f8e50001743ce962d931609e591df26c41d631cc4b47f14243c12296769	node a4-pace.mjs D25 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.D25.s8.summary.json	1331	faecb6f3deb4a185c675c3eaecea1918b9484eb9c3089d5e242abcfea85bb5ce	node a4-pace.mjs D25 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s1,2,3,4.log	775	26f2c08a0f547034cd5c1ba5dc0fe8b863cbc43763895cd1337f9c8a65291780	node a4-pace.mjs D25x2 exit-board 1,2,3,4 $M/exit-board.mp4 2> out/runs/exit-board.D25x2.s1,2,3,4.log
+out/runs/exit-board.D25x2.s1.frames.jsonl	238345	b03d260c8079d7a96e1188f27f2e79dd1e2cf6d939afa9251cb6fd3af34b78e7	node a4-pace.mjs D25x2 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s1.steps.jsonl	424578	4c7ed3fdf36264db1ec884d559f9b0aff87a203bf9f91cb60f5140ab627baab5	node a4-pace.mjs D25x2 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s1.summary.json	1329	a798227e9d3b8847785ec3f37eb574bb81e4d37c1adaf2aa7b673903bad17bf9	node a4-pace.mjs D25x2 exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s2.frames.jsonl	230127	e046fff082991cd0cf01163672af6550116d8af2f51697271db3ea34feffce4d	node a4-pace.mjs D25x2 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s2.steps.jsonl	338440	dab786b24563f83e1f570b520adc0777fbc3193143e941ac4b991290b26f4415	node a4-pace.mjs D25x2 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s2.summary.json	1329	d2306b0320d5b4d11026ba0a558eccb9840846cb73a9a7f08efcae8c7c62e9b4	node a4-pace.mjs D25x2 exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s3.frames.jsonl	237938	c922ec5c22264772e66440970993de0aff54069a4c8a82a220b61cdae008ff27	node a4-pace.mjs D25x2 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s3.steps.jsonl	414423	91dc8a5d9ca52f4d58d65404efa18aafb8ee2bc35a02c728b023540d00d371ee	node a4-pace.mjs D25x2 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s3.summary.json	1329	b924f5a35e361aa921b66d90a9e36172167718a9e86f6ad4adfdcd96a8b410ed	node a4-pace.mjs D25x2 exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s4.frames.jsonl	230061	f12c677a8613f5f8ca186a2ed8dc8fbfbb7219cae7b237f49cabd70dc1fa4a7b	node a4-pace.mjs D25x2 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s4.steps.jsonl	338261	ab900767d0f803edf552c6386cf5fca7d405060037946cdaf7a1bca18ae904ec	node a4-pace.mjs D25x2 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s4.summary.json	1329	f8127de849143a9401c9111b9ea410c8458c2d286aa563839a4af2e4fdd33c96	node a4-pace.mjs D25x2 exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s5,6,7,8.log	775	6280299c0350b8981cd8befcbb36cdf176301a6daa31e71f4f5d539ce1091513	node a4-pace.mjs D25x2 exit-board 5,6,7,8 $M/exit-board.mp4 2> out/runs/exit-board.D25x2.s5,6,7,8.log
+out/runs/exit-board.D25x2.s5.frames.jsonl	230085	40a2c4aed71cb7f463c78938ead6f85bf5bc8e635443f56421e3b1826f4b192b	node a4-pace.mjs D25x2 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s5.steps.jsonl	313152	6ceecf4e16a2f5126bf94f2e4e495ee7cd1148d32032514f9982fccb257fc8a3	node a4-pace.mjs D25x2 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s5.summary.json	1329	9fe7ba274473655354f92a35dc5e5be9cbc45076e33cca49a36edc1453cad5ba	node a4-pace.mjs D25x2 exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s6.frames.jsonl	233490	427920002d072a31d79f5fadd21cf8ea80619dd6d17729f605d86b7ddeb9d534	node a4-pace.mjs D25x2 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s6.steps.jsonl	358321	0881403445027acbce6a27c555723da0886a227fb593734e2ad3d39c3674db63	node a4-pace.mjs D25x2 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s6.summary.json	1329	df31f3c591501960c4e36ad17e292b58941d91c6479fd92329c4970f973c3b37	node a4-pace.mjs D25x2 exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s7.frames.jsonl	236238	e9023f6a187faf3939ec6a5d33f88d330a1c61e89266876edec458302dfbacc4	node a4-pace.mjs D25x2 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s7.steps.jsonl	398764	e8639ad6a8b07cfbbbb0710df5c1352e0d0c522ed170eeaedf247637ea2e731f	node a4-pace.mjs D25x2 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s7.summary.json	1329	b6e5817caa687016d63a4b19f65b28fd1bc70429e07437322688364f9d573910	node a4-pace.mjs D25x2 exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s8.frames.jsonl	240584	85d05534f46f0d969c8299a27c2f72e0f5c9461acef564515a26edf22d68f234	node a4-pace.mjs D25x2 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s8.steps.jsonl	439361	a2c1a8695b175ecea4b3b2783b3e85d51e8a241f6634c2f58bfec1a3f9df0eb9	node a4-pace.mjs D25x2 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.D25x2.s8.summary.json	1329	fcf2a2d039f0bab10f3b5297ab0cd59e89aa7e342650101d4cfac81c2c83db84	node a4-pace.mjs D25x2 exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.every.s1.frames.jsonl	934789	25915e093cd99792d6399ea3f506ba16a988794ed22a1167691c1c795c0bca8d	node a4-pace.mjs every exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.every.s1.log	245	8bac072b0b5fab9f239bc330c48d3e8df249cd626abdf36b08378bbfc78f3574	node a4-pace.mjs every exit-board 1 $M/exit-board.mp4 2> out/runs/exit-board.every.s1.log
+out/runs/exit-board.every.s1.steps.jsonl	2527060	7bbc0c0099ee526f5e5c9a95a3da7468d106606fe4482b9e0bbbbb3898378adf	node a4-pace.mjs every exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.every.s1.summary.json	1313	f0baebf031101254e3b0c3aebe24bbef28d509a1442540b2c0cd2a0f52ffbf16	node a4-pace.mjs every exit-board 1 $M/exit-board.mp4
+out/runs/exit-board.every.s2,3,4,5.log	743	129e3bd81395110f86052c3318a8307d9b4513ddedd4ac7624b3097add942441	node a4-pace.mjs every exit-board 2,3,4,5 $M/exit-board.mp4 2> out/runs/exit-board.every.s2,3,4,5.log
+out/runs/exit-board.every.s2.frames.jsonl	934909	0074c47214525b36ca56ca2fcef313f1b602f0da467f90981502fecbb0b9fc64	node a4-pace.mjs every exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.every.s2.steps.jsonl	2526622	9379a458f1783928b8f5b68bcb1f433b6405a5e3b2a5bd18bcf9db34eb536b91	node a4-pace.mjs every exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.every.s2.summary.json	1313	9a2c33ff19598996e872c394a64fbc361e4c48e1b4b425efe33d87e220409b07	node a4-pace.mjs every exit-board 2 $M/exit-board.mp4
+out/runs/exit-board.every.s3.frames.jsonl	934909	0074c47214525b36ca56ca2fcef313f1b602f0da467f90981502fecbb0b9fc64	node a4-pace.mjs every exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.every.s3.steps.jsonl	2526622	9379a458f1783928b8f5b68bcb1f433b6405a5e3b2a5bd18bcf9db34eb536b91	node a4-pace.mjs every exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.every.s3.summary.json	1313	44b521d22f9b7dd43e0abe38446681c14553c77c82edf8371307b8622cd7dac2	node a4-pace.mjs every exit-board 3 $M/exit-board.mp4
+out/runs/exit-board.every.s4.frames.jsonl	934909	0074c47214525b36ca56ca2fcef313f1b602f0da467f90981502fecbb0b9fc64	node a4-pace.mjs every exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.every.s4.steps.jsonl	2526622	9379a458f1783928b8f5b68bcb1f433b6405a5e3b2a5bd18bcf9db34eb536b91	node a4-pace.mjs every exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.every.s4.summary.json	1313	8c64387b93daa270f7121f29650412750e071851cac64f6e1e69591a532f7648	node a4-pace.mjs every exit-board 4 $M/exit-board.mp4
+out/runs/exit-board.every.s5.frames.jsonl	934879	876eccb00129f6e072b2f5bb084e670139efa3b1e1beadf24d8033100f6912b4	node a4-pace.mjs every exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.every.s5.steps.jsonl	2526568	4aa3d556f1a10bca024b6e7b0125ae2d9cd7607bbda1d28c4ca9d2008b6133fb	node a4-pace.mjs every exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.every.s5.summary.json	1313	d27c666f5437a36b273dcb4b128f65d97dfe197ac4fad370c142c2997c42cf81	node a4-pace.mjs every exit-board 5 $M/exit-board.mp4
+out/runs/exit-board.every.s6,7,8.log	577	919a1c9edce5d4e6ade8c7b7d0f11d54ec2f34792794470d180c7d3d3c31c079	node a4-pace.mjs every exit-board 6,7,8 $M/exit-board.mp4 2> out/runs/exit-board.every.s6,7,8.log
+out/runs/exit-board.every.s6.frames.jsonl	934855	619b4a455f32f0168f00ec54ea3da9a87d58089461a5a86147127d66ca71166a	node a4-pace.mjs every exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.every.s6.steps.jsonl	2526976	a2f6d0c62b177cbfb0e14bd851be11e9cb623ef6d5deb6df22e1bd20843bbccf	node a4-pace.mjs every exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.every.s6.summary.json	1313	2561abb3bdd745e3ac8af78427c4bb9911c6406913a2df8314c7f6739a33772c	node a4-pace.mjs every exit-board 6 $M/exit-board.mp4
+out/runs/exit-board.every.s7.frames.jsonl	934909	0074c47214525b36ca56ca2fcef313f1b602f0da467f90981502fecbb0b9fc64	node a4-pace.mjs every exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.every.s7.steps.jsonl	2526622	9379a458f1783928b8f5b68bcb1f433b6405a5e3b2a5bd18bcf9db34eb536b91	node a4-pace.mjs every exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.every.s7.summary.json	1313	fabc26d7bd2c69e56e45721282fec12e780f3e1096783bd1cd8d7058c6a82ae3	node a4-pace.mjs every exit-board 7 $M/exit-board.mp4
+out/runs/exit-board.every.s8.frames.jsonl	934909	0074c47214525b36ca56ca2fcef313f1b602f0da467f90981502fecbb0b9fc64	node a4-pace.mjs every exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.every.s8.steps.jsonl	2526622	9379a458f1783928b8f5b68bcb1f433b6405a5e3b2a5bd18bcf9db34eb536b91	node a4-pace.mjs every exit-board 8 $M/exit-board.mp4
+out/runs/exit-board.every.s8.summary.json	1313	bf8e523240b5b7fdc4545768d1d2cc7cfcc6e6ded326c4a6333e3f92f2583fe2	node a4-pace.mjs every exit-board 8 $M/exit-board.mp4
+out/runs/exit.D15.s1,2.log	1070	d53410e65204fbaeab1d226a1ea8f065a88db8ab689b67cc5185088e9ecb7b6f	node a4-pace.mjs D15 exit 1,2 $M/exit.mp4 2> out/runs/exit.D15.s1,2.log
+out/runs/exit.D15.s1.frames.jsonl	1959339	fdf27a9ab8b0c8e8e763bbdf75a6a60121d845d5b12ffffe391c4144a3bb3d6a	node a4-pace.mjs D15 exit 1 $M/exit.mp4
+out/runs/exit.D15.s1.steps.jsonl	4553715	862b4ed3c6ebdd592e06bd9d0055f369a057438ef3a353086d1ab1a025596b03	node a4-pace.mjs D15 exit 1 $M/exit.mp4
+out/runs/exit.D15.s1.summary.json	1317	405390db4cf3a7d1164ae1b20c47d70724a392a3655607f01357666b0151b773	node a4-pace.mjs D15 exit 1 $M/exit.mp4
+out/runs/exit.D15.s2.frames.jsonl	1960782	871beb8bdefff0eabe12a7476221cac997f49abf2306d669bc8faeea4b16d070	node a4-pace.mjs D15 exit 2 $M/exit.mp4
+out/runs/exit.D15.s2.steps.jsonl	4559013	7b525486e219e1315fb1f9d0074226f7bb770dfd0a96c5d6e2759d5a7d3cf74f	node a4-pace.mjs D15 exit 2 $M/exit.mp4
+out/runs/exit.D15.s2.summary.json	1317	9f15b0601acba04dcea392925853467e25d03ffaa530a60a9d5acc8fbfd991dc	node a4-pace.mjs D15 exit 2 $M/exit.mp4
+out/runs/exit.D15.s3,4.log	1070	cbe20f292bd3c6d53eb9b5704985fa9b366ae62009c388ec415a7a469aa9187a	node a4-pace.mjs D15 exit 3,4 $M/exit.mp4 2> out/runs/exit.D15.s3,4.log
+out/runs/exit.D15.s3.frames.jsonl	1958045	c80da1a137e1f31fb9b7f159b7562339f9d0390ad99f39c833fb61bdb0eae8bb	node a4-pace.mjs D15 exit 3 $M/exit.mp4
+out/runs/exit.D15.s3.steps.jsonl	4553861	8aa25c56658aacf8cb596b156d1f7611b9977724d5bfe6a4c4f7980799469bc5	node a4-pace.mjs D15 exit 3 $M/exit.mp4
+out/runs/exit.D15.s3.summary.json	1317	355a07262b86ffa336f3ccd88e4cecdc9308a7ba7e60cd363959276e196dacc0	node a4-pace.mjs D15 exit 3 $M/exit.mp4
+out/runs/exit.D15.s4.frames.jsonl	1959963	f136c9078b4c07b4b0aab89b8d6418de53660f6601f59880e2dde8af3ec1b6d5	node a4-pace.mjs D15 exit 4 $M/exit.mp4
+out/runs/exit.D15.s4.steps.jsonl	4553389	4b2d7909c4ddbe6db59b38da02957f9567846398bc7c916fd0471d224331db27	node a4-pace.mjs D15 exit 4 $M/exit.mp4
+out/runs/exit.D15.s4.summary.json	1317	7981e3eddcd358391d35ecdb4d3f3c49ad43f796911d72ba1295801f138bd077	node a4-pace.mjs D15 exit 4 $M/exit.mp4
+out/runs/exit.D15.s5,6.log	1070	7260b4817cdb617b42faa3cb0a2daae27ca4a2067cc67e1446294a3e2bd20ef4	node a4-pace.mjs D15 exit 5,6 $M/exit.mp4 2> out/runs/exit.D15.s5,6.log
+out/runs/exit.D15.s5.frames.jsonl	1958324	1f9ec3e35ad58b9f77f98b734efbec2bddbf0ee5231af00fc9bb96818fb0f430	node a4-pace.mjs D15 exit 5 $M/exit.mp4
+out/runs/exit.D15.s5.steps.jsonl	4554517	4a09981634fec2a7aeec24a14c506258c7e9b12766f498e382a0471f899a180b	node a4-pace.mjs D15 exit 5 $M/exit.mp4
+out/runs/exit.D15.s5.summary.json	1317	44ba554d167a940893446499ff7bc430a3fbed33cae6011a90c7ef7836b28bfd	node a4-pace.mjs D15 exit 5 $M/exit.mp4
+out/runs/exit.D15.s6.frames.jsonl	1958496	e8f2f2bc40749637a1974d5a0840b2db8a32eefab38393132ef7034b9e60a980	node a4-pace.mjs D15 exit 6 $M/exit.mp4
+out/runs/exit.D15.s6.steps.jsonl	4554429	ab58e8c708513d62b66a6f38a2c89036eb7403320f89d096256f70e750d629e1	node a4-pace.mjs D15 exit 6 $M/exit.mp4
+out/runs/exit.D15.s6.summary.json	1317	200aa2992dd30d1b2e34713a53c6de7d5907c371505689bb7106f8b2d839fd15	node a4-pace.mjs D15 exit 6 $M/exit.mp4
+out/runs/exit.D15.s7,8.log	1070	cfe380e2226bd561f645349fe5a2c9409c99e47a4dca3ed5cfc7df9e44b8fd42	node a4-pace.mjs D15 exit 7,8 $M/exit.mp4 2> out/runs/exit.D15.s7,8.log
+out/runs/exit.D15.s7.frames.jsonl	1956405	7bd6b2f9a0d02cf64867f93e353db3627f8a49706c1b5242bf51cc3d60d6a75a	node a4-pace.mjs D15 exit 7 $M/exit.mp4
+out/runs/exit.D15.s7.steps.jsonl	4540591	0c02414bc5aaeab92f37acb46b032b2d6aa033cc3bbe67684aa030103626cd4e	node a4-pace.mjs D15 exit 7 $M/exit.mp4
+out/runs/exit.D15.s7.summary.json	1317	df4c035bca49d5658d7cde667393a875daa21d99b66759db92c194645c35bb17	node a4-pace.mjs D15 exit 7 $M/exit.mp4
+out/runs/exit.D15.s8.frames.jsonl	1958296	cdeab9ebc0739d354de8c6b8e2c0fd21e18adcbc15caf1fa9c99dbe7d833100b	node a4-pace.mjs D15 exit 8 $M/exit.mp4
+out/runs/exit.D15.s8.steps.jsonl	4554047	c03668eaed75a44b25dd5acd2a0584d1d41872f3dae9a38f2aa6d7102c51a6e9	node a4-pace.mjs D15 exit 8 $M/exit.mp4
+out/runs/exit.D15.s8.summary.json	1317	b00978e403eecfaa253ad4d58d372094b8d383a5b5423ba9cb84daf6bd036252	node a4-pace.mjs D15 exit 8 $M/exit.mp4
+out/runs/exit.D25.s1,2.log	1070	eb77fe679d2046ab07a3ecfa9b15e20282f86d71e9fd7bb0117b199facd3c0da	node a4-pace.mjs D25 exit 1,2 $M/exit.mp4 2> out/runs/exit.D25.s1,2.log
+out/runs/exit.D25.s1.frames.jsonl	1959339	fdf27a9ab8b0c8e8e763bbdf75a6a60121d845d5b12ffffe391c4144a3bb3d6a	node a4-pace.mjs D25 exit 1 $M/exit.mp4
+out/runs/exit.D25.s1.steps.jsonl	4553715	862b4ed3c6ebdd592e06bd9d0055f369a057438ef3a353086d1ab1a025596b03	node a4-pace.mjs D25 exit 1 $M/exit.mp4
+out/runs/exit.D25.s1.summary.json	1317	e58b36a304b023b8ff0e2626a1ce27b4cd7065306d6b2c355f70ca764c162397	node a4-pace.mjs D25 exit 1 $M/exit.mp4
+out/runs/exit.D25.s2.frames.jsonl	1960782	871beb8bdefff0eabe12a7476221cac997f49abf2306d669bc8faeea4b16d070	node a4-pace.mjs D25 exit 2 $M/exit.mp4
+out/runs/exit.D25.s2.steps.jsonl	4559013	7b525486e219e1315fb1f9d0074226f7bb770dfd0a96c5d6e2759d5a7d3cf74f	node a4-pace.mjs D25 exit 2 $M/exit.mp4
+out/runs/exit.D25.s2.summary.json	1317	304215b1dd81dadfe0d48a8c020125df179c1c3d31335cbb7fedeff9aa3ab30d	node a4-pace.mjs D25 exit 2 $M/exit.mp4
+out/runs/exit.D25.s3,4.log	1070	b5b6101db94862d17eb69ae06fa18519e779ad9768cc68864af4155848ee8816	node a4-pace.mjs D25 exit 3,4 $M/exit.mp4 2> out/runs/exit.D25.s3,4.log
+out/runs/exit.D25.s3.frames.jsonl	1958045	c80da1a137e1f31fb9b7f159b7562339f9d0390ad99f39c833fb61bdb0eae8bb	node a4-pace.mjs D25 exit 3 $M/exit.mp4
+out/runs/exit.D25.s3.steps.jsonl	4553861	8aa25c56658aacf8cb596b156d1f7611b9977724d5bfe6a4c4f7980799469bc5	node a4-pace.mjs D25 exit 3 $M/exit.mp4
+out/runs/exit.D25.s3.summary.json	1317	d29f445a3f7ca2481ba6d766a8c37b93233be5f988733a1362a64ef833d333c0	node a4-pace.mjs D25 exit 3 $M/exit.mp4
+out/runs/exit.D25.s4.frames.jsonl	1959963	f136c9078b4c07b4b0aab89b8d6418de53660f6601f59880e2dde8af3ec1b6d5	node a4-pace.mjs D25 exit 4 $M/exit.mp4
+out/runs/exit.D25.s4.steps.jsonl	4553389	4b2d7909c4ddbe6db59b38da02957f9567846398bc7c916fd0471d224331db27	node a4-pace.mjs D25 exit 4 $M/exit.mp4
+out/runs/exit.D25.s4.summary.json	1317	a3d6bb9feec8778d3465a6b057bc265218bdec42b7bdabf0d8bc9758638bf658	node a4-pace.mjs D25 exit 4 $M/exit.mp4
+out/runs/exit.D25.s5,6.log	1070	99a24ccf89e585f3fa4213a55d0ab945674dae6d2a9be009204149ee79301ef5	node a4-pace.mjs D25 exit 5,6 $M/exit.mp4 2> out/runs/exit.D25.s5,6.log
+out/runs/exit.D25.s5.frames.jsonl	1958324	1f9ec3e35ad58b9f77f98b734efbec2bddbf0ee5231af00fc9bb96818fb0f430	node a4-pace.mjs D25 exit 5 $M/exit.mp4
+out/runs/exit.D25.s5.steps.jsonl	4554517	4a09981634fec2a7aeec24a14c506258c7e9b12766f498e382a0471f899a180b	node a4-pace.mjs D25 exit 5 $M/exit.mp4
+out/runs/exit.D25.s5.summary.json	1317	bf9836fff5dc193a913279134842a58f3bc9f0793370561541cd6546fe129462	node a4-pace.mjs D25 exit 5 $M/exit.mp4
+out/runs/exit.D25.s6.frames.jsonl	1958496	e8f2f2bc40749637a1974d5a0840b2db8a32eefab38393132ef7034b9e60a980	node a4-pace.mjs D25 exit 6 $M/exit.mp4
+out/runs/exit.D25.s6.steps.jsonl	4554429	ab58e8c708513d62b66a6f38a2c89036eb7403320f89d096256f70e750d629e1	node a4-pace.mjs D25 exit 6 $M/exit.mp4
+out/runs/exit.D25.s6.summary.json	1317	32a3934d15354434e51ace4d4d1badc02b449feab5cf931e9bff2e8da1fbe605	node a4-pace.mjs D25 exit 6 $M/exit.mp4
+out/runs/exit.D25.s7,8.log	1070	bce40307466d8037b041802c0c49fcc6254a23bd13c3b759b35c53d709368bac	node a4-pace.mjs D25 exit 7,8 $M/exit.mp4 2> out/runs/exit.D25.s7,8.log
+out/runs/exit.D25.s7.frames.jsonl	1956405	7bd6b2f9a0d02cf64867f93e353db3627f8a49706c1b5242bf51cc3d60d6a75a	node a4-pace.mjs D25 exit 7 $M/exit.mp4
+out/runs/exit.D25.s7.steps.jsonl	4540591	0c02414bc5aaeab92f37acb46b032b2d6aa033cc3bbe67684aa030103626cd4e	node a4-pace.mjs D25 exit 7 $M/exit.mp4
+out/runs/exit.D25.s7.summary.json	1317	42b60bdbdeba540fe7ba873303b689a2c2bcadd067d11e0d0a2b28fb58107d6f	node a4-pace.mjs D25 exit 7 $M/exit.mp4
+out/runs/exit.D25.s8.frames.jsonl	1958296	cdeab9ebc0739d354de8c6b8e2c0fd21e18adcbc15caf1fa9c99dbe7d833100b	node a4-pace.mjs D25 exit 8 $M/exit.mp4
+out/runs/exit.D25.s8.steps.jsonl	4554047	c03668eaed75a44b25dd5acd2a0584d1d41872f3dae9a38f2aa6d7102c51a6e9	node a4-pace.mjs D25 exit 8 $M/exit.mp4
+out/runs/exit.D25.s8.summary.json	1317	7c98b4e115477db8599324e8011273c288f37d3af53733324323723cea7cb762	node a4-pace.mjs D25 exit 8 $M/exit.mp4
+out/runs/exit.D25x2.s1,2.log	1070	84990f2e6693d8abd4df9854a4161d02a610ee1c2647cdda96e3c0c77eff2c38	node a4-pace.mjs D25x2 exit 1,2 $M/exit.mp4 2> out/runs/exit.D25x2.s1,2.log
+out/runs/exit.D25x2.s1.frames.jsonl	1020808	0bd9865bff51b8063da5deb0806018058c8b36fdc90e029a47f8da72e2a01b56	node a4-pace.mjs D25x2 exit 1 $M/exit.mp4
+out/runs/exit.D25x2.s1.steps.jsonl	1595069	40f49aa86b47cbed8fb10e653b3b2f0f20220e653f34ece613aa8e3e6cc5374d	node a4-pace.mjs D25x2 exit 1 $M/exit.mp4
+out/runs/exit.D25x2.s1.summary.json	1322	006b636e7716b8eb3db0392f43ae8abb6eba3728536014bec65abb2321284f8f	node a4-pace.mjs D25x2 exit 1 $M/exit.mp4
+out/runs/exit.D25x2.s2.frames.jsonl	968920	b74fa0b3ddbc5b5f58f58d94c0ff6f0e8b75baee6c5ef8330d5a979ecd24c4b5	node a4-pace.mjs D25x2 exit 2 $M/exit.mp4
+out/runs/exit.D25x2.s2.steps.jsonl	1189813	3317073681378009e62d403f909ad19b3fbea28905453223392ac85da7919a94	node a4-pace.mjs D25x2 exit 2 $M/exit.mp4
+out/runs/exit.D25x2.s2.summary.json	1322	2f43b4f824c6d1da38e5f3499d300be1cba11200925431b616c62c1321fe2249	node a4-pace.mjs D25x2 exit 2 $M/exit.mp4
+out/runs/exit.D25x2.s3,4.log	1070	19723ce341358d8d6f2dd408e1a9e614d197ecfd569e289a4aae1dc6108cf14d	node a4-pace.mjs D25x2 exit 3,4 $M/exit.mp4 2> out/runs/exit.D25x2.s3,4.log
+out/runs/exit.D25x2.s3.frames.jsonl	1022149	47eccb00c38e306688a07a156469acbb75bc080bf086a4e77431fc7f45ece2a4	node a4-pace.mjs D25x2 exit 3 $M/exit.mp4
+out/runs/exit.D25x2.s3.steps.jsonl	1572190	a25bcc33dd26927ea64658caa98336f25a49a30a543976c839831213e61992a1	node a4-pace.mjs D25x2 exit 3 $M/exit.mp4
+out/runs/exit.D25x2.s3.summary.json	1322	139f407d9fc7c4830ffc1cf745576db6e7558af03469f777c5437135d3f819f1	node a4-pace.mjs D25x2 exit 3 $M/exit.mp4
+out/runs/exit.D25x2.s4.frames.jsonl	1031152	8a7ab538da36b5eff14119109409a6025a666d8b20c3092aa96f3c3b336aba05	node a4-pace.mjs D25x2 exit 4 $M/exit.mp4
+out/runs/exit.D25x2.s4.steps.jsonl	1644588	c224d079cfd279795e71b84e54660416f18b85fd6ea6a3b9d625e12397f0b1e1	node a4-pace.mjs D25x2 exit 4 $M/exit.mp4
+out/runs/exit.D25x2.s4.summary.json	1322	9998cd71003d5751504cb0637ad658079fe29bb6dd6a3398eed4119a03fbc19e	node a4-pace.mjs D25x2 exit 4 $M/exit.mp4
+out/runs/exit.D25x2.s5,6.log	1070	bf3bca42f6b25607388a5ce8008207a1c47cddcf13e0ca8da926a711987af266	node a4-pace.mjs D25x2 exit 5,6 $M/exit.mp4 2> out/runs/exit.D25x2.s5,6.log
+out/runs/exit.D25x2.s5.frames.jsonl	1016301	d739a549bf09f7da8cfb9fe42dfd95c54eec9c50250ae05b0b828c3098de7232	node a4-pace.mjs D25x2 exit 5 $M/exit.mp4
+out/runs/exit.D25x2.s5.steps.jsonl	1509014	620e7451c739760754b030e311911e0ddd3959e290463349c2869b3f36b9285f	node a4-pace.mjs D25x2 exit 5 $M/exit.mp4
+out/runs/exit.D25x2.s5.summary.json	1322	5bab7f49eb190e812070b0d5d232d6d7b8c90878c6fdfef4c6ac3d0a112fa0fb	node a4-pace.mjs D25x2 exit 5 $M/exit.mp4
+out/runs/exit.D25x2.s6.frames.jsonl	1008624	daed64709da9367a9ae602363966d835420c4ff61c6ae90cc33e98fc3c2aa5c6	node a4-pace.mjs D25x2 exit 6 $M/exit.mp4
+out/runs/exit.D25x2.s6.steps.jsonl	1456623	76bbccba66445f2aa908ac42af546745743f3f3b148d67a029437a7fec134e7b	node a4-pace.mjs D25x2 exit 6 $M/exit.mp4
+out/runs/exit.D25x2.s6.summary.json	1322	194e9c9c3223ceee857be769fdda09788a31d3b21e6ee4e51c0b1cffda814215	node a4-pace.mjs D25x2 exit 6 $M/exit.mp4
+out/runs/exit.D25x2.s7,8.log	1070	f60659a2c5e7f92f7a94991af7f9da50ed9a2ba5d86c651ae82fb04198c0a85d	node a4-pace.mjs D25x2 exit 7,8 $M/exit.mp4 2> out/runs/exit.D25x2.s7,8.log
+out/runs/exit.D25x2.s7.frames.jsonl	978207	bee8b9dee33d9877d244d80729a750a01ca4fb41461789f7cf8fe6e6fa7d20ab	node a4-pace.mjs D25x2 exit 7 $M/exit.mp4
+out/runs/exit.D25x2.s7.steps.jsonl	1293465	5b1e6759177eb6851970df785f8b4629c2d4da3eb512f72d0b7fae4503c00080	node a4-pace.mjs D25x2 exit 7 $M/exit.mp4
+out/runs/exit.D25x2.s7.summary.json	1322	b625c3ee82633b444c57cab347eadcff8c7c8800ce4be98b4e34762ee2d7b544	node a4-pace.mjs D25x2 exit 7 $M/exit.mp4
+out/runs/exit.D25x2.s8.frames.jsonl	978094	f8b47fbeacc893cda05677ff6c8ff27b4f523b16932f24b6d04417f848af2082	node a4-pace.mjs D25x2 exit 8 $M/exit.mp4
+out/runs/exit.D25x2.s8.steps.jsonl	1325090	08018dc1131896ab9a90ba68bd99dff4104d9b85407e4295ed6dc389eb604e7f	node a4-pace.mjs D25x2 exit 8 $M/exit.mp4
+out/runs/exit.D25x2.s8.summary.json	1322	72bb4648f1b422d31095e1829f921ae540c52cd5eb55fa350e2447ccc6c01824	node a4-pace.mjs D25x2 exit 8 $M/exit.mp4
+out/runs/exit.every.s1.frames.jsonl	4034413	f295ef6ae825706ea3914c70193c19e96b1f8a04b1e017d26ab07e911e86b765	node a4-pace.mjs every exit 1 $M/exit.mp4
+out/runs/exit.every.s1.log	901	1d65daa55bb0043331092099b12fd6e6833003960fbaaabcf1eb8c1ac6bc1e87	node a4-pace.mjs every exit 1 $M/exit.mp4 2> out/runs/exit.every.s1.log
+out/runs/exit.every.s1.steps.jsonl	9447508	e629bffd0dc491ed22a4b831c3911ef35ff7951e993d1a0ee7d1de0b1b98e0d6	node a4-pace.mjs every exit 1 $M/exit.mp4
+out/runs/exit.every.s1.summary.json	1326	bdb1bc593442994c7c624aee9e71c7b75613c6fcc80e9c22dfee8fc0c0ec6a99	node a4-pace.mjs every exit 1 $M/exit.mp4
+out/runs/exit.every.s2,3.log	1079	6a8de022e4a987484465bbf23623d4bc1ad1802776be73130bb78d0dd1c93b4b	node a4-pace.mjs every exit 2,3 $M/exit.mp4 2> out/runs/exit.every.s2,3.log
+out/runs/exit.every.s2.frames.jsonl	4033649	98e0c5956d6e770d8105f8de86361407d58554614f74712e193968aa8abcaa18	node a4-pace.mjs every exit 2 $M/exit.mp4
+out/runs/exit.every.s2.steps.jsonl	9439958	029edd60064f4c8e19ee8361aa2989b2bde399a5b6f82f048592add14cd67d5c	node a4-pace.mjs every exit 2 $M/exit.mp4
+out/runs/exit.every.s2.summary.json	1327	7c5bd0124baabcb19cf68c1254698b9affa23f903ab3fec896f557d99dbb3506	node a4-pace.mjs every exit 2 $M/exit.mp4
+out/runs/exit.every.s3.frames.jsonl	4031393	9d5761aff1b2f6cff2427c8e7da4b91c507b3f2fa09db00848976ac5311d6d65	node a4-pace.mjs every exit 3 $M/exit.mp4
+out/runs/exit.every.s3.steps.jsonl	9466210	0e39ad577598edadaf4aa918349a1426ed87fadfaab89bebbc0c673a8d6678cc	node a4-pace.mjs every exit 3 $M/exit.mp4
+out/runs/exit.every.s3.summary.json	1326	f51e5a2a4efb414cd6ee901b343121b0f06c32dc35057b1df5cdb52d0eae2d21	node a4-pace.mjs every exit 3 $M/exit.mp4
+out/runs/exit.every.s4,5.log	1080	4849d494bc9c7726881c06164db4d7f5f62ba6b63417e5d4cd709bfb5e4f492c	node a4-pace.mjs every exit 4,5 $M/exit.mp4 2> out/runs/exit.every.s4,5.log
+out/runs/exit.every.s4.frames.jsonl	4033489	71d53b1e0332dbbe9089fe01a559a4b7d53573ff41ef5acfec9ada0843d22fe8	node a4-pace.mjs every exit 4 $M/exit.mp4
+out/runs/exit.every.s4.steps.jsonl	9447010	3218650c7bd325646cd4ececcf7742178279f9aec3e897f024a47d263f3b82c1	node a4-pace.mjs every exit 4 $M/exit.mp4
+out/runs/exit.every.s4.summary.json	1327	8843898cb7348cf80ec1f735cbb8cba392aef166b12373067a861e1c5a569d04	node a4-pace.mjs every exit 4 $M/exit.mp4
+out/runs/exit.every.s5.frames.jsonl	4033065	eb2ce2cc441c640b164446010355ffdb2898d88006ece3c1fa2cce5b81ca284f	node a4-pace.mjs every exit 5 $M/exit.mp4
+out/runs/exit.every.s5.steps.jsonl	9438394	b0289e1cbe8e12c520cdbf2a6244b1a6873305f1d39d205e24b3d05e22bbd725	node a4-pace.mjs every exit 5 $M/exit.mp4
+out/runs/exit.every.s5.summary.json	1327	c400a26e8fbfb51f25bb693ac4180ef4cc652068ebad8060f7755c8c6130405d	node a4-pace.mjs every exit 5 $M/exit.mp4
+out/runs/exit.every.s6,7.log	1080	197e3b0b78a04a1b1e9c30613dd10f03a898a29d4a04c873bfa300913641999c	node a4-pace.mjs every exit 6,7 $M/exit.mp4 2> out/runs/exit.every.s6,7.log
+out/runs/exit.every.s6.frames.jsonl	4030617	a4775fccad11b6d0308af5061c4d3c365029d3124c440220b0ccf2e728027d5a	node a4-pace.mjs every exit 6 $M/exit.mp4
+out/runs/exit.every.s6.steps.jsonl	9461218	84c562176a4106b71ef79b3e646d837a407356ff24ea1bb46d67113362d1af32	node a4-pace.mjs every exit 6 $M/exit.mp4
+out/runs/exit.every.s6.summary.json	1327	f656235cc7944b1e432e4df34f2eb4fa6161ba89a078b917bf78239a9c25a7d3	node a4-pace.mjs every exit 6 $M/exit.mp4
+out/runs/exit.every.s7.frames.jsonl	4031543	c3c826c21318e0a0e8aa27a1ab9327a47feaf47809c30b9b954a29fdd0ed84dd	node a4-pace.mjs every exit 7 $M/exit.mp4
+out/runs/exit.every.s7.steps.jsonl	9442580	b3bb7b23d08dc724271bbd68e7a7d88aefaf58688e83552dcb64798a5ac9874e	node a4-pace.mjs every exit 7 $M/exit.mp4
+out/runs/exit.every.s7.summary.json	1327	0a37527281f38832e6a044c73b2a6a8f9c0409a5ed13520838ffc1b51a11eb4c	node a4-pace.mjs every exit 7 $M/exit.mp4
+out/runs/exit.every.s8.frames.jsonl	4032503	b7a36a1b98ceaaa04b1d1cf8fd8599f03a24cf1bb4605c0614944561c5e5964d	node a4-pace.mjs every exit 8 $M/exit.mp4
+out/runs/exit.every.s8.log	902	ecf4b6c91bc216bd122d4d2ca6a60823900646997e495d9e5a919b82bbdab20f	node a4-pace.mjs every exit 8 $M/exit.mp4 2> out/runs/exit.every.s8.log
+out/runs/exit.every.s8.steps.jsonl	9452086	8bf69d35db51fb1f30b7eed654af31ae69cefd39956fa53ef7c7dcec14bbf5ee	node a4-pace.mjs every exit 8 $M/exit.mp4
+out/runs/exit.every.s8.summary.json	1327	ca5bbfdd64daf2f7fec5f17fd5893610f0b5e75f5115bb3b8f3296be3e38a360	node a4-pace.mjs every exit 8 $M/exit.mp4
+out/runs/pinball-bench.D15.s1,2,3,4.log	721	956818cdc230207b8ecc8d8a26f5a07fe4af281db983bc634a321039f1e3b86f	node a4-pace.mjs D15 pinball-bench 1,2,3,4 $V/pinball-bench.mp4 2> out/runs/pinball-bench.D15.s1,2,3,4.log
+out/runs/pinball-bench.D15.s1.frames.jsonl	408314	a60dc58076f5ed4f6fafefe333760d2fd423b3ab4411c9c4484a73c0c1f1254e	node a4-pace.mjs D15 pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s1.steps.jsonl	564857	124a896d8310e06b05da36ca26cea4cbbbabed0c5d3d2125e787133a6e9e29ca	node a4-pace.mjs D15 pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s1.summary.json	1323	1ee258ded2b720c67a4ebf9d019dd77b90ac3e80b0ddaf6b30af7f51d177cb42	node a4-pace.mjs D15 pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s2.frames.jsonl	407321	a864b5414ac525c3657abdb9ef355c2ea317a84b22b0e68eb6bc4f1854d882c1	node a4-pace.mjs D15 pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s2.steps.jsonl	555670	45bc323bd115ab25a8c582aa858b5b26181020ff75bb2929286406dfae4c2e85	node a4-pace.mjs D15 pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s2.summary.json	1323	73f5a22c81d64058e905ca72577d1a9ddb950784760f4af9a37182cba94e9eb0	node a4-pace.mjs D15 pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s3.frames.jsonl	424863	8566014f74d4b840c12c0d5640f3ca633af8dc3de883964c420b0f514bffe449	node a4-pace.mjs D15 pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s3.steps.jsonl	642049	742c285a3a48fa8fafcf215f31c4142244a4adf1220da98be119ab326f706f66	node a4-pace.mjs D15 pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s3.summary.json	1325	31eb9dfd8d8bf961f0c342a662415fc433896bcf926ac54c2406863455e43a65	node a4-pace.mjs D15 pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s4.frames.jsonl	407417	440b6634a85b0482ecb27d382bd6a170afc2ce62e7e574984e59112a6e2915f4	node a4-pace.mjs D15 pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s4.steps.jsonl	556414	80dda1f388e546851a8f0e136e97d7682d27976b07852102d0e4d1f4951ebbc4	node a4-pace.mjs D15 pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s4.summary.json	1323	42f7bc819570182084411c87b0366b8a1f9badb5585114c82b59e4a41b979673	node a4-pace.mjs D15 pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s5,6,7,8.log	722	f46fe2c451a2411bbb553f6065c6b7f3c2dc469da0cd4152cf5d459ac5f8aa83	node a4-pace.mjs D15 pinball-bench 5,6,7,8 $V/pinball-bench.mp4 2> out/runs/pinball-bench.D15.s5,6,7,8.log
+out/runs/pinball-bench.D15.s5.frames.jsonl	424677	d148971f6ab9b6002c04eaa79a33fac79d40e307b6d305bbc3bd7cd217765f40	node a4-pace.mjs D15 pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s5.steps.jsonl	642529	8da78ccc4795ddeaad8eb357b1cdff28c986ae49538ef8c60cfeb44e4ab7e20a	node a4-pace.mjs D15 pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s5.summary.json	1325	375389d1f49997d48be89ac4b80c154b8aa706e66cfaf864ad8a5584c9e09c3c	node a4-pace.mjs D15 pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s6.frames.jsonl	407749	75006fb3d0909e645b9bde28d168cadb6b4399179aea6ba7541b9c521c36ad40	node a4-pace.mjs D15 pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s6.steps.jsonl	560074	ea51abf63e7e50c57886993ec97b6279b5e6cdcc59d9fecd7e5c611f8c587cd3	node a4-pace.mjs D15 pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s6.summary.json	1323	ece40a8beffc8259783d17cf99c5897b2a9c2720e796d32dd24ed9dc8ea42955	node a4-pace.mjs D15 pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s7.frames.jsonl	413116	32976a1d0b072427628cda0d497fb3846b4e2d16868f45732cde3bbe3b4182a1	node a4-pace.mjs D15 pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s7.steps.jsonl	587144	c2c5632dcb298e39a0dd9e4f33ef088b447569f6eaf67548356d566e623b0616	node a4-pace.mjs D15 pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s7.summary.json	1323	269b4d37357da8cd79af4146e2842a1481e65694b7b608d19ec9cb53cb1e2235	node a4-pace.mjs D15 pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s8.frames.jsonl	424857	2dd77c384a9e81baac93f80d0297ae34a1e13c361281199336f80e54f1a3bf95	node a4-pace.mjs D15 pinball-bench 8 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s8.steps.jsonl	642091	32b3d5c8ea4e6b00f4559f5ca4817dbe66cffcc49fa743215244b5c01f06bff8	node a4-pace.mjs D15 pinball-bench 8 $V/pinball-bench.mp4
+out/runs/pinball-bench.D15.s8.summary.json	1325	2abc7dfe6ed6f6299daf42d382f75edca63cd1be4b4d8e96ba5b558c0374d9c7	node a4-pace.mjs D15 pinball-bench 8 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s1,2,3,4.log	712	6dc7e5a9abb644d54b9504f0c191c29a890551504573d925d837530cc63370af	node a4-pace.mjs D25 pinball-bench 1,2,3,4 $V/pinball-bench.mp4 2> out/runs/pinball-bench.D25.s1,2,3,4.log
+out/runs/pinball-bench.D25.s1.frames.jsonl	236340	c7a953a979210f2d08f139d8b9328e9bdb4fb5933b7fa7e2bc218956abf17284	node a4-pace.mjs D25 pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s1.steps.jsonl	245119	5e2b7e8e85e582c0d23c50c90167a8bfcb6f83af245bfefcacb2d27d86c1bbec	node a4-pace.mjs D25 pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s1.summary.json	1321	70ef7f78778c78a3d0f17aff925596f900c4a1a972002bd9532c91096c0f46d2	node a4-pace.mjs D25 pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s2.frames.jsonl	239160	5e5f1e567b08f3f94dbf695e02146692257881f85dc7f607c413b64b9e9c9167	node a4-pace.mjs D25 pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s2.steps.jsonl	301891	952543ca05e7453431451f5f2da07bf4b2c6068f9e57b9db137fca20e3533376	node a4-pace.mjs D25 pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s2.summary.json	1321	a2445cbcb384e6aafb94ea65dacd022513837369e14111db6e8b3a1e6b66b4e5	node a4-pace.mjs D25 pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s3.frames.jsonl	239276	eb5c550999a26cc002c13fb555ed1cad84ad6411a7b04a51c30e45229e29fe3a	node a4-pace.mjs D25 pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s3.steps.jsonl	301759	e1b5d24915a31fdd817e147c9c6a6cc6aaa6cdd9a00b4bbc0b6a017bb8d1e808	node a4-pace.mjs D25 pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s3.summary.json	1321	62c7c3b0014d5bdfb98dbe9c70d09450e9b528989dc085e35e92d8a954feb955	node a4-pace.mjs D25 pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s4.frames.jsonl	238064	11f708fa14630dbef65accee57d147db5377bef5ddc4b321201659df49ffd1b9	node a4-pace.mjs D25 pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s4.steps.jsonl	278396	207016d368a78c70e2c9423112d17eee4b652f99f01ab55c62793960f112dbf8	node a4-pace.mjs D25 pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s4.summary.json	1321	9c809d79229ce3bc78cdc05a2f38ed321f2b629c3b922d96347014de175b1fd5	node a4-pace.mjs D25 pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s5,6,7,8.log	712	537494f8ccb41740f47858412bef83830088b748b920d5aa065d570a04d865c7	node a4-pace.mjs D25 pinball-bench 5,6,7,8 $V/pinball-bench.mp4 2> out/runs/pinball-bench.D25.s5,6,7,8.log
+out/runs/pinball-bench.D25.s5.frames.jsonl	234985	5d2ca8e72198fe03a82c74a08da2c2e4d493f758616a027e7775ba9ffe26c25f	node a4-pace.mjs D25 pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s5.steps.jsonl	234744	12285058685ad6f8e13d7b333d7f25fbfea8a42b2ecf03ab46985f37e909ec91	node a4-pace.mjs D25 pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s5.summary.json	1321	b3299e4005155ad7d72444f48909cf706c9078ba025a355db384cae1f5ef8ce4	node a4-pace.mjs D25 pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s6.frames.jsonl	235544	eaa4fcfc97675d1c7cd1225a3cde70e70eaa4c52387440f09ea3e59f8a8958dd	node a4-pace.mjs D25 pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s6.steps.jsonl	242740	72225f10a00c8aff33cbae9d3474e5bcdf9900c45ee0899a57817a4c7ed2bb72	node a4-pace.mjs D25 pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s6.summary.json	1321	d924ac12589d18bbef803fb2353bd06247f8f850b0e16426d73671f3d43b921b	node a4-pace.mjs D25 pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s7.frames.jsonl	238939	c25d0ef8f4f3590158e4249a4aa890b8ff3154001695d36d03bf826f2c20b615	node a4-pace.mjs D25 pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s7.steps.jsonl	302437	06716bd6993c023a9e3d551cbbaac5c803f73a765813ac91cd2e45648b9783fa	node a4-pace.mjs D25 pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s7.summary.json	1321	a5370190a21f5bcf93ac8cb580fe45a708d85ab63cbf87654785d45c63ad0163	node a4-pace.mjs D25 pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s8.frames.jsonl	237724	7ecb5580592dc4267ed723baeeae51ea38aadf38ded025c95d58bb64efae2ab5	node a4-pace.mjs D25 pinball-bench 8 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s8.steps.jsonl	274249	588a4ce6588ccc4d47b119575007d4ed2876b0447019b8f051f48e8dcbac640c	node a4-pace.mjs D25 pinball-bench 8 $V/pinball-bench.mp4
+out/runs/pinball-bench.D25.s8.summary.json	1321	55d5d982ba0663270b951f0f71d870470cf0f98d17137d00e3c3807b23e77044	node a4-pace.mjs D25 pinball-bench 8 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s1,2,3,4.log	724	293055eaa4bd870f65ae2325ecb61aaa2da20f9f6df766268090250a217ccf44	node a4-pace.mjs every pinball-bench 1,2,3,4 $V/pinball-bench.mp4 2> out/runs/pinball-bench.every.s1,2,3,4.log
+out/runs/pinball-bench.every.s1.frames.jsonl	590303	d15b4b419eaf601f805930fb46af777362e836f8a6ee15544fcdb5652e33c699	node a4-pace.mjs every pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s1.steps.jsonl	740236	dd605e827172e30faea140753a6f3a0a34951ee7ec40a9add1fb0bb0f8f3dfb9	node a4-pace.mjs every pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s1.summary.json	1329	8913df857dd6ef672a216e24ef6f8aad3ce86cae84be73a03154a2a5f379507e	node a4-pace.mjs every pinball-bench 1 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s2.frames.jsonl	586749	76baef4f936d7cbaff088acfd5020e299e31bf24191ecbb54fa842fc234e8da9	node a4-pace.mjs every pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s2.steps.jsonl	760544	89b74691e979f4ce7ef985a92820125dbeb80684c7f03cf871f9bf86bc69b43a	node a4-pace.mjs every pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s2.summary.json	1329	20cce8ba2ca600fa7ec33cb3d9565ff8e4af50e1a436055f75fe78550164b10f	node a4-pace.mjs every pinball-bench 2 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s3.frames.jsonl	585640	fa66c5b2bcf9efa21a8630261bf59403d9113d0167748db01949e7f81b82f5c4	node a4-pace.mjs every pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s3.steps.jsonl	754832	30151daa15fea624c230d759456a0bb22ac73ec5b1d0a2294f5a79bdebd9717e	node a4-pace.mjs every pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s3.summary.json	1329	e0d5bd484e46bbf76a03f9cbb020d77d178b596bb98fc6dd8607d586f451ea1a	node a4-pace.mjs every pinball-bench 3 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s4.frames.jsonl	584761	a42bf5fd746452d4d908e1c26f8d23219e5570d6a88604a2960353872b084630	node a4-pace.mjs every pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s4.steps.jsonl	761228	3804ac4319fdb3e42c90c5e1d017f9320f0ee38c2271759daf181fbe41121ab6	node a4-pace.mjs every pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s4.summary.json	1329	91ecba3e59c371b8faf81ed718cb278bb88e602011001dbeff4ccaac5789f83c	node a4-pace.mjs every pinball-bench 4 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s5,6,7,8.log	724	12eb646e6d12e2941bae55a82d235a7d0129dd234114d53303775dc4074d512f	node a4-pace.mjs every pinball-bench 5,6,7,8 $V/pinball-bench.mp4 2> out/runs/pinball-bench.every.s5,6,7,8.log
+out/runs/pinball-bench.every.s5.frames.jsonl	586551	edd87637cce9225ff81d4bd37b2a06d7db536b05c7a5ae36ff6200872523f473	node a4-pace.mjs every pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s5.steps.jsonl	738152	4731ff012363c31346a8ce55371060e781e2f853779c82157af06f76e9a7360f	node a4-pace.mjs every pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s5.summary.json	1329	98051d962149bd62b911112f0d65cbc3c2be8b2ec38ad4ded29c7be163262293	node a4-pace.mjs every pinball-bench 5 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s6.frames.jsonl	584683	cf2c00ce1dc61755fa2f38b73e971aa7e91bcfad95cedd3df791681d89fb4e6c	node a4-pace.mjs every pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s6.steps.jsonl	753494	0cf587990eaa106cef088779cff291bc2754ec2cceba32a625f4499826954206	node a4-pace.mjs every pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s6.summary.json	1329	f73524e4bf870d5765e6e2793a5cf909e5ead77928c7b35475986a8193a42386	node a4-pace.mjs every pinball-bench 6 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s7.frames.jsonl	582769	3e92c2120bdc02affd9e31649f96747c26e5f6f7fd07aa7dd00e3aad6bfb3410	node a4-pace.mjs every pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s7.steps.jsonl	777398	3fa42cb696a39164b4de03a1dbe2d960857ffdd5787597137333b106788a8b4e	node a4-pace.mjs every pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s7.summary.json	1329	cc72875f05d10509a856c4619e406ba330dc5629e98b5ac4305ad2559160b880	node a4-pace.mjs every pinball-bench 7 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s8.frames.jsonl	588629	4de470f23bef255d7835dc83f8a09e93319fa7538157851c46b0f346fefa252a	node a4-pace.mjs every pinball-bench 8 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s8.steps.jsonl	736994	052bb1b415ac83594a4856fd15064891c7b4029f24a75b23b15ed3697395ea5f	node a4-pace.mjs every pinball-bench 8 $V/pinball-bench.mp4
+out/runs/pinball-bench.every.s8.summary.json	1329	492ae062f97353af43d5a2c147cb1d6062b3666615aa47002f3d4e43e8cb61a8	node a4-pace.mjs every pinball-bench 8 $V/pinball-bench.mp4
+pictures/exit-D15-1636.png	280983	be4dcdaf2cda785f85eedd18a99c8dc24d40b205220718aa8447106a025d444e	$PY p-pictures.py
+pictures/exit-D25x2-1229.png	266793	e5c53414bee7ad546dac8e5f95e7de85920fa708e6e6703f281c0ab9cf6adcdf	$PY p-pictures.py
+pictures/exit-D25x2-1629.png	281544	c1e2401d20eefc15b18e937cb4b5834a725e93413bc9b220a695dd27e220596f	$PY p-pictures.py
+pictures/pinball-bench-D15-90.png	216735	d6b31f636388785284d5b71f6d494c68f1ea82fd79973cfc2734c614c2fa4513	$PY p-pictures.py
+pictures/pinball-bench-D25-271.png	427138	1b03d1e0309684c2abe620ef787c59f55b9a6b031ef5b84228b33d1ced3e0303	$PY p-pictures.py
+pictures/pinball-bench-every-191.png	336956	4c8c75975d9ec07e6627c0ccdbdc8d9c71c9f53b7178dcc7a0428c7842b7047e	$PY p-pictures.py
+pictures/sheet.png	867570	d87fba7731e92e28816dba692b5420d04ffda8ab09d0e05c74b89fb3f6e6e743	none: an inline command joined the six other pictures
+ritmo-tablet-316.md	8012	ac476eef9c890d3a60b044b1f6ee3baee5439dac5370d74d471c7964bd4fa636	none: the report, in Italian

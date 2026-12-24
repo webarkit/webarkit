@@ -1,0 +1,287 @@
+##### A
+
+== exit.mp4: 8248 accepted TRACK steps, loops 1-4 ==
+inliers: min 8, p01 8, p05 10, p25 17, p50 31, p75 35, p95 36, p99 38, max 40
+hull / area: min 0.079, p01 0.091, p05 0.099, p25 0.252, p50 0.566, p75 0.596, p95 0.649, p99 0.661, max 0.719
+u px: min 0.092, p01 0.105, p05 0.114, p25 0.131, p50 0.166, p75 0.430, p95 1.338, p99 1.830, max 3.827
+attempted: min 11, p01 13, p05 15, p25 26, p50 43, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 12 steps, 3 distinct frames | basso: 12 passi, 3 fotogrammi
+inl<=13 & u>2.786: 12 steps, 3 distinct frames | basso: 12 passi, 3 fotogrammi
+inl<=13 & u>1.388: 380 steps, 95 distinct frames | destra: 148 passi, 37 fotogrammi; alto: 96 passi, 24 fotogrammi; basso: 16 passi, 4 fotogrammi; destra, veloce: 120 passi, 30 fotogrammi
+inl<=13, any u: 1256 steps, 314 distinct frames | destra: 308 passi, 77 fotogrammi; sinistra: 208 passi, 52 fotogrammi; alto: 252 passi, 63 fotogrammi; basso: 292 passi, 73 fotogrammi; destra, veloce: 196 passi, 49 fotogrammi
+u>2.246, any inl: 12 steps, 3 distinct frames | basso: 12 passi, 3 fotogrammi
+accepted / in the case, per loop 0-5: 2062/3 2062/3 2062/3 2062/3 2062/3 2062/3
+  case: loop 1 frame 1616 t 53.853 basso share 0.329 inl 8 att 11 hull 0.079 u 3.827 rms 0.351 first true
+  case: loop 1 frame 1625 t 54.153 basso share 0.325 inl 8 att 11 hull 0.079 u 3.817 rms 0.349 first true
+  case: loop 1 frame 1648 t 54.919 basso share 0.339 inl 9 att 12 hull 0.109 u 2.930 rms 0.389 first true
+  case: loop 2 frame 1616 t 53.853 basso share 0.329 inl 8 att 11 hull 0.079 u 3.827 rms 0.351 first true
+  case: loop 2 frame 1625 t 54.153 basso share 0.325 inl 8 att 11 hull 0.079 u 3.817 rms 0.349 first true
+  case: loop 2 frame 1648 t 54.919 basso share 0.339 inl 9 att 12 hull 0.109 u 2.930 rms 0.389 first true
+  case: loop 3 frame 1616 t 53.853 basso share 0.329 inl 8 att 11 hull 0.079 u 3.827 rms 0.351 first true
+  case: loop 3 frame 1625 t 54.153 basso share 0.325 inl 8 att 11 hull 0.079 u 3.817 rms 0.349 first true
+  case: loop 3 frame 1648 t 54.919 basso share 0.339 inl 9 att 12 hull 0.109 u 2.930 rms 0.389 first true
+  case: loop 4 frame 1616 t 53.853 basso share 0.329 inl 8 att 11 hull 0.079 u 3.827 rms 0.351 first true
+  case: loop 4 frame 1625 t 54.153 basso share 0.325 inl 8 att 11 hull 0.079 u 3.817 rms 0.349 first true
+  case: loop 4 frame 1648 t 54.919 basso share 0.339 inl 9 att 12 hull 0.109 u 2.930 rms 0.389 first true
+-- exit destra: 1008 accepted
+   inliers: min 10, p01 10, p05 10, p25 13, p50 20, p75 26, p95 32, p99 34, max 35
+   hull: min 0.099, p01 0.099, p05 0.099, p25 0.137, p50 0.252, p75 0.391, p95 0.566, p99 0.596, max 0.596
+   u: min 0.105, p01 0.121, p05 0.136, p25 0.190, p50 0.343, p75 0.939, p95 1.713, p99 1.824, max 1.862
+   attempted: min 18, p01 18, p05 18, p25 21, p50 29, p75 35, p95 43, p99 47, max 48
+-- exit sinistra: 856 accepted
+   inliers: min 8, p01 8, p05 8, p25 14, p50 16, p75 21, p95 30, p99 32, max 32
+   hull: min 0.091, p01 0.091, p05 0.091, p25 0.213, p50 0.259, p75 0.368, p95 0.596, p99 0.596, max 0.596
+   u: min 0.092, p01 0.103, p05 0.121, p25 0.217, p50 0.656, p75 0.806, p95 1.040, p99 1.123, max 1.159
+   attempted: min 13, p01 13, p05 13, p25 19, p50 25, p75 35, p95 41, p99 43, max 47
+-- exit alto: 1148 accepted
+   inliers: min 9, p01 9, p05 9, p25 14, p50 24, p75 31, p95 35, p99 36, max 36
+   hull: min 0.095, p01 0.095, p05 0.095, p25 0.208, p50 0.413, p75 0.547, p95 0.602, p99 0.649, max 0.649
+   u: min 0.112, p01 0.116, p05 0.131, p25 0.178, p50 0.286, p75 0.677, p95 1.652, p99 1.924, max 2.001
+   attempted: min 12, p01 12, p05 13, p25 18, p50 34, p75 40, p95 48, p99 48, max 48
+-- exit basso: 980 accepted
+   inliers: min 8, p01 8, p05 9, p25 12, p50 17, p75 25, p95 31, p99 35, max 36
+   hull: min 0.079, p01 0.095, p05 0.100, p25 0.142, p50 0.253, p75 0.382, p95 0.553, p99 0.649, max 0.672
+   u: min 0.125, p01 0.129, p05 0.143, p25 0.224, p50 0.383, p75 0.720, p95 1.229, p99 2.930, max 3.827
+   attempted: min 11, p01 12, p05 13, p25 20, p50 26, p75 36, p95 45, p99 48, max 48
+-- exit destra, veloce: 600 accepted
+   inliers: min 10, p01 10, p05 10, p25 13, p50 20, p75 27, p95 33, p99 34, max 35
+   hull: min 0.099, p01 0.099, p05 0.099, p25 0.137, p50 0.252, p75 0.446, p95 0.587, p99 0.596, max 0.596
+   u: min 0.131, p01 0.140, p05 0.148, p25 0.199, p50 0.438, p75 1.106, p95 1.858, p99 1.992, max 2.053
+   attempted: min 18, p01 18, p05 18, p25 21, p50 29, p75 37, p95 44, p99 47, max 48
+
+== pinball-bench.mp4: 796 accepted TRACK steps, loops 1-4 ==
+inliers: min 8, p01 8, p05 15, p25 28, p50 32, p75 36, p95 39, p99 39, max 39
+hull / area: min 0.127, p01 0.135, p05 0.562, p25 0.655, p50 0.672, p75 0.672, p95 0.672, p99 0.672, max 0.672
+u px: min 0.106, p01 0.109, p05 0.114, p25 0.129, p50 0.154, p75 0.195, p95 0.332, p99 1.836, max 8.423
+attempted: min 40, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 4 steps, 1 distinct frames | fuori dalle uscite: 4 passi, 1 fotogrammi
+inl<=13 & u>2.786: 4 steps, 1 distinct frames | fuori dalle uscite: 4 passi, 1 fotogrammi
+inl<=13 & u>1.388: 8 steps, 2 distinct frames | fuori dalle uscite: 8 passi, 2 fotogrammi
+inl<=13, any u: 28 steps, 7 distinct frames | fuori dalle uscite: 28 passi, 7 fotogrammi
+u>2.246, any inl: 4 steps, 1 distinct frames | fuori dalle uscite: 4 passi, 1 fotogrammi
+  case: loop 1 frame 191 t 7.666 inl 8 att 48 hull 0.127 u 8.423
+  case: loop 2 frame 191 t 7.666 inl 8 att 48 hull 0.127 u 8.423
+  case: loop 3 frame 191 t 7.666 inl 8 att 48 hull 0.127 u 8.423
+  case: loop 4 frame 191 t 7.666 inl 8 att 48 hull 0.127 u 8.423
+
+== pinball-bench-table.mp4: 828 accepted TRACK steps, loops 1-4 ==
+inliers: min 8, p01 22, p05 30, p25 33, p50 35, p75 38, p95 39, p99 39, max 40
+hull / area: min 0.268, p01 0.506, p05 0.672, p25 0.672, p50 0.672, p75 0.672, p95 0.672, p99 0.672, max 0.713
+u px: min 0.107, p01 0.110, p05 0.117, p25 0.123, p50 0.131, p75 0.136, p95 0.149, p99 0.191, max 1.216
+attempted: min 48, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 0 steps, 0 distinct frames | -
+inl<=13 & u>2.786: 0 steps, 0 distinct frames | -
+inl<=13 & u>1.388: 0 steps, 0 distinct frames | -
+inl<=13, any u: 4 steps, 1 distinct frames | fuori dalle uscite: 4 passi, 1 fotogrammi
+u>2.246, any inl: 0 steps, 0 distinct frames | -
+
+== pinball-static.mp4: 1452 accepted TRACK steps, loops 1-4 ==
+inliers: min 26, p01 39, p05 39, p25 40, p50 41, p75 41, p95 41, p99 42, max 42
+hull / area: min 0.634, p01 0.672, p05 0.673, p25 0.678, p50 0.679, p75 0.679, p95 0.714, p99 0.723, max 0.723
+u px: min 0.107, p01 0.108, p05 0.110, p25 0.112, p50 0.115, p75 0.121, p95 0.129, p99 0.133, max 0.134
+attempted: min 48, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 0 steps, 0 distinct frames | -
+inl<=13 & u>2.786: 0 steps, 0 distinct frames | -
+inl<=13 & u>1.388: 0 steps, 0 distinct frames | -
+inl<=13, any u: 0 steps, 0 distinct frames | -
+u>2.246, any inl: 0 steps, 0 distinct frames | -
+
+== pinball-tilt-cross.mp4: 1664 accepted TRACK steps, loops 1-4 ==
+inliers: min 26, p01 33, p05 33, p25 34, p50 36, p75 37, p95 38, p99 38, max 39
+hull / area: min 0.562, p01 0.596, p05 0.649, p25 0.649, p50 0.655, p75 0.656, p95 0.672, p99 0.679, max 0.679
+u px: min 0.109, p01 0.112, p05 0.115, p25 0.121, p50 0.136, p75 0.174, p95 0.180, p99 0.185, max 0.354
+attempted: min 48, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 0 steps, 0 distinct frames | -
+inl<=13 & u>2.786: 0 steps, 0 distinct frames | -
+inl<=13 & u>1.388: 0 steps, 0 distinct frames | -
+inl<=13, any u: 0 steps, 0 distinct frames | -
+u>2.246, any inl: 0 steps, 0 distinct frames | -
+
+== pinball-tilt-mid.mp4: 2628 accepted TRACK steps, loops 1-4 ==
+inliers: min 22, p01 23, p05 24, p25 25, p50 27, p75 28, p95 30, p99 31, max 31
+hull / area: min 0.562, p01 0.578, p05 0.578, p25 0.593, p50 0.593, p75 0.596, p95 0.655, p99 0.655, max 0.655
+u px: min 0.145, p01 0.149, p05 0.156, p25 0.166, p50 0.177, p75 0.188, p95 0.207, p99 0.216, max 0.232
+attempted: min 48, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 0 steps, 0 distinct frames | -
+inl<=13 & u>2.786: 0 steps, 0 distinct frames | -
+inl<=13 & u>1.388: 0 steps, 0 distinct frames | -
+inl<=13, any u: 0 steps, 0 distinct frames | -
+u>2.246, any inl: 0 steps, 0 distinct frames | -
+
+== pinball-tilt-sweep.mp4: 3400 accepted TRACK steps, loops 1-4 ==
+inliers: min 8, p01 23, p05 25, p25 27, p50 28, p75 29, p95 30, p99 31, max 32
+hull / area: min 0.265, p01 0.563, p05 0.579, p25 0.593, p50 0.594, p75 0.596, p95 0.655, p99 0.672, max 0.679
+u px: min 0.137, p01 0.140, p05 0.155, p25 0.182, p50 0.201, p75 0.232, p95 0.264, p99 0.296, max 1.398
+attempted: min 48, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 0 steps, 0 distinct frames | -
+inl<=13 & u>2.786: 0 steps, 0 distinct frames | -
+inl<=13 & u>1.388: 4 steps, 1 distinct frames | fuori dalle uscite: 4 passi, 1 fotogrammi
+inl<=13, any u: 12 steps, 3 distinct frames | fuori dalle uscite: 12 passi, 3 fotogrammi
+u>2.246, any inl: 0 steps, 0 distinct frames | -
+
+== pinball-fast-locked.mp4: 3544 accepted TRACK steps, loops 1-4 ==
+inliers: min 15, p01 25, p05 29, p25 33, p50 36, p75 38, p95 39, p99 39, max 40
+hull / area: min 0.541, p01 0.563, p05 0.592, p25 0.596, p50 0.649, p75 0.649, p95 0.672, p99 0.689, max 0.719
+u px: min 0.101, p01 0.106, p05 0.112, p25 0.123, p50 0.136, p75 0.163, p95 0.284, p99 0.358, max 0.419
+attempted: min 48, p01 48, p05 48, p25 48, p50 48, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 0 steps, 0 distinct frames | -
+inl<=13 & u>2.786: 0 steps, 0 distinct frames | -
+inl<=13 & u>1.388: 0 steps, 0 distinct frames | -
+inl<=13, any u: 0 steps, 0 distinct frames | -
+u>2.246, any inl: 0 steps, 0 distinct frames | -
+
+##### B  (seed 1; states by loop 1; loops 1-4 differ in the frames listed)
+exit.mp4: 2118 frames; loops 2-4 differ from loop 1 in state or loss on 0 frames
+-- exit.mp4 destra 130-381: loop 1 states {"TRACK":252}
+   refused steps 0 {}
+   runs: TRACK 130-381
+   deepest second 292-321 (share 0.318-0.345): 120 accepted of 120 frames
+     inliers: min 10, p01 10, p05 10, p25 10, p50 10, p75 10, p95 10, p99 10, max 10
+     hull: min 0.099, p01 0.099, p05 0.099, p25 0.099, p50 0.099, p75 0.099, p95 0.099, p99 0.099, max 0.099
+     u: min 1.515, p01 1.515, p05 1.582, p25 1.634, p50 1.684, p75 1.747, p95 1.830, p99 1.862, max 1.862
+     attempted: min 18, p01 18, p05 18, p25 18, p50 18, p75 18, p95 18, p99 18, max 18
+-- exit.mp4 sinistra 633-865: loop 1 states {"TRACK":214,"LOST":14,"DETECT":5}
+   refused steps 5 {"too-few-patches":5}
+   first refused: frame 806 t 26.862 share 0.295 loss too-few-patches attempted 12 observed 7 unconverged 3 rejected 2 lost 0 inliers 0 rms null
+   runs: TRACK 633-805, LOST 806-815, DETECT 816, LOST 817-818, DETECT 819, LOST 820, DETECT 821-822, LOST 823, DETECT 824, TRACK 825-865
+   deepest second 788-817 (share 0.279-0.328): 72 accepted of 120 frames
+     inliers: min 8, p01 8, p05 8, p25 8, p50 8, p75 8, p95 8, p99 8, max 8
+     hull: min 0.091, p01 0.091, p05 0.091, p25 0.091, p50 0.091, p75 0.091, p95 0.091, p99 0.091, max 0.091
+     u: min 0.947, p01 0.947, p05 0.947, p25 0.988, p50 1.030, p75 1.041, p95 1.155, p99 1.155, max 1.155
+     attempted: min 13, p01 13, p05 13, p25 13, p50 13, p75 13, p95 13, p99 13, max 13
+-- exit.mp4 alto 1015-1301: loop 1 states {"TRACK":287}
+   refused steps 0 {}
+   runs: TRACK 1015-1301
+   deepest second 1214-1243 (share 0.325-0.338): 120 accepted of 120 frames
+     inliers: min 9, p01 9, p05 9, p25 9, p50 9, p75 10, p95 12, p99 12, max 12
+     hull: min 0.095, p01 0.095, p05 0.095, p25 0.095, p50 0.095, p75 0.113, p95 0.195, p99 0.195, max 0.195
+     u: min 0.803, p01 0.803, p05 0.803, p25 1.415, p50 1.652, p75 1.794, p95 1.931, p99 2.001, max 2.001
+     attempted: min 12, p01 12, p05 12, p25 12, p50 13, p75 14, p95 15, p99 15, max 15
+-- exit.mp4 basso 1439-1719: loop 1 states {"TRACK":245,"DETECT":34,"LOST":2}
+   refused steps 34 {"too-few-patches":34}
+   first refused: frame 1611 t 53.686 share 0.338 loss too-few-patches attempted 11 observed 7 unconverged 3 rejected 1 lost 0 inliers 0 rms null
+   runs: TRACK 1439-1610, DETECT 1611-1615, TRACK 1616, DETECT 1617-1624, TRACK 1625, DETECT 1626-1633, LOST 1634, DETECT 1635-1639, LOST 1640, DETECT 1641-1647, TRACK 1648, DETECT 1649, TRACK 1650-1719
+   deepest second 1614-1643 (share 0.320-0.331): 8 accepted of 120 frames
+     inliers: min 8, p01 8, p05 8, p25 8, p50 8, p75 8, p95 8, p99 8, max 8
+     hull: min 0.079, p01 0.079, p05 0.079, p25 0.079, p50 0.079, p75 0.079, p95 0.079, p99 0.079, max 0.079
+     u: min 3.817, p01 3.817, p05 3.817, p25 3.817, p50 3.827, p75 3.827, p95 3.827, p99 3.827, max 3.827
+     attempted: min 11, p01 11, p05 11, p25 11, p50 11, p75 11, p95 11, p99 11, max 11
+-- exit.mp4 destra, veloce 1865-2014: loop 1 states {"TRACK":150}
+   refused steps 0 {}
+   runs: TRACK 1865-2014
+   deepest second 1951-1980 (share 0.326-0.370): 120 accepted of 120 frames
+     inliers: min 10, p01 10, p05 10, p25 10, p50 10, p75 10, p95 11, p99 11, max 11
+     hull: min 0.099, p01 0.099, p05 0.099, p25 0.099, p50 0.099, p75 0.099, p95 0.120, p99 0.120, max 0.120
+     u: min 1.432, p01 1.432, p05 1.519, p25 1.712, p50 1.788, p75 1.858, p95 1.992, p99 2.053, max 2.053
+     attempted: min 18, p01 18, p05 18, p25 18, p50 18, p75 18, p95 19, p99 19, max 19
+-- exit.mp4 fuori dalle uscite -1--1: loop 1 states {"DETECT":1,"TRACK":914}
+   refused steps 1 {"poor-fit":1}
+   first refused: frame 0 t 0.003 share 1.000 loss poor-fit attempted 48 observed 11 unconverged 34 rejected 2 lost 1 inliers 8 rms 0.6254292710843666
+exit-board.mp4: 490 frames; loops 2-4 differ from loop 1 in state or loss on 0 frames
+-- exit-board.mp4 sinistra 48-376: loop 1 states {"TRACK":329}
+   refused steps 0 {}
+   runs: TRACK 48-376
+   deepest second 275-304 (share 0.291-0.328): 120 accepted of 120 frames
+     inliers: min 8, p01 8, p05 8, p25 9, p50 9, p75 9, p95 9, p99 9, max 9
+     hull: min 0.084, p01 0.084, p05 0.084, p25 0.101, p50 0.101, p75 0.101, p95 0.101, p99 0.101, max 0.101
+     u: min 0.479, p01 0.479, p05 0.489, p25 0.556, p50 0.607, p75 0.664, p95 0.759, p99 0.784, max 0.784
+     attempted: min 12, p01 12, p05 12, p25 13, p50 13, p75 13, p95 13, p99 13, max 13
+-- exit-board.mp4 fuori dalle uscite -1--1: loop 1 states {"DETECT":1,"TRACK":160}
+   refused steps 1 {"too-few-patches":1}
+   first refused: frame 0 t 0.001 share 1.000 loss too-few-patches attempted 48 observed 7 unconverged 37 rejected 3 lost 1 inliers 0 rms null
+
+##### C
+the reference holds: true
+
+== exit-board.mp4: 1956 accepted TRACK steps, loops 1-4 ==
+inliers: min 8, p01 8, p05 9, p25 15, p50 22, p75 35, p95 36, p99 37, max 37
+hull / area: min 0.084, p01 0.084, p05 0.101, p25 0.234, p50 0.361, p75 0.672, p95 0.672, p99 0.672, max 0.679
+u px: min 0.105, p01 0.111, p05 0.123, p25 0.134, p50 0.172, p75 0.261, p95 0.568, p99 0.686, max 0.784
+attempted: min 12, p01 13, p05 13, p25 19, p50 28, p75 48, p95 48, p99 48, max 48
+CASE inl<=13 & u>2.246: 0 steps, 0 distinct frames | -
+inl<=13 & u>2.786: 0 steps, 0 distinct frames | -
+inl<=13 & u>1.388: 0 steps, 0 distinct frames | -
+inl<=13, any u: 284 steps, 71 distinct frames | sinistra: 284 passi, 71 fotogrammi
+u>2.246, any inl: 0 steps, 0 distinct frames | -
+accepted / in the case, per loop 0-5: 489/0 489/0 489/0 489/0 489/0 489/0
+points behind the camera: 0
+-- tutti: 1956 steps, 489 frames
+   e frame px: min 0.18, p01 0.19, p05 0.25, p25 0.34, p50 0.41, p75 0.65, p95 1.07, p99 1.28, max 1.68
+   e target px: min 0.74, p01 0.79, p05 1.02, p25 1.34, p50 1.56, p75 2.32, p95 3.48, p99 4.11, max 5.38
+   e in view frame px: min 0.18, p01 0.19, p05 0.25, p25 0.37, p50 0.42, p75 0.49, p95 0.80, p99 0.92, max 0.96
+   e in view target px: min 0.74, p01 0.79, p05 1.02, p25 1.42, p50 1.55, p75 1.76, p95 2.58, p99 2.95, max 3.10
+   reference's own error: min 1.57, p01 1.60, p05 1.81, p25 1.94, p50 2.09, p75 2.21, p95 2.34, p99 2.45, max 2.48
+   scale: min 0.235, p01 0.235, p05 0.237, p25 0.243, p50 0.269, p75 0.292, p95 0.310, p99 0.312, max 0.312
+   prim: in the case: large 0 (0 fot.), undecided 0 (0 fot.), not large 0 (0 fot.) | outside: large 0 (0 fot.), undecided 56 (14 fot.), not large 1900 (475 fot.) | at or above the limit before the reference's error: 0 steps, 0 frames
+   sens: in the case: large 0 (0 fot.), undecided 0 (0 fot.), not large 0 (0 fot.) | outside: large 0 (0 fot.), undecided 0 (0 fot.), not large 1956 (489 fot.) | at or above the limit before the reference's error: 0 steps, 0 frames
+-- partial: 1316 steps, 329 frames
+   e frame px: min 0.30, p01 0.32, p05 0.33, p25 0.38, p50 0.46, p75 0.86, p95 1.12, p99 1.30, max 1.68
+   e target px: min 1.14, p01 1.19, p05 1.24, p25 1.43, p50 1.68, p75 2.83, p95 3.64, p99 4.23, max 5.38
+   e in view frame px: min 0.33, p01 0.34, p05 0.37, p25 0.40, p50 0.44, p75 0.55, p95 0.84, p99 0.92, max 0.96
+   e in view target px: min 1.25, p01 1.31, p05 1.40, p25 1.49, p50 1.59, p75 1.83, p95 2.71, p99 2.96, max 3.10
+   reference's own error: min 1.57, p01 1.59, p05 1.74, p25 2.08, p50 2.17, p75 2.25, p95 2.37, p99 2.46, max 2.48
+   scale: min 0.249, p01 0.251, p05 0.257, p25 0.269, p50 0.280, p75 0.301, p95 0.311, p99 0.312, max 0.312
+   prim: in the case: large 0 (0 fot.), undecided 0 (0 fot.), not large 0 (0 fot.) | outside: large 0 (0 fot.), undecided 52 (13 fot.), not large 1264 (316 fot.) | at or above the limit before the reference's error: 0 steps, 0 frames
+   sens: in the case: large 0 (0 fot.), undecided 0 (0 fot.), not large 0 (0 fot.) | outside: large 0 (0 fot.), undecided 0 (0 fot.), not large 1316 (329 fot.) | at or above the limit before the reference's error: 0 steps, 0 frames
+-- whole: 640 steps, 160 frames
+   e frame px: min 0.18, p01 0.18, p05 0.21, p25 0.28, p50 0.33, p75 0.40, p95 0.51, p99 0.57, max 0.65
+   e target px: min 0.74, p01 0.76, p05 0.90, p25 1.13, p50 1.35, p75 1.63, p95 2.17, p99 2.42, max 2.74
+   e in view frame px: min 0.18, p01 0.18, p05 0.21, p25 0.28, p50 0.33, p75 0.40, p95 0.51, p99 0.57, max 0.65
+   e in view target px: min 0.74, p01 0.76, p05 0.90, p25 1.13, p50 1.35, p75 1.63, p95 2.17, p99 2.42, max 2.74
+   reference's own error: min 1.84, p01 1.84, p05 1.85, p25 1.89, p50 1.94, p75 1.98, p95 2.07, p99 2.12, max 2.12
+   scale: min 0.235, p01 0.235, p05 0.235, p25 0.237, p50 0.239, p75 0.243, p95 0.252, p99 0.256, max 0.257
+   prim: in the case: large 0 (0 fot.), undecided 0 (0 fot.), not large 0 (0 fot.) | outside: large 0 (0 fot.), undecided 4 (1 fot.), not large 636 (159 fot.) | at or above the limit before the reference's error: 0 steps, 0 frames
+   sens: in the case: large 0 (0 fot.), undecided 0 (0 fot.), not large 0 (0 fot.) | outside: large 0 (0 fot.), undecided 0 (0 fot.), not large 640 (160 fot.) | at or above the limit before the reference's error: 0 steps, 0 frames
+highest e, one line per frame (loop 1): frame, share, inliers, attempted, hull, u, e frame px, e target px, e in view, ref err, primary, sensitivity
+  293 0.295 8 12 0.084 0.759 1.68 5.38 0.85 1.59 not large not large
+  289 0.295 8 13 0.084 0.784 1.48 4.76 0.89 1.59 not large not large
+  292 0.295 8 12 0.084 0.668 1.46 4.69 0.89 1.59 not large not large
+  260 0.377 11 15 0.182 0.377 1.30 4.23 0.63 2.18 undecided not large
+  290 0.295 8 12 0.084 0.754 1.28 4.11 0.90 1.61 not large not large
+  258 0.393 12 16 0.194 0.322 1.25 4.05 0.68 2.26 undecided not large
+  261 0.377 11 15 0.182 0.385 1.24 4.03 0.63 2.14 not large not large
+  276 0.328 9 13 0.101 0.632 1.22 3.94 0.71 2.07 not large not large
+  251 0.410 13 18 0.198 0.362 1.16 3.81 0.63 2.05 not large not large
+  263 0.377 11 15 0.182 0.353 1.17 3.80 0.66 2.04 not large not large
+  275 0.328 9 13 0.101 0.556 1.15 3.72 0.77 2.03 not large not large
+  234 0.443 15 19 0.234 0.231 1.12 3.71 0.47 2.46 undecided not large
+  262 0.377 11 15 0.182 0.358 1.14 3.71 0.66 2.14 not large not large
+  264 0.365 11 15 0.182 0.297 1.12 3.65 0.70 2.01 not large not large
+  257 0.393 13 17 0.198 0.316 1.12 3.65 0.68 2.08 not large not large
+  265 0.361 11 15 0.182 0.287 1.12 3.64 0.72 1.92 not large not large
+  266 0.361 11 15 0.182 0.357 1.12 3.64 0.72 1.92 not large not large
+  247 0.410 13 17 0.198 0.293 1.11 3.62 0.64 2.16 not large not large
+  259 0.385 12 16 0.194 0.253 1.11 3.60 0.63 2.24 not large not large
+  240 0.447 15 19 0.234 0.206 1.09 3.58 0.53 2.46 undecided not large
+  307 0.328 9 13 0.101 0.568 1.09 3.55 0.76 1.78 not large not large
+  241 0.452 15 19 0.234 0.229 1.07 3.54 0.52 2.48 undecided not large
+  239 0.445 15 19 0.234 0.261 1.07 3.52 0.52 2.45 undecided not large
+  238 0.448 15 19 0.234 0.240 1.06 3.50 0.53 2.46 undecided not large
+  268 0.361 11 15 0.182 0.415 1.07 3.48 0.73 1.87 not large not large
+
+##### D
+seed 1 exit: 8248 accepted; case 12 steps, 3 frames [1616 1625 1648] | basso: 12 passi, 3 fotogrammi
+seed 1 exit-board: 1956 accepted; case 0 steps, 0 frames [] | - | prim large 0, undecided 56, not large 1900 | sens large 0, undecided 0, not large 1956
+seed 2 exit: 8244 accepted; case 20 steps, 5 frames [1628 1632 1643 1651 1653] | basso: 20 passi, 5 fotogrammi
+seed 2 exit-board: 1956 accepted; case 0 steps, 0 frames [] | - | prim large 0, undecided 56, not large 1900 | sens large 0, undecided 0, not large 1956
+seed 3 exit: 8260 accepted; case 28 steps, 7 frames [1612 1625 1630 1632 1638 1641 1648] | basso: 28 passi, 7 fotogrammi
+seed 3 exit-board: 1956 accepted; case 0 steps, 0 frames [] | - | prim large 0, undecided 56, not large 1900 | sens large 0, undecided 0, not large 1956
+seed 4 exit: 8248 accepted; case 12 steps, 3 frames [1628 1633 1648] | basso: 12 passi, 3 fotogrammi
+seed 4 exit-board: 1956 accepted; case 0 steps, 0 frames [] | - | prim large 0, undecided 56, not large 1900 | sens large 0, undecided 0, not large 1956
+seed 5 exit: 8244 accepted; case 12 steps, 3 frames [1618 1625 1648] | basso: 12 passi, 3 fotogrammi
+seed 5 exit-board: 1956 accepted; case 0 steps, 0 frames [] | - | prim large 0, undecided 56, not large 1900 | sens large 0, undecided 0, not large 1956
+seed 6 exit: 8256 accepted; case 20 steps, 5 frames [1625 1630 1638 1641 1648] | basso: 20 passi, 5 fotogrammi
+seed 6 exit-board: 1956 accepted; case 0 steps, 0 frames [] | - | prim large 0, undecided 56, not large 1900 | sens large 0, undecided 0, not large 1956
+seed 7 exit: 8248 accepted; case 20 steps, 5 frames [1614 1618 1625 1636 1641] | basso: 20 passi, 5 fotogrammi
+seed 7 exit-board: 1956 accepted; case 0 steps, 0 frames [] | - | prim large 0, undecided 56, not large 1900 | sens large 0, undecided 0, not large 1956
+seed 8 exit: 8252 accepted; case 16 steps, 4 frames [1622 1630 1641 1648] | basso: 16 passi, 4 fotogrammi
+seed 8 exit-board: 1956 accepted; case 0 steps, 0 frames [] | - | prim large 0, undecided 56, not large 1900 | sens large 0, undecided 0, not large 1956
+the committed clips, per seed: case steps / distinct frames [frames]
+seed 1: pinball-bench 4 / 1 [191]; pinball-bench-table 0 / 0 []; pinball-static 0 / 0 []; pinball-tilt-cross 0 / 0 []; pinball-tilt-mid 0 / 0 []; pinball-tilt-sweep 0 / 0 []; pinball-fast-locked 0 / 0 []
+seed 2: pinball-bench 4 / 1 [191]; pinball-bench-table 0 / 0 []; pinball-static 0 / 0 []; pinball-tilt-cross 0 / 0 []; pinball-tilt-mid 0 / 0 []; pinball-tilt-sweep 0 / 0 []; pinball-fast-locked 0 / 0 []
+seed 3: pinball-bench 4 / 1 [191]; pinball-bench-table 0 / 0 []; pinball-static 0 / 0 []; pinball-tilt-cross 0 / 0 []; pinball-tilt-mid 0 / 0 []; pinball-tilt-sweep 0 / 0 []; pinball-fast-locked 0 / 0 []
+seed 4: pinball-bench 4 / 1 [191]; pinball-bench-table 0 / 0 []; pinball-static 0 / 0 []; pinball-tilt-cross 0 / 0 []; pinball-tilt-mid 0 / 0 []; pinball-tilt-sweep 0 / 0 []; pinball-fast-locked 0 / 0 []
+seed 5: pinball-bench 4 / 1 [191]; pinball-bench-table 0 / 0 []; pinball-static 0 / 0 []; pinball-tilt-cross 0 / 0 []; pinball-tilt-mid 0 / 0 []; pinball-tilt-sweep 0 / 0 []; pinball-fast-locked 0 / 0 []
+seed 6: pinball-bench 4 / 1 [191]; pinball-bench-table 0 / 0 []; pinball-static 0 / 0 []; pinball-tilt-cross 0 / 0 []; pinball-tilt-mid 0 / 0 []; pinball-tilt-sweep 0 / 0 []; pinball-fast-locked 0 / 0 []
+seed 7: pinball-bench 4 / 1 [191]; pinball-bench-table 0 / 0 []; pinball-static 0 / 0 []; pinball-tilt-cross 0 / 0 []; pinball-tilt-mid 0 / 0 []; pinball-tilt-sweep 0 / 0 []; pinball-fast-locked 0 / 0 []
+seed 8: pinball-bench 4 / 1 [191]; pinball-bench-table 0 / 0 []; pinball-static 0 / 0 []; pinball-tilt-cross 0 / 0 []; pinball-tilt-mid 0 / 0 []; pinball-tilt-sweep 0 / 0 []; pinball-fast-locked 0 / 0 []

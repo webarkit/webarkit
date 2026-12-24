@@ -1,0 +1,16 @@
+// pinball-bench around frame 191, and every accepted step far from its frame's SIFT estimate (an estimate, not a reference).
+import { readFileSync, writeFileSync } from "node:fs"; import { project } from "./lib.mjs";
+const U = (p) => new URL(p, import.meta.url), JL = (p) => readFileSync(U(p), "utf8").split("\n").filter(Boolean).map((l) => JSON.parse(l));
+const SI = JSON.parse(readFileSync(U("out/bench-sift.json"), "utf8")), L = [], say = (x = "") => L.push(x);
+const grid = Array.from({ length: 64 }, (_, k) => [((k % 8 + .5) / 8) * 512 - .5, ((Math.floor(k / 8) + .5) / 8) * 640 - .5]);
+const scaleOf = (H) => { const p = project(H, 255.5, 319.5), a = project(H, 256.5, 319.5), b = project(H, 255.5, 320.5); return Math.sqrt(Math.abs((a[0] - p[0]) * (b[1] - p[1]) - (a[1] - p[1]) * (b[0] - p[0]))); };
+const dist = (H, f) => { const M = SI[f].H; let a = 0; for (const [x, y] of grid) { const p = project(H, x, y), q = project(M, x, y); a += (p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2; } const e = Math.sqrt(a / 64); return { e, eT: e / scaleOf(M) }; };
+const uq = (A) => [...new Set(A)].sort((a, b) => a - b);
+for (const p of ["every", "D15", "D25"]) for (let k = 1; k <= 8; k++) {
+    const S = JL(`out/runs/pinball-bench.${p}.s${k}.steps.jsonl`), F = JL(`out/runs/pinball-bench.${p}.s${k}.frames.jsonl`), by = new Map(S.map((s) => [s.proc, s]));
+    const R = F.map((x) => { const s = by.get(x.proc), H = s?.H ?? x.H; return { ...x, s, ...(H ? dist(H, x.frame) : { e: null, eT: null }) }; }), C = R.filter((x) => x.loop >= 1 && x.loop <= 4);
+    const acc = C.filter((x) => x.s && !x.cross), far = acc.filter((x) => x.eT >= 5 / .45), cas = acc.filter((x) => x.s.inliers <= 13 && (x.s.u === null || x.s.u > 2.246)), near = C.filter((x) => x.frame === 191).length, fd = C.filter((x) => x.state === "DETECT" && x.eT >= 5 / .45);
+    say(`${p} seed ${k}: accepted ${acc.length} (across the loop ${C.filter((x) => x.s && x.cross).length}); far from SIFT ${far.length} steps, frames [${uq(far.map((x) => x.frame)).map((f) => `${f} (${Math.max(...far.filter((x) => x.frame === f).map((x) => x.eT)).toFixed(1)})`).join(" ")}]; in the case ${cas.length}, frames [${uq(cas.map((x) => x.frame)).join(" ")}]; frame 191 processed in ${near} of 4 loops; far detections ${fd.length} [${uq(fd.map((x) => x.frame)).join(" ")}]; lost or refused frames [${uq(C.filter((x) => x.loss || x.state === "LOST").map((x) => x.frame)).join(" ")}]; median step distance ${acc.map((x) => x.eT).sort((a, b) => a - b)[acc.length >> 1].toFixed(2)} target px`);
+    if (k === 1) for (const l of p === "every" ? [1] : [1, 2, 3, 4]) { say(`   loop ${l}, frames 176-212: frame state [loss] step's inliers/attempted u distance (target px)`); for (const x of R.filter((x) => x.loop === l && x.frame >= 176 && x.frame <= 212)) say(`   ${x.frame} ${x.media.toFixed(3)} ${x.state}${x.loss ? ` refused:${x.loss}` : ""}${x.reason ? ` (${x.reason})` : ""} ${x.stepInliers ?? "-"}/${x.attempted ?? "-"} unconv ${x.unconverged ?? "-"} rej ${x.rejected ?? "-"} rms ${x.rms?.toFixed(2) ?? "-"} u ${x.s?.u?.toFixed(2) ?? "-"} ${x.eT === null ? "-" : x.e.toFixed(2) + " px, " + x.eT.toFixed(1)}${x.s?.first ? " FIRST STEP" : ""} det ${x.detInliers ?? "-"}`); }
+}
+writeFileSync(U("out/reading-191.txt"), L.join("\n") + "\n"); console.log(L.join("\n"));

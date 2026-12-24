@@ -1,0 +1,2 @@
+x ratio 1.19922; boxes' mean centre: jpg = 1.19922 t -0.4074; 1931 matches, target px off: with it median +0.001, centre-kept +0.424
+y ratio 1.20000; boxes' mean centre: jpg = 1.20000 t -0.3000; 1931 matches, target px off: with it median -0.001, centre-kept +0.332

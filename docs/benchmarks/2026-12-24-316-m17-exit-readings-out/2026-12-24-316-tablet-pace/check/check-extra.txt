@@ -1,0 +1,98 @@
+exit D15 = D25 byte for byte: 16 of 16 files
+exit-board D15 = D25 byte for byte: 16 of 16 files
+exit D15 crossing, all 6 loops
+  s1: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s2: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s3: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s4: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s5: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s6: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s7: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s8: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+exit D25 crossing, all 6 loops
+  s1: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s2: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s3: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s4: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s5: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s6: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s7: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+  s8: L1f0/inl18/u0.18 L1f2/inl12/u0.15 L2f0/inl18/u0.18 L2f2/inl12/u0.15 L3f0/inl18/u0.18 L3f2/inl12/u0.15 L4f0/inl18/u0.18 L4f2/inl12/u0.15 L5f0/inl18/u0.18 L5f2/inl12/u0.15
+exit D25x2 crossing, all 6 loops
+  s1: L1f2/inl16/u0.16 L1f5/inl12/u0.26 L2f2/inl16/u0.16 L2f5/inl12/u0.26 L3f2/inl16/u0.16 L3f5/inl12/u0.26 L4f2/inl16/u0.16 L4f5/inl12/u0.26 L5f2/inl16/u0.16 L5f5/inl12/u0.26
+  s2: L1f2/inl16/u0.16 L1f5/inl12/u0.26 L2f2/inl16/u0.16 L2f5/inl12/u0.26 L3f2/inl16/u0.16 L3f5/inl12/u0.26 L4f2/inl16/u0.16 L4f5/inl12/u0.26 L5f2/inl16/u0.16 L5f5/inl12/u0.26
+  s3: L1f2/inl16/u0.16 L1f5/inl12/u0.26 L2f2/inl16/u0.16 L2f5/inl12/u0.26 L3f2/inl16/u0.16 L3f5/inl12/u0.26 L4f2/inl16/u0.16 L4f5/inl12/u0.26 L5f2/inl16/u0.16 L5f5/inl12/u0.26
+  s4: L1f2/inl16/u0.16 L1f5/inl12/u0.26 L2f2/inl16/u0.16 L2f5/inl12/u0.26 L3f2/inl16/u0.16 L3f5/inl12/u0.26 L4f2/inl16/u0.16 L4f5/inl12/u0.26 L5f2/inl16/u0.16 L5f5/inl12/u0.26
+  s5: none
+  s6: none
+  s7: L1f2/inl16/u0.16 L1f5/inl12/u0.26 L2f2/inl16/u0.16 L2f5/inl12/u0.26 L3f2/inl16/u0.16 L3f5/inl12/u0.26 L4f2/inl16/u0.16 L4f5/inl12/u0.26 L5f2/inl16/u0.16 L5f5/inl12/u0.26
+  s8: L1f2/inl16/u0.16 L1f5/inl12/u0.26 L2f2/inl16/u0.16 L2f5/inl12/u0.26 L3f2/inl16/u0.16 L3f5/inl12/u0.26 L4f2/inl16/u0.16 L4f5/inl12/u0.26 L5f2/inl16/u0.16 L5f5/inl12/u0.26
+exit every crossing, all 6 loops
+  s1: none
+  s2: none
+  s3: none
+  s4: none
+  s5: none
+  s6: none
+  s7: none
+  s8: none
+exit-board D15 crossing, all 6 loops
+  s1: none
+  s2: none
+  s3: none
+  s4: none
+  s5: none
+  s6: none
+  s7: none
+  s8: none
+exit-board D25 crossing, all 6 loops
+  s1: none
+  s2: none
+  s3: none
+  s4: none
+  s5: none
+  s6: none
+  s7: none
+  s8: none
+exit-board D25x2 crossing, all 6 loops
+  s1: none
+  s2: none
+  s3: none
+  s4: none
+  s5: none
+  s6: none
+  s7: none
+  s8: none
+exit-board every crossing, all 6 loops
+  s1: none
+  s2: none
+  s3: none
+  s4: none
+  s5: none
+  s6: none
+  s7: none
+  s8: none
+every s1 case (loop 1): f1616 inl 8 u 3.827; f1625 inl 8 u 3.817; f1648 inl 9 u 2.930
+every s2 case (loop 1): f1628 inl 8 u 3.890; f1632 inl 8 u 4.023; f1643 inl 8 u 4.071; f1651 inl 8 u 2.802; f1653 inl 10 u 2.476
+every s3 case (loop 1): f1612 inl 8 u 4.584; f1625 inl 8 u 3.737; f1630 inl 8 u 4.045; f1632 inl 8 u 4.023; f1638 inl 8 u 3.928; f1641 inl 8 u 4.348; f1648 inl 9 u 2.928
+every s4 case (loop 1): f1628 inl 8 u 3.890; f1633 inl 8 u 4.141; f1648 inl 8 u 2.661
+every s5 case (loop 1): f1618 inl 8 u 4.064; f1625 inl 8 u 4.164; f1648 inl 9 u 2.930
+every s6 case (loop 1): f1625 inl 8 u 4.164; f1630 inl 8 u 3.982; f1638 inl 8 u 3.703; f1641 inl 8 u 4.376; f1648 inl 9 u 2.903
+every s7 case (loop 1): f1614 inl 8 u 3.985; f1618 inl 8 u 3.685; f1625 inl 8 u 3.877; f1636 inl 8 u 4.384; f1641 inl 8 u 4.504
+every s8 case (loop 1): f1622 inl 8 u 4.020; f1630 inl 8 u 3.912; f1641 inl 8 u 4.380; f1648 inl 8 u 2.696
+D15 s1 case (loop 1): f1628 inl 8 u 3.721; f1658 inl 10 u 2.416
+D15 s2 case (loop 1): none
+D15 s3 case (loop 1): f1616 inl 8 u 3.837; f1658 inl 10 u 2.462
+D15 s4 case (loop 1): f1636 inl 8 u 4.136; f1658 inl 10 u 2.472
+D15 s5 case (loop 1): f1628 inl 8 u 3.954; f1658 inl 10 u 2.340
+D15 s6 case (loop 1): f1628 inl 8 u 3.954; f1658 inl 10 u 2.402
+D15 s7 case (loop 1): f1660 inl 10 u 2.444
+D15 s8 case (loop 1): f1640 inl 8 u 3.507; f1658 inl 10 u 2.416
+D25x2 s1 case (loop 1): none
+D25x2 s2 case (loop 1): none
+D25x2 s3 case (loop 1): f1224 inl 9 u 2.403
+D25x2 s4 case (loop 1): f1629 inl 8 u 3.534
+D25x2 s5 case (loop 1): f1629 inl 8 u 3.375
+D25x2 s6 case (loop 1): f1629 inl 8 u 3.439
+D25x2 s7 case (loop 1): f1229 inl 9 u 2.411; f1629 inl 8 u 3.648
+D25x2 s8 case (loop 1): none

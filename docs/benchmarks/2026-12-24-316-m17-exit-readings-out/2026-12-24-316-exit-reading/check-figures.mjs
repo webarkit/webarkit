@@ -1,0 +1,6 @@
+// Every decimal number of lettura-316.md must be some number of the saved outputs, rounded to the same digits.
+import { readFileSync, writeFileSync, readdirSync } from "node:fs"; const U = (p) => new URL(p, import.meta.url);
+const src = ["reading.txt", "s2-exits-fixed.json", "s3-reference.txt", "s3-target-map.txt", "p1-pictures.txt", "c2-u-vs-e.txt", "d2-seeds.txt"].map((f) => readFileSync(U("out/" + f), "utf8")).join("\n") + readFileSync(U("check/recount.out.txt"), "utf8") + ["exit"].map((c) => JSON.parse(readFileSync(U(`out/s2-${c}.json`))).t.filter((_, i) => [582, 895].includes(i)).join(" "));
+const N = [...src.matchAll(/\d+\.\d+/g)].map((m) => Number(m[0])); const md = readFileSync(process.argv[2] ?? U("lettura-316.md"), "utf8"); const miss = []; let n = 0;
+for (const m of md.matchAll(/(?<![\d,.])(\d{1,3}(?:\.\d{3})*),(\d+)(?!\d)/g)) { n++; const v = Number(m[1].replaceAll(".", "") + "." + m[2]), h = 0.5000001 * 10 ** -m[2].length; if (!N.some((x) => Math.abs(x - v) <= h || (md[m.index + m[0].length] === "%" && Math.abs(100 * x - v) <= h))) miss.push(m[0] + " … " + md.slice(m.index - 40, m.index + 20).replaceAll("\n", " ")); }
+const out = `${n} decimal figures, ${miss.length} not found in the outputs\n` + miss.join("\n") + "\n"; writeFileSync(U(process.argv[2] ? "out/check-figures-negative.txt" : "out/check-figures.txt"), out); console.log(out);
