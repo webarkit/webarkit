@@ -1,0 +1,1 @@
+1280->480 mapping: 3348 corners, found at 480 minus mapped: mean [0.0139 0.0017], sd [0.132 0.141] px

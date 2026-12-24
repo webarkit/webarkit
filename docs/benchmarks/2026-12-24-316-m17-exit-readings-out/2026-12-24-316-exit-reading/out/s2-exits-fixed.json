@@ -1,0 +1,77 @@
+{
+ "exit": [
+  {
+   "name": "destra",
+   "first": 130,
+   "last": 381,
+   "tFirst": 4.335478,
+   "tLast": 12.699244,
+   "least": 0.3182882691079412,
+   "leastFrame": 299,
+   "deepFirst": 292,
+   "deepLast": 321
+  },
+  {
+   "name": "sinistra",
+   "first": 633,
+   "last": 865,
+   "tFirst": 21.096633,
+   "tLast": 28.827622,
+   "least": 0.2786885245901639,
+   "leastFrame": 810,
+   "deepFirst": 788,
+   "deepLast": 817
+  },
+  {
+   "name": "alto",
+   "first": 1015,
+   "last": 1301,
+   "tFirst": 33.826067,
+   "tLast": 43.356467,
+   "least": 0.3246753246753247,
+   "leastFrame": 1236,
+   "deepFirst": 1214,
+   "deepLast": 1243
+  },
+  {
+   "name": "basso",
+   "first": 1439,
+   "last": 1719,
+   "tFirst": 47.954944,
+   "tLast": 57.285356,
+   "least": 0.3195656802214179,
+   "leastFrame": 1634,
+   "deepFirst": 1614,
+   "deepLast": 1643
+  },
+  {
+   "name": "destra, veloce",
+   "first": 1865,
+   "last": 2014,
+   "tFirst": 62.150467,
+   "tLast": 67.115544,
+   "least": 0.3261656376410475,
+   "leastFrame": 1971,
+   "deepFirst": 1951,
+   "deepLast": 1980
+  }
+ ],
+ "exit-board": [
+  {
+   "name": "sinistra",
+   "first": 48,
+   "last": 376,
+   "tFirst": 1.6006,
+   "tLast": 12.530578,
+   "least": 0.29082393016819247,
+   "leastFrame": 291,
+   "deepFirst": 275,
+   "deepLast": 304
+  }
+ ],
+ "glare": {
+  "first": 582,
+  "last": 895,
+  "rule": "at least 5% of the poster in view is over 60 grey levels brighter than its median over frames 0-89"
+ }
+}

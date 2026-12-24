@@ -1,0 +1,18 @@
+board found in 376 of 376 frames of exit-board-2 and 490 of 490 of exit-board
+lens, exit-board-2, every 8th frame (47 views), f 1005, centre fixed: k1 +0.11210 k2 -0.25759, reprojection RMS 0.606 px at 1280
+  first half: k1 +0.12742 k2 -0.33774, RMS 0.499
+  second half: k1 +0.10124 k2 -0.20984, RMS 0.691
+distorted radius grows with the radius to 1.3 x the half diagonal: True
+undistort, then distort: largest difference 1.1368683772161603e-13
+board's own residual, exit-board: median of frames' RMS 0.375 px at 1280
+the poster beside the board: frames 0-44 (before 1.5 s), 15878 of 16331 matches, residual median 0.257 mm, RMS 0.344 mm
+  sides, mm: [126.69 158.91 126.79 159.69] (the sheet is stated as 210 x 262.5); diagonals 202.85 204.28
+error of the reference against the frame's own SIFT matches, 480x270 px; a frame with fewer than 20 matches counts as failing
+  fix      frames 0-44 (45): share with median <= 1 px 1.0000; frame medians p50 0.252 p95 0.320 max 0.351; far half of the poster p50 0.242 max 0.416; frames' 95th percentile p50 0.708 max 1.004; matches min 325; raw corners max 2.795
+  before   frames 45-47 (3): share with median <= 1 px 1.0000; frame medians p50 0.323 p95 0.348 max 0.351; far half of the poster p50 0.346 max 0.379; frames' 95th percentile p50 1.059 max 1.060; matches min 343; raw corners max 2.573
+  partial  frames 48-376 (329): share with median <= 1 px 1.0000; frame medians p50 0.538 p95 0.678 max 0.749; far half of the poster p50 0.444 max 0.953; frames' 95th percentile p50 1.071 max 1.903; matches min 86; raw corners max 2.799
+  after    frames 377-489 (113): share with median <= 1 px 1.0000; frame medians p50 0.310 p95 0.476 max 0.590; far half of the poster p50 0.291 max 0.640; frames' 95th percentile p50 0.803 max 1.145; matches min 243; raw corners max 2.992
+THE REFERENCE HOLDS
+R1's residual on the poster's points in view, 480 px: RMS median 0.528, max 0.804; largest point 3.069
+the reference's own error over the 8 x 8 grid (RMS of |R1-R2| + the frame's median), partial: p50 2.17 p95 2.37 max 2.48 px; over the points in view p50 2.22 max 2.45
+the reference's own error over the 8 x 8 grid (RMS of |R1-R2| + the frame's median), after: p50 1.94 p95 2.03 max 2.12 px; over the points in view p50 1.94 max 2.12

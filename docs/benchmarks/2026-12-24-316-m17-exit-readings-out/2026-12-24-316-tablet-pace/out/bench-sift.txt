@@ -1,0 +1,1 @@
+298 frames; without an estimate: 0 ; inliers min/median 24 199

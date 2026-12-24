@@ -1,0 +1,6 @@
+pinball-static.mp4 loop 2 vs 1: frames missing 0, inlier count differs on 0, max |du| 1.19e-14, max shift of the target origin 1.99e-13 px
+pinball-static.mp4 loop 3 vs 1: frames missing 0, inlier count differs on 0, max |du| 7.70e-15, max shift of the target origin 1.81e-13 px
+pinball-static.mp4 loop 4 vs 1: frames missing 0, inlier count differs on 0, max |du| 7.02e-15, max shift of the target origin 1.68e-13 px
+pinball-tilt-mid.mp4 loop 2 vs 1: frames missing 0, inlier count differs on 0, max |du| 1.34e-14, max shift of the target origin 2.02e-13 px
+pinball-tilt-mid.mp4 loop 3 vs 1: frames missing 0, inlier count differs on 0, max |du| 1.29e-14, max shift of the target origin 1.82e-13 px
+pinball-tilt-mid.mp4 loop 4 vs 1: frames missing 0, inlier count differs on 0, max |du| 1.18e-14, max shift of the target origin 1.75e-13 px

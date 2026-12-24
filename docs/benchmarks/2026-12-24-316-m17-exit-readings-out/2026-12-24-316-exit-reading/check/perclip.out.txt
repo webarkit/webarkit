@@ -1,0 +1,28 @@
+comm-a.s1.steps.jsonl pinball-bench.mp4: per loop 199,199,199,199,199,199; steps/frames 796/199; CASE 4/1; >2.786 4/1; >1.388 8/2; n<=13 28/7; u>2.246 4/1; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+   loop 1 frame 191 media 7.665552 n 8 u 8.423389547745389
+   loop 2 frame 191 media 7.665552 n 8 u 8.423389547745389
+   loop 3 frame 191 media 7.665552 n 8 u 8.423389547745389
+   loop 4 frame 191 media 7.665552 n 8 u 8.423389547745389
+comm-a.s1.steps.jsonl pinball-bench-table.mp4: per loop 207,207,207,207,207,207; steps/frames 828/207; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 4/1; u>2.246 0/0; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+comm-a.s1.steps.jsonl pinball-static.mp4: per loop 362,363,363,363,363,363; steps/frames 1452/363; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 0/0; u>2.246 0/0; loops 2-4 = loop 1: false,false,false; dup frames L1 0 rows not shared [[363,363],[363,363],[363,363]]
+comm-b.s1.steps.jsonl pinball-tilt-cross.mp4: per loop 416,416,416,416,416,416; steps/frames 1664/416; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 0/0; u>2.246 0/0; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+comm-b.s1.steps.jsonl pinball-tilt-mid.mp4: per loop 518,657,657,657,657,657; steps/frames 2628/657; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 0/0; u>2.246 0/0; loops 2-4 = loop 1: false,false,false; dup frames L1 0 rows not shared [[657,657],[657,657],[657,657]]
+comm-c.s1.steps.jsonl pinball-tilt-sweep.mp4: per loop 849,850,850,850,850,850; steps/frames 3400/850; CASE 0/0; >2.786 0/0; >1.388 4/1; n<=13 12/3; u>2.246 0/0; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+comm-d.s1.steps.jsonl pinball-fast-locked.mp4: per loop 886,886,886,886,886,886; steps/frames 3544/886; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 0/0; u>2.246 0/0; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+exit-board.s1.steps.jsonl exit-board.mp4: per loop 489,489,489,489,489,489; steps/frames 1956/489; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 284/71; u>2.246 0/0; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+exit.s1.steps.jsonl exit.mp4: per loop 2062,2062,2062,2062,2062,2062; steps/frames 8248/2062; CASE 12/3; >2.786 12/3; >1.388 380/95; n<=13 1256/314; u>2.246 12/3; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+   loop 1 frame 1616 media 53.8531 n 8 u 3.826503415828787
+   loop 1 frame 1625 media 54.153 n 8 u 3.817411290129311
+   loop 1 frame 1648 media 54.919456 n 9 u 2.9298888805309757
+   loop 2 frame 1616 media 53.8531 n 8 u 3.826503415828787
+   loop 2 frame 1625 media 54.153 n 8 u 3.817411290129311
+   loop 2 frame 1648 media 54.919456 n 9 u 2.9298888805309757
+   loop 3 frame 1616 media 53.8531 n 8 u 3.826503415828787
+   loop 3 frame 1625 media 54.153 n 8 u 3.817411290129311
+   loop 3 frame 1648 media 54.919456 n 9 u 2.9298888805309757
+   loop 4 frame 1616 media 53.8531 n 8 u 3.826503415828787
+   loop 4 frame 1625 media 54.153 n 8 u 3.817411290129311
+   loop 4 frame 1648 media 54.919456 n 9 u 2.9298888805309757
+study-distance.s1.steps.jsonl pinball-distance.mp4: per loop 1485,1485,1485,1485,1485,1485; steps/frames 5940/1485; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 0/0; u>2.246 0/0; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+study-edge.s1.steps.jsonl pinball-edge.mp4: per loop 1135,1135,1135,1135,1135,1135; steps/frames 4540/1135; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 0/0; u>2.246 0/0; loops 2-4 = loop 1: true,true,true; dup frames L1 0
+study-fast.s1.steps.jsonl pinball-fast.mp4: per loop 833,833,833,833,833,833; steps/frames 3332/833; CASE 0/0; >2.786 0/0; >1.388 0/0; n<=13 4/1; u>2.246 0/0; loops 2-4 = loop 1: true,true,true; dup frames L1 0

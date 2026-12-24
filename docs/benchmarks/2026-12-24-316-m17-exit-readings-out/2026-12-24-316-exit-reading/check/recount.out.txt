@@ -1,0 +1,90 @@
+
+## comm-a: rows 4613, loops1-4 3076 steps / 363 frames, per loop 768,769,769,769,769,769; loops 2-4 identical to 1: false,false,false; duplicate frames in loop 1: 406; null u 0; clip field pinball-bench.mp4,pinball-bench-table.mp4,pinball-static.mp4
+  CASE u>2.246: 4 steps / 1 frames | outside: 4 steps / 1 frames
+  u>2.786: 4 steps / 1 frames | outside: 4 steps / 1 frames
+  u>1.388: 8 steps / 2 frames | outside: 8 steps / 2 frames
+  inliers<=13: 32 steps / 8 frames | outside: 32 steps / 8 frames
+  u>2.246 any inliers: 4 steps / 1 frames | outside: 4 steps / 1 frames
+   frame 191 [outside] saved: n 8/48 hull 0.1268 rms 0.5152 ug 16.3503 u 8.4234 | mine: n 8 hull 0.1268 rms 0.5152 (unweighted 0.5284) ug 16.3503 u 8.4234
+  rows with src 52: max rel diff u 1.47e-14, max diff hull 0.00e+0, inlier mismatches 0
+
+## comm-b: rows 6299, loops1-4 4292 steps / 657 frames, per loop 934,1073,1073,1073,1073,1073; loops 2-4 identical to 1: false,false,false; duplicate frames in loop 1: 416; null u 0; clip field pinball-tilt-cross.mp4,pinball-tilt-mid.mp4
+  CASE u>2.246: 0 steps / 0 frames | 
+  u>2.786: 0 steps / 0 frames | 
+  u>1.388: 0 steps / 0 frames | 
+  inliers<=13: 0 steps / 0 frames | 
+  u>2.246 any inliers: 0 steps / 0 frames | 
+  rows with src 0: max rel diff u 0.00e+0, max diff hull 0.00e+0, inlier mismatches 0
+
+## comm-c: rows 5099, loops1-4 3400 steps / 850 frames, per loop 849,850,850,850,850,850; loops 2-4 identical to 1: true,true,true; duplicate frames in loop 1: 0; null u 0; clip field pinball-tilt-sweep.mp4
+  CASE u>2.246: 0 steps / 0 frames | 
+  u>2.786: 0 steps / 0 frames | 
+  u>1.388: 4 steps / 1 frames | outside: 4 steps / 1 frames
+  inliers<=13: 12 steps / 3 frames | outside: 12 steps / 3 frames
+  u>2.246 any inliers: 0 steps / 0 frames | 
+  rows with src 20: max rel diff u 3.89e-15, max diff hull 0.00e+0, inlier mismatches 0
+
+## comm-d: rows 5316, loops1-4 3544 steps / 886 frames, per loop 886,886,886,886,886,886; loops 2-4 identical to 1: true,true,true; duplicate frames in loop 1: 0; null u 0; clip field pinball-fast-locked.mp4
+  CASE u>2.246: 0 steps / 0 frames | 
+  u>2.786: 0 steps / 0 frames | 
+  u>1.388: 0 steps / 0 frames | 
+  inliers<=13: 0 steps / 0 frames | 
+  u>2.246 any inliers: 0 steps / 0 frames | 
+  rows with src 4: max rel diff u 2.22e-16, max diff hull 0.00e+0, inlier mismatches 0
+
+## exit-board: rows 2934, loops1-4 1956 steps / 489 frames, per loop 489,489,489,489,489,489; loops 2-4 identical to 1: true,true,true; duplicate frames in loop 1: 0; null u 0; clip field exit-board.mp4
+  CASE u>2.246: 0 steps / 0 frames | 
+  u>2.786: 0 steps / 0 frames | 
+  u>1.388: 0 steps / 0 frames | 
+  inliers<=13: 284 steps / 71 frames | sinistra: 284 steps / 71 frames
+  u>2.246 any inliers: 0 steps / 0 frames | 
+  rows with src 632: max rel diff u 1.28e-14, max diff hull 0.00e+0, inlier mismatches 0
+
+## exit: rows 12372, loops1-4 8248 steps / 2062 frames, per loop 2062,2062,2062,2062,2062,2062; loops 2-4 identical to 1: true,true,true; duplicate frames in loop 1: 0; null u 0; clip field exit.mp4
+  CASE u>2.246: 12 steps / 3 frames | basso: 12 steps / 3 frames
+  u>2.786: 12 steps / 3 frames | basso: 12 steps / 3 frames
+  u>1.388: 380 steps / 95 frames | destra: 148 steps / 37 frames; alto: 96 steps / 24 frames; basso: 16 steps / 4 frames; destra, veloce: 120 steps / 30 frames
+  inliers<=13: 1256 steps / 314 frames | destra: 308 steps / 77 frames; sinistra: 208 steps / 52 frames; alto: 252 steps / 63 frames; basso: 292 steps / 73 frames; destra, veloce: 196 steps / 49 frames
+  u>2.246 any inliers: 12 steps / 3 frames | basso: 12 steps / 3 frames
+   frame 1616 [basso] saved: n 8/11 hull 0.0790 rms 0.3515 ug 10.8877 u 3.8265 | mine: n 8 hull 0.0790 rms 0.3515 (unweighted 0.3546) ug 10.8877 u 3.8265
+   frame 1625 [basso] saved: n 8/11 hull 0.0790 rms 0.3490 ug 10.9387 u 3.8174 | mine: n 8 hull 0.0790 rms 0.3490 (unweighted 0.3522) ug 10.9387 u 3.8174
+   frame 1648 [basso] saved: n 9/12 hull 0.1095 rms 0.3885 ug 7.5412 u 2.9299 | mine: n 9 hull 0.1095 rms 0.3885 (unweighted 0.3948) ug 7.5412 u 2.9299
+  rows with src 1924: max rel diff u 3.04e-14, max diff hull 0.00e+0, inlier mismatches 0
+
+## study-distance: rows 8910, loops1-4 5940 steps / 1485 frames, per loop 1485,1485,1485,1485,1485,1485; loops 2-4 identical to 1: true,true,true; duplicate frames in loop 1: 0; null u 0; clip field pinball-distance.mp4
+  CASE u>2.246: 0 steps / 0 frames | 
+  u>2.786: 0 steps / 0 frames | 
+  u>1.388: 0 steps / 0 frames | 
+  inliers<=13: 0 steps / 0 frames | 
+  u>2.246 any inliers: 0 steps / 0 frames | 
+  rows with src 0: max rel diff u 0.00e+0, max diff hull 0.00e+0, inlier mismatches 0
+
+## study-edge: rows 6810, loops1-4 4540 steps / 1135 frames, per loop 1135,1135,1135,1135,1135,1135; loops 2-4 identical to 1: true,true,true; duplicate frames in loop 1: 0; null u 0; clip field pinball-edge.mp4
+  CASE u>2.246: 0 steps / 0 frames | 
+  u>2.786: 0 steps / 0 frames | 
+  u>1.388: 0 steps / 0 frames | 
+  inliers<=13: 0 steps / 0 frames | 
+  u>2.246 any inliers: 0 steps / 0 frames | 
+  rows with src 0: max rel diff u 0.00e+0, max diff hull 0.00e+0, inlier mismatches 0
+
+## study-fast: rows 4998, loops1-4 3332 steps / 833 frames, per loop 833,833,833,833,833,833; loops 2-4 identical to 1: true,true,true; duplicate frames in loop 1: 0; null u 0; clip field pinball-fast.mp4
+  CASE u>2.246: 0 steps / 0 frames | 
+  u>2.786: 0 steps / 0 frames | 
+  u>1.388: 0 steps / 0 frames | 
+  inliers<=13: 4 steps / 1 frames | outside: 4 steps / 1 frames
+  u>2.246 any inliers: 0 steps / 0 frames | 
+  rows with src 12: max rel diff u 2.00e-15, max diff hull 0.00e+0, inlier mismatches 0
+
+## exit-board errors: 1956 steps / 489 frames, without reference 0
+primary LARGE: 0 steps / 0 frames | in CASE 0 steps / 0 frames | outside 0 steps / 0 frames | frames 
+primary UNDECIDED: 56 steps / 14 frames | in CASE 0 steps / 0 frames | outside 56 steps / 14 frames | frames 221,222,234,235,237,238,239,240,241,242,243,258,260,481
+primary NOT LARGE: 1900 steps / 475 frames | in CASE 0 steps / 0 frames | outside 1900 steps / 475 frames
+primary e>=limit ignoring r: 0 steps / 0 frames; limit range 2.6060..3.4659
+sensitivity LARGE: 0 steps / 0 frames | in CASE 0 steps / 0 frames | outside 0 steps / 0 frames | frames 
+sensitivity UNDECIDED: 0 steps / 0 frames | in CASE 0 steps / 0 frames | outside 0 steps / 0 frames | frames 
+sensitivity NOT LARGE: 1956 steps / 489 frames | in CASE 0 steps / 0 frames | outside 1956 steps / 489 frames
+sensitivity e>=limit ignoring r: 0 steps / 0 frames; limit range 5.0000..5.0000
+max frame px: frame 293 e 1.6756 fpx 5.3770 tpx r 1.5894 inliers 8 u 0.7585 group partial
+max target px: frame 293 e 1.6756 fpx 5.3770 tpx r 1.5894 inliers 8 u 0.7585 group partial
+max r: frame 241 e 1.0727 fpx 3.5396 tpx r 2.4768 inliers 15 u 0.2286 group partial
+r median 2.0883 min 1.5660

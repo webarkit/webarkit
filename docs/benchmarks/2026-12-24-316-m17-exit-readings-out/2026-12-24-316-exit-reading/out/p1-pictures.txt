@@ -1,0 +1,6 @@
+exit 1616: step against SIFT's estimate over the grid 3.27 px (9.29 target px), in view 0.54 px; SIFT inliers 131; scale 0.352
+exit 1625: step against SIFT's estimate over the grid 3.97 px (11.16 target px), in view 0.51 px; SIFT inliers 129; scale 0.356
+exit 1648: step against SIFT's estimate over the grid 0.52 px (1.41 target px), in view 0.31 px; SIFT inliers 146; scale 0.370
+what SIFT's estimate is worth: exit-board, 39 partial frames with under 36% in view, SIFT against R1 over the grid p50 0.93 p95 1.33 max 1.78 px
+pinball-bench.mp4 191: quadrilateral [[178.0, -54.0], [386.0, -31.0], [371.0, 194.0], [231.0, 200.0]]
+  step against SIFT's estimate over the grid 24.62 px (85.77 target px), in view 24.62 px; SIFT inliers 103; source 1280x720

@@ -1,0 +1,194 @@
+##### THE RULE
+
+== every (not one of the rule's schedules) ==
+part 1, exit-board: seeds with a large accepted step 0 of 8 (limit 2) -> does not hold
+  seed 1: accepted 1956; large 0 (0 frames), undecided 56 (14 frames), not large 1900 (475 frames); largest e 5.38 target px, 1.68 px (frame 293, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 2: accepted 1956; large 0 (0 frames), undecided 56 (14 frames), not large 1900 (475 frames); largest e 5.38 target px, 1.68 px (frame 293, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 3: accepted 1956; large 0 (0 frames), undecided 56 (14 frames), not large 1900 (475 frames); largest e 5.38 target px, 1.68 px (frame 293, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 4: accepted 1956; large 0 (0 frames), undecided 56 (14 frames), not large 1900 (475 frames); largest e 5.38 target px, 1.68 px (frame 293, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 5: accepted 1956; large 0 (0 frames), undecided 56 (14 frames), not large 1900 (475 frames); largest e 5.38 target px, 1.68 px (frame 293, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 6: accepted 1956; large 0 (0 frames), undecided 56 (14 frames), not large 1900 (475 frames); largest e 5.38 target px, 1.68 px (frame 293, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 7: accepted 1956; large 0 (0 frames), undecided 56 (14 frames), not large 1900 (475 frames); largest e 5.38 target px, 1.68 px (frame 293, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 8: accepted 1956; large 0 (0 frames), undecided 56 (14 frames), not large 1900 (475 frames); largest e 5.38 target px, 1.68 px (frame 293, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+part 2, exit without the glare's exit: median of the 8 seeds 0.464% (limit 1%) -> does not hold; on distinct frames 0.464%
+  seed 1: case 12 steps, 3 distinct frames; processed 3880, 970 distinct; 0.309%; distinct 0.309%
+  seed 2: case 20 steps, 5 distinct frames; processed 3880, 970 distinct; 0.515%; distinct 0.515%
+  seed 3: case 28 steps, 7 distinct frames; processed 3880, 970 distinct; 0.722%; distinct 0.722%
+  seed 4: case 12 steps, 3 distinct frames; processed 3880, 970 distinct; 0.309%; distinct 0.309%
+  seed 5: case 12 steps, 3 distinct frames; processed 3880, 970 distinct; 0.309%; distinct 0.309%
+  seed 6: case 20 steps, 5 distinct frames; processed 3880, 970 distinct; 0.515%; distinct 0.515%
+  seed 7: case 20 steps, 5 distinct frames; processed 3880, 970 distinct; 0.515%; distinct 0.515%
+  seed 8: case 16 steps, 4 distinct frames; processed 3880, 970 distinct; 0.412%; distinct 0.412%
+
+== D15 ==
+part 1, exit-board: seeds with a large accepted step 0 of 8 (limit 2) -> does not hold
+  seed 1: accepted 964; large 0 (0 frames), undecided 24 (6 frames), not large 940 (235 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 2: accepted 964; large 0 (0 frames), undecided 20 (5 frames), not large 944 (236 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 3: accepted 836; large 0 (0 frames), undecided 16 (4 frames), not large 820 (205 frames); largest e 3.67 target px, 1.10 px (frame 234, loop 1, inliers 15, r 2.46 px, limit 3.34 px)
+  seed 4: accepted 964; large 0 (0 frames), undecided 20 (5 frames), not large 944 (236 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 5: accepted 964; large 0 (0 frames), undecided 20 (5 frames), not large 944 (236 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 6: accepted 964; large 0 (0 frames), undecided 24 (6 frames), not large 940 (235 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 7: accepted 964; large 0 (0 frames), undecided 20 (5 frames), not large 944 (236 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 8: accepted 708; large 0 (0 frames), undecided 16 (4 frames), not large 692 (173 frames); largest e 3.67 target px, 1.10 px (frame 234, loop 1, inliers 15, r 2.46 px, limit 3.34 px)
+part 2, exit without the glare's exit: median of the 8 seeds 0.423% (limit 1%) -> does not hold; on distinct frames 0.423%
+  seed 1: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 2: case 0 steps, 0 distinct frames; processed 1892, 473 distinct; 0.000%; distinct 0.000%
+  seed 3: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 4: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 5: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 6: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 7: case 4 steps, 1 distinct frames; processed 1888, 472 distinct; 0.212%; distinct 0.212%
+  seed 8: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+
+== D25 ==
+part 1, exit-board: seeds with a large accepted step 0 of 8 (limit 2) -> does not hold
+  seed 1: accepted 964; large 0 (0 frames), undecided 24 (6 frames), not large 940 (235 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 2: accepted 964; large 0 (0 frames), undecided 20 (5 frames), not large 944 (236 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 3: accepted 836; large 0 (0 frames), undecided 16 (4 frames), not large 820 (205 frames); largest e 3.67 target px, 1.10 px (frame 234, loop 1, inliers 15, r 2.46 px, limit 3.34 px)
+  seed 4: accepted 964; large 0 (0 frames), undecided 20 (5 frames), not large 944 (236 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 5: accepted 964; large 0 (0 frames), undecided 20 (5 frames), not large 944 (236 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 6: accepted 964; large 0 (0 frames), undecided 24 (6 frames), not large 940 (235 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 7: accepted 964; large 0 (0 frames), undecided 20 (5 frames), not large 944 (236 frames); largest e 4.65 target px, 1.45 px (frame 292, loop 1, inliers 8, r 1.59 px, limit 3.46 px)
+  seed 8: accepted 708; large 0 (0 frames), undecided 16 (4 frames), not large 692 (173 frames); largest e 3.67 target px, 1.10 px (frame 234, loop 1, inliers 15, r 2.46 px, limit 3.34 px)
+part 2, exit without the glare's exit: median of the 8 seeds 0.423% (limit 1%) -> does not hold; on distinct frames 0.423%
+  seed 1: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 2: case 0 steps, 0 distinct frames; processed 1892, 473 distinct; 0.000%; distinct 0.000%
+  seed 3: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 4: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 5: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 6: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+  seed 7: case 4 steps, 1 distinct frames; processed 1888, 472 distinct; 0.212%; distinct 0.212%
+  seed 8: case 8 steps, 2 distinct frames; processed 1892, 473 distinct; 0.423%; distinct 0.423%
+
+== D25x2 ==
+part 1, exit-board: seeds with a large accepted step 0 of 8 (limit 2) -> does not hold
+  seed 1: accepted 320; large 0 (0 frames), undecided 8 (2 frames), not large 312 (78 frames); largest e 3.93 target px, 1.18 px (frame 226, loop 1, inliers 11, r 2.15 px, limit 3.33 px)
+  seed 2: accepted 276; large 0 (0 frames), undecided 20 (5 frames), not large 256 (64 frames); largest e 3.75 target px, 1.13 px (frame 234, loop 1, inliers 15, r 2.46 px, limit 3.34 px)
+  seed 3: accepted 316; large 0 (0 frames), undecided 8 (2 frames), not large 308 (77 frames); largest e 3.93 target px, 1.18 px (frame 226, loop 1, inliers 11, r 2.15 px, limit 3.33 px)
+  seed 4: accepted 276; large 0 (0 frames), undecided 20 (5 frames), not large 256 (64 frames); largest e 3.75 target px, 1.13 px (frame 234, loop 1, inliers 15, r 2.46 px, limit 3.34 px)
+  seed 5: accepted 276; large 0 (0 frames), undecided 8 (2 frames), not large 268 (67 frames); largest e 3.93 target px, 1.18 px (frame 226, loop 1, inliers 11, r 2.15 px, limit 3.33 px)
+  seed 6: accepted 296; large 0 (0 frames), undecided 10 (5 frames), not large 286 (143 frames); largest e 3.93 target px, 1.18 px (frame 226, loop 1, inliers 11, r 2.15 px, limit 3.33 px)
+  seed 7: accepted 320; large 0 (0 frames), undecided 8 (2 frames), not large 312 (78 frames); largest e 3.93 target px, 1.18 px (frame 226, loop 1, inliers 11, r 2.15 px, limit 3.33 px)
+  seed 8: accepted 322; large 0 (0 frames), undecided 14 (7 frames), not large 308 (154 frames); largest e 3.93 target px, 1.18 px (frame 226, loop 1, inliers 11, r 2.15 px, limit 3.33 px)
+part 2, exit without the glare's exit: median of the 8 seeds 0.455% (limit 1%) -> does not hold; on distinct frames 0.455%
+  seed 1: case 0 steps, 0 distinct frames; processed 896, 224 distinct; 0.000%; distinct 0.000%
+  seed 2: case 0 steps, 0 distinct frames; processed 792, 198 distinct; 0.000%; distinct 0.000%
+  seed 3: case 4 steps, 1 distinct frames; processed 864, 216 distinct; 0.463%; distinct 0.463%
+  seed 4: case 4 steps, 1 distinct frames; processed 892, 223 distinct; 0.448%; distinct 0.448%
+  seed 5: case 4 steps, 1 distinct frames; processed 844, 211 distinct; 0.474%; distinct 0.474%
+  seed 6: case 4 steps, 1 distinct frames; processed 868, 217 distinct; 0.461%; distinct 0.461%
+  seed 7: case 8 steps, 2 distinct frames; processed 784, 196 distinct; 1.020%; distinct 1.020%
+  seed 8: case 0 steps, 0 distinct frames; processed 812, 203 distinct; 0.000%; distinct 0.000%
+
+OUTCOME: neither part holds on any of the three schedules
+
+##### THE SCHEDULES
+exit every: processed / clip frames, loops 1-4, median of seeds 100.0%; accepted steps' distance from the previous processed frame: 1 frame(s) 100.00%; distinct frames over the 4 loops, median 2118 of 2118
+exit D15: processed / clip frames, loops 1-4, median of seeds 48.5%; accepted steps' distance from the previous processed frame: 2 frame(s) 99.72%, 4 frame(s) 0.28%; distinct frames over the 4 loops, median 1028 of 2118
+exit D25: processed / clip frames, loops 1-4, median of seeds 48.5%; accepted steps' distance from the previous processed frame: 2 frame(s) 99.72%, 4 frame(s) 0.28%; distinct frames over the 4 loops, median 1028 of 2118
+exit D25x2: processed / clip frames, loops 1-4, median of seeds 22.1%; accepted steps' distance from the previous processed frame: 3 frame(s) 96.50%, 8 frame(s) 3.50%; distinct frames over the 4 loops, median 468.5 of 2118
+exit-board every: processed / clip frames, loops 1-4, median of seeds 100.0%; accepted steps' distance from the previous processed frame: 1 frame(s) 100.00%; distinct frames over the 4 loops, median 490 of 490
+exit-board D15: processed / clip frames, loops 1-4, median of seeds 49.6%; accepted steps' distance from the previous processed frame: 2 frame(s) 99.13%, 4 frame(s) 0.87%; distinct frames over the 4 loops, median 243 of 490
+exit-board D25: processed / clip frames, loops 1-4, median of seeds 49.6%; accepted steps' distance from the previous processed frame: 2 frame(s) 99.13%, 4 frame(s) 0.87%; distinct frames over the 4 loops, median 243 of 490
+exit-board D25x2: processed / clip frames, loops 1-4, median of seeds 22.3%; accepted steps' distance from the previous processed frame: 3 frame(s) 94.42%, 7 frame(s) 0.08%, 8 frame(s) 5.50%; distinct frames over the 4 loops, median 111.5 of 490
+exit-board every: target's corners between two processed frames, px at 480x270: median 0.71, max 2.92; during the exit: median 0.78, max 2.92
+exit-board D15: target's corners between two processed frames, px at 480x270: median 1.41, max 9.37; during the exit: median 1.52, max 9.37
+exit-board D25: target's corners between two processed frames, px at 480x270: median 1.41, max 9.37; during the exit: median 1.52, max 9.37
+exit-board D25x2: target's corners between two processed frames, px at 480x270: median 2.30, max 18.26; during the exit: median 2.95, max 18.26
+D15 and D25 differ: pinball-bench seed 1 steps
+D15 and D25 differ: pinball-bench seed 1 frames
+D15 and D25 differ: pinball-bench seed 2 steps
+D15 and D25 differ: pinball-bench seed 2 frames
+D15 and D25 differ: pinball-bench seed 3 steps
+D15 and D25 differ: pinball-bench seed 3 frames
+D15 and D25 differ: pinball-bench seed 4 steps
+D15 and D25 differ: pinball-bench seed 4 frames
+D15 and D25 differ: pinball-bench seed 5 steps
+D15 and D25 differ: pinball-bench seed 5 frames
+D15 and D25 differ: pinball-bench seed 6 steps
+D15 and D25 differ: pinball-bench seed 6 frames
+D15 and D25 differ: pinball-bench seed 7 steps
+D15 and D25 differ: pinball-bench seed 7 frames
+D15 and D25 differ: pinball-bench seed 8 steps
+D15 and D25 differ: pinball-bench seed 8 frames
+D15 and D25, every row of every clip and seed: DIFFERENT
+
+##### ACROSS THE LOOP (counted apart, loops 1-4)
+every: exit 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0 (accepted/in the case, seeds 1-8); exit-board 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 (accepted/large/undecided)
+D15: exit 8/0 8/0 8/0 8/0 8/0 8/0 8/0 8/0 (accepted/in the case, seeds 1-8); exit-board 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 (accepted/large/undecided)
+D25: exit 8/0 8/0 8/0 8/0 8/0 8/0 8/0 8/0 (accepted/in the case, seeds 1-8); exit-board 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 (accepted/large/undecided)
+D25x2: exit 8/0 8/0 8/0 8/0 0/0 0/0 8/0 8/0 (accepted/in the case, seeds 1-8); exit-board 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 0/0/0 (accepted/large/undecided)
+
+##### BESIDE: the case per exit, steps/distinct frames/processed, seeds 1-8
+-- every
+   destra: 0/0/1008  0/0/1008  0/0/1008  0/0/1008  0/0/1008  0/0/1008  0/0/1008  0/0/1008
+   sinistra (RIFLESSO): 0/0/932  0/0/932  0/0/932  0/0/932  0/0/932  0/0/932  0/0/932  0/0/932
+   alto: 0/0/1148  0/0/1148  0/0/1148  0/0/1148  0/0/1148  0/0/1148  0/0/1148  0/0/1148
+   basso: 12/3/1124  20/5/1124  28/7/1124  12/3/1124  12/3/1124  20/5/1124  20/5/1124  16/4/1124
+   destra, veloce: 0/0/600  0/0/600  0/0/600  0/0/600  0/0/600  0/0/600  0/0/600  0/0/600
+   fuori dalle uscite: 0/0/3660  0/0/3660  0/0/3660  0/0/3660  0/0/3660  0/0/3660  0/0/3660  0/0/3660
+   exit-board, the case: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+   exit-board, sensitivity (5 px) large / undecided: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+   first step after a detection, share of the case on exit: 12/12 16/20 28/28 12/12 12/12 20/20 20/20 16/16
+   exit-board, largest e over the seeds 5.38 target px, 1.68 px, frame 293, share 0.295; undecided over the seeds 448 steps
+-- D15
+   destra: 0/0/504  0/0/504  0/0/504  0/0/504  0/0/504  0/0/504  0/0/504  0/0/504
+   sinistra (RIFLESSO): 0/0/384  0/0/388  0/0/384  0/0/384  0/0/384  0/0/384  0/0/384  0/0/384
+   alto: 0/0/572  0/0/572  0/0/572  0/0/572  0/0/572  0/0/572  0/0/572  0/0/572
+   basso: 8/2/516  0/0/516  8/2/516  8/2/516  8/2/516  8/2/516  4/1/512  8/2/516
+   destra, veloce: 0/0/300  0/0/300  0/0/300  0/0/300  0/0/300  0/0/300  0/0/300  0/0/300
+   fuori dalle uscite: 0/0/1836  0/0/1836  0/0/1836  0/0/1836  0/0/1836  0/0/1836  0/0/1836  0/0/1836
+   exit-board, the case: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+   exit-board, sensitivity (5 px) large / undecided: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+   first step after a detection, share of the case on exit: 8/8 0/0 8/8 8/8 8/8 8/8 4/4 8/8
+   exit-board, largest e over the seeds 4.65 target px, 1.45 px, frame 292, share 0.295; undecided over the seeds 160 steps
+-- D25
+   destra: 0/0/504  0/0/504  0/0/504  0/0/504  0/0/504  0/0/504  0/0/504  0/0/504
+   sinistra (RIFLESSO): 0/0/384  0/0/388  0/0/384  0/0/384  0/0/384  0/0/384  0/0/384  0/0/384
+   alto: 0/0/572  0/0/572  0/0/572  0/0/572  0/0/572  0/0/572  0/0/572  0/0/572
+   basso: 8/2/516  0/0/516  8/2/516  8/2/516  8/2/516  8/2/516  4/1/512  8/2/516
+   destra, veloce: 0/0/300  0/0/300  0/0/300  0/0/300  0/0/300  0/0/300  0/0/300  0/0/300
+   fuori dalle uscite: 0/0/1836  0/0/1836  0/0/1836  0/0/1836  0/0/1836  0/0/1836  0/0/1836  0/0/1836
+   exit-board, the case: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+   exit-board, sensitivity (5 px) large / undecided: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+   first step after a detection, share of the case on exit: 8/8 0/0 8/8 8/8 8/8 8/8 4/4 8/8
+   exit-board, largest e over the seeds 4.65 target px, 1.45 px, frame 292, share 0.295; undecided over the seeds 160 steps
+-- D25x2
+   destra: 0/0/264  0/0/260  0/0/260  0/0/260  0/0/260  0/0/260  0/0/260  0/0/260
+   sinistra (RIFLESSO): 0/0/160  0/0/120  0/0/160  0/0/160  0/0/160  0/0/152  0/0/124  0/0/124
+   alto: 0/0/332  0/0/232  4/1/304  0/0/332  0/0/284  0/0/304  4/1/224  0/0/252
+   basso: 0/0/228  0/0/228  0/0/228  4/1/228  4/1/228  4/1/232  4/1/228  0/0/228
+   destra, veloce: 0/0/72  0/0/72  0/0/72  0/0/72  0/0/72  0/0/72  0/0/72  0/0/72
+   fuori dalle uscite: 0/0/856  0/0/828  0/0/876  0/0/876  0/0/868  0/0/856  0/0/856  0/0/828
+   exit-board, the case: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+   exit-board, sensitivity (5 px) large / undecided: 0/0 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+   first step after a detection, share of the case on exit: 0/0 0/0 4/4 4/4 4/4 4/4 8/8 0/0
+   exit-board, largest e over the seeds 3.93 target px, 1.18 px, frame 226, share 0.426; undecided over the seeds 96 steps
+
+##### BESIDE: the tracker at each exit (over 8 seeds x 4 loops)
+every exit destra: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+every exit sinistra: passages with no refused step 0 of 32; refused steps per passage median 4, max 5; share in view at the first refusal median 0.295, 0.295-0.295; time without a TRACK frame, s of the schedule's clip: median 0.63, max 0.70; from the first refusal to the last re-detection: median 0.65, max 0.70
+every exit alto: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+every exit basso: passages with no refused step 0 of 32; refused steps per passage median 34, max 35; share in view at the first refusal median 0.338, 0.338-0.338; time without a TRACK frame, s of the schedule's clip: median 1.18, max 1.23; from the first refusal to the last re-detection: median 1.30, max 1.33
+every exit destra, veloce: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+every exit-board sinistra: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+D15 exit destra: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+D15 exit sinistra: passages with no refused step 0 of 32; refused steps per passage median 11, max 12; share in view at the first refusal median 0.344, 0.344-0.344; time without a TRACK frame, s of the schedule's clip: median 2.67, max 2.67; from the first refusal to the last re-detection: median 2.67, max 2.67
+D15 exit alto: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+D15 exit basso: passages with no refused step 0 of 32; refused steps per passage median 10.5, max 11; share in view at the first refusal median 0.335, 0.335-0.335; time without a TRACK frame, s of the schedule's clip: median 1.47, max 1.60; from the first refusal to the last re-detection: median 1.53, max 1.60
+D15 exit destra, veloce: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+D15 exit-board sinistra: passages with no refused step 0 of 32; refused steps per passage median 1, max 22; share in view at the first refusal median 0.410, 0.410-0.410; time without a TRACK frame, s of the schedule's clip: median 0.13, max 4.27; from the first refusal to the last re-detection: median 0.13, max 4.27
+D25 exit destra: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+D25 exit sinistra: passages with no refused step 0 of 32; refused steps per passage median 11, max 12; share in view at the first refusal median 0.344, 0.344-0.344; time without a TRACK frame, s of the schedule's clip: median 2.67, max 2.67; from the first refusal to the last re-detection: median 2.67, max 2.67
+D25 exit alto: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+D25 exit basso: passages with no refused step 0 of 32; refused steps per passage median 10.5, max 11; share in view at the first refusal median 0.335, 0.335-0.335; time without a TRACK frame, s of the schedule's clip: median 1.47, max 1.60; from the first refusal to the last re-detection: median 1.53, max 1.60
+D25 exit destra, veloce: passages with no refused step 32 of 32; refused steps per passage median 0, max 0; share in view at the first refusal -; time without a TRACK frame, s of the schedule's clip: median 0.00, max 0.00; from the first refusal to the last re-detection: -
+D25 exit-board sinistra: passages with no refused step 0 of 32; refused steps per passage median 1, max 22; share in view at the first refusal median 0.410, 0.410-0.410; time without a TRACK frame, s of the schedule's clip: median 0.13, max 4.27; from the first refusal to the last re-detection: median 0.13, max 4.27
+D25x2 exit destra: passages with no refused step 0 of 32; refused steps per passage median 8.5, max 10; share in view at the first refusal median 0.350, 0.350-0.350; time without a TRACK frame, s of the schedule's clip: median 1.56, max 1.65; from the first refusal to the last re-detection: median 1.56, max 1.65
+D25x2 exit sinistra: passages with no refused step 0 of 32; refused steps per passage median 20, max 24; share in view at the first refusal median 0.957, 0.918-0.984; time without a TRACK frame, s of the schedule's clip: median 3.13, max 3.88; from the first refusal to the last re-detection: median 3.90, max 3.93
+D25x2 exit alto: passages with no refused step 0 of 32; refused steps per passage median 14, max 24; share in view at the first refusal median 0.364, 0.351-1.000; time without a TRACK frame, s of the schedule's clip: median 1.87, max 3.20; from the first refusal to the last re-detection: median 2.03, max 4.82
+D25x2 exit basso: passages with no refused step 0 of 32; refused steps per passage median 22, max 23; share in view at the first refusal median 0.636, 0.636-0.636; time without a TRACK frame, s of the schedule's clip: median 2.99, max 3.07; from the first refusal to the last re-detection: median 3.97, max 4.05
+D25x2 exit destra, veloce: passages with no refused step 0 of 32; refused steps per passage median 17, max 18; share in view at the first refusal median 0.931, 0.931-0.931; time without a TRACK frame, s of the schedule's clip: median 2.38, max 2.40; from the first refusal to the last re-detection: median 2.38, max 2.40
+D25x2 exit-board sinistra: passages with no refused step 0 of 32; refused steps per passage median 23.5, max 26; share in view at the first refusal median 0.656, 0.656-0.683; time without a TRACK frame, s of the schedule's clip: median 3.50, max 3.93; from the first refusal to the last re-detection: median 4.67, max 4.75
+
+large steps listed: 0

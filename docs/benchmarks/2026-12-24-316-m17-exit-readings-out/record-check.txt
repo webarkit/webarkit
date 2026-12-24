@@ -1,0 +1,10 @@
+1. 1416 numbers and hashes in the record, 0 not found
+2. 169 blocks with numbers in the two reports, 8 without a block of the same numbers in the record
+   **Prima di tutto, i semi.** Risponde a #316 solo il seme 1, ma altri semi mostrano casi che il seme 1 non mostra: su `exit`, 14 fotogrammi in più, sempre nell'uscita in basso. Su `exit-board` e sui sette video già nel repository nessun seme aggiunge casi.
+   **Base:** worktree staccato su `4dcde92` (`origin/dev`), Node v24.21.0. Nessun commit, push, PR o commento. Le cifre vengono dai file di `out/`, indicati in ogni parte.
+   **2. Le uscite, dai soli video:** cinque in `exit` e una in `exit-board`, senza interruzioni (tabella 2a). All'estremo resta in vista dal 27,9% al 32,6% del poster. Il riflesso va dal fotogramma 582 all'895 (19,40–29,83 s) e copre tutta l'uscita a sinistra. I
+   **3. Il riferimento su `exit-board`: regge** (tabella 2b). La mediana dell'errore è sotto 1 px in tutti i fotogrammi dei due gruppi: al più 0,59 px a poster intero e 0,75 px sulla parte in vista.
+   - **I quattro giri ripetono gli stessi fotogrammi:** le prove indipendenti sono 3 fotogrammi, non 12 passi.
+   **Quanto vale la stima SIFT:** su `exit-board`, nei 39 fotogrammi con meno del 36% in vista, dista da R1 0,93 px in mediana e 1,78 al massimo. È misurato su un'uscita laterale, non su quella in basso.
+   - **Il tracker perde l'aggancio, non accetta pose grandi.** Su D15 cambia poco, tranne nell'uscita con il riflesso e, con due semi, su `exit-board`. Su D25×2 lo perde in tutte le uscite, nella destra veloce già con il 93% del poster in vista (tabella 3b).
+   - **Semi e giri non sono prove indipendenti:** il caso è di 0–2 fotogrammi distinti per seme, e su D15 sei semi hanno lo stesso, il 1658.

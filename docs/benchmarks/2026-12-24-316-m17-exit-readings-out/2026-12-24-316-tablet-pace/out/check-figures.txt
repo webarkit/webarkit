@@ -1,0 +1,5 @@
+NOT FOUND 11,11 | *0* | | errore massimo, px del target | 11,11 | 4,65 | 3,93 | *5,
+NOT FOUND 29,5 | ta. Su D15 sei semi su otto arrivano al 29,5%, il 3 e l'8 si ferm
+NOT FOUND 20,4 | un giro sul tablet.** L'acquisizione di 20,4 ms è presa in presti
+NOT FOUND 11,11 | `pinball-bench`: i passi lontani almeno 11,11 px del target dalla
+83 decimal figures, 4 not found

@@ -1,0 +1,6 @@
+287 decimal figures, 5 not found in the outputs
+2,97 … ri contati. Hanno 8 o 9 inlier e `u` da 2,97 a 3,83 px. - **
+85,1 … tutto in vista e la posa dista 24,6 px (85,1 del target) dal
+11,11 … ite, al più a 4,23 px del target contro 11,11.  **D. Il seme
+0,573 … | | `exit` | 8.248 | 8, 31, 40 | 0,079, 0,573, 0,719 | 0,092
+11,11 … ---: | ---: | ---: | ---: | | primaria, 11,11 px del target 

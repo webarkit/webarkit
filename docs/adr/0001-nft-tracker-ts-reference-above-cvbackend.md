@@ -394,6 +394,28 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     against 40.
 
   This entry changes no decision of this ADR.
+- What M17 — the target leaving the frame, first in a study of the
+  step's large wrong fits on synthetic frames, then in two readings of
+  real footage replayed on a desktop — found, recorded on 2026-12-24
+  ([the study](../benchmarks/2026-12-21-316-ar2-study.md),
+  [the readings](../benchmarks/2026-12-24-316-m17-exit-readings.md),
+  [#316](https://github.com/webarkit/webarkit/issues/316)). Four facts:
+  - On synthetic frames, most of the step's large wrong fits rest on 8 to
+    13 inliers in a small part of the target: 30 of the 45 of today's
+    selection.
+  - On real footage of the pinball target leaving the frame, that case is
+    rare: 3 of 2,118 frames when every frame is processed, and under 0.5%
+    of the exits' frames at the modelled pace of the tablet. Where a
+    reference exists, the largest error measured is 5.38 target px
+    against a limit of 11.11, with some steps undecided because of the
+    reference's own error.
+  - So a check on the fit's geometry was not tried further, and the
+    step's verdict stays as shipped.
+  - A fit with six parameters instead of eight needs a calibrated camera:
+    with the focal length 10% off, it turned 5% to 7% of the right fits
+    into large wrong ones.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 
