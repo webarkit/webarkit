@@ -1,4 +1,4 @@
-1. 1416 numbers and hashes in the record, 0 not found
+1. 1412 numbers and hashes in the record, 0 not found
 2. 169 blocks with numbers in the two reports, 8 without a block of the same numbers in the record
    **Prima di tutto, i semi.** Risponde a #316 solo il seme 1, ma altri semi mostrano casi che il seme 1 non mostra: su `exit`, 14 fotogrammi in più, sempre nell'uscita in basso. Su `exit-board` e sui sette video già nel repository nessun seme aggiunge casi.
    **Base:** worktree staccato su `4dcde92` (`origin/dev`), Node v24.21.0. Nessun commit, push, PR o commento. Le cifre vengono dai file di `out/`, indicati in ogni parte.

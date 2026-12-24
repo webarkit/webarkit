@@ -1,7 +1,8 @@
 // The check of this record's figures. usage: REPORTS=<folder of the two Italian reports' folders> node record-check.mjs [record.md]
 // 1. Every number and hash of the record is in one of the two reports, in a committed output, or is a folder's total in
-//    not-committed.tsv: by value, not by place. Left out: the quotes of #316's comments, the links' addresses and the
-//    commands.
+//    not-committed.tsv: by value, not by place. The digits inside a hash do not make a number known. Left out: the
+//    quotes of #316's comments, the links' addresses, the commands, and references to an issue or a pull request
+//    (# and digits), which are not figures.
 // 2. Every paragraph, list item and table row of the reports that has numbers has one in the record with the same
 //    numbers in the same order. The ones without are listed, to be read by hand; they do not fail the check.
 //    The record's dated notes are left out of this part.
@@ -19,7 +20,7 @@ const it = (s) => (s.replace(HASH, " ").match(/0\.\d+|\d{1,3}(?:\.\d{3})+(?!\d)|
 const en = (s) => (s.replace(HASH, " ").match(/\d{1,3}(?:,\d{3})+(?!\d)|\d+\.\d+|\d+/g) ?? []).map((x) => +x.replace(/,/g, ""));
 const files = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(join(d, e.name)) : [join(d, e.name)]));
 const outputs = FOLDERS.flatMap((f) => files(join(HERE, f))).filter((f) => /\.(txt|json|tsv|sha256)$/.test(f)).map(read);
-const known = new Set([...reports.flatMap(it), ...outputs.flatMap((s) => (s.match(/\d+(?:\.\d+)?/g) ?? []).map(Number))]);
+const known = new Set([...reports.flatMap(it), ...outputs.flatMap((s) => (s.replace(HASH, " ").match(/\d+(?:\.\d+)?/g) ?? []).map(Number))]);
 for (const f of FOLDERS) {
     const total = {};
     for (const l of read(join(HERE, f, "not-committed.tsv")).trim().split("\n").slice(1)) {
@@ -35,7 +36,7 @@ let n = 0;
 const missing = [];
 lines.forEach((l) => {
     for (const h of l.match(HASH) ?? []) { n++; if (!texts.includes(h)) missing.push(`${h} | ${l.slice(0, 100)}`); }
-    for (const x of en(l)) { n++; if (!known.has(x)) missing.push(`${x} | ${l.slice(0, 100)}`); }
+    for (const x of en(l.replace(/#\d+/g, " "))) { n++; if (!known.has(x)) missing.push(`${x} | ${l.slice(0, 100)}`); }
 });
 console.log(`1. ${n} numbers and hashes in the record, ${missing.length} not found`);
 for (const m of missing) console.log(`   NOT FOUND ${m}`);

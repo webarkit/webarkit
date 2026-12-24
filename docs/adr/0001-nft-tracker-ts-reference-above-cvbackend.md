@@ -404,11 +404,13 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     13 inliers in a small part of the target: 30 of the 45 of today's
     selection.
   - On real footage of the pinball target leaving the frame, that case is
-    rare: 3 of 2,118 frames when every frame is processed, and under 0.5%
-    of the exits' frames at the modelled pace of the tablet. Where a
-    reference exists, the largest error measured is 5.38 target px
-    against a limit of 11.11, with some steps undecided because of the
-    reference's own error.
+    rare. With every frame processed it is in 3 of 2,118 frames with the
+    reading's seed, and in 3 to 7 over eight seeds. At the modelled pace
+    of the tablet it is in under 0.5% of the frames processed during the
+    exits, in the median of eight seeds; one seed, on one schedule,
+    reaches 1.02%. Where a reference exists, the largest error measured
+    is 5.38 target px against a limit of 11.11, with some steps undecided
+    because of the reference's own error.
   - So a check on the fit's geometry was not tried further, and the
     step's verdict stays as shipped.
   - A fit with six parameters instead of eight needs a calibrated camera:
