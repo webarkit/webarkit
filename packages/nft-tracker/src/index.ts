@@ -128,6 +128,11 @@ export { DEFAULT_POSE_GUARD, DEFAULT_POSE_GUARD_THRESHOLD_DEG } from "./tracker.
 export type { PoseGuardOptions } from "./tracker.js";
 export type { PoseGuardReading } from "./pose/pose_guard.js";
 
+// The second try from the last pose (#320, M18): the tracker's option, off by
+// default, and what a result says of it.
+export { DEFAULT_SECOND_TRY } from "./tracker.js";
+export type { SecondTryOptions, SecondTryReading } from "./tracker.js";
+
 // The tracking state (M2). Every function is exported here up front, stub or
 // not, so the branches implementing them never need to touch this file.
 export { levelScale } from "./tracking/level_scale.js";
