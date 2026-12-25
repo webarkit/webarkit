@@ -197,12 +197,12 @@
  * refused (exit 1), before any clip is decoded; so is an export that ran the
  * pose filter: `tracker.options.poseFilter` present with a `mode` other than
  * `off` (#243). `--transfer` replays with its own options, never an export's
- * filter, so it would replay that run unfiltered, and say nothing. So is a
- * worker export whose
- * detection accounting does not hold (`accountingError`, which the page
- * checked before exporting it) or that records none — a session holding an
- * invalid run is an invalid session, not a file to skip — and an export of
- * either path that the page did not record as a session run
+ * filter, so it would replay that run unfiltered, and say nothing. An export
+ * that ran the second try (`tracker.options.secondTry`, #320) is refused for
+ * the same reason. So is a worker export whose detection accounting does not
+ * hold (`accountingError`, which the page checked before exporting it) or
+ * that records none — a session holding an invalid run is an invalid session,
+ * not a file to skip — and an export of either path that the page did not record as a session run
  * (`protocol.sessionRun`, `sessionRunGaps`), named with its gaps, that has
  * no protocol record, or whose record says it is one while its protocol,
  * recomputed from the export with the page's defaults (`SESSION_DEFAULTS`),

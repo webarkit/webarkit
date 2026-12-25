@@ -37,7 +37,12 @@
 import { DETECTION_STAGES } from "./bench-definitions.mjs";
 import { postToArrivalSamples } from "./bench-detection.mjs";
 import { detectionUseOf } from "./bench-frames.mjs";
-import { DEFAULT_TARGET_FILE, DETECTION_PATHS, TUNABLE_TRACKER_OPTIONS } from "./bench-params.mjs";
+import {
+    DEFAULT_TARGET_FILE,
+    DETECTION_PATHS,
+    SECOND_TRIES,
+    TUNABLE_TRACKER_OPTIONS,
+} from "./bench-params.mjs";
 import { finite, stats, sum } from "./bench-stats.mjs";
 
 /**
@@ -87,6 +92,38 @@ export function accountingError(acc) {
  */
 export function exportDetectionPath(e) {
     return e?.detection?.path ?? "sync";
+}
+
+/**
+ * The second-try arm export `e` ran (#320), as `{ mode, error }`: `mode` its
+ * `tracker.options.secondTry`'s, `"off"` for an export older than the option,
+ * which all ran without it, and `null` for a stateless run, which has no
+ * tracker. `error` is `null`, or what says that `mode` is not to be trusted, a
+ * phrase whose subject is the export: an option that cannot be read, or frames
+ * that do not bear it out. A tracker with the option on says on every frame
+ * what became of a second try, and one with it off on none ({@link frameRecord},
+ * `bench-frames.mjs`), so the frames are a second witness of the arm.
+ */
+export function exportSecondTry(e) {
+    if (e?.mode === "stateless") return { mode: null, error: null };
+    const options = e?.tracker?.options;
+    const recorded = options != null && Object.hasOwn(options, "secondTry");
+    const mode = recorded ? options.secondTry?.mode : "off";
+    if (!SECOND_TRIES.includes(mode)) {
+        return {
+            mode: null,
+            error: `records a tracker.options.secondTry that cannot be read: ${JSON.stringify(options.secondTry)}`,
+        };
+    }
+    const frames = Array.isArray(e?.frames) ? e.frames : [];
+    const carrying = frames.filter((f) => Object.hasOwn(f, "secondTry")).length;
+    const wrong = mode === "off" ? carrying : frames.length - carrying;
+    if (wrong === 0) return { mode, error: null };
+    const says = recorded
+        ? `records tracker.options.secondTry ${mode}`
+        : "records no tracker.options.secondTry";
+    const carry = `${wrong === 1 ? "carries" : "carry"} ${mode === "off" ? "a" : "no"} secondTry`;
+    return { mode, error: `${says}, and ${wrong} of its ${frames.length} frames ${carry}` };
 }
 
 /** A session run's counted loops: loop 0 warms up, and loops 1 to 4 are read (docs/benchmarks/README.md). */
@@ -401,7 +438,11 @@ function transferProfile(path, named) {
  *    and say nothing. An export with no `poseFilter` (older than #248) or
  *    with `off` is planned as before. Whether a filtered run is a session run,
  *    and whether the transfer should ever plan filtered cohorts, is M9's
- *    registration's to decide (#243, step 4), which may lift this refusal;
+ *    registration's to decide (#243, step 4), which may lift this refusal.
+ *    An export that ran the second try, `tracker.options.secondTry` present
+ *    with a `mode` other than `off` (#320), is refused for the same reason:
+ *    the transfer would replay it as the other arm. So is one that records the
+ *    option off, or none, and whose frames say it ran ({@link exportSecondTry});
  * 4. a worker export whose `detection.accounting` fails {@link accountingError},
  *    or that records none: checked again on reading, as the page checked it
  *    before exporting, since a session holding an invalid run is an invalid
@@ -451,16 +492,19 @@ export function transferPlan(files, { clips, sha256, defaults }) {
     }
     for (const [clip, { sync, worker }] of present) {
         for (const { name, e } of [...worker, ...sync]) {
-            const options = e.tracker?.options;
-            if (
-                options &&
-                Object.hasOwn(options, "poseFilter") &&
-                options.poseFilter?.mode !== "off"
-            ) {
-                return refuse(
-                    `${clip}: ${name} ran with the pose filter (tracker.options.poseFilter ${JSON.stringify(options.poseFilter)}), and --transfer replays without it`,
-                );
+            const options = e.tracker?.options ?? {};
+            for (const [key, what] of [
+                ["poseFilter", "the pose filter"],
+                ["secondTry", "the second try"],
+            ]) {
+                if (Object.hasOwn(options, key) && options[key]?.mode !== "off") {
+                    return refuse(
+                        `${clip}: ${name} ran with ${what} (tracker.options.${key} ${JSON.stringify(options[key])}), and --transfer replays without it`,
+                    );
+                }
             }
+            const { error } = exportSecondTry(e);
+            if (error) return refuse(`${clip}: ${name} ${error}`);
         }
     }
     for (const [clip, { worker }] of present) {

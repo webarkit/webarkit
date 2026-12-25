@@ -102,6 +102,23 @@ export function poseFilterOption(poseFilter, pkg) {
 }
 
 /**
+ * The values `?secondTry=` takes (#320): `last-pose`, `NftTracker`'s
+ * `secondTry` option on, and `off`, its default.
+ */
+export const SECOND_TRIES = Object.freeze(["last-pose", "off"]);
+
+/**
+ * The `secondTry` option the page passes to `NftTracker`, and records in the
+ * export's `tracker.options`, for `?secondTry=`'s value as
+ * {@link parseRunParams} reads it: `{ mode: "last-pose" }`, or `{ mode: "off" }`
+ * for `"off"` and `null` (no `?secondTry=`). One source for the tracker and the
+ * record, as {@link poseFilterOption}'s is. A fresh frozen object each call.
+ */
+export function secondTryOption(secondTry) {
+    return Object.freeze({ mode: secondTry === "last-pose" ? "last-pose" : "off" });
+}
+
+/**
  * A positive integer from `raw`, or `null` for anything else (empty, `abc`,
  * `0`, `-5`, `1e999`), so a malformed URL parameter or an emptied field falls
  * back to its default rather than reaching `detect` or the canvas as `NaN`.
@@ -148,6 +165,10 @@ export function parsePositiveInt(raw) {
  * when absent or empty, the filter off as it always was; anything else,
  * a filter parameter included, goes in `paramErrors`. `off` is read as `off`,
  * and runs as `null` does ({@link poseFilterOption}).
+ *
+ * `?secondTry=` the same way (#320): one of {@link SECOND_TRIES}, or `null`
+ * when absent or empty, no second try; anything else goes in `paramErrors`
+ * ({@link secondTryOption}).
  */
 export function parseRunParams(search, { bundledClips }) {
     const p = new URLSearchParams(search);
@@ -204,6 +225,15 @@ export function parseRunParams(search, { bundledClips }) {
                 `?poseFilter=${rawPoseFilter}: expected ${POSE_FILTERS.join(" or ")}, with no parameters (the filter runs at the package's defaults)`,
             );
     }
+    const rawSecondTry = p.get("secondTry");
+    let secondTry = null;
+    if (rawSecondTry !== null && rawSecondTry !== "") {
+        if (SECOND_TRIES.includes(rawSecondTry)) secondTry = rawSecondTry;
+        else
+            paramErrors.push(
+                `?secondTry=${rawSecondTry}: expected ${SECOND_TRIES.join(" or ")}, with no parameters`,
+            );
+    }
     return {
         maxKeypoints: parsePositiveInt(p.get("maxKeypoints")),
         procWidth: parsePositiveInt(p.get("procWidth")),
@@ -220,6 +250,7 @@ export function parseRunParams(search, { bundledClips }) {
         run,
         seed,
         poseFilter,
+        secondTry,
         paramErrors,
     };
 }
@@ -369,6 +400,10 @@ export function trackabilityError(db, minTrackedPatches) {
  * And `poseFilter` `"one-euro"` in the stateless mode, which has no tracker
  * to filter its pose (#243): run, it would export an unfiltered run under a
  * URL that asks for the filter.
+ *
+ * And `secondTry` `"last-pose"` outside the tracking mode, for the same
+ * reason (#320): the stateless mode has no tracker, and a detection-only one
+ * holds no lock, so neither has a step to try again.
  */
 export function startRefusal({
     mode,
@@ -382,10 +417,15 @@ export function startRefusal({
     seed = null,
     backend = null,
     poseFilter = null,
+    secondTry = null,
 }) {
     if (!MODES.includes(mode)) return `Unknown mode "${mode}": choose one of ${MODES.join(", ")}.`;
     if (poseFilter === "one-euro" && mode === "stateless") {
         return "?poseFilter=one-euro filters NftTracker's pose, and the stateless mode has no tracker: choose tracking or detection-only.";
+    }
+    if (secondTry === "last-pose" && mode !== "tracking") {
+        const why = mode === "stateless" ? "has no tracker" : "holds no lock to step from";
+        return `?secondTry=last-pose tries NftTracker's refused step again, and the ${mode} mode ${why}: choose tracking.`;
     }
     // #151: a backend free to ignore the injected generator would run the seeded
     // run unseeded, and say nothing. `backend` is its capabilities.

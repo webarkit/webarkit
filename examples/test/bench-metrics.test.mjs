@@ -2470,6 +2470,7 @@ describe("parsePositiveInt and parseRunParams", () => {
             run: null,
             seed: null,
             poseFilter: null,
+            secondTry: null,
             paramErrors: [],
         });
     });
@@ -3589,6 +3590,15 @@ describe("sessionRunGaps: what keeps an export from being a session run", () => 
         expect(gaps[0]).not.toMatch(/\n/);
     });
 
+    // #320: DEFINITIONS.protocol lists what is a gap, and the option is not in it, on or off.
+    it("takes a run with the second try on, as it takes a filtered one", () => {
+        const tracker = options({
+            secondTry: { mode: "last-pose" },
+            poseFilter: { mode: "one-euro" },
+        });
+        expect(sessionRunGaps(sessionExport({ tracker }), DEFAULTS)).toEqual([]);
+    });
+
     it("names every gap of an export that has several", () => {
         const gaps = sessionRunGaps(
             syncExport({ run: run({ endedBy: "stopped", order: null }), maxKeypoints: 150 }),
@@ -3890,6 +3900,71 @@ describe("transferPlan: what --transfer reads from a session's page exports", ()
             expect(Object.hasOwn(older.tracker.options, "poseFilter")).toBe(false);
             for (const sync of [off, older]) {
                 const p = plan([withFilter(workerExport(), { mode: "off" }), sync]);
+                expect(p.refusal).toBeNull();
+                expect(p.clips.map((c) => c.clip)).toEqual(["pinball-bench.mp4"]);
+            }
+        });
+    });
+
+    // #320: --transfer replays without the second try, so an export that ran it would be
+    // replayed as another arm, and say nothing.
+    describe("an export that ran the second try", () => {
+        const withSecondTry = (e, secondTry) => ({
+            ...e,
+            tracker: { options: { ...e.tracker.options, secondTry } },
+            frames: e.frames.map((f) =>
+                secondTry?.mode === "last-pose" ? { ...f, secondTry: null } : f,
+            ),
+        });
+
+        it("is refused, named, beside one without it that would be planned", () => {
+            const without = pageExport("sync", syncFrames());
+            expect(plan([workerExport(), without]).refusal).toBeNull();
+            const p = plan([
+                workerExport(),
+                without,
+                withSecondTry(pageExport("sync", syncFrames()), { mode: "last-pose" }),
+            ]);
+            expect(p.clips).toEqual([]);
+            expect(p.refusal).toBe(
+                'pinball-bench.mp4: export-2.json ran with the second try (tracker.options.secondTry {"mode":"last-pose"}), and --transfer replays without it',
+            );
+        });
+
+        it("is refused on either path, and on a secondTry whose mode is not off, whatever it is", () => {
+            for (const secondTry of [{ mode: "last-pose" }, {}, null, "last-pose"]) {
+                const p = plan([
+                    withSecondTry(workerExport(), secondTry),
+                    pageExport("sync", syncFrames()),
+                ]);
+                expect(p.refusal, JSON.stringify(secondTry)).toMatch(
+                    /^pinball-bench.mp4: export-0.json ran with the second try .*, and --transfer replays without it$/,
+                );
+            }
+        });
+
+        it("is refused when it records the option off, or none, and its frames carry the field", () => {
+            const carrying = syncFrames().map((f) => ({ ...f, secondTry: null }));
+            const n = carrying.length;
+            for (const [sync, says] of [
+                [
+                    withSecondTry(pageExport("sync", carrying), { mode: "off" }),
+                    "records tracker.options.secondTry off",
+                ],
+                [pageExport("sync", carrying), "records no tracker.options.secondTry"],
+            ]) {
+                expect(plan([workerExport(), sync]).refusal).toBe(
+                    `pinball-bench.mp4: export-1.json ${says}, and ${n} of its ${n} frames carry a secondTry`,
+                );
+            }
+        });
+
+        it("plans an export recorded off, and one older than the option, as before", () => {
+            const off = withSecondTry(pageExport("sync", syncFrames()), { mode: "off" });
+            const older = pageExport("sync", syncFrames());
+            expect(Object.hasOwn(older.tracker.options, "secondTry")).toBe(false);
+            for (const sync of [off, older]) {
+                const p = plan([withSecondTry(workerExport(), { mode: "off" }), sync]);
                 expect(p.refusal).toBeNull();
                 expect(p.clips.map((c) => c.clip)).toEqual(["pinball-bench.mp4"]);
             }

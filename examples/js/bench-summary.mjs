@@ -43,7 +43,7 @@ import {
     trackFramesWithDetectionInFlight,
     unlockedResidualMs,
 } from "./bench-detection.mjs";
-import { accountingError } from "./bench-export-checks.mjs";
+import { accountingError, exportSecondTry } from "./bench-export-checks.mjs";
 import { checkPath, fallbackFrames } from "./bench-frames.mjs";
 import { detectionLocks, lockSteps, reacquisitions, trackTimeShare } from "./bench-locks.mjs";
 import { countedLoopFrames, countLoopWraps, mediaKey, wrapsOf } from "./bench-loops.mjs";
@@ -284,6 +284,11 @@ function posePart(first, second) {
  * different ones — so this is the comparison on common footage that their
  * arrays' indices cannot give. Throws on exports that cannot be aligned,
  * saying why.
+ *
+ * `secondTry` names each export's arm (`exportSecondTry`'s `mode`), so that a
+ * run with the tracker's second try and one without it, which do compare, are
+ * not read as two runs of one arm (#320). An export whose option cannot be read,
+ * or whose frames do not bear it out, is refused: its arm is not known.
  */
 export function compareExports(first, second) {
     const refuse = (why) => {
@@ -305,6 +310,12 @@ export function compareExports(first, second) {
             );
         }
     }
+    const arm = (name, e) => {
+        const { mode, error } = exportSecondTry(e);
+        if (error) refuse(`${name} ${error}`);
+        return mode;
+    };
+    const secondTry = { first: arm("the first", first), second: arm("the second", second) };
     if (first.source !== second.source || first.bundledClip !== second.bundledClip) {
         refuse(
             `they ran on different footage (${first.bundledClip ?? first.source}, ${second.bundledClip ?? second.source})`,
@@ -327,6 +338,7 @@ export function compareExports(first, second) {
     const jitter = (e) =>
         cornerJitter(e.frames, { include, clipDurationS: e.clipDurationS ?? null });
     return {
+        secondTry,
         commonMediaTimes: common.size,
         first: jitter(first),
         second: jitter(second),
