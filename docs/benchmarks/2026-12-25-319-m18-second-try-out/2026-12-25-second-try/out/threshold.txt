@@ -1,0 +1,2 @@
+5 px of the processed frame in px of the original: portrait 203x360 17.8, landscape 480x270 13.3; 3.75 px in portrait 13.3
+the limits of the rule: at least 30 % fewer, 15 moments, fewer than 50 distinct frames, 10 second tries per 100 frames, per 1000 accepted steps, a TRACK on F lasts 32.4 ms

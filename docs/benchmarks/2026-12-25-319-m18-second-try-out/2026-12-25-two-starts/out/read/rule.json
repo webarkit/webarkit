@@ -1,0 +1,619 @@
+{
+ "Z": {
+  "D15": {
+   "gain": false,
+   "safety": false,
+   "cost": true,
+   "all": false,
+   "up": [],
+   "down": [],
+   "large": 0,
+   "more": [
+    "pinball-bench seed 3: 2 > 1",
+    "pinball-bench seed 5: 3 > 1",
+    "exit seed 6: 6 > 4"
+   ],
+   "over": [],
+   "safetyNC": false,
+   "seedFalls": [
+    "pinball-bench seed 5 -1.25",
+    "pinball-bench seed 8 -3.15",
+    "pinball-bench-table seed 1 -1.55",
+    "pinball-bench-table seed 6 -1.06",
+    "exit seed 8 -1.74"
+   ],
+   "median": {
+    "pinball-bench": 0.9900990099010016,
+    "pinball-bench-table": 0.43478260869564167,
+    "pinball-fast": 0.9607520195399673,
+    "pinball-fast-locked": 0.11054743501638598,
+    "pinball-distance": 0.2705436387162621,
+    "pinball-edge": 0.17730496453900457,
+    "exit": 0.045749207203179765,
+    "exit-board": 0.412367649419906
+   },
+   "worst": {
+    "pinball-bench": 2.912621359223301,
+    "pinball-bench-table": 2.5641025641025643,
+    "pinball-fast": 2.127659574468085,
+    "pinball-fast-locked": 0.5675368898978433,
+    "pinball-distance": 0.6068779501011463,
+    "pinball-edge": 0.5319148936170213,
+    "exit": 0.39643211100099107,
+    "exit-board": 0.8213552361396304
+   },
+   "costMedian": {
+    "pinball-bench": 1.9801980198019802,
+    "pinball-bench-table": 1.7391304347826086,
+    "pinball-fast": 2.127659574468085,
+    "pinball-fast-locked": 0.5675368898978433,
+    "pinball-distance": 0.6068779501011463,
+    "pinball-edge": 0.5319148936170213,
+    "exit": 0.34072736835371964,
+    "exit-board": 0.8213552361396304
+   },
+   "mirrorExtra": 0,
+   "moreNC": [
+    "pinball-bench seed 3: 2 > 1",
+    "pinball-bench seed 5: 3 > 1",
+    "exit seed 6: 6 > 4"
+   ],
+   "unionMore": [
+    "exit"
+   ],
+   "overMedian": [],
+   "overNC": [],
+   "worstNC": {
+    "pinball-bench": 2.4271844660194173,
+    "pinball-bench-table": 1.7094017094017093,
+    "pinball-fast": 1.8912529550827424,
+    "pinball-fast-locked": 0.340522133938706,
+    "pinball-distance": 0.4720161834120027,
+    "pinball-edge": 0.3546099290780142,
+    "exit": 0.39643211100099107,
+    "exit-board": 0.4106776180698152
+   }
+  },
+  "D25": {
+   "gain": true,
+   "safety": false,
+   "cost": true,
+   "all": false,
+   "up": [
+    "pinball-bench",
+    "pinball-bench-table"
+   ],
+   "down": [],
+   "large": 0,
+   "more": [
+    "exit seed 6: 6 > 4"
+   ],
+   "over": [],
+   "safetyNC": false,
+   "seedFalls": [
+    "exit seed 8 -1.74"
+   ],
+   "median": {
+    "pinball-bench": 8.086239492159375,
+    "pinball-bench-table": 1.1227673927902728,
+    "pinball-fast": 0.6769995944175164,
+    "pinball-fast-locked": 0.10912939849421832,
+    "pinball-distance": 0.2702702702702737,
+    "pinball-edge": 0.17636017787184244,
+    "exit": 0.045749207203179765,
+    "exit-board": 0.4115226337448661
+   },
+   "worst": {
+    "pinball-bench": 6.6115702479338845,
+    "pinball-bench-table": 2.586206896551724,
+    "pinball-fast": 2.863961813842482,
+    "pinball-fast-locked": 0.6814310051107325,
+    "pinball-distance": 0.5405405405405406,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 0.39643211100099107,
+    "exit-board": 0.823045267489712
+   },
+   "costMedian": {
+    "pinball-bench": 5.6099532878189,
+    "pinball-bench-table": 1.7505554278709874,
+    "pinball-fast": 2.863961813842482,
+    "pinball-fast-locked": 0.6814310051107325,
+    "pinball-distance": 0.5405405405405406,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 0.34072736835371964,
+    "exit-board": 0.823045267489712
+   },
+   "mirrorExtra": 0,
+   "moreNC": [
+    "exit seed 6: 6 > 4"
+   ],
+   "unionMore": [
+    "exit"
+   ],
+   "overMedian": [],
+   "overNC": [],
+   "worstNC": {
+    "pinball-bench": 5.785123966942149,
+    "pinball-bench-table": 1.7241379310344827,
+    "pinball-fast": 2.6252983293556085,
+    "pinball-fast-locked": 0.4542873367404884,
+    "pinball-distance": 0.40540540540540543,
+    "pinball-edge": 0.5328596802841918,
+    "exit": 0.39643211100099107,
+    "exit-board": 0.411522633744856
+   }
+  },
+  "opens": false
+ },
+ "W": {
+  "D15": {
+   "gain": false,
+   "safety": false,
+   "cost": true,
+   "all": false,
+   "up": [],
+   "down": [],
+   "large": 0,
+   "more": [
+    "pinball-bench seed 5: 2 > 1",
+    "exit seed 6: 6 > 4"
+   ],
+   "over": [],
+   "safetyNC": false,
+   "seedFalls": [
+    "pinball-bench seed 5 -2.05",
+    "pinball-bench seed 8 -3.99",
+    "pinball-bench-table seed 1 -1.55",
+    "pinball-bench-table seed 6 -1.06",
+    "exit seed 8 -1.74"
+   ],
+   "median": {
+    "pinball-bench": 0.1534475940060176,
+    "pinball-bench-table": 0.43478260869564167,
+    "pinball-fast": 0.9607520195399673,
+    "pinball-fast-locked": 0.11054743501638598,
+    "pinball-distance": 0.2705436387162621,
+    "pinball-edge": 0.17730496453900457,
+    "exit": 0.045749207203179765,
+    "exit-board": 0.412367649419906
+   },
+   "worst": {
+    "pinball-bench": 5.314009661835748,
+    "pinball-bench-table": 3.4782608695652173,
+    "pinball-fast": 2.127659574468085,
+    "pinball-fast-locked": 0.5675368898978433,
+    "pinball-distance": 1.0114632501685772,
+    "pinball-edge": 0.5319148936170213,
+    "exit": 15.092502434274586,
+    "exit-board": 17.659137577002053
+   },
+   "costMedian": {
+    "pinball-bench": 2.980419338069659,
+    "pinball-bench-table": 2.608695652173913,
+    "pinball-fast": 2.127659574468085,
+    "pinball-fast-locked": 0.5675368898978433,
+    "pinball-distance": 1.0114632501685772,
+    "pinball-edge": 0.5319148936170213,
+    "exit": 14.96715210010969,
+    "exit-board": 17.659137577002053
+   },
+   "mirrorExtra": 0,
+   "moreNC": [
+    "pinball-bench seed 5: 2 > 1",
+    "exit seed 6: 6 > 4"
+   ],
+   "unionMore": [
+    "exit"
+   ],
+   "overMedian": [],
+   "overNC": [],
+   "worstNC": {
+    "pinball-bench": 4.830917874396135,
+    "pinball-bench-table": 2.608695652173913,
+    "pinball-fast": 1.8912529550827424,
+    "pinball-fast-locked": 0.340522133938706,
+    "pinball-distance": 0.8766014834794336,
+    "pinball-edge": 0.3546099290780142,
+    "exit": 14.995131450827653,
+    "exit-board": 17.248459958932237
+   }
+  },
+  "D25": {
+   "gain": false,
+   "safety": false,
+   "cost": false,
+   "all": false,
+   "up": [
+    "pinball-bench",
+    "pinball-bench-table"
+   ],
+   "down": [
+    "exit",
+    "exit-board"
+   ],
+   "large": 0,
+   "more": [
+    "pinball-tilt-sweep seed 1: 3 > 2"
+   ],
+   "over": [
+    "pinball-bench"
+   ],
+   "safetyNC": true,
+   "seedFalls": [
+    "pinball-bench-table seed 6 -1.20",
+    "exit seed 1 -10.45",
+    "exit seed 2 -10.68",
+    "exit seed 3 -10.45",
+    "exit seed 4 -10.58",
+    "exit seed 5 -10.45",
+    "exit seed 6 -10.58",
+    "exit seed 7 -10.48",
+    "exit seed 8 -10.58",
+    "exit-board seed 1 -7.29",
+    "exit-board seed 2 -7.29",
+    "exit-board seed 4 -7.29",
+    "exit-board seed 5 -7.29",
+    "exit-board seed 6 -0.95",
+    "exit-board seed 7 -7.29"
+   ],
+   "median": {
+    "pinball-bench": 8.086239492159375,
+    "pinball-bench-table": 1.674986330774992,
+    "pinball-fast": 0.6769995944175164,
+    "pinball-fast-locked": 0.10912939849421832,
+    "pinball-distance": 0.26990405039185816,
+    "pinball-edge": 0.17636017787184244,
+    "exit": -10.52978778165928,
+    "exit-board": -7.285062840618394
+   },
+   "worst": {
+    "pinball-bench": 11.570247933884298,
+    "pinball-bench-table": 6.0344827586206895,
+    "pinball-fast": 2.863961813842482,
+    "pinball-fast-locked": 0.6814310051107325,
+    "pinball-distance": 1.084010840108401,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 10.786516853932584,
+    "exit-board": 14.222222222222221
+   },
+   "costMedian": {
+    "pinball-bench": 11.065296380735251,
+    "pinball-bench-table": 4.424778761061947,
+    "pinball-fast": 2.863961813842482,
+    "pinball-fast-locked": 0.6814310051107325,
+    "pinball-distance": 1.084010840108401,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 10.786516853932584,
+    "exit-board": 4.504504504504505
+   },
+   "mirrorExtra": 0,
+   "moreNC": [],
+   "unionMore": [
+    "pinball-tilt-sweep"
+   ],
+   "overMedian": [
+    "pinball-bench"
+   ],
+   "overNC": [
+    "pinball-bench"
+   ],
+   "worstNC": {
+    "pinball-bench": 10.743801652892563,
+    "pinball-bench-table": 5.172413793103448,
+    "pinball-fast": 2.6252983293556085,
+    "pinball-fast-locked": 0.4542873367404884,
+    "pinball-distance": 0.948509485094851,
+    "pinball-edge": 0.5328596802841918,
+    "exit": 10.674157303370787,
+    "exit-board": 13.777777777777779
+   }
+  },
+  "opens": false
+ },
+ "Zx": {
+  "D15": {
+   "gain": true,
+   "safety": false,
+   "cost": true,
+   "all": false,
+   "up": [
+    "pinball-bench",
+    "pinball-bench-table",
+    "pinball-fast"
+   ],
+   "down": [],
+   "large": 0,
+   "more": [
+    "pinball-bench seed 2: 3 > 2",
+    "pinball-bench seed 4: 3 > 2",
+    "pinball-bench seed 7: 3 > 2",
+    "exit seed 6: 6 > 4"
+   ],
+   "over": [],
+   "safetyNC": false,
+   "seedFalls": [
+    "exit seed 8 -1.74"
+   ],
+   "median": {
+    "pinball-bench": 1.3297139714657717,
+    "pinball-bench-table": 1.7143643368189316,
+    "pinball-fast": 1.22163367716756,
+    "pinball-fast-locked": 0.11337868480725888,
+    "pinball-distance": 0.2706345159175356,
+    "pinball-edge": 0.5328530151225266,
+    "exit": 0.045749207203179765,
+    "exit-board": 0.41320920191594723
+   },
+   "worst": {
+    "pinball-bench": 2.4630541871921183,
+    "pinball-bench-table": 1.7391304347826086,
+    "pinball-fast": 1.6470588235294117,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.2695417789757412,
+    "pinball-edge": 0.5291005291005291,
+    "exit": 0.39643211100099107,
+    "exit-board": 0.4098360655737705
+   },
+   "costMedian": {
+    "pinball-bench": 1.9466457247566693,
+    "pinball-bench-table": 1.276618861364624,
+    "pinball-fast": 1.6470588235294117,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.2695417789757412,
+    "pinball-edge": 0.5291005291005291,
+    "exit": 0.34072736835371964,
+    "exit-board": 0.4098360655737705
+   },
+   "mirrorExtra": 0,
+   "moreNC": [
+    "pinball-bench seed 2: 3 > 2",
+    "pinball-bench seed 4: 3 > 2",
+    "pinball-bench seed 7: 3 > 2",
+    "exit seed 6: 6 > 4"
+   ],
+   "unionMore": [
+    "exit"
+   ],
+   "overMedian": [],
+   "overNC": [],
+   "worstNC": {
+    "pinball-bench": 2.4630541871921183,
+    "pinball-bench-table": 1.7391304347826086,
+    "pinball-fast": 1.6470588235294117,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.2695417789757412,
+    "pinball-edge": 0.5291005291005291,
+    "exit": 0.39643211100099107,
+    "exit-board": 0.4098360655737705
+   }
+  },
+  "D25": {
+   "gain": true,
+   "safety": false,
+   "cost": true,
+   "all": false,
+   "up": [
+    "pinball-bench",
+    "pinball-bench-table"
+   ],
+   "down": [],
+   "large": 0,
+   "more": [
+    "exit seed 6: 6 > 4"
+   ],
+   "over": [],
+   "safetyNC": false,
+   "seedFalls": [
+    "pinball-bench-table seed 6 -2.07",
+    "exit seed 8 -1.74"
+   ],
+   "median": {
+    "pinball-bench": 8.086239492159375,
+    "pinball-bench-table": 1.9324160456883561,
+    "pinball-fast": 0.9413943330594066,
+    "pinball-fast-locked": 0.11337868480725888,
+    "pinball-distance": 0.2702702702702737,
+    "pinball-edge": 0.17636017787184244,
+    "exit": 0.045749207203179765,
+    "exit-board": 0.412367649419906
+   },
+   "worst": {
+    "pinball-bench": 5.785123966942149,
+    "pinball-bench-table": 2.5,
+    "pinball-fast": 2.375296912114014,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.5405405405405406,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 0.39643211100099107,
+    "exit-board": 0.4106776180698152
+   },
+   "costMedian": {
+    "pinball-bench": 5.217391304347826,
+    "pinball-bench-table": 0.8621330360460795,
+    "pinball-fast": 2.375296912114014,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.5405405405405406,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 0.34072736835371964,
+    "exit-board": 0.4106776180698152
+   },
+   "mirrorExtra": 0,
+   "moreNC": [
+    "exit seed 6: 6 > 4"
+   ],
+   "unionMore": [
+    "exit"
+   ],
+   "overMedian": [],
+   "overNC": [],
+   "worstNC": {
+    "pinball-bench": 5.785123966942149,
+    "pinball-bench-table": 2.5,
+    "pinball-fast": 2.375296912114014,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.5405405405405406,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 0.39643211100099107,
+    "exit-board": 0.4106776180698152
+   }
+  },
+  "opens": false
+ },
+ "Wx": {
+  "D15": {
+   "gain": true,
+   "safety": false,
+   "cost": true,
+   "all": false,
+   "up": [
+    "pinball-bench-table",
+    "pinball-fast"
+   ],
+   "down": [],
+   "large": 0,
+   "more": [
+    "exit seed 6: 6 > 4"
+   ],
+   "over": [],
+   "safetyNC": false,
+   "seedFalls": [
+    "exit seed 8 -1.74"
+   ],
+   "median": {
+    "pinball-bench": 0.5240076095939443,
+    "pinball-bench-table": 1.7143643368189316,
+    "pinball-fast": 1.22163367716756,
+    "pinball-fast-locked": 0.11337868480725888,
+    "pinball-distance": 0.2706345159175356,
+    "pinball-edge": 0.5328530151225266,
+    "exit": 0.045749207203179765,
+    "exit-board": 0.41320920191594723
+   },
+   "worst": {
+    "pinball-bench": 3,
+    "pinball-bench-table": 2.608695652173913,
+    "pinball-fast": 1.6470588235294117,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.6738544474393531,
+    "pinball-edge": 0.5291005291005291,
+    "exit": 14.995131450827653,
+    "exit-board": 17.21311475409836
+   },
+   "costMedian": {
+    "pinball-bench": 2.4705882352941178,
+    "pinball-bench-table": 2.3281914989135704,
+    "pinball-fast": 1.6470588235294117,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.6738544474393531,
+    "pinball-edge": 0.5291005291005291,
+    "exit": 14.845473907656297,
+    "exit-board": 17.21311475409836
+   },
+   "mirrorExtra": 0,
+   "moreNC": [
+    "exit seed 6: 6 > 4"
+   ],
+   "unionMore": [
+    "exit"
+   ],
+   "overMedian": [],
+   "overNC": [],
+   "worstNC": {
+    "pinball-bench": 3,
+    "pinball-bench-table": 2.608695652173913,
+    "pinball-fast": 1.6470588235294117,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.6738544474393531,
+    "pinball-edge": 0.5291005291005291,
+    "exit": 14.995131450827653,
+    "exit-board": 17.21311475409836
+   }
+  },
+  "D25": {
+   "gain": false,
+   "safety": true,
+   "cost": false,
+   "all": false,
+   "up": [
+    "pinball-bench",
+    "pinball-bench-table"
+   ],
+   "down": [
+    "exit",
+    "exit-board"
+   ],
+   "large": 0,
+   "more": [],
+   "over": [
+    "pinball-bench"
+   ],
+   "safetyNC": true,
+   "seedFalls": [
+    "exit seed 1 -10.45",
+    "exit seed 2 -10.68",
+    "exit seed 3 -10.45",
+    "exit seed 4 -10.58",
+    "exit seed 5 -10.45",
+    "exit seed 6 -10.58",
+    "exit seed 7 -10.48",
+    "exit seed 8 -10.58",
+    "exit-board seed 1 -7.29",
+    "exit-board seed 2 -7.29",
+    "exit-board seed 4 -7.29",
+    "exit-board seed 5 -7.29",
+    "exit-board seed 6 -0.95",
+    "exit-board seed 7 -7.29"
+   ],
+   "median": {
+    "pinball-bench": 8.086239492159375,
+    "pinball-bench-table": 1.2031326653330439,
+    "pinball-fast": 0.9413943330594066,
+    "pinball-fast-locked": 0.11337868480725888,
+    "pinball-distance": 0.27008740811176324,
+    "pinball-edge": 0.17636017787184244,
+    "exit": -10.52978778165928,
+    "exit-board": -7.285062840618394
+   },
+   "worst": {
+    "pinball-bench": 10.743801652892563,
+    "pinball-bench-table": 4.424778761061947,
+    "pinball-fast": 2.375296912114014,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.8119079837618404,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 10.786516853932584,
+    "exit-board": 14.222222222222221
+   },
+   "costMedian": {
+    "pinball-bench": 10.54431461954973,
+    "pinball-bench-table": 4.329085457271365,
+    "pinball-fast": 2.375296912114014,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.8119079837618404,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 10.786516853932584,
+    "exit-board": 4.504504504504505
+   },
+   "mirrorExtra": 0,
+   "moreNC": [],
+   "unionMore": [],
+   "overMedian": [
+    "pinball-bench"
+   ],
+   "overNC": [
+    "pinball-bench"
+   ],
+   "worstNC": {
+    "pinball-bench": 10.743801652892563,
+    "pinball-bench-table": 4.424778761061947,
+    "pinball-fast": 2.375296912114014,
+    "pinball-fast-locked": 0.22675736961451248,
+    "pinball-distance": 0.8119079837618404,
+    "pinball-edge": 0.7104795737122558,
+    "exit": 10.786516853932584,
+    "exit-board": 14.222222222222221
+   }
+  },
+  "opens": false
+ }
+}

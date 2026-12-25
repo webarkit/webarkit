@@ -1,0 +1,39 @@
+001-exit-766: far; 11.5-11.5 target px; inliers 12-12; following; arm S on that frame (D25, seed 1, loop 1): TRACK; accepted by: D25 W:1,2,3,4,5,6,7,8 Wx:1,2,3,4,5,6,7,8 B:1
+002-exit-772: far; 12.3-12.4 target px; inliers 11-11; same, following; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1; D15 S:1,2,3,4,5,6,7,8 Z:1,2,3,5,6,7,8 W:1,2,3,5,6,7,8 Zx:1,2,3,5,6,7,8 Wx:1,2,3,5,6,7,8 Sp:1,2,3,4,5,6,7,8 B:1 Z0:1; D25 S:1,2,3,4,5,6,7,8 Z:1,2,3,5,6,7,8 W:1,2,3,4,5,6,7,8 Zx:1,2,3,5,6,7,8 Wx:1,2,3,4,5,6,7,8 Sp:1,2,3,4,5,6,7,8 B:1
+003-exit-773: far; 12.5-12.5 target px; inliers 11-11; same, following, replaced; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1
+004-exit-773: far; 11.9-11.9 target px; inliers 10-10; following; arm S on that frame (D15, seed 4, loop 1): not processed; accepted by: D15 Z:4,6 W:4,6 Zx:4,6 Wx:4,6; D25 Z:4,6 Zx:4,6
+005-exit-774: far; 13.4-13.4 target px; inliers 10-10; same, following; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1
+006-exit-774: far; 13.3-13.3 target px; inliers 10-10; same, following; arm S on that frame (D15, seed 1, loop 1): TRACK; accepted by: D15 S:1,2,3,4,5,6,7,8 Z:1,2,3,5,6,7,8 W:1,2,3,5,6,7,8 Zx:1,2,3,5,6,7,8 Wx:1,2,3,5,6,7,8 Sp:1,2,3,4,5,6,7,8 B:1 Z0:1; D25 S:1,2,3,4,5,6,7,8 Z:1,2,3,5,6,7,8 Zx:1,2,3,5,6,7,8 Sp:1,2,3,4,5,6,7,8
+007-exit-778: far; 14.2-14.2 target px; inliers 10-10; same, following; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1
+008-exit-778: far; 13.9-14.0 target px; inliers 10-10; same, following; arm S on that frame (D15, seed 1, loop 1): TRACK; accepted by: D15 S:1,2,3,4,5,6,7,8 Z:1,2,3,5,6,7,8 W:1,2,3,5,6,7,8 Zx:1,2,3,5,6,7,8 Wx:1,2,3,5,6,7,8 Sp:1,2,3,4,5,6,7,8 B:1 Z0:1; D25 S:1,2,3,4,5,6,7,8 Z:1,2,3,5,6,7,8 W:1,2,3,4,5,6,7,8 Zx:1,2,3,5,6,7,8 Wx:1,2,3,4,5,6,7,8 Sp:1,2,3,4,5,6,7,8 B:1
+009-exit-779: far; 16.5-16.5 target px; inliers 10-10; following; arm S on that frame (D15, seed 4, loop 1): not processed; accepted by: D15 Z:4,6 W:4,6 Zx:4,6 Wx:4,6; D25 Z:4,6 Zx:4,6
+010-exit-780: far; 12.2-13.0 target px; inliers 10-10; same, following, replaced; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1; D15 W:1,2,3,5,6,7,8 Wx:1,2,3,5,6,7,8 B:1
+011-exit-782: far; 16.1-16.2 target px; inliers 10-10; following, same; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every W:1 B:1; D15 S:1,2,3,4,5,6,7,8 Z:1,2,3,5,6,7,8 Zx:1,2,3,5,6,7,8 Sp:1,2,3,4,5,6,7,8 Z0:1; D25 S:1,2,3,4,5,6,7,8 Z:1,2,3,5,6,7,8 Zx:1,2,3,5,6,7,8 Sp:1,2,3,4,5,6,7,8
+012-exit-801: far; 12.2-12.2 target px; inliers 8-8; same, following; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1
+013-exit-1625: far; 11.2-11.2 target px; inliers 8-8; same; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1
+014-exit-1636: far; 12.3-12.3 target px; inliers 8-8; same; arm S on that frame (D15, seed 4, loop 1): TRACK; accepted by: D15 S:4 Sp:4; D25 S:4 W:4 Wx:4 Sp:4
+015-pinball-bench-90: far; 13.9-13.9 target px; inliers 8-8; same; arm S on that frame (D15, seed 2, loop 1): TRACK; accepted by: D15 S:2,4,7 Zx:2,4,7 Wx:2,4,7
+016-pinball-bench-90: far; 13.8-13.8 target px; inliers 8-8; same; arm S on that frame (D15, seed 6, loop 1): TRACK; accepted by: D15 S:6 Zx:6 Wx:6
+017-pinball-bench-91: far; 13.0-13.0 target px; inliers 19-19; saved; arm S on that frame (D15, seed 2, loop 1): DETECT; accepted by: D15 Zx:2,4,7 Wx:2,4,7
+018-pinball-bench-91: far; 13.9-13.9 target px; inliers 11-11; following; arm S on that frame (D15, seed 5, loop 1): not processed; accepted by: D15 Z:5 W:5 Sp:5
+019-pinball-bench-91: far; 15.0-15.0 target px; inliers 10-10; same; arm S on that frame (D15, seed 6, loop 1): TRACK; accepted by: D15 S:6 Zx:6
+020-pinball-bench-91: far; 12.8-12.8 target px; inliers 17-17; replaced; arm S on that frame (D15, seed 6, loop 1): TRACK; accepted by: D15 Wx:6
+021-pinball-bench-92: far; 11.6-11.6 target px; inliers 10-10; following; arm S on that frame (D15, seed 3, loop 1): not processed; accepted by: D15 Z:3 Sp:3
+022-pinball-bench-92: far; 13.8-13.8 target px; inliers 11-11; saved; arm S on that frame (D15, seed 5, loop 1): not processed; accepted by: D15 Z:5 W:5
+023-pinball-bench-92: far; 21.0-21.0 target px; inliers 8-8; following; arm S on that frame (D15, seed 6, loop 1): DETECT; accepted by: D15 Z:6 Sp:6
+024-pinball-bench-191: far; 85.8-85.8 target px; inliers 8-8; same, following; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1; D15 S:1,2,3,4,5,6,7,8 Z:1,2,3,4,5,6,7,8 Zx:1,2,3,4,5,6,7,8 Sp:1,2,3,4,5,6,7,8 Z0:1
+025-pinball-bench-271: far; 63.1-63.1 target px; inliers 8-8; same, following; arm S on that frame (D25, seed 1, loop 1): TRACK; accepted by: D25 S:1,5,6,8 Z:1,5,6,8 Zx:1,5,6,8 Sp:1,5,6,8
+026-pinball-bench-table-56: far; 54.4-54.4 target px; inliers 8-8; same; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1
+027-pinball-bench-table-60: far; 28.4-28.4 target px; inliers 8-8; same, following; arm S on that frame (D15, seed 4, loop 2): TRACK; accepted by: D15 S:4 Zx:4 Wx:4; D25 S:4 Wx:4
+028-pinball-bench-table-64: far; 12.1-12.1 target px; inliers 12-12; same, following; arm S on that frame (D15, seed 3, loop 2): TRACK; accepted by: D15 S:3 Zx:3 Wx:3; D25 S:3 Wx:3
+029-pinball-distance-678: far; 13.0-13.0 target px; inliers 10-10; following; arm S on that frame (D25, seed 1, loop 1): TRACK; accepted by: D25 B:1
+030-pinball-tilt-sweep-0: far; 22.6-22.7 target px; inliers 8-8; same, following; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1 Z:1 W:1 B:1; D25 B:1
+031-pinball-tilt-sweep-1: far; 22.8-22.8 target px; inliers 8-8; same, following; arm S on that frame (D15, seed 1, loop 1): TRACK; accepted by: D15 S:1 Z:1 W:1 Zx:1 Wx:1 Sp:1 B:1; D25 S:1 Z:1 W:1 Zx:1 Wx:1 Sp:1
+032-pinball-tilt-sweep-2: far; 22.0-22.0 target px; inliers 8-8; saved; arm S on that frame (D25, seed 1, loop 2): not processed; accepted by: D25 B:1
+033-pinball-tilt-sweep-3: far; 20.5-20.5 target px; inliers 8-8; saved; arm S on that frame (D15, seed 1, loop 1): DETECT; accepted by: D15 Z:1 W:1 B:1; D25 Z:1 B:1
+034-pinball-tilt-sweep-4: far; 20.4-20.4 target px; inliers 8-8; following; arm S on that frame (D25, seed 1, loop 1): not processed; accepted by: D25 W:1
+035-pinball-tilt-sweep-8: far; 36.5-36.5 target px; inliers 8-8; same; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1
+036-pinball-tilt-sweep-14: far; 27.6-27.6 target px; inliers 9-9; same; arm S on that frame (every, seed 1, loop 1): TRACK; accepted by: every S:1
+037-pinball-tilt-sweep-25: far; 12.5-12.5 target px; inliers 14-14; same; arm S on that frame (D15, seed 1, loop 1): TRACK; accepted by: D15 S:1; D25 S:1
+038-pinball-tilt-sweep-28: far; 12.2-12.2 target px; inliers 10-10; following; arm S on that frame (D25, seed 1, loop 1): not processed; accepted by: D25 W:1
+38 distinct poses

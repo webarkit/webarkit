@@ -1,0 +1,27 @@
+| condizione | soglia | risultato | |
+| --- | --- | --- | --- |
+| 1. meno interruzioni, T | almeno −30% e −1 al minuto; scende su 2 video, non sale su nessuno | −37,5% e −5,87; scende su 3, sale su 0 | **vale** |
+| 2. non insegue di meno, T | quota `TRACK` più alta in 7 partenze su 8 | più alta in 8 su 8 | **vale** |
+| 3. secondi tentativi sbagliati, T e F | nessuno, sotto i 50 fotogrammi distinti | T: 0 su 45; F: 0 su 10 | **vale** |
+| 4. pose sbagliate ogni 1.000 passi accettati, T e F | al più quelle di S più 1 | T: S 0,13, Z 0,00; F: S 0,00, Z 0,00 | **vale** |
+| 5. costo, T | al più 10 secondi tentativi ogni 100 fotogrammi, su ogni video | il peggiore 2,87 | **vale** |
+| 6. F non contraddice | la mediana delle differenze non sale | −0,15 al minuto | **vale** |
+
+| ritmo, video | interruzioni al minuto, S → Z | momenti distinti, S → Z | attesa di una posa nuova, secondi al minuto, S → Z | secondi tentativi eseguiti / tenuti (fotogrammi distinti) |
+| --- | ---: | ---: | ---: | ---: |
+| T, `hand-near` | 11,08 → 6,47 | 12 → 9 | 10,52 → 9,19 | 101 / 42 (14) |
+| T, `hand-far` | 20,08 → 13,05 | 18 → 14 | 22,86 → 21,61 | 125 / 21 (8) |
+| T, `hand-dim` | 16,00 → 9,51 | 16 → 12 | 21,28 → 17,92 | 185 / 98 (23) |
+| **T, insieme** | 15,45 → 9,58 | 46 → 35 | 18,11 → 16,14 | 411 / 161 (45) |
+| F, `hand-near` | 2,77 → 2,77 | 3 → 3 | 5,81 → 5,81 | 24 / 0 (0) |
+| F, `hand-far` | 8,02 → 7,03 | 11 → 10 | 16,11 → 15,73 | 63 / 5 (5) |
+| F, `hand-dim` | 5,19 → 5,19 | 7 → 7 | 8,22 → 9,52 | 65 / 18 (5) |
+| **F, insieme** | 5,10 → 4,95 | 21 → 20 | 9,86 → 10,06 | 152 / 23 (10) |
+
+| partenza | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| T, interruzioni al minuto, S → Z | 14,50 → 9,26 | 16,36 → 9,57 | 15,13 → 9,27 | 15,14 → 10,20 | 15,77 → 9,89 | 16,39 → 10,21 | 14,24 → 9,28 | 16,10 → 9,60 |
+| T, quota `TRACK` %, S → Z | 81,11 → 83,10 | 79,64 → 82,85 | 80,55 → 83,13 | 80,40 → 82,41 | 80,18 → 82,77 | 80,96 → 82,75 | 80,79 → 83,18 | 80,84 → 82,74 |
+| F, interruzioni al minuto, S → Z | 4,94 → 4,94 | 5,56 → 5,25 | 5,25 → 4,94 | 4,94 → 4,64 | 5,26 → 4,95 | 4,95 → 4,95 | 5,26 → 5,26 | 4,95 → 4,95 |
+
+<!-- 3,75 px: condizione 3, T 0 su 45, F 0 su 10; condizione 4, T S 0,32 (5), Z 0,06 (1); F 0 e 0 -->

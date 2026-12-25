@@ -1,0 +1,12 @@
+{
+ "summaries": 104,
+ "runs": 976,
+ "rows": 2566977,
+ "firstKinds": {
+  "kept second start, same frame, same shipped start": 505,
+  "moved by exactly the charge on the row before": 251,
+  "none": 56
+ },
+ "firstVsSummary": 0
+}
+no violation

@@ -1,0 +1,16 @@
+median e (target px) of S's accepted steps, every frame, seed 1, counted loops, against the estimate of frame + d
+clip                   against   steps     d=-2     d=-1      d=0      d=+1     d=+2   least at
+pinball-bench          SIFT        796    6.638    3.562    0.421    3.555    6.725   d=0
+pinball-bench-table    SIFT        828    4.892    2.666    0.437    2.600    4.924   d=0
+pinball-fast           SIFT       3332    5.882    3.083    0.819    3.151    5.958   d=0
+pinball-fast-locked    SIFT       3544    7.504    3.865    0.342    3.853    7.493   d=0
+pinball-distance       SIFT       5940    3.180    1.686    0.315    1.686    3.170   d=0
+pinball-edge           SIFT       4540    4.219    2.309    0.697    2.301    4.257   d=0
+exit                   SIFT       8248    6.829    3.786    0.452    3.774    6.733   d=0
+exit-board             SIFT       1956    5.014    2.720    0.610    2.995    5.422   d=0
+exit-board             R1         1956    5.369    3.281    1.558    3.552    5.633   d=0
+pinball-static         SIFT       1452    0.449    0.407    0.391    0.400    0.437   d=0
+pinball-tilt-cross     SIFT       1664    0.906    0.654    0.464    0.763    1.022   d=0
+pinball-tilt-mid       SIFT       2628    1.388    1.125    0.996    1.131    1.400   d=0
+pinball-tilt-sweep     SIFT       3400    1.953    1.545    1.218    1.585    1.931   d=0
+clips and sources whose least median is not at d = 0: 0

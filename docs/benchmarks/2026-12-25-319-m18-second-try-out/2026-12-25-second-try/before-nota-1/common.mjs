@@ -1,0 +1,55 @@
+/**
+ * What t-pace.mjs, a6-second-try.mjs and r1-read.mjs share: the worktree's modules, the clips, their frames.
+ * The decoding is the first check's (a5-starts.mjs), which copied it from scripts/replay-clips.mjs.
+ * env ST_WT: the worktree (default D:/kalwalt-github/webarkit-wt/second-try).
+ */
+import { createHash } from "node:crypto";
+import { execFileSync } from "node:child_process";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+
+export const WT = process.env.ST_WT ?? "D:/kalwalt-github/webarkit-wt/second-try";
+export const at = (rel) => pathToFileURL(join(WT, rel)).href;
+export const sha = (x) => createHash("sha256").update(x).digest("hex");
+export const git = (...a) => execFileSync("git", a, { cwd: WT }).toString().trim();
+
+/** The schedules' times, ms. T: M9's medians on the tablet (out/t-values.txt). F: the maintainer's bracket on the other side (00-fissato.md). D25: the first check's, only for t-check-verify.mjs; never run. */
+export const SCHEDULES = {
+    T: { stepMs: 13.4, acquireMs: 31.2, detectMs: 82.95 },
+    F: { stepMs: 13.4, acquireMs: 19.0, detectMs: 82.95 },
+    D25: { stepMs: 25, acquireMs: 20.4, detectMs: 83.2 },
+};
+
+/** The stream's size and every frame's time. */
+export function probe(path) {
+    const json = JSON.parse(
+        execFileSync(
+            "ffprobe",
+            ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:frame=pts_time", "-of", "json", path],
+            { maxBuffer: 64 << 20 },
+        ).toString(),
+    );
+    return { width: json.streams[0].width, height: json.streams[0].height, pts: json.frames.map((f) => Number(f.pts_time)) };
+}
+/** ffmpeg's RGB at the processing size, the page's Rec. 601 luma. */
+export function greyFrames(path, width, height) {
+    const rgb = execFileSync(
+        "ffmpeg",
+        ["-v", "error", "-i", path, "-fps_mode", "passthrough", "-vf", `scale=${width}:${height}:flags=bilinear`, "-pix_fmt", "rgb24", "-f", "rawvideo", "-"],
+        { maxBuffer: 2 ** 31 - 1 },
+    );
+    const n = width * height;
+    const frames = [];
+    for (let o = 0; o + 3 * n <= rgb.length; o += 3 * n) {
+        const data = new Uint8Array(n);
+        for (let i = 0, p = o; i < n; i++, p += 3) data[i] = (rgb[p] * 0.299 + rgb[p + 1] * 0.587 + rgb[p + 2] * 0.114) | 0;
+        frames.push({ data, width, height });
+    }
+    return frames;
+}
+/** The median: the mean of the two central values for an even count. */
+export function median(a) {
+    const s = [...a].sort((x, y) => x - y);
+    const n = s.length;
+    return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2;
+}

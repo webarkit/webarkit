@@ -1,0 +1,27 @@
+{
+ "clip": "D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-dim.mp4",
+ "sha256": "30c6f804f7e8e5a46eeeff810cd6c2af276c341febadbe1f756f95c948aadc26",
+ "stored": [
+  1280,
+  720
+ ],
+ "rotation": -90,
+ "shown": [
+  720,
+  1280
+ ],
+ "processing": [
+  203,
+  360
+ ],
+ "frames": 2086,
+ "seconds": 69.478333,
+ "gapsMs": {
+  "least": 33.044000000000295,
+  "median": 33.322000000000074,
+  "most": 33.6219999999976
+ },
+ "beyond09": [],
+ "shorterThanF": 0,
+ "refused": []
+}

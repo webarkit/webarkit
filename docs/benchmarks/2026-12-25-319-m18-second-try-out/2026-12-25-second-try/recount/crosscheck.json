@@ -1,0 +1,25 @@
+{
+ "compared": 168,
+ "differences": [],
+ "otherReadings": {
+  "c1 clip medians on counts, not per minute": [
+   -5.0,
+   -7.0,
+   -7.5
+  ],
+  "c6 median on counts, not per minute": -0.5,
+  "moments not chained, 0.5 s from the first": [
+   15,
+   21,
+   22
+  ],
+  "c4 T, unjudged steps counted as wrong, per 1000": {
+   "S": 0.12712941774726672,
+   "Z": 0.0
+  },
+  "c4 F, unjudged steps counted as wrong, per 1000": {
+   "S": 0.42653017701002344,
+   "Z": 0.4290349395328882
+  }
+ }
+}

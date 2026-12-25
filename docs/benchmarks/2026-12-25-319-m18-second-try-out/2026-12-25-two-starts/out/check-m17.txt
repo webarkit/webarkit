@@ -1,0 +1,113 @@
+exit every seed 1 frames: 12708 rows f295ef6ae825706e EQUAL
+exit every seed 1 steps: 12372 rows a4a26b467b1a940c EQUAL
+exit D15 seed 1 frames: 6167 rows fdf27a9ab8b0c8e8 EQUAL
+exit D15 seed 1 steps: 5980 rows 0f8affbb94b9bb1e EQUAL
+exit D15 seed 2 frames: 6173 rows 871beb8bdefff0ea EQUAL
+exit D15 seed 2 steps: 5992 rows 9303e7891a36bf36 EQUAL
+exit D15 seed 3 frames: 6167 rows c80da1a137e1f31f EQUAL
+exit D15 seed 3 steps: 5980 rows 4d9c6490b72cbb25 EQUAL
+exit D15 seed 4 frames: 6167 rows f136c9078b4c07b4 EQUAL
+exit D15 seed 4 steps: 5980 rows 272607a6ce7e4cd6 EQUAL
+exit D15 seed 5 frames: 6167 rows 1f9ec3e35ad58b9f EQUAL
+exit D15 seed 5 steps: 5980 rows 274ef5c26026f688 EQUAL
+exit D15 seed 6 frames: 6167 rows e8f2f2bc40749637 EQUAL
+exit D15 seed 6 steps: 5980 rows eec5c2c4bb66c680 EQUAL
+exit D15 seed 7 frames: 6161 rows 7bd6b2f9a0d02cf6 EQUAL
+exit D15 seed 7 steps: 5968 rows a621bfad1a6b3c83 EQUAL
+exit D15 seed 8 frames: 6167 rows cdeab9ebc0739d35 EQUAL
+exit D15 seed 8 steps: 5980 rows ab177ba142130c33 EQUAL
+exit D25 seed 1 frames: 6167 rows fdf27a9ab8b0c8e8 EQUAL
+exit D25 seed 1 steps: 5980 rows 0f8affbb94b9bb1e EQUAL
+exit D25 seed 2 frames: 6173 rows 871beb8bdefff0ea EQUAL
+exit D25 seed 2 steps: 5992 rows 9303e7891a36bf36 EQUAL
+exit D25 seed 3 frames: 6167 rows c80da1a137e1f31f EQUAL
+exit D25 seed 3 steps: 5980 rows 4d9c6490b72cbb25 EQUAL
+exit D25 seed 4 frames: 6167 rows f136c9078b4c07b4 EQUAL
+exit D25 seed 4 steps: 5980 rows 272607a6ce7e4cd6 EQUAL
+exit D25 seed 5 frames: 6167 rows 1f9ec3e35ad58b9f EQUAL
+exit D25 seed 5 steps: 5980 rows 274ef5c26026f688 EQUAL
+exit D25 seed 6 frames: 6167 rows e8f2f2bc40749637 EQUAL
+exit D25 seed 6 steps: 5980 rows eec5c2c4bb66c680 EQUAL
+exit D25 seed 7 frames: 6161 rows 7bd6b2f9a0d02cf6 EQUAL
+exit D25 seed 7 steps: 5968 rows a621bfad1a6b3c83 EQUAL
+exit D25 seed 8 frames: 6167 rows cdeab9ebc0739d35 EQUAL
+exit D25 seed 8 steps: 5980 rows ab177ba142130c33 EQUAL
+exit-board every seed 1 frames: 2940 rows 25915e093cd99792 EQUAL
+exit-board every seed 1 steps: 2934 rows 24a66e2404afc0a3 EQUAL
+exit-board D15 seed 1 frames: 1458 rows 94caa36456977bc9 EQUAL
+exit-board D15 seed 1 steps: 1446 rows 35a7aedc75e77aa6 EQUAL
+exit-board D15 seed 2 frames: 1458 rows 39cf3967e7593844 EQUAL
+exit-board D15 seed 2 steps: 1446 rows 86cb4dcb8dd718e3 EQUAL
+exit-board D15 seed 3 frames: 1362 rows b9947aea3351ddca EQUAL
+exit-board D15 seed 3 steps: 1254 rows 13081c9fce391c48 EQUAL
+exit-board D15 seed 4 frames: 1458 rows 39cf3967e7593844 EQUAL
+exit-board D15 seed 4 steps: 1446 rows 86cb4dcb8dd718e3 EQUAL
+exit-board D15 seed 5 frames: 1458 rows fef89346438c466c EQUAL
+exit-board D15 seed 5 steps: 1446 rows 7e59ebfd88854cda EQUAL
+exit-board D15 seed 6 frames: 1458 rows 79adb4e3443b0740 EQUAL
+exit-board D15 seed 6 steps: 1446 rows d1fe271320ff7194 EQUAL
+exit-board D15 seed 7 frames: 1458 rows 39cf3967e7593844 EQUAL
+exit-board D15 seed 7 steps: 1446 rows 86cb4dcb8dd718e3 EQUAL
+exit-board D15 seed 8 frames: 1266 rows 8078be0d76274228 EQUAL
+exit-board D15 seed 8 steps: 1062 rows 3c850c5bb9e6ffc6 EQUAL
+exit-board D25 seed 1 frames: 1458 rows 94caa36456977bc9 EQUAL
+exit-board D25 seed 1 steps: 1446 rows 35a7aedc75e77aa6 EQUAL
+exit-board D25 seed 2 frames: 1458 rows 39cf3967e7593844 EQUAL
+exit-board D25 seed 2 steps: 1446 rows 86cb4dcb8dd718e3 EQUAL
+exit-board D25 seed 3 frames: 1362 rows b9947aea3351ddca EQUAL
+exit-board D25 seed 3 steps: 1254 rows 13081c9fce391c48 EQUAL
+exit-board D25 seed 4 frames: 1458 rows 39cf3967e7593844 EQUAL
+exit-board D25 seed 4 steps: 1446 rows 86cb4dcb8dd718e3 EQUAL
+exit-board D25 seed 5 frames: 1458 rows fef89346438c466c EQUAL
+exit-board D25 seed 5 steps: 1446 rows 7e59ebfd88854cda EQUAL
+exit-board D25 seed 6 frames: 1458 rows 79adb4e3443b0740 EQUAL
+exit-board D25 seed 6 steps: 1446 rows d1fe271320ff7194 EQUAL
+exit-board D25 seed 7 frames: 1458 rows 39cf3967e7593844 EQUAL
+exit-board D25 seed 7 steps: 1446 rows 86cb4dcb8dd718e3 EQUAL
+exit-board D25 seed 8 frames: 1266 rows 8078be0d76274228 EQUAL
+exit-board D25 seed 8 steps: 1062 rows 3c850c5bb9e6ffc6 EQUAL
+pinball-bench every seed 1 frames: 1788 rows d15b4b419eaf601f EQUAL
+pinball-bench every seed 1 steps: 1194 rows 8ece2b4d38d391ba EQUAL
+pinball-bench D15 seed 1 frames: 1212 rows a60dc58076f5ed4f EQUAL
+pinball-bench D15 seed 1 steps: 924 rows dd61f3b95c7c3290 EQUAL
+pinball-bench D15 seed 2 frames: 1212 rows a864b5414ac525c3 EQUAL
+pinball-bench D15 seed 2 steps: 924 rows 7df0f3674ea0bb35 EQUAL
+pinball-bench D15 seed 3 frames: 1284 rows 8566014f74d4b840 EQUAL
+pinball-bench D15 seed 3 steps: 1032 rows 6b915f0388d54cae EQUAL
+pinball-bench D15 seed 4 frames: 1212 rows 440b6634a85b0482 EQUAL
+pinball-bench D15 seed 4 steps: 924 rows 053cf9dbf6f72b71 EQUAL
+pinball-bench D15 seed 5 frames: 1284 rows d148971f6ab9b600 EQUAL
+pinball-bench D15 seed 5 steps: 1032 rows b52c2cdbd0ac0f5d EQUAL
+pinball-bench D15 seed 6 frames: 1212 rows 75006fb3d0909e64 EQUAL
+pinball-bench D15 seed 6 steps: 924 rows fd01f11b8257d5ea EQUAL
+pinball-bench D15 seed 7 frames: 1236 rows 32976a1d0b072427 EQUAL
+pinball-bench D15 seed 7 steps: 960 rows a5a82bf58fff232d EQUAL
+pinball-bench D15 seed 8 frames: 1284 rows 2dd77c384a9e81ba EQUAL
+pinball-bench D15 seed 8 steps: 1032 rows d5a6b57409de928a EQUAL
+pinball-bench D25 seed 1 frames: 659 rows c7a953a979210f2d EQUAL
+pinball-bench D25 seed 1 steps: 339 rows 906c89cd33746e28 EQUAL
+pinball-bench D25 seed 2 frames: 679 rows 5e5f1e567b08f3f9 EQUAL
+pinball-bench D25 seed 2 steps: 379 rows 211efea45f5e926b EQUAL
+pinball-bench D25 seed 3 frames: 684 rows eb5c550999a26cc0 EQUAL
+pinball-bench D25 seed 3 steps: 384 rows a55eecdb4c39edaa EQUAL
+pinball-bench D25 seed 4 frames: 673 rows 11f708fa14630dbe EQUAL
+pinball-bench D25 seed 4 steps: 367 rows 2df9f55177d86c93 EQUAL
+pinball-bench D25 seed 5 frames: 655 rows 5d2ca8e72198fe03 EQUAL
+pinball-bench D25 seed 5 steps: 326 rows 474bb049d361363b EQUAL
+pinball-bench D25 seed 6 frames: 659 rows eaa4fcfc97675d1c EQUAL
+pinball-bench D25 seed 6 steps: 334 rows 0abe676ba40a06bf EQUAL
+pinball-bench D25 seed 7 frames: 679 rows c25d0ef8f4f35901 EQUAL
+pinball-bench D25 seed 7 steps: 379 rows bc75cd59a610c969 EQUAL
+pinball-bench D25 seed 8 frames: 668 rows 7ecb5580592dc426 EQUAL
+pinball-bench D25 seed 8 steps: 357 rows f752e5e365410e43 EQUAL
+
+102 files compared with M17's, 102 of them with the SHA-256 M17's record lists, 0 different or missing
+
+M17's counts at seed 1, from arm S's rows:
+exit-board every: accepted steps, loops 1 to 4, not across the loop: 1956 (M17: 1956) EQUAL
+exit-board D15: accepted steps, loops 1 to 4, not across the loop: 964 (M17: 964) EQUAL
+exit-board D25: accepted steps, loops 1 to 4, not across the loop: 964 (M17: 964) EQUAL
+exit D15: steps in the case / frames processed in the four exits: 8 / 1892 (M17: 8 / 1892) EQUAL
+exit D25: steps in the case / frames processed in the four exits: 8 / 1892 (M17: 8 / 1892) EQUAL
+
+ALL EQUAL

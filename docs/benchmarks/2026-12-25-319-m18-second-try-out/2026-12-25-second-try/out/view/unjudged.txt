@@ -1,0 +1,11 @@
+hand-far 1265, inliers 8, the shipped step: F S k0, F S k2, F S k3, F S k4, F S k5, F S k7, F Z k0, F Z k2, F Z k3, F Z k4, F Z k5, F Z k7
+hand-far 1493, inliers 10, the shipped step: F S k0, F S k1, F S k2, F S k5, F Z k1, F Z k2, F Z k5
+hand-far 1265, inliers 8, the shipped step: F S k1, F Z k1
+hand-far 1493, inliers 10, the shipped step: F S k3, F Z k3
+hand-far 1493, inliers 10, the shipped step: F S k4, F Z k4
+hand-far 1265, inliers 8, the shipped step: F S k6, F Z k6
+hand-far 1493, inliers 10, the shipped step: F S k6, F Z k6
+hand-far 1493, inliers 10, the shipped step: F S k7, F Z k7
+hand-far 1493, inliers 10, the shipped step: F Z k0
+hand-far 1265: 3 poses that differ, by at most 0.00 px at a corner; S and Z accept it on 8 and 8 starts of 8
+hand-far 1493: 6 poses that differ, by at most 0.00 px at a corner; S and Z accept it on 8 and 8 starts of 8

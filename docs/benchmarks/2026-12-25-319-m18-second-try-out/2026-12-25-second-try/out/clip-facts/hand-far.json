@@ -1,0 +1,44 @@
+{
+ "clip": "D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-far.mp4",
+ "sha256": "0d59440de239f0fd37b7eed690c99259e562b30a36f6520e81bfc76a477036f6",
+ "stored": [
+  1280,
+  720
+ ],
+ "rotation": -90,
+ "shown": [
+  720,
+  1280
+ ],
+ "processing": [
+  203,
+  360
+ ],
+ "frames": 1798,
+ "seconds": 59.881178,
+ "gapsMs": {
+  "least": 32.111000000000445,
+  "median": 33.322000000000074,
+  "most": 34.58899999999687
+ },
+ "beyond09": [
+  [
+   1152,
+   34.589
+  ],
+  [
+   1153,
+   32.2
+  ],
+  [
+   1246,
+   34.545
+  ],
+  [
+   1247,
+   32.111
+  ]
+ ],
+ "shorterThanF": 2,
+ "refused": []
+}

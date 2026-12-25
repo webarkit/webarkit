@@ -1,0 +1,55 @@
+BESIDE: the gain without the frames whose tracking step is a step across the loop (it decides nothing).
+TRACK share, arm - S on the same seed, percentage points, median of the 8 seeds; loops 1 to 4.
+with: as the rule counts (every processed frame). without: those frames left out of both counts.
+
+--- Z on D15
+   pinball-bench        with   +0.9901  without   +0.9950  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-bench-table  with   +0.4348  without   +0.4386  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-fast         with   +0.9608  without   +0.9625  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-fast-locked  with   +0.1105  without   +0.1111  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-distance     with   +0.2705  without   +0.2706  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-edge         with   +0.1773  without   +0.1776  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   exit                 with   +0.0457  without   +0.0458  | frames left out, 8 seeds: S 64 (TRACK 64), Z 64 (TRACK 64)
+   exit-board           with   +0.4124  without   +0.4132  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   without: median >= 1.0 on 0 of the six (none); < -0.5 on 0 of the eight (none)  ->  GAIN would not hold
+   with, as the rule counts: on 0 of the six; < -0.5 on 0  ->  GAIN does not hold  (the same)
+   the largest change of a median: 0.0049 points
+
+--- Z on D25
+   pinball-bench        with   +8.0862  without   +8.1288  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-bench-table  with   +1.1228  without   +1.1310  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-fast         with   +0.6770  without   +0.6799  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-fast-locked  with   +0.1091  without   +0.1098  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-distance     with   +0.2703  without   +0.2706  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   pinball-edge         with   +0.1764  without   +0.1770  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   exit                 with   +0.0457  without   +0.0458  | frames left out, 8 seeds: S 64 (TRACK 64), Z 64 (TRACK 64)
+   exit-board           with   +0.4115  without   +0.4132  | frames left out, 8 seeds: S 32 (TRACK 0), Z 32 (TRACK 0)
+   without: median >= 1.0 on 2 of the six (pinball-bench, pinball-bench-table); < -0.5 on 0 of the eight (none)  ->  GAIN would hold
+   with, as the rule counts: on 2 of the six; < -0.5 on 0  ->  GAIN holds  (the same)
+   the largest change of a median: 0.0425 points
+
+--- W on D15
+   pinball-bench        with   +0.1534  without   +0.1599  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-bench-table  with   +0.4348  without   +0.4386  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-fast         with   +0.9608  without   +0.9625  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-fast-locked  with   +0.1105  without   +0.1111  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-distance     with   +0.2705  without   +0.2706  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-edge         with   +0.1773  without   +0.1776  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   exit                 with   +0.0457  without   +0.0458  | frames left out, 8 seeds: S 64 (TRACK 64), W 64 (TRACK 64)
+   exit-board           with   +0.4124  without   +0.4132  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   without: median >= 1.0 on 0 of the six (none); < -0.5 on 0 of the eight (none)  ->  GAIN would not hold
+   with, as the rule counts: on 0 of the six; < -0.5 on 0  ->  GAIN does not hold  (the same)
+   the largest change of a median: 0.0065 points
+
+--- W on D25
+   pinball-bench        with   +8.0862  without   +8.1288  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-bench-table  with   +1.6750  without   +1.6930  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-fast         with   +0.6770  without   +0.6799  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-fast-locked  with   +0.1091  without   +0.1098  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-distance     with   +0.2699  without   +0.2706  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   pinball-edge         with   +0.1764  without   +0.1770  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   exit                 with  -10.5298  without  -10.5544  | frames left out, 8 seeds: S 64 (TRACK 64), W 64 (TRACK 64)
+   exit-board           with   -7.2851  without   -7.2791  | frames left out, 8 seeds: S 32 (TRACK 0), W 32 (TRACK 0)
+   without: median >= 1.0 on 2 of the six (pinball-bench, pinball-bench-table); < -0.5 on 2 of the eight (exit, exit-board)  ->  GAIN would not hold
+   with, as the rule counts: on 2 of the six; < -0.5 on 2  ->  GAIN does not hold  (the same)
+   the largest change of a median: 0.0425 points

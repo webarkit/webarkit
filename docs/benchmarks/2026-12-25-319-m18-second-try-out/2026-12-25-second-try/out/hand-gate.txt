@@ -1,0 +1,8 @@
+00-fissato.md aebefc6ab7e53fdec19210ff57dd1c0ce33a7953991359f00e574e8d346ca3a8
+00-fissato-nota-1.md 0d3d55e373feeaf02dd3ba111e037bd2be10be6b14974062126b2dcd5db54797
+00-fissato-nota-2.md c711530786cc1505f14b2ece2938e9bc72765bb04cbd03e3602b3ce59e2f7855
+
+S alone on T, distinct moments (interruptions of any start less than 0.5 s apart): 46; the gate asks for 15: enough
+   hand-near: 12 moments, 96 interruptions over the eight starts; at 15.30 s, 22.09 s, 22.83 s, 24.63 s, 25.36 s, 26.93 s, 30.79 s, 38.29 s, 39.06 s, 49.35 s, 55.65 s, 58.12 s
+   hand-far: 18 moments, 157 interruptions over the eight starts; at 6.36 s, 13.13 s, 20.13 s, 21.73 s, 22.79 s, 24.33 s, 26.16 s, 28.86 s, 32.36 s, 32.96 s, 41.69 s, 42.85 s, 45.99 s, 47.25 s, 49.75 s, 55.02 s, 57.48 s, 59.88 s
+   hand-dim: 16 moments, 147 interruptions over the eight starts; at 13.03 s, 17.79 s, 19.96 s, 20.76 s, 22.19 s, 32.46 s, 39.05 s, 42.52 s, 45.85 s, 47.95 s, 49.95 s, 51.45 s, 57.88 s, 59.91 s, 61.21 s, 62.38 s

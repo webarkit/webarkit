@@ -1,0 +1,126 @@
+a5-starts.mjs 7d381fe593d07e089a1d89d361c9d1035bd6b51f6af6a3177bb6c0e66712ff51 (the sweep's: 7d381fe593d07e089a1d89d361c9d1035bd6b51f6af6a3177bb6c0e66712ff51)
+
+##### 1. The harness's fatal checks, on its own faults
+== TS_FAULT=s-acts, seed 1 (a failure is expected)
+FATAL 1 neg-s-acts D15 S seed 1: arm S differs from replayRun at record 57 (701 records, replayRun 702)
+exit 1
+== TS_FAULT=s-second, seed 1 (a failure is expected)
+FATAL 1 neg-s-second D15 S seed 1: arm S differs from replayRun at record 57 (702 records, replayRun 702)
+exit 1
+== TS_FAULT=first-step, seed 1 (a failure is expected)
+neg-first-step D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+FATAL 2 neg-first-step D15 Z seed 1: first difference from S at record 15, where no second start ran on a held step and none was charged on the record before
+exit 1
+== TS_FAULT=random, seed 1 (a failure is expected)
+neg-random D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+if (reads !== 0) throw new Error(`${what}: ${reads} read(s) of the global Math.random in a seeded run`);
+neg-random D15 Z seed 1: 1 read(s) of the global Math.random in a seeded run
+exit 1
+== TS_FAULT=s-second, seed 2, where arm S is not compared with replayRun (a failure is expected)
+throw new Error(`FATAL 1 ${what(arm)}: arm S ran or charged a second start`);
+FATAL 1 neg-s-second-2 D15 S seed 2: arm S ran or charged a second start
+exit 1
+== no fault, every arm (success is expected)
+neg-none D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+neg-none D15 Z seed 1: 694 processed, states {"LOST":98,"DETECT":7,"TRACK":589}, second starts 12 (accepted 7, kept 7); first difference from S: {"at":19,"kind":"second-start","ok":true}
+neg-none D15 W seed 1: 694 processed, states {"LOST":98,"DETECT":7,"TRACK":589}, second starts 18 (accepted 13, kept 13); first difference from S: {"at":19,"kind":"second-start","ok":true}
+neg-none D15 B seed 1: 694 processed, states {"LOST":98,"DETECT":7,"TRACK":589}, second starts 588 (accepted 571, kept 219); first difference from S: {"at":16,"kind":"second-start","ok":true}
+neg-none D15 Z0 seed 1: 711 processed, states {"LOST":81,"DETECT":9,"TRACK":621}, second starts 14 (accepted 9, kept 9); first difference from S: {"at":19,"kind":"second-start","ok":true}
+neg-none D15 Zx seed 1: 711 processed, states {"LOST":81,"DETECT":9,"TRACK":621}, second starts 9 (accepted 9, kept 9); first difference from S: {"at":19,"kind":"second-start","ok":true}
+neg-none D15 Wx seed 1: 711 processed, states {"LOST":81,"DETECT":9,"TRACK":621}, second starts 15 (accepted 15, kept 12); first difference from S: {"at":19,"kind":"second-start","ok":true}
+neg-none D15 Sp seed 1: 687 processed, states {"LOST":98,"DETECT":14,"TRACK":575}, second starts 0 (accepted 0, kept 0); first difference from S: {"at":118,"kind":"moved-by-charge","ok":true}
+exit 0
+
+##### 2. Copies of the harness with one rule broken
+== w20, arms S,W: the harness
+neg-w20 D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+neg-w20 D15 W seed 1: 694 processed, states {"LOST":98,"DETECT":7,"TRACK":589}, second starts 49 (accepted 44, kept 44); first difference from S: {"at":16,"kind":"second-start","ok":true}
+exit 0
+== charge-kept, arms S,Z: the harness
+neg-charge-kept D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+neg-charge-kept D15 Z seed 1: 711 processed, states {"LOST":81,"DETECT":9,"TRACK":621}, second starts 14 (accepted 9, kept 9); first difference from S: {"at":19,"kind":"second-start","ok":true}
+exit 0
+== charge-unapplied, arms S,Z: the harness
+neg-charge-unapplied D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+neg-charge-unapplied D15 Z seed 1: 711 processed, states {"LOST":81,"DETECT":9,"TRACK":621}, second starts 14 (accepted 9, kept 9); first difference from S: {"at":19,"kind":"second-start","ok":true}
+exit 0
+== lock-prev, arms S,Z,W: the harness
+neg-lock-prev D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+neg-lock-prev D15 Z seed 1: 694 processed, states {"LOST":98,"DETECT":7,"TRACK":589}, second starts 18 (accepted 13, kept 13); first difference from S: {"at":19,"kind":"second-start","ok":true}
+neg-lock-prev D15 W seed 1: 694 processed, states {"LOST":98,"DETECT":7,"TRACK":589}, second starts 30 (accepted 25, kept 19); first difference from S: {"at":19,"kind":"second-start","ok":true}
+exit 0
+== zx-cross, arms S,Zx: the harness
+neg-zx-cross D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+throw new Error(`FATAL 2 ${what(arm)}: a second start on a step across the loop`);
+FATAL 2 neg-zx-cross D15 Zx seed 1: a second start on a step across the loop
+exit 1
+== sp-second, arms S,Sp: the harness
+neg-sp-second D15 S seed 1: 702 processed, states {"LOST":81,"DETECT":18,"TRACK":603}, second starts 0 (accepted 0, kept 0); equal to replayRun, 702 records
+throw new Error(`FATAL 2 ${what(arm)}: arm Sp ran a second start`);
+FATAL 2 neg-sp-second D15 Sp seed 1: arm Sp ran a second start
+exit 1
+
+##### 3. The row audit on those runs (a violation is expected in each faulty one that left a summary; none in neg-none)
+== neg-none
+summaries 1, runs 8, rows 5604; second starts 656, kept 269; rows charged 647; rows whose lock poses were checked (rule H) 162
+ALL ROWS AS THE RULES SAY
+exit 0
+== neg-w20
+summaries 1, runs 2, rows 1396; second starts 49, kept 44; rows charged 49; rows whose lock poses were checked (rule H) 102
+VIOLATION, 30 x C a what-if where none is due: neg-w20 D15 S s1 row 16 | neg-w20 D15 S s1 row 46 | neg-w20 D15 S s1 row 51 | neg-w20 D15 S s1 row 53 | neg-w20 D15 S s1 row 70
+VIOLATION, 31 x C the second start against the arm's rule: neg-w20 D15 W s1 row 16 | neg-w20 D15 W s1 row 21 | neg-w20 D15 W s1 row 47 | neg-w20 D15 W s1 row 52 | neg-w20 D15 W s1 row 54
+VIOLATIONS: 61
+exit 1
+== neg-charge-kept
+summaries 1, runs 2, rows 1413; second starts 14, kept 9; rows charged 9; rows whose lock poses were checked (rule H) 43
+VIOLATION, 5 x F the charge: neg-charge-kept D15 Z s1 row 119 | neg-charge-kept D15 Z s1 row 237 | neg-charge-kept D15 Z s1 row 356 | neg-charge-kept D15 Z s1 row 474 | neg-charge-kept D15 Z s1 row 593
+VIOLATION, 5 x G the next frame is not the schedule's: neg-charge-kept D15 Z s1 row 119 | neg-charge-kept D15 Z s1 row 237 | neg-charge-kept D15 Z s1 row 356 | neg-charge-kept D15 Z s1 row 474 | neg-charge-kept D15 Z s1 row 593
+VIOLATIONS: 10
+exit 1
+== neg-charge-unapplied
+summaries 1, runs 2, rows 1413; second starts 14, kept 9; rows charged 14; rows whose lock poses were checked (rule H) 43
+VIOLATION, 5 x G the next frame is not the schedule's: neg-charge-unapplied D15 Z s1 row 119 | neg-charge-unapplied D15 Z s1 row 237 | neg-charge-unapplied D15 Z s1 row 356 | neg-charge-unapplied D15 Z s1 row 474 | neg-charge-unapplied D15 Z s1 row 593
+VIOLATIONS: 5
+exit 1
+== neg-lock-prev
+summaries 1, runs 3, rows 2090; second starts 48, kept 32; rows charged 48; rows whose lock poses were checked (rule H) 77
+VIOLATION, 18 x H the prediction is not that of the poses at prev and cur: neg-lock-prev D15 Z s1 row 56 | neg-lock-prev D15 Z s1 row 171 | neg-lock-prev D15 Z s1 row 286 | neg-lock-prev D15 Z s1 row 401 | neg-lock-prev D15 Z s1 row 516
+VIOLATIONS: 18
+exit 1
+== neg-zx-cross
+no summary: the harness stopped the run
+== neg-sp-second
+no summary: the harness stopped the run
+
+##### 4. The row audit, one rule broken at a time in memory
+as expected: S, the rows as saved -> no violation
+as expected: Z, the rows as saved -> no violation
+as expected: W, the rows as saved -> no violation
+as expected: B, the rows as saved -> no violation
+as expected: Zx, the rows as saved -> no violation
+as expected: Wx, the rows as saved -> no violation
+as expected: Sp, the rows as saved -> no violation
+as expected: Z0, the rows as saved -> no violation
+as expected: Z, a second start erased where the shipped step is refused -> C the second start against the arm's rule; F the charge; G the next frame is not the schedule's
+as expected: Z, a second start on an accepted step -> C the second start against the arm's rule; E an accepted second start without its pose; F the charge
+as expected: W, W's rows read as if its number were 12 -> C the second start against the arm's rule
+as expected: W, the shipped pose kept though the second has more inliers -> D which pose is kept; E the inliers are not the kept start's; E the pose is not the shipped start's
+as expected: Z, a second start not charged -> F the charge
+as expected: Z, a charge that did not move the schedule -> G the next frame is not the schedule's
+as expected: Z, a second start on a lock's first step -> C a second start on a step that is not held; C the second start against the arm's rule; F the charge; G the next frame is not the schedule's
+as expected: Zx, a second start across the loop in Zx -> C the second start against the arm's rule; G the next frame is not the schedule's
+as expected: Z, the lock's last pose is not the kept pose -> H the lock's last pose is not the pose of the row at cur
+as expected: Z, a TRACK row whose pose is not the kept second start's -> E the pose is not the kept second start's
+as expected: first difference, arm Z as saved -> a kept second start on S's frame, after a shipped start equal to S's
+as expected: first difference, arm Sp as saved -> another frame than S's, moved by exactly the charge on the row before
+as expected: first difference, S against itself -> no difference
+as expected: first difference, a held step changed with no second start -> ON S'S FRAME, NOT A KEPT SECOND START
+as expected: first difference, a held step changed where a second start ran and was not kept -> ON S'S FRAME, NOT A KEPT SECOND START
+as expected: first difference, a frame skipped with nothing charged on the row before -> ANOTHER FRAME, NOT THE CHARGE'S
+as expected: first difference, a row S never had -> A ROW S NEVER HAD
+as expected: first difference, a lock's first step changed -> ON S'S FRAME, NOT A KEPT SECOND START
+
+EVERY MUTATION AS EXPECTED
+exit 0
+
+a5-starts.mjs after the negatives 7d381fe593d07e089a1d89d361c9d1035bd6b51f6af6a3177bb6c0e66712ff51

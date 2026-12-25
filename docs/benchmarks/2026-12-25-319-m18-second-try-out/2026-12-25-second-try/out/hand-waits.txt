@@ -1,0 +1,16 @@
+T hand-near: s per minute, S > Z by start: 10.13 > 9.20; 10.86 > 9.05; 9.92 > 8.60; 11.47 > 9.19; 10.65 > 9.56; 10.76 > 9.06; 10.18 > 9.35; 10.38 > 9.20
+   medians 10.52 > 9.19; median of the paired differences -1.26; means 10.54 > 9.15; over the eight starts: detections that gave a pose 500 > 395, frames LOST 182 > 186, seconds in waits of 0.5 s or more 24.54 > 25.59
+T hand-far: s per minute, S > Z by start: 20.59 > 19.68; 28.14 > 25.36; 23.16 > 21.56; 25.62 > 27.10; 22.56 > 21.66; 21.22 > 20.34; 23.86 > 23.22; 21.01 > 21.04
+   medians 22.86 > 21.61; median of the paired differences -0.89; means 23.27 > 22.49; over the eight starts: detections that gave a pose 1004 > 957, frames LOST 642 > 624, seconds in waits of 0.5 s or more 42.02 > 41.52
+T hand-dim: s per minute, S > Z by start: 21.06 > 18.25; 21.48 > 18.17; 21.11 > 17.80; 21.37 > 17.86; 21.60 > 17.50; 20.83 > 19.21; 21.80 > 17.71; 21.19 > 17.98
+   medians 21.28 > 17.92; median of the paired differences -3.31; means 21.31 > 18.06; over the eight starts: detections that gave a pose 998 > 759, frames LOST 470 > 472, seconds in waits of 0.5 s or more 62.86 > 62.54
+T all: S > Z by start: 17.26 > 15.66; 19.98 > 17.33; 17.99 > 15.88; 19.37 > 17.80; 18.23 > 16.12; 17.58 > 16.16; 18.54 > 16.60; 17.51 > 15.98
+   medians 18.11 > 16.14; median of the paired differences -1.77; lower with Z on 8 starts of 8
+F hand-near: s per minute, S > Z by start: 5.73 > 5.73; 5.97 > 5.97; 5.87 > 5.87; 5.87 > 5.87; 5.87 > 5.87; 5.74 > 5.74; 5.74 > 5.74; 5.75 > 5.75
+   medians 5.81 > 5.81; median of the paired differences 0.00; means 5.82 > 5.82; over the eight starts: detections that gave a pose 223 > 223, frames LOST 166 > 166, seconds in waits of 0.5 s or more 23.09 > 23.09
+F hand-far: s per minute, S > Z by start: 14.30 > 13.49; 20.03 > 19.79; 16.83 > 16.18; 21.28 > 19.83; 15.39 > 15.27; 14.88 > 14.88; 17.42 > 17.42; 15.18 > 15.18
+   medians 16.11 > 15.73; median of the paired differences -0.18; means 16.91 > 16.50; over the eight starts: detections that gave a pose 659 > 637, frames LOST 634 > 631, seconds in waits of 0.5 s or more 41.43 > 41.35
+F hand-dim: s per minute, S > Z by start: 7.97 > 9.73; 9.01 > 10.29; 8.22 > 8.70; 8.93 > 9.52; 8.23 > 9.51; 8.23 > 9.52; 8.11 > 8.81; 8.11 > 9.40
+   medians 8.22 > 9.52; median of the paired differences 1.28; means 8.35 > 9.43; over the eight starts: detections that gave a pose 433 > 501, frames LOST 160 > 166, seconds in waits of 0.5 s or more 20.80 > 20.71
+F all: S > Z by start: 9.17 > 9.55; 11.38 > 11.77; 10.08 > 10.05; 11.71 > 11.47; 9.64 > 10.07; 9.44 > 9.90; 10.18 > 10.43; 9.50 > 9.96
+   medians 9.86 > 10.06; median of the paired differences 0.38; lower with Z on 2 starts of 8

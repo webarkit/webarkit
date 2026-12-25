@@ -1,0 +1,20 @@
+pinball-bench T S: 0.76 s, start 4: 73 DETECT | 76 LOST[too-few-patches] | 80 LOST | 83 LOST | 86 LOST | 89 LOST | 92 DETECT
+pinball-bench T Z: 0.76 s, start 4: 73 DETECT | 76 LOST[too-few-patches] | 80 LOST | 83 LOST | 86 LOST | 89 LOST | 92 DETECT
+pinball-bench F S: 0.60 s, start 4: 73 DETECT | 76 LOST[too-few-patches] | 79 LOST | 82 LOST | 85 LOST | 88 DETECT
+pinball-bench F Z: 0.60 s, start 4: 73 DETECT | 76 LOST[too-few-patches] | 79 LOST | 82 LOST | 85 LOST | 88 DETECT
+pinball-bench-table T S: 1.60 s, start 4: 8 DETECT | 12 LOST[too-few-patches] | 16 LOST | 20 LOST | 24 LOST | 28 LOST | 32 LOST | 36 LOST | 40 LOST | 44 LOST | 48 LOST | 52 LOST | 56 DETECT
+pinball-bench-table T Z: 1.60 s, start 4: 8 DETECT | 12 LOST[too-few-patches] | 16 LOST | 20 LOST | 24 LOST | 28 LOST | 32 LOST | 36 LOST | 40 LOST | 44 LOST | 48 LOST | 52 LOST | 56 DETECT
+pinball-bench-table F S: 1.60 s, start 4: 8 DETECT | 12 LOST[too-few-patches] | 16 LOST | 20 LOST | 24 LOST | 28 LOST | 32 LOST | 36 LOST | 40 LOST | 44 LOST | 48 LOST | 52 LOST | 56 DETECT
+pinball-bench-table F Z: 1.60 s, start 4: 8 DETECT | 12 LOST[too-few-patches] | 16 LOST | 20 LOST | 24 LOST | 28 LOST | 32 LOST | 36 LOST | 40 LOST | 44 LOST | 48 LOST | 52 LOST | 56 DETECT
+pinball-fast T S: 0.15 s, start 0: 676 TRACK | 678 DETECT[poor-fit]
+pinball-fast T Z: 0.27 s, start 1: 707 DETECT(second refused)[poor-fit] | 712 LOST[too-few-patches] | 716 DETECT
+pinball-fast F S: 0.15 s, start 7: 7 DETECT | 11 DETECT[poor-fit]
+pinball-fast F Z: 0.15 s, start 0: 631 TRACK(second)[poor-fit] | 633 DETECT(second refused)[poor-fit]
+
+F, runs where Z's rows are S's: second tries run / kept
+   pinball-bench: 0 of 8 runs the same; 31 / 20
+   pinball-bench-table: 8 of 8 runs the same; 0 / 0
+   pinball-fast: 0 of 8 runs the same; 91 / 35
+   pinball-fast-locked: 8 of 8 runs the same; 8 / 0
+   pinball-distance: 8 of 8 runs the same; 0 / 0
+   pinball-edge: 8 of 8 runs the same; 0 / 0

@@ -1,0 +1,7 @@
+altered on purpose: 8,09 -> 8,19 (section 1, Z's gain on D25); 3 coppie -> 2 coppie (table 6.1, Z on D15)
+lines changed: 2
+NOT FOUND 8,19 | no su D15.** Su D25 la quota `TRACK` sale di 8,19 punti su `pinball-bench`
+611 figures (decimals, and whole numbers of three digits or more) looked for in 30 saved outputs, 1 not found
+TABLE LINE NOT AS MADE | | **Z** | D15 | no (0 video su 6) | no (3 coppie) | sì (2,91) | no |
+208 lines of the tables 6.1 to 6.8 made again from the saved counts, 1 not in the report as made
+exit 1

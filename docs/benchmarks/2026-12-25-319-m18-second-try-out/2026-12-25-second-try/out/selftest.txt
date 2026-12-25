@@ -1,0 +1,33 @@
+ok: interruptions: only the first frame after a TRACK one
+ok: no interruption on the first frame, nor D after L
+ok: moments: under 0.5 s chain, 0.5 s exactly opens a new one
+ok: moments: 0.499999 s is one, unsorted input
+ok: in view: a 3-4 shift is 5 px
+ok: in view: no centre in the frame is null
+ok: in view: the same pose is 0 with part of the target out
+ok: waits: one, 66.67 + 82.95 ms
+ok: waits: open at the end goes to the last frame
+ok: waits: none while tracking
+ok: a run that passes everything
+ok: per minute: 9 interruptions in 60 s for S, 3 for Z
+ok: 1: 20% fewer is not enough
+ok: 1: 30% exactly is enough
+ok: 1: one clip rising fails it
+ok: 1: one clip still, two falling, passes
+ok: 1: no interruption in S, one in Z
+ok: 2: higher on 6 starts of 8 fails
+ok: 2: higher on 7 starts of 8 passes
+ok: 3: 6 distinct frames, one wrong: fails
+ok: 3: one in 51 passes
+ok: 3: one in 48 fails
+ok: 3: an unjudged frame leaves both counts
+ok: 3: wrong on F alone fails it
+ok: 4: Z's extra wrong steps over 1 in 1000 fail
+ok: 4: the same wrong steps in both pass
+ok: 5: 11 tries in 100 on one start fails
+ok: 5: 10 in 100 passes
+ok: 6: the same on F passes, one more fails
+ok: the gate: 9 moments are not 15
+ok: the gate: 15 are
+ok: advance
+ALL 32 AS EXPECTED

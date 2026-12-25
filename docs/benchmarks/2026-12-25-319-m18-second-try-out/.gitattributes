@@ -1,0 +1,4 @@
+# Kept byte for byte: the SHA-256 of the rule files and of the scripts are quoted, so no line ending is changed,
+# and what git would report in them (a blank at the end of a line, a carriage return) is left as it was.
+2026-12-25-two-starts/** -text -whitespace
+2026-12-25-second-try/** -text -whitespace

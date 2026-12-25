@@ -1,0 +1,27 @@
+{
+ "clip": "D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-near.mp4",
+ "sha256": "432c489a46d8223273779b3b6f6e1c1edb16e7ba29911d7f2158471306057978",
+ "stored": [
+  1280,
+  720
+ ],
+ "rotation": -90,
+ "shown": [
+  720,
+  1280
+ ],
+ "processing": [
+  203,
+  360
+ ],
+ "frames": 1955,
+ "seconds": 65.11324400000001,
+ "gapsMs": {
+  "least": 32.6449999999987,
+  "median": 33.322000000000074,
+  "most": 34.03300000000087
+ },
+ "beyond09": [],
+ "shorterThanF": 0,
+ "refused": []
+}

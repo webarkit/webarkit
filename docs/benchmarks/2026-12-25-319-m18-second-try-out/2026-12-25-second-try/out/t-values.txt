@@ -1,0 +1,21 @@
+2026-11-12-tab9-m9-table-17.json 8d42320dcb0bf567e411b831a155152a95876166036daeff98bb1849cddb792b pinball-bench-table.mp4, 647 frames
+2026-11-12-tab9-m9-table-18.json 2d25b8915263d200e0ac29cf1f816d3ba3c9d102584a7b01aac3fc59a9ed052d pinball-bench-table.mp4, 620 frames
+2026-11-12-tab9-m9-table-19.json 49dc99b148bee32f676f60a650c10dbc9cbdef93ddb56e33813a65d7c709d69a pinball-bench-table.mp4, 560 frames
+2026-11-12-tab9-m9-table-20.json b3dfe005b98269dd603953bb00d9f541814c2eddac5a7ca22d649e9694bacab1 pinball-bench-table.mp4, 639 frames
+2026-11-12-tab9-m9-table-21.json 167feecb8970236b0262ef01694ed6e8e75e21394e148908d82e3cdac60e61fc pinball-bench-table.mp4, 647 frames
+2026-11-12-tab9-m9-table-22.json 3ecb1b0afd21956f370adda9dae3bb38994c6e199d51ddc44c644ff67d431e0f pinball-bench-table.mp4, 613 frames
+2026-11-12-tab9-m9-table-23.json 4f92a02d40b093fc1cba63ac6c052c69c4382f89a61c0578b40c377771b4e9d0 pinball-bench-table.mp4, 657 frames
+2026-11-12-tab9-m9-table-24.json 44945089d59687314e487896d3086da8eedb6f51b939cfe05971fb53122e9610 pinball-bench-table.mp4, 665 frames
+2026-11-12-tab9-m9-wall-25.json 196a03e42b4cf1a96c8d687a19ab93944ee1bfcf82a1f9d2cc63605c2f79e3e6 pinball-bench.mp4, 632 frames
+2026-11-12-tab9-m9-wall-26.json 39e5cf7b799bea425dd692f3584cae19a7b155bb1d84dd681c024b66faebbd33 pinball-bench.mp4, 616 frames
+2026-11-12-tab9-m9-wall-27.json a69765c5a40ab9a497617b67ca108c4aae92f079c034c6403cea8bd19c12117f pinball-bench.mp4, 618 frames
+2026-11-12-tab9-m9-wall-28.json 7799641beb48c4bbc70485293e4415dd6cf6c2baefc56ae17f1d8d3e7ba26d76 pinball-bench.mp4, 631 frames
+2026-11-12-tab9-m9-wall-29.json 398edde13bb7cc157d8f1736b123ee63d944c6d4aa4b872cbddfb0bc9015fadc pinball-bench.mp4, 639 frames
+2026-11-12-tab9-m9-wall-30.json d07c0af09fb524a282b2de70d2a82078fe2d50133bb44117cc46651e0b29de0d pinball-bench.mp4, 613 frames
+2026-11-12-tab9-m9-wall-31.json 30b64633b0103b4318a3cf745278ef25725e397d49b0f9bf862fde844301c89c pinball-bench.mp4, 637 frames
+2026-11-12-tab9-m9-wall-32.json 8f1b7761703abc80bfe685f96a100ba7a10ec27639cdfdf8cc6a385768b09210 pinball-bench.mp4, 627 frames
+
+the step: median trackMs of 7028 TRACK frames 13.400000005960464 -> 13.4 ms
+the rest of a frame: median (total - trackMs) of the same frames 31.19999998807907 -> 31.2 ms
+the detection: median detectMs of 1064 DETECT frames 82.95000000298023 -> 82.95 ms
+a second try is charged one more step: 13.4 ms

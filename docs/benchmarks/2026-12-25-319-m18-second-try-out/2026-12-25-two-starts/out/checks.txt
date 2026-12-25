@@ -1,0 +1,78 @@
+ok   processes: 104 planned, 104 ended, 104 with exit 0
+ok   summaries: 104, one per process
+ok   head: d294870461ec09c264d21639ae8719ccaa598733
+ok   node: v24.21.0
+ok   ffmpeg: ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+ok   target sha256: 9e8eb4863b58b635ad7fc2bd9f937d924b369a9002580e52a35ef0db7b0d5282
+ok   00-fissato.md is b34be2aedfd478bb7e4cf1bff6c2ebbd39564df6ad7f2039416f0154e0b896a8: as recorded before the runs, and in every summary
+ok   a5-starts.mjs is 7d381fe593d07e089a1d89d361c9d1035bd6b51f6af6a3177bb6c0e66712ff51: as recorded before the sweep, and in every summary
+ok   no summary with a fault injected (TS_FAULT)
+ok   every schedule's times: acquisition 20.4 ms (41 for the tag @41), detection 83.2 ms, step null, 15 or 25 ms
+clips:
+     exit-board.mp4: 59e6a7d7f0adb4421bfb17a4cc273a07611b6ba24127ce2d997bf5368a47444d 1280x720 -> 480x270, 490 frames
+     exit.mp4: 60e19cdfc8703e5e1034a1f6a1e0c7172e9e2ee0a6cf979871a46d16fe677e59 1280x720 -> 480x270, 2118 frames
+     pinball-bench-table.mp4: 06a99f902bcc8e55fbda1e3e8baa169eafde3307e3b29580d8faef37af35c19d 1080x1920 -> 203x360, 267 frames
+     pinball-bench.mp4: 6d30ffb6e05447f4f1ba706d7b2be6a8bea24247c3eba31e92bded8a4be8a89d 1280x720 -> 480x270, 298 frames
+     pinball-distance.mp4: 5fd99a80a1a00c654c1b00ecf7d173141b08361ec75f0efe2692886b5a47e040 1280x720 -> 480x270, 1486 frames
+     pinball-edge.mp4: 515139010d011957f3a306156494518981877962b1814ce60115fd6f6f41aa02 1280x720 -> 480x270, 1136 frames
+     pinball-fast-locked.mp4: a8918b3411de9b639c54bb3c629105fff896edae1835f71ec6bf5e02fdc9dd63 1280x720 -> 480x270, 905 frames
+     pinball-fast.mp4: af8d3cfe9d6256bab13d3688284033b4591d49e54158427ea1882e9958aa3dbb 1280x720 -> 480x270, 898 frames
+     pinball-static.mp4: 978cb9f26c465d49b8714eb050eccb6b5bdd494883af6606c3d6293d31b276b6 720x1280 -> 203x360, 363 frames
+     pinball-tilt-cross.mp4: 3a332a308f6fa36d6b72508892f737700fbb55fb4efb651f1e9fefafc695308e 720x1280 -> 203x360, 417 frames
+     pinball-tilt-mid.mp4: f29c37d71fa074bc8ae4e8c94a89a2f9b6654e458a6d4b144ee5bdf85267e915 720x1280 -> 203x360, 657 frames
+     pinball-tilt-sweep.mp4: 90c5af74401577b29f7090f07b9205d7d5e6524baed7f48d44a6dc9ea4eb9dcf 720x1280 -> 203x360, 868 frames
+ok   each clip has one hash, one size and one frame count in every summary
+ok   exit.mp4 and exit-board.mp4 have the SHA-256 of M17's record
+ok   runs the reading expects: 976; not in a summary or without rows 0; rows that are not the ones the summary hashed 0; rows 2566977
+ok   runs named in the summaries: 976
+
+FATAL CHECK 1: arm S, through the override, against replayRun on an untouched NftTracker (every record but its timings), at seed 1
+     exit D15 seed 1: equal to replayRun, 6167 records
+     exit D25 seed 1: equal to replayRun, 6167 records
+     exit every seed 1: equal to replayRun, 12708 records
+     exit-board D15 seed 1: equal to replayRun, 1458 records
+     exit-board D25 seed 1: equal to replayRun, 1458 records
+     exit-board every seed 1: equal to replayRun, 2940 records
+     pinball-bench D15 seed 1: equal to replayRun, 1212 records
+     pinball-bench D25 seed 1: equal to replayRun, 659 records
+     pinball-bench every seed 1: equal to replayRun, 1788 records
+     pinball-bench-table D15 seed 1: equal to replayRun, 702 records
+     pinball-bench-table D25 seed 1: equal to replayRun, 702 records
+     pinball-bench-table every seed 1: equal to replayRun, 1602 records
+     pinball-bench-table@41 D15 seed 1: equal to replayRun, 690 records
+     pinball-bench-table@41 D25 seed 1: equal to replayRun, 690 records
+     pinball-distance D15 seed 1: equal to replayRun, 4440 records
+     pinball-distance D25 seed 1: equal to replayRun, 4440 records
+     pinball-distance every seed 1: equal to replayRun, 8916 records
+     pinball-edge D15 seed 1: equal to replayRun, 3384 records
+     pinball-edge D25 seed 1: equal to replayRun, 3384 records
+     pinball-edge every seed 1: equal to replayRun, 6816 records
+     pinball-fast D15 seed 1: equal to replayRun, 2526 records
+     pinball-fast D25 seed 1: equal to replayRun, 2526 records
+     pinball-fast every seed 1: equal to replayRun, 5388 records
+     pinball-fast-locked D15 seed 1: equal to replayRun, 2646 records
+     pinball-fast-locked D25 seed 1: equal to replayRun, 2646 records
+     pinball-fast-locked every seed 1: equal to replayRun, 5430 records
+     pinball-static D15 seed 1: equal to replayRun, 1091 records
+     pinball-static D25 seed 1: equal to replayRun, 1091 records
+     pinball-static every seed 1: equal to replayRun, 2178 records
+     pinball-tilt-cross D15 seed 1: equal to replayRun, 1248 records
+     pinball-tilt-cross D25 seed 1: equal to replayRun, 1248 records
+     pinball-tilt-cross every seed 1: equal to replayRun, 2502 records
+     pinball-tilt-mid D15 seed 1: equal to replayRun, 1886 records
+     pinball-tilt-mid D25 seed 1: equal to replayRun, 1886 records
+     pinball-tilt-mid every seed 1: equal to replayRun, 3942 records
+     pinball-tilt-sweep D15 seed 1: equal to replayRun, 2563 records
+     pinball-tilt-sweep D25 seed 1: equal to replayRun, 2563 records
+     pinball-tilt-sweep every seed 1: equal to replayRun, 5208 records
+ok   arm S compared with replayRun in 38 clip-and-schedule runs at seed 1 (expected 38), equal in 38
+
+FATAL CHECK 2, as the harness made it: each arm's first difference from S is on a frame where its second start ran on a held step, or on the frame after a charged step and another frame of the clip. Its exact form, on every run, is c2-audit-rows.mjs's (out/audit-rows.txt)
+ok   812 arm runs compared with S, 812 allowed
+
+FATAL CHECK 3: reads of the global Math.random in a seeded run
+ok   976 arm runs and 38 replayRun runs went through countGlobalRandomReads; a read stops the process, and 0 processes stopped
+
+second starts run over all the runs (six loops): 148876; processed frames: 2566977
+
+GATE PASSED

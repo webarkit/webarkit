@@ -1,0 +1,17 @@
+pinball-bench: 298 frames here, 298 in M17's; the same nine numbers and the same inliers in 298
+exit: 2118 frames here, 2118 in M17's; an estimate in both for 2118; the same inliers in 2118; the target's corners and centre apart by at most 2.8e-14 px
+
+exit-board: 490 frames at 1280x720 -> 480x270; without an estimate: 0; inliers min/median 86 267
+exit: 2118 frames at 1280x720 -> 480x270; without an estimate: 0; inliers min/median 21 314
+pinball-bench-table: 267 frames at 1080x1920 -> 203x360; without an estimate: 0; inliers min/median 307 640
+pinball-bench: 298 frames at 1280x720 -> 480x270; without an estimate: 0; inliers min/median 24 199
+pinball-distance: 1486 frames at 1280x720 -> 480x270; without an estimate: 0; inliers min/median 171 430
+pinball-edge: 1136 frames at 1280x720 -> 480x270; without an estimate: 0; inliers min/median 116 355
+pinball-fast-locked: 905 frames at 1280x720 -> 480x270; without an estimate: 0; inliers min/median 47 458
+pinball-fast: 898 frames at 1280x720 -> 480x270; without an estimate: 0; inliers min/median 21 177
+pinball-static: 363 frames at 720x1280 -> 203x360; without an estimate: 0; inliers min/median 1196 1301
+pinball-tilt-cross: 417 frames at 720x1280 -> 203x360; without an estimate: 0; inliers min/median 656 768
+pinball-tilt-mid: 657 frames at 720x1280 -> 203x360; without an estimate: 0; inliers min/median 378 474
+pinball-tilt-sweep: 868 frames at 720x1280 -> 203x360; without an estimate: 0; inliers min/median 267 539
+
+12 clips, 9903 frames, without an estimate 0

@@ -1,0 +1,703 @@
+file	bytes	sha256	written by
+before-nota-1/sift.sh	985	16b9bd3166e022532226306dd5e8f4d81b4e043603bc6ef508acba9ffcbdc13f	none: written by hand. It starts s2-sift.py, which is committed, and names a Python outside the repository
+out/00-fissato-nota-1.as-run.md	3337	0d3d55e373feeaf02dd3ba111e037bd2be10be6b14974062126b2dcd5db54797	a copy of the file of the same name, made when it was fixed
+out/00-fissato-nota-2.as-run.md	3058	c711530786cc1505f14b2ece2938e9bc72765bb04cbd03e3602b3ce59e2f7855	a copy of the file of the same name, made when it was fixed
+out/00-fissato.as-run.md	12001	aebefc6ab7e53fdec19210ff57dd1c0ce33a7953991359f00e574e8d346ca3a8	a copy of the file of the same name, made when it was fixed
+out/build-b.log	318	2143207486935f4ba70c0e7a8d283762c33852289aae9452815edb05020ce119	npm ci && npm run build
+out/build-nota-1.log	318	2143207486935f4ba70c0e7a8d283762c33852289aae9452815edb05020ce119	npm ci && npm run build
+out/build.log	318	2143207486935f4ba70c0e7a8d283762c33852289aae9452815edb05020ce119	npm ci && npm run build
+out/clip-facts-test.txt	1644	f59da3b1aa2069cba5839793ff1d184ac669d9ff3bc93c9d7a3f32dafba49d32	node clip-facts.mjs, on test clips
+out/clip-facts/hand-dim.png	16197	6398dc14f6f8240e564aa6c75d780c1267a7b08f98a30e53ade1a19bd4ea8e6f	node clip-facts.mjs hand-dim=$M/hand-dim.mp4
+out/clip-facts/hand-far.png	21401	f1962fead532221eeb0b73df249f4da02294f72af60fd86575bf4d16be3f4ec1	node clip-facts.mjs hand-far=$M/hand-far.mp4
+out/clip-facts/hand-near.png	21306	4ff96bc7f4205ebf56fc70a61bee582892bae380e12cad73621b55eb1e01d42c	node clip-facts.mjs hand-near=$M/hand-near.mp4
+out/clip-facts/hand-three.png	75487	5c49adfd7691d1932e38f56e238e1b85bceff12129ba9177ac8275e5f358c9b4	none: an inline command, the three pictures side by side
+out/clip-facts/t-3ms.json	633	837535e632c03307512408f5ba265aa4867df6683721cc6fe177d9fc926425e6	node clip-facts.mjs, on test clips
+out/clip-facts/t-3ms.png	37702	1019489ae0baa8dedb04839fc25b85309cd1e3faa647cd2f06a869274c9e0864	node clip-facts.mjs, on test clips
+out/clip-facts/t-gaps.json	578	d7623433b846be8be9a657ee40fe036e2bde91b05fb5dcb1d01e44561387e17f	node clip-facts.mjs, on test clips
+out/clip-facts/t-gaps.png	30949	74aad58dc54a77b763d7eacaa7103b7c91b0bbb63450eeaf199683992e98baab	node clip-facts.mjs, on test clips
+out/clip-facts/t-otherhash.json	510	21d16bc663c875116daec36bcbebfcfc19f14caf50f273f4abe7f2b50def66d9	node clip-facts.mjs, on test clips
+out/clip-facts/t-otherhash.png	37178	a9d8ec37825a999c547add8cc8400ff8538fd7c8c173daed42dd298c2874cc91	node clip-facts.mjs, on test clips
+out/clip-facts/t-short.json	483	0e0cd442d4a35248ef14458e6e1449bc7325c133d64db7f9496d5fd5c03ffbe3	node clip-facts.mjs, on test clips
+out/clip-facts/t-short.png	37178	a9d8ec37825a999c547add8cc8400ff8538fd7c8c173daed42dd298c2874cc91	node clip-facts.mjs, on test clips
+out/clip-facts/t-sideways.json	537	04eb987c01f86e0f0b37242343b41c5e0247a682ca1c8f4bcb7d43f73424f8ed	node clip-facts.mjs, on test clips
+out/clip-facts/t-sideways.png	37702	1019489ae0baa8dedb04839fc25b85309cd1e3faa647cd2f06a869274c9e0864	node clip-facts.mjs, on test clips
+out/clip-facts/t-wall.json	8466	e841fc42b7bca83625c5fd4fe3ed9ad02356f7afde5139cb5331cbc04d5fecc7	node clip-facts.mjs, on test clips
+out/clip-facts/t-wall.png	19143	c3336c623aa0ec4eacf9f551751f7b913cdedbc56e35cdb13e0084ff5b29a158	node clip-facts.mjs, on test clips
+out/hand-audit-hand-dim.txt	287	ae9ac0c4cd8487f7a724478f0b0442803b6ca7c0ab5a00a9e850a92ad8cd7175	node c2-audit.mjs hand-dim out/hand-audit-hand-dim.txt
+out/hand-audit-hand-far.txt	414	396f91ac323ce2f443d42429054d0086c5b0c4e7a694e1c819e94f40e0ab7ab7	node c2-audit.mjs hand-far out/hand-audit-hand-far.txt
+out/hand-audit-hand-near.txt	340	29eeecfc559f9a639638ad1a7847770cf6b6ea8f9bf1f0b385cf5fa3d05d1612	node c2-audit.mjs hand-near out/hand-audit-hand-near.txt
+out/hand-first.log	108	ee1c3137a526d264cbed2cd5d113a1b9ad5823989db8e5ca9f66fdb035560718	node r1-read.mjs hand hand-near,hand-far,hand-dim, before the two frames were looked at
+out/hand-pictures/001.png	524512	40049b27a172192d62be78720f706974da6c70fc5c3a9b19de66e5c0013973b4	$PY pictures-draw.py hand
+out/hand-pictures/002.png	543324	bc1185c9e9fd013e78dbf40bcff29a983021a7e4b4145017bacad3d99ed1a649	$PY pictures-draw.py hand
+out/hand-pictures/003.png	471142	1d4ad941062e43e2c8aa5e00d3e8bbb9c5e84a9ce4c387caa001664837df6adb	$PY pictures-draw.py hand
+out/hand-pictures/004.png	459560	0cf27d0b3c66afe7426f4b0dc11b5e184ec636255f62ab5610762369810a0cfa	$PY pictures-draw.py hand
+out/hand-pictures/005.png	522103	d99ae68cc80e0f325e521a45a9c61d3b4f5e83f7ceebfcea4a95eeb355006b1b	$PY pictures-draw.py hand
+out/hand-pictures/006.png	530252	5c555f06040f62f79376ea711818d382aa3d61b978e1e16e9d33a956be5de2b1	$PY pictures-draw.py hand
+out/hand-pictures/007.png	519765	4935e23d25e25aeeeef69698a3bbc4ecb6dadba587c767bb72fe59b3b1eea2c4	$PY pictures-draw.py hand
+out/hand-pictures/008.png	507829	eae36592a263bcf5003c966d96b87fc5f1db5a441ceda85324f2b508bc302978	$PY pictures-draw.py hand
+out/hand-pictures/009.png	618882	783751d688aa1dbf710256c82606ad22943b553b529e6cad82608b9dfe3e8d47	$PY pictures-draw.py hand
+out/hand-pictures/010.png	509304	41ea25009c0f7db1a1adcbd2cfe01def696e2ef8e8c96c8e0a19dce43445d742	$PY pictures-draw.py hand
+out/hand-pictures/011.png	407856	544d1d9ce017f75741233714bdc839db4ea837c09efec7b0dfbe6c629d25a51d	$PY pictures-draw.py hand
+out/hand-pictures/012.png	457082	55f5fa014f9e6dd0569163ef2fbb1847be876379464648cac17c5c56e93f8cf6	$PY pictures-draw.py hand
+out/hand-pictures/013.png	529713	27b90ae06d175e8e0156d5645d44a45d7a5d3fa79a6837bd10431a7e685dd217	$PY pictures-draw.py hand
+out/hand-pictures/014.png	536457	e0e1ccaf77e5fbde9344ff44da28a8919acda5af5cbcd612952e3e15949992c1	$PY pictures-draw.py hand
+out/hand-pictures/015.png	445478	61379cc384aeaf2590842f8e846fb2786f85526467034c630ebd6a06570ccc17	$PY pictures-draw.py hand
+out/hand-pictures/016.png	643774	d507f3f8076071f80492e7fcdd6728a89423f8281a2f5a74f0b948b2725a0440	$PY pictures-draw.py hand
+out/hand-pictures/017.png	567577	ab0f36dedf130750c58640a7792b2d30799e89da7a225c9c1f4a5db17d361c05	$PY pictures-draw.py hand
+out/hand-pictures/018.png	547817	e8432e8a42f05036a8946547e0cc6fb0323142ee81820b0e1e293d3d83521a81	$PY pictures-draw.py hand
+out/hand-pictures/019.png	559785	15b506b860cfdada8a430931065c7bf6df4de1e3f4ed2a7d6888d35710eac118	$PY pictures-draw.py hand
+out/hand-pictures/020.png	544152	98ebbaed6746f7d17b5486aece4dbb46442b26e9c7c309165498ecbc82e347ac	$PY pictures-draw.py hand
+out/hand-pictures/021.png	519191	ef76bf8499a93d65797017db387b2c648b8cf4294b0687ff72f76ddd16dc27cb	$PY pictures-draw.py hand
+out/hand-pictures/022.png	527711	d14eec8baad0f306a3cceabb04d7bf7399615e82a274728bcb160032df7ff246	$PY pictures-draw.py hand
+out/hand-pictures/key.json	10542	470115f16daafed3973a678cf973e70205d69e0aa4db255c3ae7f230d06b3ab5	node pictures-pick.mjs hand hand-near,hand-far,hand-dim
+out/hand-pictures/sheet-01.png	1576725	91e2bec355a51c28fa946b48421b119aa09de86864d5e8a3638b3d5ac659cd61	$PY pictures-draw.py hand
+out/hand-pictures/sheet-02.png	1552463	26d3d22a8eafb2bb1d7968825aaff2bcb9ad76a26b65d3473598c2465ee46a1d	$PY pictures-draw.py hand
+out/hand-pictures/sheet-03.png	1681429	4b9e2b6162382c1012b2a02b79b6f2a45a363904980c1f406231a9ca81a1e7b4	$PY pictures-draw.py hand
+out/hand-pictures/sheet-04.png	1401088	f4c4be67e940e8a35e327c2163bce4603d60d12d6ef7c730291a60e9a6bddeac	$PY pictures-draw.py hand
+out/hand-pictures/sheet-05.png	1549970	32502c464c531a6b6790eb356d780175777f5a651f6e7ea86c3765d87a7d552e	$PY pictures-draw.py hand
+out/hand-pictures/sheet-06.png	1809825	0278124715632e89384bd52207f19c2ee328bb448de06a37c72bc14038745d52	$PY pictures-draw.py hand
+out/hand-pictures/sheet-07.png	1667947	fa365a3efe8b62a0aec5b688721b4ab6fdcd8a5e3916900cbf94f3868e00608e	$PY pictures-draw.py hand
+out/hand-pictures/sheet-08.png	534478	a613da19ce0c6ea4629319968d35b73e8f48eda5c150e12049d9b02d46286625	$PY pictures-draw.py hand
+out/hand-to-view.json	25	02b6e5583ab8fc6fdf04261b35e8eacbcbe507c80f8214c86d8607156728d685	node r1-read.mjs hand hand-near,hand-far,hand-dim, before the two frames were looked at
+out/independent-reading.md	10628	c8c64716531ac41904dcd4fa3cc20e4065f950e841c1c76b333cd42c397b9006	none: the reading of the Italian report, and the differences between its versions
+out/loader-test.txt	1027	6281c9d2f6328f852760c3a0c36b7c5aa94699f1e2881e8953d5702cff1481bf	node loader-test.mjs
+out/logs/hand-dim.F.S,Z.log	1602	591c70a4826de7fd86d3114447d3b775c28859062cb57b7cee52015c45352317	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/logs/hand-dim.T.S,Z.log	1562	6653320efcd640ee3449c1b2db69dc4971e9fd1f98d2cc2af027673533fe0345	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/logs/hand-dim.T.S.log	730	d5341d84569f01112e77016c68ba5957251fb67527ad9bb9bcf9707dd8208ec6	bash run.sh S T hand-dim=$M/hand-dim.mp4
+out/logs/hand-far.F.S,Z.log	1515	a111f3461c061ff254876b1f4e472ea01eefcbdd7d8f02c27b5ed88cdf15adc4	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/logs/hand-far.T.S,Z.log	1565	c91ff8aeddefd160aa14d156349c1bdb1ef7e2bc9c1878df2d5161c5f0d3d40a	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/logs/hand-far.T.S.log	730	90bc0688b7b7d126ac9e4f1a25005f66d2477bbff8cedefb7be753d52188bcd0	bash run.sh S T hand-far=$M/hand-far.mp4
+out/logs/hand-near.F.S,Z.log	1410	f0025f2e6b41c39a708fe4bef0d40e08d511618a22d253529b0df74c9031a688	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/logs/hand-near.T.S,Z.log	1586	12a748abcd8d400e031dc436dfcf77d3d7fcfa5e39f4b25ee8f5b79f079c8f98	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/logs/hand-near.T.S.log	738	f2896bbbd17fee5fd7a6628462205505c10729c8717bde4662aa477df82b9a0b	bash run.sh S T hand-near=$M/hand-near.mp4
+out/logs/pinball-bench-table.F.S,Z.log	1288	5331c2493821b9f840b9c9e6217b85873c31ba50cd7ab80a9c89d547eeead1c6	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/logs/pinball-bench-table.T.S,Z.log	1469	743b3697008a8c39c8ea8ddd170e28f25c14aad776ce53273e9e0327d45849e7	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/logs/pinball-bench.F.S,Z.log	1376	5a263f99a4959849079e682bc94b0103a99609202d965bcfb772fc7794ac8e74	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/logs/pinball-bench.T.S,Z.log	1374	8039f140dbf337458e1b09a3fab7f4576a5fbfcab2bf4425bdd984fcb012a9a2	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/logs/pinball-distance.F.S,Z.log	1264	1891f9251417acd07e9262936948fb6b1df668a6999b0100aa515899de368dd2	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/logs/pinball-distance.T.S,Z.log	1432	d474ed38a6e533fd4c3dd1c5857e2a3b0e0a8da103244410bcfd915d1664521d	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/logs/pinball-edge.F.S,Z.log	1200	9e17e45c95f31e728fb6a8cbeae0f4edb875f54b35fad61220e32d01c9252538	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/logs/pinball-edge.T.S,Z.log	1376	8a47086f42e57702afc54e0cbb005a666ee04c063ed205d11d9d60ef4baf540e	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/logs/pinball-fast-locked.F.S,Z.log	1288	3a8fef6fef4281fe937d09ea45d540fb9f037d2f405bd0fe9e5ecdbf5318e105	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/logs/pinball-fast-locked.T.S,Z.log	1488	c9f350f2ca8420e3fc760e9e17e3d223226d5aec45ce1a8fa49473228fb5ae4a	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/logs/pinball-fast.F.S,Z.log	1368	55afc64424cd3bf070f366f4d341056190be30598eb71ed3801a1bbe192d92c8	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/logs/pinball-fast.T.S,Z.log	1376	182f345e7e5e38ea5df2e2fec21e89df23d846d25fdefdb4dea98fb7d4556bc2	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/logs/re-fast.F.S,Z.log	1288	ea2eec35d047b685c80853a272d554324aa01a593a14d9840ea41e843cd51736	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/logs/re-fast.T.S,Z.log	1296	f1d12ef64e07b1dbc484b7c8c278d465b9426194d9a0f1ca2bca9d4fd3b82a0f	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/logs/re-table.F.S,Z.log	1112	fa018e359051688fa22387563e339adebf07cc046e455b5a1022e2d510c968a2	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/logs/re-table.T.S,Z.log	1293	e42041b44489f985c923782c0bd0553f46e4dcbcc0b0d768cf38c4f2126d6b06	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/logs/run-nota-1.txt	810	c084f77cec47a022ccdb58e0d339877d97ce2efd47a93e97901f2a7732cddb9c	bash run.sh
+out/logs/run.txt	514	de0f63354b0fdc15cd89ebf90044b8a8e7a224856da45c0b9331f6539b188cd1	bash run.sh
+out/logs/t-gaps.F.S,Z.log	1080	b801124b075492ee2dd299cf3253d530c7adb92aaca70b96313c53ced10dd216	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/logs/t-gaps.T.S,Z.log	1261	9aecea6ad72a8e0ec2d697fe909707797bb03123fe58d02640205de4a84275f0	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/logs/t-sideways.F.S,Z.log	1144	21233b1f45fd4d1ff12b45f712c50d2e0bd38fee9fb69b27c3cd144ad5c62abc	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/logs/t-sideways.T.S,Z.log	1144	c955188c11dc90f710df191adbab74883b6696cf448c40fe89f0a7eb76fb79d3	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/logs/t-static.F.S,Z.log	1112	8ad3cba22a4e685b67cd193cfe72b5f5772c445a7499bb061a9ee10cfcc416da	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/logs/t-static.T.S,Z.log	1112	de713dcf6f592c96899258484cb5fd4b6913f1ac61c9086cfccc8831692b890d	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/logs/try-gate.T.S.log	472	57cefd9bbfcd4ed42e48928b1bf17b86d63e52cadbc7a4fb391c38582ae984d4	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/npm-ci-b.log	890	7d30a9d925c010b9573e40ad0949920a31d7b7bbfddbff7434ee1af2a0d96d91	npm ci && npm run build
+out/npm-ci-nota-1.log	890	c1ea8ff1e523a8cc21c6660ffbe90c89a83bc5fd50ef577d1dbf379a08c8ab9a	npm ci && npm run build
+out/npm-ci.log	890	eec3595a040992536df77856cbc9687bd16f3577cc5632192b23dc97455be2d3	npm ci && npm run build
+out/re-fast-audit.txt	357	082cff86bdd7034e0d6d316a04060ad1cf72a959e19e4672d7d84723a9baca82	node c2-audit.mjs re-fast out/re-fast-audit.txt
+out/re-table-audit.txt	265	a61129c0899ef941c6c3b1f2aa3953ac9a1f2a39926fe95c98687a1048918b15	node c2-audit.mjs re-table out/re-table-audit.txt
+out/report-after-reading.diff	9626	ca99d69aeb452197802cad043d09c676735864c14a0b8358ea92bd118c872c14	none: the reading of the Italian report, and the differences between its versions
+out/report-before-reading.md	7163	5a0db05c1448ab89f8f60deba0bb2ccf751e2a4e9b8db4f3b138063d9d00c6ab	none: the reading of the Italian report, and the differences between its versions
+out/rerun-compare.txt	535	78195949e309d62e47360202c95bc4de6476c28c98d7abe814b84a102d1a190d	node rerun-compare.mjs
+out/runs/README.md	1069	a788c755c36b231f2504ed86f512f6cdb3c62781423d600bd1c6cb16a5a352de	none: written by hand: a note on what the rows hold
+out/runs/hand-dim.F.S+Z.summary.json	5311	b64b6d2cb8396163da93cff7a2ff6e9d1db47caedca6684ee13c5a535fc9c821	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.S.k0.frames.jsonl	1719184	7e43b7098d26305e09d2383665f548a7f12b0e1065380ee12553a12f9898ca3c	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.S.k1.frames.jsonl	1690338	70d047de0fd8eab22531cfc2e7a4acfc8a566dc1ad1ddc354c82f9d5b1a485ee	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.S.k2.frames.jsonl	1711368	86054320d83c92277bc3a54685985bf7e20a631db80b5e3af9ce58cb230c5812	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.S.k3.frames.jsonl	1691068	4d2343869d1a054d800cb6d4efa98d9e40a1b57c4f8e28533e996ea6650d3340	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.S.k4.frames.jsonl	1709536	4bb827915c9e7056d3dab076e634f4dcf6afb027985fe461b5ca3d15119191bf	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.S.k5.frames.jsonl	1708590	ec61ceb3db8b2ed358e045c8bc9a479acf316915cd9e1f6758a08fe2594a27b5	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.S.k6.frames.jsonl	1710547	b727dd5f7028a84dd06d64563e04cbb5d78681d24e209079231d974323c7fcfd	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.S.k7.frames.jsonl	1709456	396c79b0896769f90170b151f46d783ed91636e092c358658cf86414b308bb96	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.Z.k0.frames.jsonl	1671461	f476272b2cd1e37e2078b923e5b773e35493e4baacf31d11409175e50e550c07	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.Z.k1.frames.jsonl	1653148	808efa595105ac2925a171c609117f88eb604394fb9bd948dfa1b42fb2cf059e	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.Z.k2.frames.jsonl	1697181	e15ea04e947cadc21d51845cb4784fe3d0f69197a3fc1f5871f118f77f07627a	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.Z.k3.frames.jsonl	1674335	6a65ff4296f0a0ca5956f1c0f5ffa765cfa88c7619ad1ccb2d888299abcc0a37	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.Z.k4.frames.jsonl	1673824	718411ae5dadef26a4bb53776171633b9a5dc3a5a5f665358c814aa202e8ed99	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.Z.k5.frames.jsonl	1672646	11cd7869c24a105f798c8cbddd16be037fe000fb0226867fe21021332f010a6d	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.Z.k6.frames.jsonl	1690076	5b7f358e52a1781be6eb64049c3447c00b8842b549933c12b0fca33c31c3d93a	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.F.Z.k7.frames.jsonl	1673204	afdfde98b56a24c3cb67107ad9393403e6ea8c4cd3ff633cde07e6333ec7315d	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S+Z.summary.json	5273	6fd0e3583f569eb4832aac0024a12f6a1e839b30d39e7230e422aae3ab04e8b3	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.k0.frames.jsonl	726407	c4227586b4e1d41d458424782c4a7125b724bd37f584942ebaafa0839b520ca3	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.k1.frames.jsonl	722788	4ce67c6b8e9c1cad97617232894d69f8b13333c1b1bbef69149d10bdafefe69d	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.k2.frames.jsonl	725879	805eeaf6fe6af76a52c313aaf2f7973a0b128756f60f8e6c4c1880fbd9d92d06	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.k3.frames.jsonl	724263	4f5a794ec46fe57d728b3365bbb5f111a7566d92dac52494a5b8c52c9acdc104	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.k4.frames.jsonl	720121	9ce73bbdbe94804859dee450d06bb045c9e7d3477daf0017cde53faae020a3fd	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.k5.frames.jsonl	728815	f61b01028c1b3bc773089b26d9f15d06c29c8fe3647f870a9ba0c4df56c8090c	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.k6.frames.jsonl	716088	3c1e0bd29471a829111bcb4cfec956c42e747f22a863f6ad7f55ebfa3b62478b	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.k7.frames.jsonl	724319	c311f14f0d90d285a0ef00b1fd75aa87cc97ccde1f3558c140137b96d403b9d7	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.S.summary.json	2848	b39a1722dd0dd7c844f4f812318dac915cea83a36fe2326238414fd294d3b4db	bash run.sh S T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.Z.k0.frames.jsonl	759203	09a19447a540436d564fad27a19342bf87f6eac6b693202451cd3561276fc61d	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.Z.k1.frames.jsonl	758931	a010ddf6eea292c3bec83771cee7ce67e88a97e44d2292f9f99692a353bf186f	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.Z.k2.frames.jsonl	763421	a1e23b46d92e03acabec2c2da7d97c64e800ba05097438d7ce58c1ca8df3fefd	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.Z.k3.frames.jsonl	762284	667f410d7db9b180b4273b42f55e95b99695e7fc4a17b171ef70285cf8bbdece	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.Z.k4.frames.jsonl	766195	4ecaa4fb0bf6766e059b918253251bbe4a08a45b8034694653e4ebcc918f5ef9	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.Z.k5.frames.jsonl	746298	807334b7523b0af2f0c458526fd16f70faced3cb6a140f1d7eaf35d0a08ecaa4	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.Z.k6.frames.jsonl	762613	f298e768aae9ea58d63b0320ede8746b85380d0f72ac7b8e8cd2b6084f375496	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-dim.T.Z.k7.frames.jsonl	758481	c7fb044c2e8ff6b32fddae0349bea6b641f7891f05d89d126b1e28daa1d27c32	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/runs/hand-far.F.S+Z.summary.json	5194	ac4c0c2df678be9dad82f4c08504046ef0f80c6f5d4377b0f1400984cfe3aca8	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.S.k0.frames.jsonl	1167506	c589701d8d416efb91e117520688b3015262bbdc2dadab2fb82a101f173328c3	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.S.k1.frames.jsonl	1141389	d34ea4188cf091a2423e15050656a64b14d553dca21d439dc301732aca66c0e6	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.S.k2.frames.jsonl	1125259	57e51444b1ed18508b730d414a44c76f3985732b887232460224444af2078a84	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.S.k3.frames.jsonl	1113708	1269625d60ecf4f4e800a4f793cc93e5da3e9cf93f36bc632ab6332ffc8f8975	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.S.k4.frames.jsonl	1150885	0d0d6a332082d0b7cc8122a25673a16ffdd62e595ffce89beeea8fe712606f5f	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.S.k5.frames.jsonl	1163479	4e7f86af22b1d780a4a97ec5f560f557b9f301625a144ec273daf4128542e024	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.S.k6.frames.jsonl	1168477	2c8e52d5831dadad77ba8cb91f1099cacebd4d2a4c9b0bc02cfda5174c38b3a3	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.S.k7.frames.jsonl	1141453	4d6797456cf2fb2be2e67c730427ce8d0e78a5669d1ab2b7ae76773d3ce321b1	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.Z.k0.frames.jsonl	1186016	f56cb3e4de028956bad5d15c46fb25d02c9183dcc5b85e6897bf4ca201a6dbc5	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.Z.k1.frames.jsonl	1147978	c7481ff2821eee87d09538cfb9181545d5636a92f4ed4c0728455a620971062b	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.Z.k2.frames.jsonl	1141190	a688962d495139c315d7f31d8d72b134de62aa6536e68764c74fc312c45f5463	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.Z.k3.frames.jsonl	1148641	25939394401b2c74f33d6eefc4b34365ff252d410cd35f007d70698e05322e88	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.Z.k4.frames.jsonl	1154006	ac43e091bee558c960d0d138c948d2edb0a7096d3aaa84ead4130b188408f9b0	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.Z.k5.frames.jsonl	1164081	c7e064488ae31a8430872ad3edc2ab503aa86fe7f50f7ae7d230e35d5da551ef	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.Z.k6.frames.jsonl	1169163	fa1e18fdc691a9d0d65975df440cb9821c4b78342b441f5a6abb80e95de4f34d	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.F.Z.k7.frames.jsonl	1142053	80258df6bf18102769b4b53a33c24a03c65ee2723f3756d6f1da4e164a959e2b	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S+Z.summary.json	5276	9a8176fcb4af6a4b8ae61f92924345860dbc73e6180752cde122d3abc5183417	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.k0.frames.jsonl	565604	55cb80788e35ee0b7289ba4e76207f3cc390dbcadbef009089a872d3c9023342	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.k1.frames.jsonl	538585	bfaf5500cf4f5cc416b8d3941d00f96403c0860cbc1e22b974c5f9fe3ba5ed35	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.k2.frames.jsonl	548644	92d48601f1580517f0aac3f11e80c946030d42300af7462605ba16e7d6f0493a	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.k3.frames.jsonl	563182	256a9636a8624b48f8d728e216c8967d53fbf93075ea1e8753d9c6b8867120a7	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.k4.frames.jsonl	550471	1cb92b5c3101268c59461f2bb38d4eb46f28b363ba7f397b02f403c6c47a8869	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.k5.frames.jsonl	565880	279e0bd63e91797e88da37f77f28548a352a35bf17551d374d238fb419012b3d	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.k6.frames.jsonl	564930	5ea4e20984c0a6225870c651c9f66fec34988dde66815f5e341c6d1a8c97f58b	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.k7.frames.jsonl	561645	58e0801394a9fb64466745d9addf110017dcbf40ebe5e867a2d163340470dda4	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.S.summary.json	2848	eaf76e1459c0266968d11c0c1dc10287655acf9fbe4dfb238a18921b039b7fd2	bash run.sh S T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.Z.k0.frames.jsonl	572832	3fab4bfbfbd98b431b7b7b5dd6404bcf0dd34c7ffc853cb96fc959ce6b4445c4	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.Z.k1.frames.jsonl	563790	16c5a93d5de89fc12f732724adef298b7e2ea4e2053e8dce399295a0a3c47c8d	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.Z.k2.frames.jsonl	562828	e843169f6ebbfcb626e90f732b303956e1ea59f66fea153cf8d8b8e92b239d25	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.Z.k3.frames.jsonl	549822	3ab99a10f2e6fd42d8c0cdeb3e4b85594387aa345eec4e5a04804e630e99ae50	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.Z.k4.frames.jsonl	557336	d49142d64726491db51e131fd71e73a26911e5ac0f216c321f0d39785d733dd8	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.Z.k5.frames.jsonl	571666	dfcae1b30a89842d06d4f53ea2b91c359c1ea140c2928dac8c5aa5e97925f11a	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.Z.k6.frames.jsonl	570353	bc425b52b03356c5b8408de4a78bd10a9066631be0f43fe5f59ed6d61c4c658a	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-far.T.Z.k7.frames.jsonl	557120	681ea831dc28f965b643d35b37d4d2327dc13d6c8af1763b73c2114a489ac1fb	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/runs/hand-near.F.S+Z.summary.json	5025	5fc9748c183017a94d05bf67406148b069bcd3004b14676d1618cdbded1d8447	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.S.k0.frames.jsonl	1666607	73de18a9e1b3150830dbbd72c0706f23d1450f64b09fa6c1b79006c5a81c56cf	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.S.k1.frames.jsonl	1660467	d58b2fdf72edac06b1b550805df44ca4098f91b61d68b96fb92f304cc7022e21	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.S.k2.frames.jsonl	1661934	6ec29e40552a7935b45b495c52cea36d68d5c40a7a37d7fcf0e0520ecb69f70d	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.S.k3.frames.jsonl	1661363	aab0c1aac0ba8663533e70acd19d7cfcf82ed7aafc1d57f326278cda72c53a86	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.S.k4.frames.jsonl	1660435	fb1bd35272fd5718ab4a59f952d0e4339c53b23ca6050bacbd38f40aa6ac1172	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.S.k5.frames.jsonl	1662575	a1fdf3609d0b4e46b0bdb6dd52f2a22635781db7e1f21a8efc23fe7baefcfe75	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.S.k6.frames.jsonl	1661212	967b0f616c4d1bb41b5c81e86f85ea68157a80060e9d362d9ca422925059db41	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.S.k7.frames.jsonl	1661156	e434c7054c2350b85e7f1fb172ddfefa51609613e0b14454af8a7508bb1384c1	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.Z.k0.frames.jsonl	1666859	3f598da3b2da5a4d80e5055217c358c31e9c816096e72787d78125751b9e847f	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.Z.k1.frames.jsonl	1660719	62428d04753ed6ddc062904093e94c2b84d62d32deb28132928b9da2e78836ae	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.Z.k2.frames.jsonl	1662186	809142952c1b8557ca9b1b83eee7eecc395d2b62845ae88f0adde2f4df660af4	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.Z.k3.frames.jsonl	1661615	7eeb83109e1b006bc20ba5ed3fa4d76f1a5f958f95c8dcdffa51fd13624f0e46	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.Z.k4.frames.jsonl	1660687	77f3e64f5f4cc57731f598788f351ae1fed046af1d2b43b9abec462d2d4ad8f1	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.Z.k5.frames.jsonl	1662827	f5e767791eb23e560d18e0bd0934403580e768629866e25f215f8c46bbdfe41c	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.Z.k6.frames.jsonl	1661464	27c0ccfca3fa503baa640aae16d37cd9e6b4a9c701170afdc698b9403fcefb8e	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.F.Z.k7.frames.jsonl	1661408	3d47fa82ed3d5fddbff8051956e102f21b06d0ff8b2a890cbbb3cd3a577463fc	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S+Z.summary.json	5283	614af7b30f5b7f871e74b630e8634b672efda73ecd93bcd525a09499c4c13037	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.k0.frames.jsonl	802368	c67114637f176bc7e5ef83968c3f0db13fb9e292a9b3c2ad7ae054af985d8cb3	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.k1.frames.jsonl	792954	f895a0fc417f65a496c3598d9383861a64e9fb75e9c50192216167efcb2845d1	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.k2.frames.jsonl	804174	f97b40bad115d5deb9af69da6e28a737546c0b8f9b2bf5d38632008e52fdd6fd	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.k3.frames.jsonl	785313	b7f84d21a1aebb0871a4645dbc0a075ef85ea81b28511951fbb393ee7834af63	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.k4.frames.jsonl	795869	12bff11eaea543306cd4dc2d9a202a039c0be69a6024de21a89e61d8963c21e9	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.k5.frames.jsonl	792064	fd7b16aa1cbc2d9171086f719bb72bdf9f4b21fdacc26895e8d040650975da07	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.k6.frames.jsonl	799806	993ecc9f82404d94f465fa5bda8089969f581d506bbd9531b5fff1349c5661da	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.k7.frames.jsonl	795326	647159bea6f711452bb223641b3ab4e9fc9b25801ae05815afe1b1fb0926a192	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.S.summary.json	2850	1efff9ad27bd43b24a58f60c47e06c91fdada0d3439abe119eb9f68db9b08aa9	bash run.sh S T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.Z.k0.frames.jsonl	811380	212f0bb68da4a9dc2e4d7acc61ce8e22ac74a01a5a011a7fd7eda80a32e90e3e	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.Z.k1.frames.jsonl	812311	69df2f107df8e9ea42e3bfcb9e6eebfed1d08f9fcfd6041100b97780d625d482	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.Z.k2.frames.jsonl	817908	b601830d2cfea986812dc3ba3bdcf62a275ad2f4c5649d8a30039dc470654a75	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.Z.k3.frames.jsonl	810117	8f3923c0d16873a79f815176ab0d04ca6d4285dc7107c933a52f2a06f33cf6ce	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.Z.k4.frames.jsonl	806466	060524400131c08906735ef9227732726bb883fa6959e652740459d4dabacb29	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.Z.k5.frames.jsonl	810471	66608f86162469bd97b597eb17fe3fc5f3dffda2b869c6129acc6e2a54cd47ab	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.Z.k6.frames.jsonl	807048	1ff8b8628432b46404b09981dd3e1f343ff87f46be669fda4b4e0037f4e0414a	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/hand-near.T.Z.k7.frames.jsonl	807098	8dc9ca724012aee067c7d3dc9c77275351895e2ea513d8811d5fbaa5cd8db923	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/runs/pinball-bench-table.F.S+Z.summary.json	5028	08f1c620081e0c8449ce0cfb270a0ad60225c4dd87a87b99e799157b39bacad4	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.S.k0.frames.jsonl	201519	cb67879d6715baecd7104d8e78a90bbea1eea9abcda2ee81acca423410097ec6	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.S.k1.frames.jsonl	190463	3f419d964e7d1041f17986bdcda39fedfeda37c94defcd2f5e20ec7ee307b4d7	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.S.k2.frames.jsonl	189731	e373418831dcf97c3d88ea135cdda88adbecc7c32f6e579c447ae5959b805ecf	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.S.k3.frames.jsonl	198628	58a7e1bf40bcd60c4f106116f90cf676255abcaa92e22efc0476e4b7c3bcddfa	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.S.k4.frames.jsonl	201168	8aa7f3aa83192d694346c002374bf62899450686d50d7e6b42b6b02c13c47fd4	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.S.k5.frames.jsonl	210215	10b73761d993506804f48383996204e68174db678a16e188fa3bd297b619f2e9	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.S.k6.frames.jsonl	189852	eb22ee908ab6f6d7a0090b70e6e02d897d18720ad77668a43c77d9f2e79d208f	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.S.k7.frames.jsonl	198280	0b234e6776e539e7310cb95ec1e6b9639212702723c729886f5ee6d533ed2e37	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.Z.k0.frames.jsonl	201519	8ebd8e66c8ed6384f4ed681c1dafac7315e94df2b01a2cf44cd34622586f96e5	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.Z.k1.frames.jsonl	190463	3f9a4ffc84ac2fef3dbc887de98ebac3ad171f3c6c7858d4ee6f15806cff1517	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.Z.k2.frames.jsonl	189731	a100acc75b1fe11903067db0c595997625d01f0c8ec0d06f51a9942e318ced1e	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.Z.k3.frames.jsonl	198628	bde2d2886fc4651f5688ab0986551ce0b8eb8e4d81cfb82dfaa6b5523ef024fa	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.Z.k4.frames.jsonl	201168	8b087d776046248260906ac8c4f79a5f9a5a64f996ef59877510122b7bcf2f6e	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.Z.k5.frames.jsonl	210215	c1db4f1ce4775093571300fc25d968bfb59176d3ad26b26dd8e8156e008e43c2	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.Z.k6.frames.jsonl	189852	9e4efee01b73260277aa49863210c65ccea72a57abedcefa5f8895f7237d1d0e	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.F.Z.k7.frames.jsonl	198280	8a80aa124a5bc55054a5b99c9379210043c0fc65c88cd2ec012fbbb5758a2c15	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S+Z.summary.json	5291	a936e27f24f8b6ebccd3d9f8910a39123338775378ce80f40a5a0dfd8ea6ab73	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S.k0.frames.jsonl	101325	3024c96ef3518932ec8079fc8b87e5e3ed8f9f1403f42a6d51286d7518dc348d	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S.k1.frames.jsonl	97193	dcf66613f136f7508485441fd751ff516b0004157b34e40d5e16bc3781431fd7	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S.k2.frames.jsonl	97515	bb8f66de2da7fe61261e64114091dfdbe4ebdb81601a6858ebb75f743e0a9aaa	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S.k3.frames.jsonl	100688	2c47c620893ecdb62cc41dcc8de31b914b58142f905e1dd1902409e26461296b	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S.k4.frames.jsonl	96837	c2295f8a866f49694af50e71c475738cd07369fcc285738dcb018153d46deea4	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S.k5.frames.jsonl	104354	7d285c399a0986cae02b6076568a191f8b35a9037185ec3f5d7ff6a40a039b59	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S.k6.frames.jsonl	97622	eaef1a3ca6ac1d2e82aa40230417ad2f83b8d261f5e020685ad939bcfb7c49a5	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.S.k7.frames.jsonl	100326	8b06073b8bb1a6930733065dc3f590d42cff84913a234977d0f7d36d918d7074	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.Z.k0.frames.jsonl	104332	8b257c06f9c030a3998ad6073ed90fdf3d3bb260b078fefe2951d9a7620487aa	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.Z.k1.frames.jsonl	98718	e8e9d1e18176a616e4d28335912cca77db340a77e9581021b3cd3fb780ac0dd8	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.Z.k2.frames.jsonl	99046	2ab4bf3abf6ef81a188c07589779bc61aed162667faa2deef92d66c9b5295d51	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.Z.k3.frames.jsonl	102176	d3e48adf52c640c607866e549c3b7a97e2ec2a09a79b657684de6ef2ecf338e0	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.Z.k4.frames.jsonl	103981	a1c4fc3d40d125869dd5cd6b475fef515ce8e5d70e8b86a632dd803870faf0c9	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.Z.k5.frames.jsonl	107390	29d51ffe7142f820fb8d2fae599465be4e98e1f4817d7dccf42fd9a2071799aa	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.Z.k6.frames.jsonl	99197	6bd6f7b4598e866fa747f12eac2378165745e697d1cf52d91e6d78baf2f8b808	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench-table.T.Z.k7.frames.jsonl	101828	7a20884da97aad938f35f6807196c9b7e777a24c07dd6d94fa8f8ca1a3bede95	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/runs/pinball-bench.F.S+Z.summary.json	5279	17400a9739f6ef4f5141a4b315d6238171f3de8f00a65a1a9e8474d9531ed9b8	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.S.k0.frames.jsonl	164438	4998cdacbb7e7838c13180d70dffbb6552b573b944121628f3653c4b0e4c10a9	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.S.k1.frames.jsonl	163809	54243ed3d86a4544d943828468162cefd27744004563cb82d63d78df4e4a4d03	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.S.k2.frames.jsonl	162366	be8ec6fcf7f3b3501fadb545a017f8a4efe6884b3f9fb84db9f0af2fd2960d32	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.S.k3.frames.jsonl	163840	ca9d7c3cc538651a8c6c84fdd41350aebbb74b03018282501e7fbc867521b5dc	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.S.k4.frames.jsonl	167625	def9c1dc4f038af793099d718b9801b51e4fa27bc62e2631d38cf02e8bbc0406	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.S.k5.frames.jsonl	161814	ce4911b253859d375779ad3fe39eb849df94f16c49a132d83031302279c72e29	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.S.k6.frames.jsonl	167771	1a26285b71bd7141c5bd1a19e54fe924239d90e0506bff66c84f0984cb52a5c4	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.S.k7.frames.jsonl	162806	9a8d2ac5dfa0e8d6dac9ed84e0605670b3cc1cd1eff53706b4a62af437e9b384	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.Z.k0.frames.jsonl	166618	b8d98fe919697286a3414b6307a5bd9e1505046c8b1a57e341df09dbcdeeca03	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.Z.k1.frames.jsonl	180527	04634bb37744e70a8fbb446aa99fc45d558e3900c41694f428889cd1b3b2eec1	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.Z.k2.frames.jsonl	164540	e449730bcfca5a2e5dafd306cd586f54a1ab589e73b78a6c8e331ca1ab50f2fc	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.Z.k3.frames.jsonl	166696	ba261f0415d69d571ddef1b86d13e619de9253d29120f2c6d4a7b9fb32aba25d	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.Z.k4.frames.jsonl	170439	ab0c6e94861031f883df0ce8b0262c4fa2a2858cf6f81a1d26ae5391581c797a	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.Z.k5.frames.jsonl	163980	982e103a68eafdd591aa54319c005162cc490c17e0142841085ad3f9062cf389	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.Z.k6.frames.jsonl	170635	3cb9c3534285daefce9cdf91b786f99735e7fdfcd76480e7e07d039b5d0808b5	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.F.Z.k7.frames.jsonl	164975	e05cee1b7b1377ac7f700da3958fa814c372d9fd32bd91d9463363d5ddb18d4d	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S+Z.summary.json	5279	d003dac9f095983127ff9e011a8c9188475a78e7ef5bdf4c99f50ee511368561	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S.k0.frames.jsonl	76105	425163b1c2bdf9f73ef209062c895e6d37878bb3a25efcf391cef94f8e04827f	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S.k1.frames.jsonl	81087	f9a23e724f364ff77173295b0df98742b5c60e491743928bbd3a966a2126e5d9	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S.k2.frames.jsonl	81289	14ca241c78c4c187374eb986197093b6ebc848d5cd55b0ffed472d9ed13ea8a2	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S.k3.frames.jsonl	80152	96ca4391f8491afe4223b583b2e2b3b6663a13452384210f5746e25df7a175ed	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S.k4.frames.jsonl	75511	6e0b7bdca246d198a045d6af83bccdaf70e76414af6bd3b94f525709c0dbbd2f	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S.k5.frames.jsonl	75276	6050e52535025738209dc26fe047f7ac6c9f3cc9508460a15ce58cf1b5bfe736	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S.k6.frames.jsonl	81042	34753704c224554934d216283b5ea8335de98ea28e8dbbe8f4ec08eff152ce19	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.S.k7.frames.jsonl	78482	88ab7df15a308b9ce920bd2be97c15b0f0ce42ede8b2c9904dcb1b0aad72cf2b	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.Z.k0.frames.jsonl	84764	61782f7effa926668b14e4b8bf95838847f4aeb72aa64624df756380c570808a	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.Z.k1.frames.jsonl	92725	c54bd4eab6d854e0d5e2a5f4b084ef407427010c67cd5b56ea714543286de31b	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.Z.k2.frames.jsonl	91454	d43455a968cf6b795af53a3f0f5535d9209d225c906984a0cff054c40a4e2581	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.Z.k3.frames.jsonl	96133	1b7a7d58eeca5f369f6d2475896e5be4535a3be97ea01c7100c1c4fad4e682f6	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.Z.k4.frames.jsonl	84271	7d07e7f5692a8d97945fcf7ff927911b8f95ced05b273c070a3deb3904e1e971	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.Z.k5.frames.jsonl	84005	c0c3ce25c850df2eca6d6f1b38dca5e82662b4c487eedb5c7abf08420b17a6da	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.Z.k6.frames.jsonl	95743	58f4de5ac228851d47ea941ba3c296bd90674238f539903bcfdf5e82f53ac290	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-bench.T.Z.k7.frames.jsonl	85965	6eee4763c6c286332a62755268bb53c2150466f0ea11b148e8433df56df2d136	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/runs/pinball-distance.F.S+Z.summary.json	5046	f286b31429fd06ec5def0cc53c234e00db72c3c0d76f79f070c672949b14598f	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.S.k0.frames.jsonl	1399669	e8111737b54c7553e1cd83461e1bab83e1e09f9ebfdfa87eb8615c1780434e43	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.S.k1.frames.jsonl	1399055	e3796ec5ed8d043c61e8187b679238ec4315a3d3e6b5bf8f52985d008b68750a	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.S.k2.frames.jsonl	1397780	9b874d1550e4498dc94011c7677f483ce182aca71c24099e17aa867099d72be1	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.S.k3.frames.jsonl	1397063	8b773b4aacb356711c95f53f8a4ef9c79aabd16ce5aca97ba49033015f85adc7	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.S.k4.frames.jsonl	1396287	22dd7dfc5d483123c93ccfa71a2f438b584afd54384898952cc0698ac359706f	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.S.k5.frames.jsonl	1395281	f87728a6095b653a01b73064129a8705471c003efc096d21c8a97f3f2356df4d	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.S.k6.frames.jsonl	1394256	f89233ca2df3824112502fc040834adba4ed5b20c5751e85c51b106b5182d6c7	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.S.k7.frames.jsonl	1393131	642ecfa86dea8c9ee1592915b34c557ac6f5ba72d40da63fd40b46659e9f119b	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.Z.k0.frames.jsonl	1399669	13bbe7647b2729f79b68d6aa7a9b78fbed27630e8971c98e50076f111fdec6de	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.Z.k1.frames.jsonl	1399055	848ac20abc874e8a1f831de31710235dcc530fb8e0829381345494be91be1213	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.Z.k2.frames.jsonl	1397780	ac4b9766e6261accdedde796ee9dab24f0655560daaf4b9547774b7e2ef59968	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.Z.k3.frames.jsonl	1397063	2f8fb088d79d4396704ccc8dcc11864fa42ed8219b21425e8c0cdf01c9c43d97	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.Z.k4.frames.jsonl	1396287	444027eb7a90d16043238aeb6db0f62af0178afd5171ed20873f72225760d3d6	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.Z.k5.frames.jsonl	1395281	318d376ad6487ca8a82aab4d15febc0b43b3469e1e855552637520573b24bcf1	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.Z.k6.frames.jsonl	1394256	00b349b0abae1337e613638bff88c4643b5a5ed473f3fe573550027227b5ddc3	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.F.Z.k7.frames.jsonl	1393131	b4766cdd1d0455a732c51391f6a6b8891e37f5d71736dedbe78a47b3cd3a89a9	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S+Z.summary.json	5296	70a6fe6989ac7c0fb77be7e04de87988f70e98d9352228a9fce2b6eef82d35cc	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S.k0.frames.jsonl	697235	717bdac3ec2d8fdb2db63c110008abccd4d630fb3153f482c55bd49e3fd064b4	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S.k1.frames.jsonl	689521	f2454b12cae45e4da4d66444eab62e1730ec1390566005246516f171257edab0	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S.k2.frames.jsonl	696382	1dc9e77bea1d5320d16702d4c9162076c2d1f089ff5c02bf8c200c3ec3332092	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S.k3.frames.jsonl	688617	3b9dbc0357232b5a9543959b7da69c309ae421b050c0429c8e7d2e87505f5ad2	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S.k4.frames.jsonl	695533	98780814085cdc1ad1cd50a90a93edbcd49ac9305ec451a2cc5b3bd226a577a3	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S.k5.frames.jsonl	687628	9682141188bec28771bf805ef3fcbeb3423b4eaf190e1d7659fc53513fda5f7d	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S.k6.frames.jsonl	694569	eb9bfaa9d1239c228dc376b3bb36b6f72b84988461703fc2e0cc6d19ccf78b2d	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.S.k7.frames.jsonl	686707	2fef1e5610e41374faa43f194b2cd5e46d4d0f4dd753dda5f3c7160c9e368671	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.Z.k0.frames.jsonl	700271	9045586c8b18a92a4c51517a48ecee18803c7181c784c84154d60501becc18d2	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.Z.k1.frames.jsonl	701042	38aba6e1da142959b94079a9a4e4c191bf5de58cbbdc71d986b0ba77c5b89ee0	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.Z.k2.frames.jsonl	699322	18f5e6d7205b44a8a0b25f502bd94c2d77c90f1b3ea642cc040c8551eafcb4d9	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.Z.k3.frames.jsonl	700237	434ae5f3c3041354d3be55236a8b80ab9fb8019597aa4cb7f5508c8b4c4e6366	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.Z.k4.frames.jsonl	698546	8e00c271552b110c215a9c412795fc9f557d1880ff524c25495d0201d1b91cc5	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.Z.k5.frames.jsonl	699233	7dd995388be0800885d5a32173608f75e6bcc3a9c29f9c50a5d215c96aaa9e80	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.Z.k6.frames.jsonl	697613	1a50f92d278242ec27831b7235508c872fdefc5ce5fd58a71c04c47604b7e3a3	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-distance.T.Z.k7.frames.jsonl	698011	4cf6595f68a74a05d17bb0e860b2888e4a72162d8ec04f7668f375495535def2	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/runs/pinball-edge.F.S+Z.summary.json	5038	dbe8d25796c412c2cfc53814687f4d9e4f97b74e0feb6e08cf1254e2c7e08144	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.S.k0.frames.jsonl	1059957	8bb97c2e4ef04ac59b02061681c21a9696d0905c723d56030366de3cefd307dd	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.S.k1.frames.jsonl	1059145	a2345889bc24f7a475bb45f20deee0066d0fd73e593b22e3679f2826b6f68071	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.S.k2.frames.jsonl	1058078	2d57bc18fa62f973f7dcc2290708f41e89e197c56e327b1619ecfbf497ddb75a	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.S.k3.frames.jsonl	1057299	34bdf9a30242cc75a8fc1f6f61319cd69e939700d095d2deff94649c8e6b16a8	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.S.k4.frames.jsonl	1056355	b2196cf9579bc2dc0fbfe31e4055ef964a9ef68782254a6e8da6fb7625928675	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.S.k5.frames.jsonl	1055330	05adb83726384744b8c596ea8edc7f4c9347b8919e77744ae27167e0153b8232	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.S.k6.frames.jsonl	1054345	d4b3b06fe7eaa4a7cc07a2d5ff7bfd65aed8d8ba8785c822f0d61506de508c6a	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.S.k7.frames.jsonl	1053462	d51d259a871736d5902d722c13584ea2a261e993ef2dc6d6b30c0494a84f5b6a	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.Z.k0.frames.jsonl	1059957	a0fdf92889d4d3b2f2b4bbf2477e280bbc74df81f36d8087d9ea6c9a86c0a241	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.Z.k1.frames.jsonl	1059145	1df1af981d873e6cbb14ac028eefa7168e85bdfd0a225179f960bc7e8908b0e6	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.Z.k2.frames.jsonl	1058078	923f6810987dad4b72aed0029fd4c606dec57f25278e807a2d1beef8f555f266	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.Z.k3.frames.jsonl	1057299	40ecd22f1bf38a8cba187f874e8e46f49b6d1acd440230c2163f446734951bae	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.Z.k4.frames.jsonl	1056355	6172427a3ea2267eea804ce1e9c9cfe85fda48bd9c33e8087b9678c62bf90478	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.Z.k5.frames.jsonl	1055330	fd2ac3252c806ba0466f5b4528888ef57ffeb281f31ff6a13e4e4c980cac6ab3	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.Z.k6.frames.jsonl	1054345	16a1ce5ca73a732b51e31c0b31fb52bf02845856aa710ca02886f103b043ba89	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.F.Z.k7.frames.jsonl	1053462	86117bfd48b28f90965c5f0e58d8032ef2e65610a1fcf68c5fafc862f69742e5	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S+Z.summary.json	5296	29d0fbbe62d7f87aed3799f208e0020b36a64b6203f13c684f769009d48aedd7	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S.k0.frames.jsonl	526185	46d060b51b8618aab3894c01caa6da9c1d0bf7f26ef7bbb3692f581487046b0a	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S.k1.frames.jsonl	514677	9e5e68b153235418f5f19ffefb89e207022bf5024bb5b0a3ddcc142f701b44cf	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S.k2.frames.jsonl	525282	2b36a18dbfda5665b116df124108db5f1fc99732385662b00a8e0861bbe2dbb2	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S.k3.frames.jsonl	513504	71f118cf394e4c2f3908363e4d3a71f1cddfb5f10abd7092c02d607c3ebd23da	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S.k4.frames.jsonl	524374	9b42b16a75dba3da38b55adf3cb913c35b55970dd4c5f94b69a0381ebbf4a252	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S.k5.frames.jsonl	512925	4d81aca542bb6ce22178142a19fb695007974b7146ca2a2dc823b065d972b16a	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S.k6.frames.jsonl	523278	ab8098c391c855d8504c3926078d900c7c6281b520a41e66f898f36d7ea103cc	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.S.k7.frames.jsonl	511867	0ee0826b46d98f0dde9259a4ac2e0be5dc64db14a680ba72025a5efca8747c51	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.Z.k0.frames.jsonl	530633	bba244f4cbce8e13010372ab942b7147fed0c2b1ebce7fc9a5acf8142605c729	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.Z.k1.frames.jsonl	526920	c1777e88f38350a67c482ae306199371ebbd12de5467b648e86623adc7af725d	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.Z.k2.frames.jsonl	529700	954995eeeb38d7858bfb93f25722c6e76a81a245e7d96050f971ce1884e3ec37	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.Z.k3.frames.jsonl	525905	702be90fe159782af315b10ac2c90d441f46584d7437cd07e966fd8b186082c8	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.Z.k4.frames.jsonl	528811	4ca6010260c139ff21bff9ff860d2d50c54decfe9844d72e0d14ff32f08eb4c9	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.Z.k5.frames.jsonl	524903	425334e4f71440012f76ac1dc13e694b43ab2ccd2f6f00842cb49c218234a4ad	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.Z.k6.frames.jsonl	527838	834ec2f6afa0bfe41ad0c628911b47f7ee155041c2a43b85fab8da49cfcaec44	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-edge.T.Z.k7.frames.jsonl	524085	b27ccc97607ceef927bb7d4946adaa1c86cc497f11dc14cad0a6df80a8fc820b	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/runs/pinball-fast-locked.F.S+Z.summary.json	5027	74701261c8a9f511848b8b494c527de6a779294300da1ca18eb133cf021549e7	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.S.k0.frames.jsonl	817342	1ab411f6670b25e22b5ee6edd7437126323b08aeab44578f7c65c02841a73efd	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.S.k1.frames.jsonl	816396	526ecdbf203a95ee8eafdd541e1577af7399e19e5e98ba7659e3f00696c2d3ac	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.S.k2.frames.jsonl	815462	e7b8ccf85e23cd768f2d02d3314ccf98f5e9e6c18a724026d1661f13316fe16a	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.S.k3.frames.jsonl	814536	33c5d4e0f8d7916821f354a226d012594138fd4a472d91ca50f0144799c46ea2	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.S.k4.frames.jsonl	813629	58836c156a5bec32a728c80ac5d4f7351c4f6ff9e0065638bc09aa074beff23c	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.S.k5.frames.jsonl	812794	7ce9785330f481a46addd71468d4ae30413fb58aff36d1be3465136ee1e3bacc	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.S.k6.frames.jsonl	811867	5561926f3f2b0d7d2c471a31470047f214d84d36f50aca57b7924f1a9a27ee0c	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.S.k7.frames.jsonl	810715	80a4fd9e83a86db79f0c8fcf7b61f14c9e50ae9fce636b8f80b8cdfaaaef4004	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.Z.k0.frames.jsonl	817422	710ab67a330feef89ece2a550cee1c92e134f0d9d3265f49e9941a5bd2e41dc2	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.Z.k1.frames.jsonl	816476	5ea9711254efade7a0c5ce052ddc1baee89ff82c73de03255aad0736318666bf	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.Z.k2.frames.jsonl	815542	d8445b4ff514c6b29341e5858a457a5fbaad6242e45f924b51a2c2a42bf94716	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.Z.k3.frames.jsonl	814616	acb3b7f5b35ca40132170d5f2f2695ab4f0e6a8352d4dc8dec98ec80871998fb	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.Z.k4.frames.jsonl	813709	fd4bae3d4f3843f65b46bcf5ea65fbf0416f78c84e8100696ef5c3516a86836c	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.Z.k5.frames.jsonl	812874	0460ea307ec199bb8fd6ad465ca6f4cc44b8e2a16695f143b9711b8c015b12c6	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.Z.k6.frames.jsonl	811947	5f965a95610d939259a5df0950b1ff7f2c69b8470d99a0c6d36f600254d08bc6	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.F.Z.k7.frames.jsonl	810795	b0529b2768578489f99329aeaaa743664062e85c6cc83bfdeb224113ab9ba5f5	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S+Z.summary.json	5309	c09ad9bdbb5986fc9ccc63a4796a66bf5b6a75c259de7f390e616373d6c7f54c	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S.k0.frames.jsonl	412100	38af0b67ccdaab803c6b976cb94c223026d463c771797375e4dbda7449655274	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S.k1.frames.jsonl	411120	c1670f8f38cc7e1d3e7b6a28cd4f3c7b62915e22bbb262eaa4a325f3e5ae5cf2	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S.k2.frames.jsonl	411161	2c92c63dec213e0477920f8876a7af4a47e9b2a18f70840a4b861df66d7626ba	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S.k3.frames.jsonl	410578	b26eb10863053c11aab890c50a874fbe80f450b538f4d92b984761df56aa971e	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S.k4.frames.jsonl	410410	86f0a7066207dd0b1249b45c1ed83efc827e2b738231037856a56deac3f08744	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S.k5.frames.jsonl	409415	c3c4b8816b59ae5164568dfceb8bf5f09447d3c5f447a7c0e3c0c9982308780b	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S.k6.frames.jsonl	409438	9196cb46f909df10f9334213485fb7070aa2f51cfd8a624283fc45c7b1dd853f	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.S.k7.frames.jsonl	408583	abb90b81e7ba2753a020e96a8b560b84dee4085748020d31eb2a6588eb0a0ce0	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.Z.k0.frames.jsonl	411284	61e134025bff6a1167cadeb0787d54fce5caec1bbf72903f65383047ebc906e4	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.Z.k1.frames.jsonl	411622	8f802c661952899a5e2b5e0fa3c7273d854f9fc91c51d097a03bc6a0d2e0e770	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.Z.k2.frames.jsonl	410498	0eb7f57831a31e12dda4e1fc7af4ead5941a6f686af230c18d861cd1eb504f01	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.Z.k3.frames.jsonl	410857	eefa6f4f6f3a4a28658a1fa9703d20a5f446bcffd25a7f4d39c060be75b54d85	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.Z.k4.frames.jsonl	409591	72762ed01a63d2b5a001b64b2ca0a41a686a0df636061e5337d852f2ee2bff01	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.Z.k5.frames.jsonl	409804	9ab713b44e473c4cced1f53141828ac5a138bf8b71e1ee5ccfe31bc4cb42d35b	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.Z.k6.frames.jsonl	408645	c0aa9d663921ccf33948f53244d20ef887d62e2a911773895081b4335d5e7420	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast-locked.T.Z.k7.frames.jsonl	408842	5de2cbbc8a1558a7fa136fa94830e002b0724fa78844bc1a43c1337f176e8250	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/runs/pinball-fast.F.S+Z.summary.json	5285	d5b4c28e9dc2ae860a3bf8494bcb46179d85c3813a664a35d053bd51c309f146	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.S.k0.frames.jsonl	728843	bb3e3013075f74a5c81ddb428e4a9d8c0cccd0b2cd463e7584c74038c8292936	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.S.k1.frames.jsonl	724708	b306ddb457526db13e66fc171f965167275b6945d2482e081a9b6365f1874bb2	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.S.k2.frames.jsonl	723897	53fc482fb4c1d0d53f1822282f7a6f0d9867cf7782112dda95b941bf39d24754	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.S.k3.frames.jsonl	725829	8c51e69cb8b3432782f4101a62be5e715217e5c070d398cdaff87c277bf45af6	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.S.k4.frames.jsonl	724962	c80ac326af780cead90cb5bd4801e244d1221735bb5ecf699c4114ce24ac45ee	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.S.k5.frames.jsonl	724041	ed322d827a292d9a46fb3a79de8103824987e9b7fc67d7ce187129ba4cfe7f85	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.S.k6.frames.jsonl	723238	247f6ee3748e8b4c6b66183b0e76b67f2a933379396f95b275f882a7f2ec66e4	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.S.k7.frames.jsonl	650486	c83ddd1c5dc81f83fb7fa88dbd88ea221c79d866e5e0883998915cbf69a8b8a5	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.Z.k0.frames.jsonl	751810	63f4d5addf653dd7bf02f7be4af03ce12d244167299cf2e8890570881fdb8bff	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.Z.k1.frames.jsonl	750578	dd1f81d009d28019c108a18693800555c968b5a7580333317161c4ada6f3354d	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.Z.k2.frames.jsonl	748569	b16a35f212292d28dee69c2f37a828559a46f87e44933fa9990d2e080a3687be	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.Z.k3.frames.jsonl	745553	ce95262d84bf986af0a93233b0cd685a1f3aa2b7ccb84397d25dcb625af03a5c	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.Z.k4.frames.jsonl	747873	32f3517e17c5b133b55b1bf6a9b44e832892b5900d4a1bbb088c7b8d501baa50	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.Z.k5.frames.jsonl	743923	edceed09dfe41807b0e240c3e67be98bc3fcdb8cafc92cade7e932e1f3018fd5	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.Z.k6.frames.jsonl	745401	5ec0e815a25182fbe94301045d4bd5484e7532eb57046755c08c52bf2bec42b1	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.F.Z.k7.frames.jsonl	670325	ca058c4befc9ddec564bfc3da7c0d18fa0316e2ddbb96cd50f770a277f2eda81	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S+Z.summary.json	5295	189ad8df130b3c8825b2d7aa32baf0e8e65b52c65d510e6a0d82a78530bd0232	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S.k0.frames.jsonl	381985	0c8bfe8ea0e6e54a59d3d35d5116c9d2907993bfe502f0a8cb83f26cebd2257a	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S.k1.frames.jsonl	384528	4f61a35318e0f25fe8a452b9fe4b627bc25bc855700b14e82e7b29809cb8c278	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S.k2.frames.jsonl	382427	eae3475edbadd6cc86470591d896d0b84f082855453cabc3ccf37f92ff375a39	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S.k3.frames.jsonl	382389	92eb247a43176336d3297755b402868f3b87db4efb6b7174913d5a8997fa41dc	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S.k4.frames.jsonl	380114	d168bace7643b09406c5b24ca0210c4c41d02a4d4f6eeac52314a8b58ae3cf7d	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S.k5.frames.jsonl	381461	9638d894f28473ec9e96d3f90f6da7b5ab70378e7e4cc0a487c876c34aec904d	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S.k6.frames.jsonl	380510	653c54ed7731ca77b54e8ea80512dd51e32269e392b5b52bc9785bafcc22a2c6	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.S.k7.frames.jsonl	347786	155d299e2c7489fdc89dd1bb613b8688e5cd3ecba77d86a869b2e3a5ad3d1f2b	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.Z.k0.frames.jsonl	388765	566ff2cce2353e8489fc72e29fea0bf45f3ddbbb2cf5b6f4cf74de6698f52ed5	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.Z.k1.frames.jsonl	386350	319201621ed971ab9de05d24391ea9abdee152b3f86ce57472529d4fc7e2359f	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.Z.k2.frames.jsonl	387929	a8a0e44a234109e8a5403870e0fa6dbf67c00941909e2d45fc431ca74cd88880	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.Z.k3.frames.jsonl	385698	52d1857410bb26f0e5e2be3fadffabf06eab44f54b921a090928c5c9c0bcb1b8	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.Z.k4.frames.jsonl	387031	58dd2d7d34b80fcf8282350213c2f7a905a8774d5152a899fbbfe6f2777eac89	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.Z.k5.frames.jsonl	384854	6c45a19b0f13f38768a637ff7b098cc63fc672a2c93f786255e3f24cc4d768a2	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.Z.k6.frames.jsonl	385952	52caf9561efb17e0a1603eb37758fd8bc4dea73dba7dea0757536b06c48a03ad	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/pinball-fast.T.Z.k7.frames.jsonl	354970	b16953efcd79ee09e21a8d872fe3ef2179fbc92ccf427303b9607d16b04384a3	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S+Z.summary.json	5280	0944969783b4ef8f847ceac534c6c3a6d5ca01a4ef22841465e7e838e36bdbee	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S.k0.frames.jsonl	728843	bb3e3013075f74a5c81ddb428e4a9d8c0cccd0b2cd463e7584c74038c8292936	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S.k1.frames.jsonl	724708	b306ddb457526db13e66fc171f965167275b6945d2482e081a9b6365f1874bb2	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S.k2.frames.jsonl	723897	53fc482fb4c1d0d53f1822282f7a6f0d9867cf7782112dda95b941bf39d24754	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S.k3.frames.jsonl	725829	8c51e69cb8b3432782f4101a62be5e715217e5c070d398cdaff87c277bf45af6	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S.k4.frames.jsonl	724962	c80ac326af780cead90cb5bd4801e244d1221735bb5ecf699c4114ce24ac45ee	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S.k5.frames.jsonl	724041	ed322d827a292d9a46fb3a79de8103824987e9b7fc67d7ce187129ba4cfe7f85	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S.k6.frames.jsonl	723238	247f6ee3748e8b4c6b66183b0e76b67f2a933379396f95b275f882a7f2ec66e4	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.S.k7.frames.jsonl	650486	c83ddd1c5dc81f83fb7fa88dbd88ea221c79d866e5e0883998915cbf69a8b8a5	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.Z.k0.frames.jsonl	751810	63f4d5addf653dd7bf02f7be4af03ce12d244167299cf2e8890570881fdb8bff	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.Z.k1.frames.jsonl	750578	dd1f81d009d28019c108a18693800555c968b5a7580333317161c4ada6f3354d	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.Z.k2.frames.jsonl	748569	b16a35f212292d28dee69c2f37a828559a46f87e44933fa9990d2e080a3687be	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.Z.k3.frames.jsonl	745553	ce95262d84bf986af0a93233b0cd685a1f3aa2b7ccb84397d25dcb625af03a5c	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.Z.k4.frames.jsonl	747873	32f3517e17c5b133b55b1bf6a9b44e832892b5900d4a1bbb088c7b8d501baa50	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.Z.k5.frames.jsonl	743923	edceed09dfe41807b0e240c3e67be98bc3fcdb8cafc92cade7e932e1f3018fd5	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.Z.k6.frames.jsonl	745401	5ec0e815a25182fbe94301045d4bd5484e7532eb57046755c08c52bf2bec42b1	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.F.Z.k7.frames.jsonl	670325	ca058c4befc9ddec564bfc3da7c0d18fa0316e2ddbb96cd50f770a277f2eda81	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S+Z.summary.json	5290	6ec94c9fdc17f7f7507081c4f560800b1cf0a574f2152201aebc5e7f735ff975	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S.k0.frames.jsonl	381985	0c8bfe8ea0e6e54a59d3d35d5116c9d2907993bfe502f0a8cb83f26cebd2257a	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S.k1.frames.jsonl	384528	4f61a35318e0f25fe8a452b9fe4b627bc25bc855700b14e82e7b29809cb8c278	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S.k2.frames.jsonl	382427	eae3475edbadd6cc86470591d896d0b84f082855453cabc3ccf37f92ff375a39	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S.k3.frames.jsonl	382389	92eb247a43176336d3297755b402868f3b87db4efb6b7174913d5a8997fa41dc	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S.k4.frames.jsonl	380114	d168bace7643b09406c5b24ca0210c4c41d02a4d4f6eeac52314a8b58ae3cf7d	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S.k5.frames.jsonl	381461	9638d894f28473ec9e96d3f90f6da7b5ab70378e7e4cc0a487c876c34aec904d	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S.k6.frames.jsonl	380510	653c54ed7731ca77b54e8ea80512dd51e32269e392b5b52bc9785bafcc22a2c6	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.S.k7.frames.jsonl	347786	155d299e2c7489fdc89dd1bb613b8688e5cd3ecba77d86a869b2e3a5ad3d1f2b	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.Z.k0.frames.jsonl	388765	566ff2cce2353e8489fc72e29fea0bf45f3ddbbb2cf5b6f4cf74de6698f52ed5	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.Z.k1.frames.jsonl	386350	319201621ed971ab9de05d24391ea9abdee152b3f86ce57472529d4fc7e2359f	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.Z.k2.frames.jsonl	387929	a8a0e44a234109e8a5403870e0fa6dbf67c00941909e2d45fc431ca74cd88880	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.Z.k3.frames.jsonl	385698	52d1857410bb26f0e5e2be3fadffabf06eab44f54b921a090928c5c9c0bcb1b8	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.Z.k4.frames.jsonl	387031	58dd2d7d34b80fcf8282350213c2f7a905a8774d5152a899fbbfe6f2777eac89	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.Z.k5.frames.jsonl	384854	6c45a19b0f13f38768a637ff7b098cc63fc672a2c93f786255e3f24cc4d768a2	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.Z.k6.frames.jsonl	385952	52caf9561efb17e0a1603eb37758fd8bc4dea73dba7dea0757536b06c48a03ad	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-fast.T.Z.k7.frames.jsonl	354970	b16953efcd79ee09e21a8d872fe3ef2179fbc92ccf427303b9607d16b04384a3	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/runs/re-table.F.S+Z.summary.json	5017	849fca65c9da725de06bfd126b3f6f61862ee99360858a2febcd1c19271494b6	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.S.k0.frames.jsonl	201519	cb67879d6715baecd7104d8e78a90bbea1eea9abcda2ee81acca423410097ec6	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.S.k1.frames.jsonl	190463	3f419d964e7d1041f17986bdcda39fedfeda37c94defcd2f5e20ec7ee307b4d7	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.S.k2.frames.jsonl	189731	e373418831dcf97c3d88ea135cdda88adbecc7c32f6e579c447ae5959b805ecf	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.S.k3.frames.jsonl	198628	58a7e1bf40bcd60c4f106116f90cf676255abcaa92e22efc0476e4b7c3bcddfa	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.S.k4.frames.jsonl	201168	8aa7f3aa83192d694346c002374bf62899450686d50d7e6b42b6b02c13c47fd4	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.S.k5.frames.jsonl	210215	10b73761d993506804f48383996204e68174db678a16e188fa3bd297b619f2e9	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.S.k6.frames.jsonl	189852	eb22ee908ab6f6d7a0090b70e6e02d897d18720ad77668a43c77d9f2e79d208f	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.S.k7.frames.jsonl	198280	0b234e6776e539e7310cb95ec1e6b9639212702723c729886f5ee6d533ed2e37	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.Z.k0.frames.jsonl	201519	8ebd8e66c8ed6384f4ed681c1dafac7315e94df2b01a2cf44cd34622586f96e5	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.Z.k1.frames.jsonl	190463	3f9a4ffc84ac2fef3dbc887de98ebac3ad171f3c6c7858d4ee6f15806cff1517	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.Z.k2.frames.jsonl	189731	a100acc75b1fe11903067db0c595997625d01f0c8ec0d06f51a9942e318ced1e	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.Z.k3.frames.jsonl	198628	bde2d2886fc4651f5688ab0986551ce0b8eb8e4d81cfb82dfaa6b5523ef024fa	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.Z.k4.frames.jsonl	201168	8b087d776046248260906ac8c4f79a5f9a5a64f996ef59877510122b7bcf2f6e	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.Z.k5.frames.jsonl	210215	c1db4f1ce4775093571300fc25d968bfb59176d3ad26b26dd8e8156e008e43c2	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.Z.k6.frames.jsonl	189852	9e4efee01b73260277aa49863210c65ccea72a57abedcefa5f8895f7237d1d0e	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.F.Z.k7.frames.jsonl	198280	8a80aa124a5bc55054a5b99c9379210043c0fc65c88cd2ec012fbbb5758a2c15	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S+Z.summary.json	5280	e04984cad137964c4d2f8fda4dba81352bc91aa40573252521b7d34f4a9a7c6d	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S.k0.frames.jsonl	101325	3024c96ef3518932ec8079fc8b87e5e3ed8f9f1403f42a6d51286d7518dc348d	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S.k1.frames.jsonl	97193	dcf66613f136f7508485441fd751ff516b0004157b34e40d5e16bc3781431fd7	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S.k2.frames.jsonl	97515	bb8f66de2da7fe61261e64114091dfdbe4ebdb81601a6858ebb75f743e0a9aaa	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S.k3.frames.jsonl	100688	2c47c620893ecdb62cc41dcc8de31b914b58142f905e1dd1902409e26461296b	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S.k4.frames.jsonl	96837	c2295f8a866f49694af50e71c475738cd07369fcc285738dcb018153d46deea4	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S.k5.frames.jsonl	104354	7d285c399a0986cae02b6076568a191f8b35a9037185ec3f5d7ff6a40a039b59	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S.k6.frames.jsonl	97622	eaef1a3ca6ac1d2e82aa40230417ad2f83b8d261f5e020685ad939bcfb7c49a5	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.S.k7.frames.jsonl	100326	8b06073b8bb1a6930733065dc3f590d42cff84913a234977d0f7d36d918d7074	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.Z.k0.frames.jsonl	104332	8b257c06f9c030a3998ad6073ed90fdf3d3bb260b078fefe2951d9a7620487aa	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.Z.k1.frames.jsonl	98718	e8e9d1e18176a616e4d28335912cca77db340a77e9581021b3cd3fb780ac0dd8	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.Z.k2.frames.jsonl	99046	2ab4bf3abf6ef81a188c07589779bc61aed162667faa2deef92d66c9b5295d51	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.Z.k3.frames.jsonl	102176	d3e48adf52c640c607866e549c3b7a97e2ec2a09a79b657684de6ef2ecf338e0	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.Z.k4.frames.jsonl	103981	a1c4fc3d40d125869dd5cd6b475fef515ce8e5d70e8b86a632dd803870faf0c9	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.Z.k5.frames.jsonl	107390	29d51ffe7142f820fb8d2fae599465be4e98e1f4817d7dccf42fd9a2071799aa	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.Z.k6.frames.jsonl	99197	6bd6f7b4598e866fa747f12eac2378165745e697d1cf52d91e6d78baf2f8b808	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/re-table.T.Z.k7.frames.jsonl	101828	7a20884da97aad938f35f6807196c9b7e777a24c07dd6d94fa8f8ca1a3bede95	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/runs/t-gaps.F.S+Z.summary.json	4960	f58ec67d2def6277008fec456243e563708ee6c34d0927ed21c6aad66697729b	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.S.k0.frames.jsonl	197615	43e704a8f04bdfa707e991fef51eac789a048074bc7e13e02eda4342906ecb8d	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.S.k1.frames.jsonl	186631	07eee98d0aeb064a780f17aa124cc9c00a3d58a0221711fa2440c09ff3ebec12	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.S.k2.frames.jsonl	185838	cddd93f15ff16280f2e8f0ba108ff9674bcd38c2664ee273884f3dc4f5f72993	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.S.k3.frames.jsonl	194804	e4f19337e2682b8019d0c7ebd039ef4e507a61acd6f06252c8728298fbe39120	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.S.k4.frames.jsonl	197273	bb48cf704481b8142e0c27d66e2b9ca4345569abe533c3935954cbbde87be16a	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.S.k5.frames.jsonl	206189	46733c9c81f441c3bfa16678f5d248cf79d75a604e9aa78e20972ecaaa5f87fb	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.S.k6.frames.jsonl	186119	6ec7d6f2b59c4f0d8d66b66eb2f58c2935b0a452bcc95d3b0b07a453bc212eb6	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.S.k7.frames.jsonl	194465	e0e4b220d8f7635382e28a4e761df79bacb764e992508a7a3c52884106eec6fe	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.Z.k0.frames.jsonl	197615	64c63f26eede471c8a6a089b2b822e4eca53279944ff98623a0dba4f0fde9015	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.Z.k1.frames.jsonl	186631	28d9917dbf0b9398711c355d1adde59a8460884efbc282e5814cbd567ba63636	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.Z.k2.frames.jsonl	185838	d546b0e3692fe1f087d30d0a7e1f11f5af49b749ce094e9f1790c01e20fa93d5	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.Z.k3.frames.jsonl	194804	b260383ad359fc5f33512760cb543bdb2214619ddb75cfd3ebb56b9312c9e679	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.Z.k4.frames.jsonl	197273	5b2023fe5d357a3e4df4c89de2ce4b13b89e07d36e2bce327c1914da9548df5d	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.Z.k5.frames.jsonl	206189	d2fb42b50e9c7f3b9f48760e2425f3f9a1a8ffb4a0c60a8ac27854744f2eb951	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.Z.k6.frames.jsonl	186119	e3c00dbd154cc0027a56455e95c303c669b15c4a90c0eaf178876f2277a757d2	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.F.Z.k7.frames.jsonl	194465	c52b31fc3387effd9e14f3906e21ba895d328b9c72ec78b4493e03f8b8b9126e	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S+Z.summary.json	5223	84eee2d84a283201b78ba01aecd340a61da1ea0e58ace1ea81c2e0a9321b540a	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S.k0.frames.jsonl	100279	9fb52065b69c54be4a8ecdeb1f0671233ffe9786b0fb8d8efdba2f3fd2aa8806	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S.k1.frames.jsonl	96172	9b10c71f5eb18d1989f7671d7c8fe4314952d9297aef91fec154c84f5e08c23c	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S.k2.frames.jsonl	96496	ec9bc8fafe2a146be1f7894056f149c2242a363841567fdb8676abf396e09153	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S.k3.frames.jsonl	99649	d7e9ad9f65d1477843459701371a3fda7f0456a848be3f91fea7bb3b615d4633	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S.k4.frames.jsonl	95827	b9f0513db7c77b9c7b67981ccaa7f76479a5dee32b49537330857d8479f5d615	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S.k5.frames.jsonl	103297	952f78b7755f4870fe26095fcceaa7e9db82bac4bf6e0a547e351f534d243883	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S.k6.frames.jsonl	96612	3d5e864169afb4a10e5a08286f742774baa112efcc86cdd8bfff6171190e2605	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.S.k7.frames.jsonl	99296	2825c428d696b0a0d938d9ed3d31cc7eecfb7b548ad966aaf286a9b47c9e4967	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.Z.k0.frames.jsonl	103268	d7b629178ea668033642891172586bbfd8b0afb7ddcdbe857e06d3dc678444e0	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.Z.k1.frames.jsonl	97688	9e7b35b4012a46898328bd66b76c7401fc9af205589923cb77823a2f72482ff3	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.Z.k2.frames.jsonl	98018	fbee48cb2890589ff6b66f56dbb01320d0df207d088cb0d9f7895001b13d9d54	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.Z.k3.frames.jsonl	101128	8fedec6118acbe58651a7d797207d481c3c995e93ee0581600c9dd4541079cdd	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.Z.k4.frames.jsonl	102926	78d15c88d7c8f3c567cec6be2b4e6f91e6d6a873380286eb6f8abd4cf291876c	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.Z.k5.frames.jsonl	106315	6ca3d590adeb11f16ee9b76ba3d67f8cfb79ef719dc964d46983b6d0af94d196	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.Z.k6.frames.jsonl	98178	13765206b27f6bffe478303396dfcdafc39067c1990382733e7a1c4c8526ab0b	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-gaps.T.Z.k7.frames.jsonl	100789	e955f1fcf7c7b38fed5063874fae6ecee4e069eab3d613d233cf24bccc6a6c9b	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/runs/t-sideways.F.S+Z.summary.json	4976	7ee7c9e2ba531da1697694f2c65a50507a0d3d00a3a9c56001f4efc92bbaeee5	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.S.k0.frames.jsonl	338854	1f4862de9d42e49f2f797324d31593e1d44f5ce3e1160d718205b496c8337b4a	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.S.k1.frames.jsonl	337881	c01ad77f9bda759079aaf0963aa16f317a1c0c9e12d05740df87df55ef96f569	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.S.k2.frames.jsonl	336841	d758fc944328383ab843b748ee536eb65a79ea1b1b018c13da5bc9b0ba18a4e0	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.S.k3.frames.jsonl	335897	3963e9f840edcc43dc53542706215ddac7408ebe048217e982d4ce2a651f657e	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.S.k4.frames.jsonl	335060	8a01d62817079b30340c0cecb140f04d0ffbe7a85c2ff5627bfbf75a0ef827c5	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.S.k5.frames.jsonl	334105	7739207af227e1773301fcd852c9e7b50296b77a8fe38ad287c6f60554f95f2f	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.S.k6.frames.jsonl	333124	280023b3b2c406012ca620b649e3af6fb2a244d4a152ca374657ad3c4a401993	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.S.k7.frames.jsonl	332147	f2750be865f55c42746f3021e7ec572c0a673ec32bfa62788ef057f71198a367	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.Z.k0.frames.jsonl	338854	eab74390b0e94bdaaf833e9adb752b6c6fd679b2b59dbe0e0083307eebbc33e8	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.Z.k1.frames.jsonl	337881	e3ae6fbe698126a2b14829de44da8815e1df3cd03bed5e437725c1140d05b0fa	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.Z.k2.frames.jsonl	336841	ecc6a19003dddc66ba775e9e3e98dd61cab3303bb51de8caf481b149b06ee1ac	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.Z.k3.frames.jsonl	335897	6f09b861ed57024b20d4a942e97a6dd048165c710b7bac60a30379cafd3c0ea6	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.Z.k4.frames.jsonl	335060	cae34245dd5db82916012994c4244654cd82258c728c56c85ec0574d6dcba023	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.Z.k5.frames.jsonl	334105	a038415c5a6d57dd5884263cfd8f1287a981f7022880b75560cc54e166f4360d	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.Z.k6.frames.jsonl	333124	58b8ba96b832e6b4999ad10d455e4337121aa40b03befd621819848ffcb19097	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.F.Z.k7.frames.jsonl	332147	d40f127fafcfdfb72585c1ffd10542b0eb5d3d43c3ad6f8851117ce110416148	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S+Z.summary.json	4978	c8b24f6a75caa356f79174a33ac421daa25eaf353c2e874dcccf2d73c7722d2b	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S.k0.frames.jsonl	169932	c791d83871abb39c73c3a6efd31c870752028587c87d42657fa27bce64185f7d	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S.k1.frames.jsonl	169033	75749def3d9d44acfb37817dfe8a9572c0d061123a8a05d228000b872da6ac99	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S.k2.frames.jsonl	168861	ae851d677829101507f17c569c410244fb84760cefc17336d11b9ba25bc4a63e	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S.k3.frames.jsonl	167974	aaa16f8ca429f5489e215487368339d54459430ffdc5d0d59d1fb4723c21c035	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S.k4.frames.jsonl	168044	a01486c3af8d0ad34e13413c74208359078e84326d3f9d125b6a3bb8d7b8cbbe	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S.k5.frames.jsonl	167090	f49d88b16509e5de3d7f5336b649f50cb8bd997993237f5beb20105bf51dee32	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S.k6.frames.jsonl	167045	62c95cc5fb9872ee974e275cd0288dc58f479796cba1102983bce51a9b0e922a	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.S.k7.frames.jsonl	166142	93c81a56fe75eae11bb137353b891a579d774441a7ee4b0f740f25061904b157	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.Z.k0.frames.jsonl	169932	9717fc6b5819dcb3b845ea1f14e1ec0dc05835876adb90ea749163d8106d2b79	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.Z.k1.frames.jsonl	169033	ac0b15983ba80ce26bce2a8134bf9c215590617fb6ee205d7070f6e33191e599	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.Z.k2.frames.jsonl	168861	c591141c4fd36d579b21821a28c062e111ab012ad20d77ff0a134b6508a98168	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.Z.k3.frames.jsonl	167974	b7d17281bd13e128ddc872bd6a185cfa8ff7c55bb4ea94411b1f5b83a526bd69	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.Z.k4.frames.jsonl	168044	e043e9abc43a631d3e598ea2c0c5e6c805912ea72dc2eb81a54bc73e5b3d8b75	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.Z.k5.frames.jsonl	167090	3ca1c491e21be0d35dd3d74ddd30ad81f1ec483f17c806ad94173a5cdfdca613	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.Z.k6.frames.jsonl	167045	5a15cee0b866422b96845ac88c15e6e218b230c87a88434c4aee069a20d14ebe	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-sideways.T.Z.k7.frames.jsonl	166142	dffc7ba40a5a37bb259465696cb117732628958e2a11f8606818d9ad186bef5f	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/runs/t-static.F.S+Z.summary.json	5011	879450b7b71caaf0fbc10b583d1477c17cf1f793cb2bd6711dfc277763c3f5fb	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.S.k0.frames.jsonl	335614	ffb22305b4d6f54e091b858b740b4f5d34f86beaee5b2de466b01f9931ee0944	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.S.k1.frames.jsonl	334650	10c3dfd8ef65dbc8d10b1edebcc99efc17cceb21336580a8752e21151b8192b2	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.S.k2.frames.jsonl	333619	3ded12d03701c4994faa3bc87ccfcfce0dc78322fe8b414b060fa456131132d7	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.S.k3.frames.jsonl	332684	fb9ee8f5b0e305dae684ddfc1680591fa2b3905b8231731aef787a754880cf64	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.S.k4.frames.jsonl	331856	eb0ff5c7fe4af200fd8995a28c410f1c1d3be7343e9e0b599501e6968af3f45c	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.S.k5.frames.jsonl	330910	8234467d946124f1c2aaa4aa6e621ecf8127b71cf8b2964a7127b9e311a6e852	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.S.k6.frames.jsonl	329938	a849c008d61422f972f440c3d38dda6018c5b793340ed2c033ae902b852dd048	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.S.k7.frames.jsonl	328970	dba72329a5fb17e4a157c85d8453c8862a36c7d46087dda78325aef391047c86	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.Z.k0.frames.jsonl	335614	ce4ca2dc325d61aa5ef9b63a84f265877d3f01100a743a845a9ef1884498a648	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.Z.k1.frames.jsonl	334650	9bb0564c398f0d6bf566fc55c5e98b2187434fcbb042c4f795119a81d8c6463d	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.Z.k2.frames.jsonl	333619	8896906c2b5a4f26a89ec39182969a5456cbce7339bbd118c72299b88df347b5	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.Z.k3.frames.jsonl	332684	33ebd1db0f6f5a0fc44d39596fc8ebcb88e291994c31200c341d673dd0868606	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.Z.k4.frames.jsonl	331856	fb20139539f9a0424cbe1106b930a5519bb8d88bdbad0179968508eb0b2eea20	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.Z.k5.frames.jsonl	330910	a6d7cd1c96c8f8d1cbde0dc95a538a7cd5971a7f1e039275f6800ec009768d86	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.Z.k6.frames.jsonl	329938	02378bbadff2521d171698acbceb74990e8e6edc91090c3d80d58d8259f219a9	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.F.Z.k7.frames.jsonl	328970	2736e74fcd7e71e4c50545ea32baf5e3f6e13c67bc29e1902b3f022c8b8736e7	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S+Z.summary.json	5013	09baebcb9402d2d9fb5faa4f3010aa405f3bc6462b0ec367bd669c0b1e79aa0e	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S.k0.frames.jsonl	168303	fdbe739eff35b6b1e5dc245aeb2a3a5be26b1f5ae6931a212529237b094cc958	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S.k1.frames.jsonl	167413	6ae526f74009daba3243ae46e684ff1982ace9100775a2dd8d5614f2bd97dfe6	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S.k2.frames.jsonl	167241	cad7e5a1b9e9d862fe5525035152a0696785140e9b4d14a8395942e64c238229	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S.k3.frames.jsonl	166363	6570bceb4d6cfa0e8869d7d8357c581786a3c58f0e10d9bf7ad02deabc5fd365	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S.k4.frames.jsonl	166433	2ee3864988b4d4ef44bb59f1aa34d66c7f94a6fc3e229d565ae153a3c6ab2520	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S.k5.frames.jsonl	165488	50c14e2d4f0910078c5bbb56debb8c95bd1fcc8546dbbec8602f8d9cfa386fc1	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S.k6.frames.jsonl	165443	fb8a7adbdd2ea80d0c9e8d5b65ad361d45a43dc516f0489abd0590f5afa8e4db	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.S.k7.frames.jsonl	164549	ddf0e31b5ac54427d8ccd5481178561e1689f89feec68b9af39c0de487dedc49	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.Z.k0.frames.jsonl	168303	52c29117eb0b037b6819e41061db8d78a7f0e86792c23e7973e3b4c13f143384	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.Z.k1.frames.jsonl	167413	d7df50ca9298ef552a3e7bc8fe7b8e0fb0eef17f7063af439af4d8255c81fc26	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.Z.k2.frames.jsonl	167241	90be9363f2a1204f278012261376aac4c9b2b9026b337b2debf4a855eb43c5d1	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.Z.k3.frames.jsonl	166363	24b2805665e74215f25fd97cb2a0e35507dab1c6fcf4409f0c8038f668e8f8e1	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.Z.k4.frames.jsonl	166433	82f42b9cfee92b63131acc2e3f30a4b658513321bb029cc0a1a98637ae25b689	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.Z.k5.frames.jsonl	165488	87d0fd6004a714f286e2111c7476972c3c409042d9f52caa202433057b9d9107	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.Z.k6.frames.jsonl	165443	a3780694e1bf14fab2129aed0fc535fbfba7169d16c451c8f64741692aed6267	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/t-static.T.Z.k7.frames.jsonl	164549	e7380bf4f694c61e95ef367bc002c01c478ca513a6d2b68736b941fd82952bb7	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/runs/try-gate.T.S.k0.frames.jsonl	101325	3024c96ef3518932ec8079fc8b87e5e3ed8f9f1403f42a6d51286d7518dc348d	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/runs/try-gate.T.S.k1.frames.jsonl	97193	dcf66613f136f7508485441fd751ff516b0004157b34e40d5e16bc3781431fd7	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/runs/try-gate.T.S.k2.frames.jsonl	97515	bb8f66de2da7fe61261e64114091dfdbe4ebdb81601a6858ebb75f743e0a9aaa	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/runs/try-gate.T.S.k3.frames.jsonl	100688	2c47c620893ecdb62cc41dcc8de31b914b58142f905e1dd1902409e26461296b	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/runs/try-gate.T.S.k4.frames.jsonl	96837	c2295f8a866f49694af50e71c475738cd07369fcc285738dcb018153d46deea4	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/runs/try-gate.T.S.k5.frames.jsonl	104354	7d285c399a0986cae02b6076568a191f8b35a9037185ec3f5d7ff6a40a039b59	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/runs/try-gate.T.S.k6.frames.jsonl	97622	eaef1a3ca6ac1d2e82aa40230417ad2f83b8d261f5e020685ad939bcfb7c49a5	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/runs/try-gate.T.S.k7.frames.jsonl	100326	8b06073b8bb1a6930733065dc3f590d42cff84913a234977d0f7d36d918d7074	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/runs/try-gate.T.S.summary.json	2866	dcd575561d7170d6862a435fce7a9c6e888778205dcbbf7ef6e32ee7ace5525b	bash run.sh S T try-gate=$V/pinball-bench-table.mp4
+out/sideways.txt	714	86ea435fed041a21793b3d777930d0ae273b210df19cd7873abb1391123a039d	bash make-sideways.sh
+out/sift-test.txt	455	89833436134b13dd4b124f7edb06a20556e30ce7d53c30bfa42536c3eefaacfb	none: a test of the tools, by an inline command
+out/sift/hand-dim.json	484657	c9917b2c9db24bfd21fbebcd3048583d832d98f5909bd574cbeb103cfcd19f0c	$PY s2-sift.py hand-dim $M/hand-dim.mp4 720 1280 203 360
+out/sift/hand-dim.sha256.json	67	758803656211ff3cf2f2890fb7f90fd783d6f01e8af8fb3a2461c4536a1f6c4e	sha256sum of $M/hand-dim.mp4, in double quotes
+out/sift/hand-dim.txt	97	fd082772fc60a09001bf0282dfde4faa24b0019a2d0da2a9373e2ba914a01cc4	$PY s2-sift.py hand-dim $M/hand-dim.mp4 720 1280 203 360
+out/sift/hand-far.json	406937	b70a1f86dd99c1708d2f0545c49f9ffe73cff5164515afac350e12b9ebebd7b8	$PY s2-sift.py hand-far $M/hand-far.mp4 720 1280 203 360
+out/sift/hand-far.sha256.json	67	2d2838e1c561946a09d3a3b4b20703092430472b25fe5e21d8befeb465d9913c	sha256sum of $M/hand-far.mp4, in double quotes
+out/sift/hand-far.txt	98	683f18eca56009910086234f8091a0a49e8476ef81f68c97e2969033b99538e0	$PY s2-sift.py hand-far $M/hand-far.mp4 720 1280 203 360
+out/sift/hand-near.json	453224	d457abd4acacb0f6d9579e271681ad2936ce594eca516946aa881f48bc6ad25f	$PY s2-sift.py hand-near $M/hand-near.mp4 720 1280 203 360
+out/sift/hand-near.sha256.json	67	5f6187f83ff855eafefc0fc25c962e2400d2cf58e3d4850887cdf8533477d940	sha256sum of $M/hand-near.mp4, in double quotes
+out/sift/hand-near.txt	98	bd6cf796e40f8928d945b4077f8e6d2244bee54bee32d04d070026a6cb1ac161	$PY s2-sift.py hand-near $M/hand-near.mp4 720 1280 203 360
+out/sift/t-sideways.json	87485	a9e70292a0273aa862383ae096c97e0d520221813560d7f952a7b48bc3828379	$PY s2-sift.py t-sideways test-clips/pinball-static-sideways.mp4 720 1280 203 360
+out/sift/t-sideways.sha256.json	67	57f411a37ffba8d43988c09baa49ee3793f7fa757a2605cc8835fc36bbcd1988	sha256sum of test-clips/pinball-static-sideways.mp4, in double quotes
+out/sift/t-sideways.txt	101	f2c97ac64305ddb2172ed6b5d3e5a7a634a45c8b147ee6ad45c843a1efc3191f	$PY s2-sift.py t-sideways test-clips/pinball-static-sideways.mp4 720 1280 203 360
+out/sift/t-static.json	87520	a84744fcc22d37a2d2f66b50427e64a7f0af0285a6439e7ebb2fe9bbc714c0da	$PY s2-sift.py t-static $V/pinball-static.mp4 720 1280 203 360
+out/sift/t-static.sha256.json	67	774bb05f2923a7d4a19c6f687ea6a6147a33dfd093f66a3fadace2dab6dc91c1	sha256sum of $V/pinball-static.mp4, in double quotes
+out/sift/t-static.txt	99	891311023776ddc02c1e366c32c90d0c282965c40747460e182a6a78004414e2	$PY s2-sift.py t-static $V/pinball-static.mp4 720 1280 203 360
+out/sift/try-gate.json	64919	97e872c18bd52f9a1313ae969119c739aefe0082e1a5c38e10778cbbb48f05ae	$PY s2-sift.py try-gate $V/pinball-bench-table.mp4 1080 1920 203 360
+out/sift/try-gate.sha256.json	67	29fdbfc44364e34ec0717dea2ca66cc635894188f5c7353935f973ed5ee15ab1	sha256sum of $V/pinball-bench-table.mp4, in double quotes
+out/sift/try-gate.txt	98	17e3f4a68b93edb329549b7e4b7984e725e6b8e2c54debe4df9d435594a5fadc	$PY s2-sift.py try-gate $V/pinball-bench-table.mp4 1080 1920 203 360
+out/t-gaps-audit.txt	265	ffcd4211713afe9fb4ce53114b888fffa2de1369ee32e53efaef4bd1e83e73d1	node c2-audit.mjs t-gaps out/t-gaps-audit.txt
+out/t-gaps.json	2940	fb4877ccb42ce286477a7644f8c8c9ff0645b8e0d37ed535afe1d913395c4c76	node r1-read.mjs t-gaps t-gaps
+out/t-gaps.txt	2840	38dd36470fdbee82a4ec8c3fe8abe401816b2d43dc1b0a97e68500838ef63c66	node r1-read.mjs t-gaps t-gaps
+out/t-sideways-audit.txt	246	4dbde165b5f468cd30dac994cb5447844a6721f32922976464d84d9ff14759f2	node c2-audit.mjs t-sideways out/t-sideways-audit.txt
+out/t-sideways.json	2573	415b1e4c8a16fccb436cf45182c37a2b2a8be8c81cbf24e9dac6ecc08d2b719c	node r1-read.mjs t-sideways t-sideways
+out/t-sideways.txt	2787	c879eda1c64c90e0db641efe9c34c16d6a9aa824dc2dae75ac02577a098decbc	node r1-read.mjs t-sideways t-sideways
+out/t-static-audit.txt	246	4dbde165b5f468cd30dac994cb5447844a6721f32922976464d84d9ff14759f2	node c2-audit.mjs t-static out/t-static-audit.txt
+out/tableonly-audit.txt	423	4a8b47c845617de2980f0dbe898f966b14a24979f840190cf19ee7666af690ee	node c2-audit.mjs tableonly out/tableonly-audit.txt
+out/tableonly.json	2979	020012b6529838533bcdcd3407aca903e152cc7808b642149ac5c14a66e6cc53	node r1-read.mjs tableonly pinball-bench-table
+out/tableonly.txt	2918	88ee1e275ed9b6a93ae8abedf97d961d6b0f6d424fb1b1c6b8e28a69b570b14a	node r1-read.mjs tableonly pinball-bench-table
+out/times/hand-dim.json	20036	20e1860e006f779dfda90a5094103b1a60e2e2240d9316c424ea8f17e2ed0b37	bash run.sh S,Z F,T hand-dim=$M/hand-dim.mp4
+out/times/hand-far.json	17268	e3ddfafa44032b34e19124df0dbc860b5da3feacb6956a6f41301598414ea684	bash run.sh S,Z F,T hand-far=$M/hand-far.mp4
+out/times/hand-near.json	18804	efc894d61e4bdbf5923c035eacbb3b30e00a2a0d861506ac99ae5df51c23be98	bash run.sh S,Z F,T hand-near=$M/hand-near.mp4
+out/times/pinball-bench-table.json	1941	388778bfd872394750cceb8abb121edd880be265ccb1ed75d01aa53de95dd6a0	bash run.sh S,Z F,T pinball-bench-table=$V/pinball-bench-table.mp4
+out/times/pinball-bench.json	2694	28907707c164583a5835a6fbc3526d9279346def1d6afd415338c7b43c53152c	bash run.sh S,Z F,T pinball-bench=$V/pinball-bench.mp4
+out/times/pinball-distance.json	14224	055ce638cb0d7cb64a4ff030cc342d22bc7f3ff8a2db616022f8b79f41b18e17	bash run.sh S,Z F,T pinball-distance=$V/pinball-distance.mp4
+out/times/pinball-edge.json	10812	5a717192f43f21f106223e2e15b7b21904d86b809457db81746b2026b983313b	bash run.sh S,Z F,T pinball-edge=$V/pinball-edge.mp4
+out/times/pinball-fast-locked.json	8553	44428abae58df70d99df6577bc277bc91cf02093a5344272e7618637b1b80f42	bash run.sh S,Z F,T pinball-fast-locked=$V/pinball-fast-locked.mp4
+out/times/pinball-fast.json	8439	62be4d36b62c71add05b3559de27c27953c380ed307277b588c7ee9db4047a51	bash run.sh S,Z F,T pinball-fast=$V/pinball-fast.mp4
+out/times/re-fast.json	8439	62be4d36b62c71add05b3559de27c27953c380ed307277b588c7ee9db4047a51	bash run.sh S,Z F,T re-fast=$V/pinball-fast.mp4
+out/times/re-table.json	1941	388778bfd872394750cceb8abb121edd880be265ccb1ed75d01aa53de95dd6a0	bash run.sh S,Z F,T re-table=$V/pinball-bench-table.mp4
+out/times/t-gaps.json	1953	c3382accd810e9639210403cbbb9a0e0cf47d5ff773ddf05825eb90d19402ecc	bash run.sh S,Z F,T t-gaps=test-clips/table-gaps.mp4
+out/times/t-sideways.json	2696	06094ed923bf064945b428613ee13932f61afdd4d67c3b8a2fd5190c74f57ba4	bash run.sh S,Z F,T t-sideways=test-clips/pinball-static-sideways.mp4
+out/times/t-static.json	2696	06094ed923bf064945b428613ee13932f61afdd4d67c3b8a2fd5190c74f57ba4	bash run.sh S,Z F,T t-static=$V/pinball-static.mp4
+out/times/try-gate.json	1941	388778bfd872394750cceb8abb121edd880be265ccb1ed75d01aa53de95dd6a0	bash run.sh S,Z F,T try-gate=$V/pinball-bench-table.mp4
+out/trial-f-check-none-kept.txt	731	af63832c18f7950eee3df996e46bef32347247f0c9726048cc3e52de0973d32e	none: a test of the tools, by an inline command
+out/trial-no-estimate-test.txt	933	1333181c4b0046350f023b30e1fceb8b445223fc19819e31c80400cea22e3b31	none: a test of the tools, by an inline command
+out/try-gate-audit.txt	128	6f29d7c47265ad7df0ba0a4f5085bbe01a08e3a9ddd729704cbb22413e9e1527	node c2-audit.mjs try-gate out/try-gate-audit.txt
+out/try-gate-sift.txt	219	ab7e16dc162138ee15b256a6d5fc8522f2d417c156d47787b31d59649f0a7cb0	none: a test of the tools, by an inline command
+out/try-gate.txt	281	07a1fd1656a8ea5a66f93975f004495e4eafe39eea22cc966aa1724fda4670b0	node r1-read.mjs try-gate try-gate --gate
+out/try-pictures/001.png	482986	961b5c9458dff6d60675e83fad19dd0fed22b85b39e9aeed84a44b592263e8ff	$PY pictures-draw.py try
+out/try-pictures/002.png	387457	3af0ef2964cdbaa262df3179906767636a7107e1c05956ce001013194a2890bb	$PY pictures-draw.py try
+out/try-pictures/003.png	644684	c949e500302ba5789cea582550779d9a833f7d9286b57805df17cbea91bbf79b	$PY pictures-draw.py try
+out/try-pictures/004.png	1569237	d691e0adce569ed898a80ebe9e82934be847471f3bc91e229342573d24580dfd	$PY pictures-draw.py try
+out/try-pictures/005.png	644712	4885d45e3f3943f11ab167f7794f6ab1f775019998adec5771a40c343d7b3987	$PY pictures-draw.py try
+out/try-pictures/006.png	644765	3f55c87148cc22b9f7f630d245069cefffaa877d1df3360350bbcde96568ea95	$PY pictures-draw.py try
+out/try-pictures/007.png	644427	ab7d38019339df7c2db1dc2e12309eeadd9d7d326276743880ec937e8c0ee570	$PY pictures-draw.py try
+out/try-pictures/008.png	642484	443f09a0b43aa5d3bdc00564a9a0f268e8725e0a0a3f0d8f36b99d0b8d77ed85	$PY pictures-draw.py try
+out/try-pictures/009.png	360226	ddeb08a0dfa431305d5e5144c37f92057fa5444b79c00639fdb3223b70ff02a8	$PY pictures-draw.py try
+out/try-pictures/010.png	484183	306280e0319feb90f134cf3c92f37c47bb1604c93c47495e43dec00b1e37d4ce	$PY pictures-draw.py try
+out/try-pictures/011.png	1457833	cbc84f539fe9c5857324e428df21596ffb6864af2278aa1bc6d7c1957a478d33	$PY pictures-draw.py try
+out/try-pictures/012.png	1550284	4fdc5143264ccca45a10c04ea1e083be2ff6aabb19ae8d9c9ecf03423881d0db	$PY pictures-draw.py try
+out/try-pictures/013.png	634424	a94f1844472e065e5e7200b50aff1e4f44830326bb7ab758fd70e6ca02606962	$PY pictures-draw.py try
+out/try-pictures/014.png	483756	a30b9277f88b0f510eec74427ab2726a5307963eb3bee40a9779da8366df3b16	$PY pictures-draw.py try
+out/try-pictures/015.png	645304	f303e55c53d8a26831147af9c17f6dff012da994e5ea74a0a5ffc815b6c7676d	$PY pictures-draw.py try
+out/try-pictures/016.png	482677	4061672f4ef633c288245198692788f8658467efb5b212e3087dc847a00af9f9	$PY pictures-draw.py try
+out/try-pictures/017.png	308957	bb504f5c6659b568187478bfa2991323c062cb20156748c7588f277fcf9f89fe	$PY pictures-draw.py try
+out/try-pictures/018.png	496457	0c1820114a03b76e5e91c5bc9d67bfc0faed900e7247c175419eef16cabcb648	$PY pictures-draw.py try
+out/try-pictures/019.png	483843	1349632b6470eeb3bd9f07d8c9b36e98d981bbcf0b3c70a000907a65736788b0	$PY pictures-draw.py try
+out/try-pictures/020.png	410552	0126599d2ae4b165312c611644fcc971ad2ac0cbd2fad8b5c5a105bda54d9c55	$PY pictures-draw.py try
+out/try-pictures/021.png	483780	8115eca54fa32452856cc099acac82bcc0c5a141b4eb67fb19886b2c71cbca3a	$PY pictures-draw.py try
+out/try-pictures/022.png	645395	fd4b0336011909fa539e0843b30c7386ef6d9b7cf22f029e0a879f4b551610e4	$PY pictures-draw.py try
+out/try-pictures/023.png	483954	2aed7584a549852156967b11d8bdfdde225a0fab7e7f2d8be431501544a31ae2	$PY pictures-draw.py try
+out/try-pictures/024.png	1492550	6f583f39e26fe23729464dae9450085ac91f84f976d8fac1f3c0f0f3d4d0eb87	$PY pictures-draw.py try
+out/try-pictures/025.png	641864	f1d9432c113085530f5d1fd107e3f350e6ca1d2cbe4a905c21e4e120f1a6e6d6	$PY pictures-draw.py try
+out/try-pictures/026.png	628607	0fea8cb1bff8e81944001c99d56ae26438ff2a313dd917a03aed9771955663eb	$PY pictures-draw.py try
+out/try-pictures/027.png	619572	7969561f7fdd205488831d17da248ee7c5b341b7d5f91b752878c49ebf77e833	$PY pictures-draw.py try
+out/try-pictures/028.png	629408	38924f92e02faa2b904d511b1e9e2565ef2d12b008ccb40fc49555b50e9565b6	$PY pictures-draw.py try
+out/try-pictures/029.png	331432	ffe71c31f8eff518c7acd870178faef90174d1d9a7faed9a107ac05dfd58246a	$PY pictures-draw.py try
+out/try-pictures/030.png	645867	befaa7d1579a31a03842f9ac5dbe30a32d5ae7d26cb5859cba545e9076c97771	$PY pictures-draw.py try
+out/try-pictures/031.png	296811	b42c3e9d24d384e3ffc232aff680e2a4c6594e777bf42651b71854dcd9f3a79a	$PY pictures-draw.py try
+out/try-pictures/032.png	483957	4f17649ee75eacc1c72d469a2699ac8a8099a575e6b83ef9cef1e60666d4a201	$PY pictures-draw.py try
+out/try-pictures/033.png	305751	5db43648c95c2df17a49367592a2b85e456731225b589d94b8116d3823497637	$PY pictures-draw.py try
+out/try-pictures/034.png	483921	1182f94eaa97bd1cb0023bf8dbb48cbe6d0dc0b18e798cda49dc4966b29a4ab6	$PY pictures-draw.py try
+out/try-pictures/key.json	15588	29f87a80c1df6b5c0e8715c1646c42aaba119ded8edc2fb8fb72e3ed7ba0d216	node pictures-pick.mjs try, on the trial's tags
+out/try-pictures/sheet-01.png	1556777	fdc687dea0c3191ca221ab1290cae127f76186390fa9192193cae833211017d5	$PY pictures-draw.py try
+out/try-pictures/sheet-02.png	2977134	13653cf7dcf30282f56c4f7191c659d3fed5dada13686926f256136a7904d6c7	$PY pictures-draw.py try
+out/try-pictures/sheet-03.png	1689237	846e8140dc3a5cf951978b06ec8b862cb8cc491ce038fc041d47d827525cea4d	$PY pictures-draw.py try
+out/try-pictures/sheet-04.png	3614290	b578dad62e40d5ae9c7e932f29448eb19da74c5dbabd96c4b890f3fa1808c62e	$PY pictures-draw.py try
+out/try-pictures/sheet-05.png	1799839	f018333d3a5c7c8a94b39649f473e788526f4207f10cdaf280d76fcbc6c3d723	$PY pictures-draw.py try
+out/try-pictures/sheet-06.png	1325682	9f709bcf82ef37faf321ec2d63199871e90e4fa3995a4a81cf5bda550d46e834	$PY pictures-draw.py try
+out/try-pictures/sheet-07.png	1407274	ce5a61e44081d9860d5781b3c62dfafd79156ffc1132935bb55728e8aad578de	$PY pictures-draw.py try
+out/try-pictures/sheet-08.png	2751048	1c785e8c7d84ed0ec23a949b3753f08839dcb7fcb245d926fce483ff17ae6eb1	$PY pictures-draw.py try
+out/try-pictures/sheet-09.png	1922938	a5a6611e2b19d0bfe45611bf5a22477171a7e1d1ea02d322aece051c031afdd1	$PY pictures-draw.py try
+out/try-pictures/sheet-10.png	1649245	5cef7af25d3eb0f80bac273074ff11d185eb2d965b390dd630e2e94a8cab28ff	$PY pictures-draw.py try
+out/try-pictures/sheet-11.png	1124510	51b53518933b762c85d9b36def5903c505f5fc8f883e2b0cbfecee80f3461941	$PY pictures-draw.py try
+out/try-pictures/sheet-12.png	495548	fc39d8079d255bebb75ba4947e98761c38fd87925f544b59d040d8d7bbc6cdde	$PY pictures-draw.py try
+out/unjudged-pictures/001.png	415385	59901a52930bc807300b65c8a867ae574b44f20860e21e75c8ccd9f724d17c70	$PY pictures-draw.py unjudged
+out/unjudged-pictures/002.png	492434	48c77b527e937fede83b71fb8981c70c4c8d508db42b4baa58b0fb9ec17fce66	$PY pictures-draw.py unjudged
+out/unjudged-pictures/key.json	623	5aa7384cec903a1771494491ade7da0ce595f2b03a5499558d24ae82eb0cfd11	none: an inline command, from out/view/unjudged.json
+out/unjudged-pictures/sheet-01.png	929621	288e9dfdd9068b0ba73c3629188fe6b0d1a82f4f0fb19e66f973eba7705d3416	$PY pictures-draw.py unjudged
+out/view/hand-far-1265.png	208788	92698e9a647a9f62583ca4828d3f0c6b0d4d2b53b085203f6b2911dbac44386a	none: an inline ffmpeg command, the bare frame
+out/view/hand-far-1493.png	206995	cd8b110b685d2d2c5b21b778b6a80bad1d8e9f75595e064275640090b0e58f95	none: an inline ffmpeg command, the bare frame
+out/view/unjudged.json	2459	22bca8b0dc635176a3471be74e5f77b2065be4363d61aa3fd993efedd7c17a2b	node unjudged-list.mjs
+report-src.md	6691	45500f93a9b2befcf0ca68df4336e0904b2aba2a4bc32c74dcae35fc14056101	none: written by hand, in Italian: the report's text
+secondo-tentativo.md	8324	503652e2c2312b7b840760af01009089c6840ee759d0218327ba641efc9b26b4	node build-report.mjs, from report-src.md and the tables; the Italian report
+sift.sh	985	16b9bd3166e022532226306dd5e8f4d81b4e043603bc6ef508acba9ffcbdc13f	none: written by hand. It starts s2-sift.py, which is committed, and names a Python outside the repository
+test-clips/pinball-static-sideways.mp4	48152274	cf09534cc016ad379d57f3f87829b247c41c21a6a9afdd9c0b7e186d52db72dc	bash make-sideways.sh
+test-clips/table-gaps.mp4	2327314	ae77c7b092538de56a2c41cdf47d5d8bc9d182916eb9769506dd718d66ad0ed0	none: an inline ffmpeg command, on pinball-bench-table.mp4

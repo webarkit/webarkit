@@ -1,0 +1,22 @@
+1. 2256 numbers and hashes in the record, 2 not found
+   NOT FOUND 17230 | report. Of 17230 values compared 3 were different, all on the most in one second of arm B on
+   NOT FOUND 16.41 | - **On T, a little less waiting for a new pose:** from 18.11 to 16.41 seconds per minute. The gain i
+2. 269 blocks with numbers in the two reports, 17 without a block of the same numbers in the record
+   # Una seconda partenza per i passi tenuti: tiene l'aggancio? (25 dicembre 2026)
+   - **Le stime SIFT** coincidono con quelle salvate da M17 su `pinball-bench` (298 fotogrammi su 298) e su `exit` (2118 su 2118). Ogni fotogramma dei dodici video ha una stima.
+   - **Gli hash:** quelli di `exit.mp4` ed `exit-board.mp4` sono quelli del record di M17; quello di `00-fissato.md` è quello registrato prima del primo giro, e ogni riassunto lo porta.
+   - **I tempi:** il passaggio fatto da solo ridà le righe del giro, 16 file su 16.
+   - **Il riconteggio cieco: stessi verdetti, parte per parte.** Due subagenti che non conoscevano i risultati hanno applicato la regola, dal testo di `00-fissato.md`, alle righe salvate, ognuno con codice suo e ognuno su una metà: A l'aggancio, il guadagno e il
+   - **La lettura indipendente di questa pagina.** Tre lettori indipendenti, e tre verificatori dei loro rilievi, hanno letto la prima versione contro la regola fissata e i file salvati (`check/report-audit.json`): 38 rilievi, 21 distinti; confermati 28, respinti
+   - **La rilettura.** Altri due lettori hanno riletto la pagina corretta (`check/report-reread.json`; la versione che hanno letto è `check/report-reread.read.md`, e uno dei due ha letto anche le sorgenti non ancora costruite: due dei rilievi aggiunti sono su que
+   - **L'ultima lettura.** Tutto quello che è cambiato dopo la rilettura è in `check/report-last-diff.txt`. Altri due lettori (`check/report-diff-read.json`) l'hanno letto riga per riga e hanno riletto la pagina intera contro `00-fissato.md` e le sue note; uno de
+   | `c3-save-audit.mjs`, `c4-save-reread.mjs`, `c5-save-diff-read.mjs`, `check/report-*` | le letture indipendenti di questa pagina, come sono arrivate, e i diff fra le versioni lette |
+   Servono un worktree di `d294870` con `npm ci` e `npm run build` (in `TS_WT`), i due video in `D:/kalwalt-github/media-originals/tab9-2026-12-24/`, Node v24.21.0, ffmpeg, e in `PY` un Python con NumPy e OpenCV 5.0.0. Dalla cartella del rapporto, in una shell PO
+   bash run-all.sh                              # i 104 processi, sette alla volta
+   node r4-checks.mjs && node check-m17.mjs && node --max-old-space-size=8192 c2-audit-rows.mjs
+   node --max-old-space-size=8192 r1-read.mjs && node r2-tables.mjs
+   node --max-old-space-size=8192 r3-pictures.mjs && $PY p-pictures.py
+   # Un secondo tentativo su video mai visti: tiene l'aggancio? (25 dicembre 2026)
+   - **Su T, un po' meno attesa di una posa nuova:** da 18,11 a 16,14 secondi al minuto. Il guadagno è nelle attese brevi: quelle di mezzo secondo o più restano uguali (129,4 s nelle otto partenze con S, 129,7 con Z), e la più lunga passa da 5,32 a 5,50 s. La quo
+   - **I video.** `hand-near` e `hand-far` sono delle 14:50 circa, prima che la regola fosse fissata; `hand-dim` delle 18:02 circa, dopo la nota 1. Nessun tracker vi era girato prima: la chat ne aveva guardato solo impostazioni, tempi dei fotogrammi, fuoco, luce
+3. 17 quoted lines, 0 not in a rule file as they are

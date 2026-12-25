@@ -1,0 +1,18 @@
+1. every frame, seed 1, no charge, loops 1 to 4 (the first check's rows)
+   pinball-bench: TRACK 66.78% -> 68.12%, interruptions 12 -> 4
+   pinball-bench-table: TRACK 77.53% -> 77.53%, interruptions 4 -> 4
+   pinball-fast: TRACK 92.76% -> 93.32%, interruptions 68 -> 48
+   pinball-fast-locked: TRACK 97.90% -> 97.90%, interruptions 4 -> 4
+   pinball-distance: TRACK 99.93% -> 99.93%, interruptions 0 -> 0
+   pinball-edge: TRACK 99.91% -> 99.91%, interruptions 0 -> 0
+   exit: TRACK 97.36% -> 97.45%, interruptions 20 -> 20
+   exit-board: TRACK 99.80% -> 99.80%, interruptions 0 -> 0
+
+2. the gaps between frames, ms: least, most, and how many are 0.9 ms or more from 33.33
+   pinball-bench-table: 33.333, 33.334, 0 of 266
+   pinball-fast: 33.022, 33.655, 0 of 897
+   pinball-fast-locked: 33.044, 33.634, 0 of 904
+   pinball-distance: 32.889, 33.722, 0 of 1485
+   pinball-edge: 32.867, 33.878, 0 of 1135
+   exit: 33.000, 33.722, 0 of 2117
+   exit-board: 33.078, 33.622, 0 of 489
