@@ -1,4 +1,4 @@
-1. 2254 numbers and hashes in the record, 2 not found
+1. 2256 numbers and hashes in the record, 2 not found
    NOT FOUND 17230 | report. Of 17230 values compared 3 were different, all on the most in one second of arm B on
    NOT FOUND 16.41 | - **On T, a little less waiting for a new pose:** from 18.11 to 16.41 seconds per minute. The gain i
 2. 269 blocks with numbers in the two reports, 17 without a block of the same numbers in the record

@@ -1,4 +1,4 @@
-1. 2254 numbers and hashes in the record, 0 not found
+1. 2256 numbers and hashes in the record, 0 not found
 2. 269 blocks with numbers in the two reports, 15 without a block of the same numbers in the record
    # Una seconda partenza per i passi tenuti: tiene l'aggancio? (25 dicembre 2026)
    - **Le stime SIFT** coincidono con quelle salvate da M17 su `pinball-bench` (298 fotogrammi su 298) e su `exit` (2118 su 2118). Ogni fotogramma dei dodici video ha una stima.
