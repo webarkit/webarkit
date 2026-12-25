@@ -1,0 +1,7 @@
+T S: 400 interruptions, 390 of them on a frame that has a detection's pose; waits of 0.5 s or more 129.42 s over the eight starts; first steps after a detection refused 2078, retried 0; held steps refused 400; processed 19528 of 46628 clip frames (41.9%)
+T Z: 250 interruptions, 239 of them on a frame that has a detection's pose; waits of 0.5 s or more 129.66 s over the eight starts; first steps after a detection refused 1837, retried 0; held steps refused 411; processed 19802 of 46628 clip frames (42.5%)
+F S: 133 interruptions, 125 of them on a frame that has a detection's pose; waits of 0.5 s or more 85.32 s over the eight starts; first steps after a detection refused 1158, retried 0; held steps refused 133; processed 39787 of 46628 clip frames (85.3%)
+F Z: 129 interruptions, 122 of them on a frame that has a detection's pose; waits of 0.5 s or more 85.15 s over the eight starts; first steps after a detection refused 1208, retried 0; held steps refused 152; processed 39617 of 46628 clip frames (85.0%)
+F without the frames 1836 to 1938 of hand-dim: TRACK share, medians 94.45 > 94.48
+   frames 1840, 1844 and 1848 processed by Z on F between its loss at 1838 and its return: 0 0 0 0 0 0 0 0 by start
+   TRACK rows of Z in that stretch before it holds again: 1/26 0/15 0/8 0/8 0/15 0/15 0/10 0/15 by start

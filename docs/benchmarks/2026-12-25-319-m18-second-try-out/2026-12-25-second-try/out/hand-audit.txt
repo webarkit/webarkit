@@ -1,0 +1,6 @@
+runs 120, rows 138262, held steps 122567, second tries 563, kept 184; held steps whose two poses were checked 122567
+   Z's first difference from S: F, a second try kept on S's frame: 13 runs
+   Z's first difference from S: F, no difference: 11 runs
+   Z's first difference from S: T, a second try kept on S's frame: 17 runs
+   Z's first difference from S: T, moved by exactly the charge: 7 runs
+ALL ROWS AS THE RULES SAY

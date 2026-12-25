@@ -1,0 +1,171 @@
+RECOUNT of the second-try check on hand-near, hand-far, hand-dim
+Made from 00-fissato.md, note 1, note 2 and the saved rows only, with code written for this recount.
+Order of the clips everywhere: near, far, dim. Starts are k = 0 to 7.
+
+VERDICT
+  Gate: 46 distinct moments, 15 needed: HOLDS
+  F's check: PASSES
+  Condition 1: HOLDS
+  Condition 2: HOLDS
+  Condition 3: HOLDS
+  Condition 4: HOLDS
+  Condition 5: HOLDS
+  Condition 6: HOLDS
+  All six hold: yes
+  At 3.75 px, does any verdict of conditions 3 and 4 change: no
+
+CHECKS ON THE INPUTS
+  Inconsistencies found in the 96 row files: 0
+  Checked: frame times, starts, seeds; a TRACK has an accepted step or second try; the second try's pose is the TRACK pose;
+  in Z a second try runs exactly when a held step is refused; every next frame is the one the schedule's times give.
+  near: 1954 gaps, 32.645 to 34.033 ms, beyond 2 ms of 33.33: 0, shorter than 32.40 ms: 0
+  far: 1797 gaps, 32.111 to 34.589 ms, beyond 2 ms of 33.33: 0, shorter than 32.40 ms: 2
+  dim: 2085 gaps, 33.044 to 33.622 ms, beyond 2 ms of 33.33: 0, shorter than 32.40 ms: 0
+  Frames with an accepted TRACK pose and no usable estimate: far:1265, far:1493; the by-eye file says far:1265 in view, far:1493 in view
+  A second implementation (crosscheck.py) compared 168 figures: 0 differ
+
+0. THE GATE: distinct moments of S on T
+  near: 12 moments (from 96 interruptions over the eight starts)
+  far: 18 moments (from 157 interruptions over the eight starts)
+  dim: 16 moments (from 147 interruptions over the eight starts)
+  total: 46
+  not chained, 0.5 s from a moment's first interruption: 15, 21, 22; the gate holds that way too
+
+1. FEWER INTERRUPTIONS, ON T
+  k   S/min    Z/min    fewer/min  fewer %   S counts      Z counts
+  0   14.501   9.256    5.245      36.17%    13+18+16      8+12+10
+  1   16.360   9.569    6.791      41.51%    12+21+20      7+13+11
+  2   15.133   9.265    5.868      38.78%    13+19+17      8+12+10
+  3   15.141   10.197   4.944      32.65%    10+20+19      7+15+11
+  4   15.767   9.893    5.874      37.25%    12+21+18      7+14+11
+  5   16.394   10.208   6.186      37.74%    12+20+21      7+13+13
+  6   14.236   9.284    4.952      34.78%    13+17+16      8+12+10
+  7   16.101   9.599    6.502      40.38%    11+21+20      7+13+11
+  median of the arm: S 15.454, Z 9.584 per minute
+  median relative reduction 37.50% (30% needed); median absolute reduction 5.871 per minute (1 needed)
+  near: median change Z - S -4.611 per minute (falls); medians S 11.083, Z 6.470; per start -4.61, -4.61, -4.61, -2.77, -4.62, -4.62, -4.62, -3.70
+  far: median change Z - S -7.026 per minute (falls); medians S 20.084, Z 13.048; per start -6.01, -8.02, -7.02, -5.02, -7.03, -7.03, -5.03, -8.05
+  dim: median change Z - S -6.488 per minute (falls); medians S 16.003, Z 9.508; per start -5.18, -7.78, -6.05, -6.92, -6.06, -6.93, -5.20, -7.80
+  clips that fall: 3 of 3 (2 needed); clips that rise: 0 (0 allowed)
+  HOLDS
+
+2. NO LESS TRACKING, ON T: TRACK share, three clips together
+  k 0: S 81.11% (1992/2456)   Z 83.10% (2065/2485)   +1.99 points
+  k 1: S 79.64% (1932/2426)   Z 82.85% (2053/2478)   +3.21 points
+  k 2: S 80.55% (1967/2442)   Z 83.13% (2064/2483)   +2.58 points
+  k 3: S 80.40% (1961/2439)   Z 82.41% (2033/2467)   +2.01 points
+  k 4: S 80.18% (1950/2432)   Z 82.77% (2046/2472)   +2.59 points
+  k 5: S 80.96% (1982/2448)   Z 82.75% (2044/2470)   +1.79 points
+  k 6: S 80.79% (1973/2442)   Z 83.18% (2062/2479)   +2.38 points
+  k 7: S 80.84% (1975/2443)   Z 82.74% (2042/2468)   +1.90 points
+  Z higher in 8 of 8 (7 needed)
+  HOLDS
+
+3 AND 4. WRONG POSES, threshold 5 px
+  Condition 3 on T: 45 distinct frames with an accepted second try (near 14, far 8, dim 23; 161 accepted tries); judged 45, not judged 0; wrong 0; largest error 2.829 px. Fewer than 50 judged, so none allowed: HOLDS
+  Condition 3 on F: 10 distinct frames with an accepted second try (near 0, far 5, dim 5; 23 accepted tries); judged 10, not judged 0; wrong 0; largest error 0.479 px. Fewer than 50 judged, so none allowed: HOLDS
+  Condition 4 on T:
+    S: 15732 accepted TRACK steps, 15732 judged; wrong 2; 0.1271 per 1,000; distinct wrong frames 2; largest error 7.017 px
+       near frame 1184 (39.456 s): k 6, 7.017 px, shipped step
+       dim frame 1280 (42.653 s): k 4, 5.250 px, shipped step
+    Z: 16409 accepted TRACK steps, 16409 judged; wrong 0; 0 per 1,000; distinct wrong frames 0; largest error 4.396 px
+    Z - S -0.1271 per 1,000 (at most +1): HOLDS
+  Condition 4 on F:
+    S: 37512 accepted TRACK steps, 37496 judged (not judged: far:1265 x8, far:1493 x8); wrong 0; 0 per 1,000; distinct wrong frames 0; largest error 2.269 px
+    Z: 37293 accepted TRACK steps, 37277 judged (not judged: far:1265 x8, far:1493 x8); wrong 0; 0 per 1,000; distinct wrong frames 0; largest error 3.059 px
+    Z - S 0 per 1,000 (at most +1): HOLDS
+  Condition 3: HOLDS. Condition 4: HOLDS
+  Condition 4 with the unjudged steps counted as wrong: T: S 0.1271, Z 0; F: S 0.4265, Z 0.4290; the verdict is the same
+
+5. THE COST, ON T: second tries per 100 processed frames
+  near: worst start k 2: 1.657 (15/905); eight starts pooled 1.403 (101/7199, 42 kept)
+  far: worst start k 3: 2.635 (18/683); eight starts pooled 2.253 (125/5547, 21 kept)
+  dim: worst start k 5: 2.870 (25/871); eight starts pooled 2.622 (185/7056, 98 kept)
+  three clips pooled: 2.076 (411/19802)
+  at most 10 on each clip: HOLDS
+  beside, on F, pooled: 0.384 (152/39617)
+
+6. ON F, THE MEDIAN DOES NOT RISE
+  k   S/min    Z/min    fewer/min  fewer %   S counts      Z counts
+  0   4.936   4.936    0          0.00%     3+7+6         3+8+5
+  1   5.556   5.248    0.309      5.56%     3+8+7         3+7+7
+  2   5.250   4.942    0.309      5.88%     3+8+6         3+7+6
+  3   4.944   4.635    0.309      6.25%     3+8+5         3+7+5
+  4   5.256   4.947    0.309      5.88%     3+8+6         3+7+6
+  5   4.949   4.949    0          0.00%     3+7+6         3+7+6
+  6   5.261   5.261    0          0.00%     3+8+6         3+8+6
+  7   4.954   4.954    0          0.00%     3+7+6         3+7+6
+  median of the arm: S 5.102, Z 4.948 per minute
+  Z - S per start: 0, -0.309, -0.309, -0.309, -0.309, 0, 0, 0
+  median of the eight: -0.154 per minute (at most 0)
+  near: median change Z - S 0 per minute (unchanged); medians S 2.769, Z 2.769; per start 0, 0, 0, 0, 0, 0, 0, 0
+  far: median change Z - S -0.501 per minute (falls); medians S 8.023, Z 7.031; per start +1.00, -1.00, -1.00, -1.00, -1.00, 0, 0, 0
+  dim: median change Z - S 0 per minute (unchanged); medians S 5.193, Z 5.193; per start -0.86, 0, 0, 0, 0, 0, 0, 0
+  HOLDS
+
+7. BESIDE, WITHOUT DECIDING: conditions 3 and 4 at 3.75 px
+  Condition 3 on T: 45 distinct frames with an accepted second try (near 14, far 8, dim 23; 161 accepted tries); judged 45, not judged 0; wrong 0; largest error 2.829 px. Fewer than 50 judged, so none allowed: HOLDS
+  Condition 3 on F: 10 distinct frames with an accepted second try (near 0, far 5, dim 5; 23 accepted tries); judged 10, not judged 0; wrong 0; largest error 0.479 px. Fewer than 50 judged, so none allowed: HOLDS
+  Condition 4 on T:
+    S: 15732 accepted TRACK steps, 15732 judged; wrong 5; 0.3178 per 1,000; distinct wrong frames 5; largest error 7.017 px
+       near frame 1184 (39.456 s): k 6, 7.017 px, shipped step
+       far frame 1284 (42.786 s): k 4, 4.396 px, shipped step
+       dim frame 1158 (38.588 s): k 0, 4.047 px, shipped step
+       dim frame 1280 (42.653 s): k 4, 5.250 px, shipped step
+       dim frame 1897 (63.214 s): k 5, 3.844 px, shipped step
+    Z: 16409 accepted TRACK steps, 16409 judged; wrong 1; 0.0609 per 1,000; distinct wrong frames 1; largest error 4.396 px
+       far frame 1284 (42.786 s): k 4, 4.396 px, shipped step
+    Z - S -0.2569 per 1,000 (at most +1): HOLDS
+  Condition 4 on F:
+    S: 37512 accepted TRACK steps, 37496 judged (not judged: far:1265 x8, far:1493 x8); wrong 0; 0 per 1,000; distinct wrong frames 0; largest error 2.269 px
+    Z: 37293 accepted TRACK steps, 37277 judged (not judged: far:1265 x8, far:1493 x8); wrong 0; 0 per 1,000; distinct wrong frames 0; largest error 3.059 px
+    Z - S 0 per 1,000 (at most +1): HOLDS
+  any verdict changes: no
+
+8. F'S CHECK: advance in clip frames
+  after a TRACK of S, near: most frequent 1 (1: 14048 times)
+  after a TRACK of S, far: most frequent 1 (1: 9144 times, 2: 16 times)
+  after a TRACK of S, dim: most frequent 1 (1: 14280 times)
+  after a kept second try of Z, all: most frequent 2 (2: 23 times)
+  after a kept second try of Z, near: none
+  after a kept second try of Z, far: most frequent 2 (2: 5 times)
+  after a kept second try of Z, dim: most frequent 2 (2: 18 times)
+  S's half passes; Z's half passes
+  clip frames S skips after a TRACK: 16 over the eight starts, 2 distinct
+    far frame 1154, 32.200 ms after the one before, in starts 0, 1, 2, 3, 4, 5, 6, 7
+    far frame 1248, 32.111 ms after the one before, in starts 0, 1, 2, 3, 4, 5, 6, 7
+
+9. BESIDE: time without a fresh pose, seconds per minute of clip time, median of the eight starts
+  S on T: together 18.113; near 10.520, far 22.862, dim 21.280; longest wait 5.318 s (dim, start 0, from the pose of frame 986 to that of frame 1146)
+     together, per start: 17.258, 19.975, 17.994, 19.366, 18.233, 17.580, 18.544, 17.514
+     longest per clip: near 2.919 s, far 4.532 s, dim 5.318 s
+  Z on T: together 16.142; near 9.193, far 21.611, dim 17.919; longest wait 5.501 s (dim, start 4, from the pose of frame 989 to that of frame 1152)
+     together, per start: 15.659, 17.326, 15.877, 17.801, 16.124, 16.160, 16.604, 15.980
+     longest per clip: near 3.052 s, far 4.532 s, dim 5.501 s
+  S on F: together 9.863; near 5.806, far 16.110, dim 8.223; longest wait 4.532 s (far, start 1, from the pose of frame 49 to that of frame 185)
+     together, per start: 9.169, 11.385, 10.083, 11.708, 9.644, 9.444, 10.182, 9.495
+     longest per clip: near 3.052 s, far 4.532 s, dim 2.652 s
+  Z on F: together 10.060; near 5.806, far 15.726, dim 9.515; longest wait 4.532 s (far, start 1, from the pose of frame 49 to that of frame 185)
+     together, per start: 9.545, 11.771, 10.053, 11.472, 10.068, 9.904, 10.432, 9.955
+     longest per clip: near 3.052 s, far 4.532 s, dim 2.639 s
+
+WHERE THE TEXT LEFT A CHOICE (7)
+  1. Condition 1, each clip's median change: per minute or in plain counts.
+     Per minute, like the rest of the condition. In counts the medians are -5, -7, -7.5 (near, far, dim). No verdict changes.
+  2. In-view error when the judged pose puts a centre at w <= 0.
+     The formula is applied as written. It never happened (0 centres). No verdict changes.
+  3. Condition 4, a distinct wrong frame of an arm.
+     A clip frame where at least one of that arm's eight runs has a wrong pose. Descriptive: the condition uses steps, not distinct frames.
+  4. F's check, the last processed frame of a run.
+     It has no next frame, so it gives no advance and is left out. No verdict changes.
+  5. Clip frames S skips on F.
+     Given both ways: all eight starts added, and distinct clip frames. Descriptive.
+  6. Time without a fresh pose, the unit and how clips are joined.
+     Seconds of waiting per minute of clip time; for the three clips, sum of waits over sum of times, start by start. Descriptive.
+  7. Time without a fresh pose, the two ends of a run.
+     The time before the first pose is not counted (the text counts waits between two poses). An open wait at the end would run to the clip's last frame; no run ends with one. Descriptive.
+  I found no other plain reading that changes a verdict.
+
+FILES OPENED: the rule, its two notes, out/runs/README.md, the 96 row files, out/times/hand-*.json, out/sift/hand-*.json, out/view/hand-far.json.
+A listing by pattern also showed the first bytes of out/sift/hand-*.sha256.json (the clips' SHA-256 only). No forbidden file was opened.
+Scripts: recount.mjs (the count), crosscheck.py (second implementation), write.mjs (this text).

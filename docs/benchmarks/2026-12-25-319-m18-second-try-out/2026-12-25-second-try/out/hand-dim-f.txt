@@ -1,0 +1,2 @@
+frames that are not TRACK, over the eight starts, by second of the clip (S > Z), where they differ: 44: 63 > 57; 61: 32 > 56; 62: 0 > 48; 63: 24 > 32
+second tries kept, frame [starts]: 1350 [124567]; 1836 [01234567]; 1871 [23]; 1899 [1]; 1902 [1]

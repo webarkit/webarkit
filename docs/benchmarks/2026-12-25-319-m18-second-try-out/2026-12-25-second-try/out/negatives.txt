@@ -1,0 +1,42 @@
+== none: the harness exits 0
+runs 4, rows 1692, held steps 1589, second tries 15, kept 6; held steps whose two poses were checked 1589
+   Z's first difference from S: T, a second try kept on S's frame: 1 runs
+   Z's first difference from S: T, moved by exactly the charge: 1 runs
+ALL ROWS AS THE RULES SAY
+the audit exits 0
+AS EXPECTED: clean, with kept and refused second tries
+
+== lock-prev: the harness exits 0
+runs 4, rows 1692, held steps 1589, second tries 15, kept 6; held steps whose two poses were checked 1589
+   Z's first difference from S: T, a second try kept on S's frame: 1 runs
+   Z's first difference from S: T, moved by exactly the charge: 1 runs
+VIOLATION, 6 x H the prediction is not that of the poses at prev and cur: neg-lock-prev T Z k0 row 168 frame 338 | neg-lock-prev T Z k0 row 307 frame 644 | neg-lock-prev T Z k0 row 312 frame 654
+VIOLATIONS: 6
+the audit exits 1
+AS EXPECTED: caught
+
+== charge-unapplied: the harness exits 0
+runs 4, rows 1695, held steps 1590, second tries 17, kept 8; held steps whose two poses were checked 1590
+   Z's first difference from S: T, a second try kept on S's frame: 2 runs
+VIOLATION, 9 x G the next frame is not the schedule's: neg-charge-unapplied T Z k0 row 284 frame 570 | neg-charge-unapplied T Z k0 row 304 frame 634 | neg-charge-unapplied T Z k0 row 325 frame 678
+VIOLATIONS: 9
+the audit exits 1
+AS EXPECTED: caught
+
+== tries-more: the harness exits 1
+FATAL 2 ${what(arm)}: first difference from S at record ${check.at}, ${check.kind}: not one Z may make`);
+no summary: the harness stopped the run
+AS EXPECTED: caught
+
+== random: the harness exits 1
+FATAL 3 ${what}: ${reads} read(s) of the global Math.random`);
+no summary: the harness stopped the run
+AS EXPECTED: caught
+
+== s-acts: the harness exits 1
+FATAL 1 ${what(arm)}: arm S differs from replayRun at record ${bad}`);
+no summary: the harness stopped the run
+AS EXPECTED: caught
+
+a6-second-try.mjs unchanged: c6b5c0abfe3c026cdab0f0157110135758ed79dfc69110a7e4fadfbc8ab5cc99 *-
+6 of 6 as expected

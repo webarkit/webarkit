@@ -1,0 +1,61 @@
+00-fissato.md aebefc6ab7e53fdec19210ff57dd1c0ce33a7953991359f00e574e8d346ca3a8
+
+S alone on T, distinct moments (interruptions of any start less than 0.5 s apart): 29; the gate asks for 15: enough
+   pinball-bench: 9 moments, 49 interruptions over the eight starts; at 3.69 s, 4.58 s, 5.30 s, 6.02 s, 7.42 s, 8.03 s, 9.31 s, 10.07 s, 11.84 s
+   pinball-bench-table: 2 moments, 11 interruptions over the eight starts; at 1.97 s, 4.57 s
+   pinball-fast: 6 moments, 65 interruptions over the eight starts; at 10.70 s, 12.43 s, 19.00 s, 20.66 s, 23.53 s, 24.56 s
+   pinball-fast-locked: 2 moments, 12 interruptions over the eight starts; at 4.21 s, 30.13 s
+   pinball-distance: 5 moments, 28 interruptions over the eight starts; at 10.56 s, 12.03 s, 22.56 s, 38.69 s, 42.12 s
+   pinball-edge: 5 moments, 28 interruptions over the eight starts; at 7.93 s, 11.36 s, 12.43 s, 13.06 s, 27.29 s
+
+F's check, the clips at 30 fps: PASSED. Clip frames advanced after a TRACK frame of S, and after a second try Z kept (all: 2: 35)
+   pinball-bench-table: S 1: 1612; Z, kept none
+   pinball-fast: S 1: 5960; Z, kept 2: 35
+   pinball-fast-locked: S 1: 6852; Z, kept none
+   pinball-distance: S 1: 11820; Z, kept none
+   pinball-edge: S 1: 9020; Z, kept none
+   beside, T: S after TRACK 2: 17502; Z after a kept second try 2: 79
+
+1. fewer interruptions, T: HOLDS. Medians of the eight starts: 68.0% fewer, 5.75 fewer per minute; the clips' medians fall on 6 of 6, rise on 0
+   per minute, S > Z by start: 7.85 > 2.50; 9.29 > 2.86; 7.51 > 2.15; 10.03 > 3.22; 7.53 > 2.51; 8.98 > 3.23; 8.27 > 2.52; 9.72 > 3.24
+   pinball-bench: median change -20.40 per minute (beside, the medians 28.09 > 10.19)
+   pinball-bench-table: median change -6.94 per minute (beside, the medians 6.94 > 0.00)
+   pinball-fast: median change -8.06 per minute (beside, the medians 16.12 > 9.07)
+   pinball-fast-locked: median change -1.00 per minute (beside, the medians 3.00 > 2.00)
+   pinball-distance: median change -4.25 per minute (beside, the medians 4.25 > 0.00)
+   pinball-edge: median change -4.77 per minute (beside, the medians 5.56 > 0.79)
+2. no less tracking, T: HOLDS. Z higher on 8 starts of 8: 95.03 > 95.89; 94.62 > 95.93; 95.19 > 96.01; 94.70 > 96.18; 94.96 > 95.96; 94.64 > 95.95; 95.30 > 96.25; 93.54 > 94.93
+3. no wrong poses from the second try, T and F: HOLDS
+   T: HOLDS, distinct frames with an accepted second try 31, judged 31, wrong 0
+   F: HOLDS, distinct frames with an accepted second try 10, judged 10, wrong 0
+4. no more wrong poses overall, T and F: HOLDS
+   T: HOLDS, per 1,000 accepted steps S 0.22 (4 of 18012), Z 0.22 (4 of 18398); not judged S 0, Z 0; wrong frames S [pinball-bench 271], Z [pinball-bench 271]
+   F: HOLDS, per 1,000 accepted steps S 0.22 (8 of 36541), Z 0.22 (8 of 36805); not judged S 0, Z 0; wrong frames S [pinball-bench 191], Z [pinball-bench 191]
+5. the cost, T: HOLDS. Second tries per 100 processed frames, the worst start (beside, all pooled): pinball-bench 8.20 (6.04); pinball-bench-table 1.69 (1.18); pinball-fast 2.02 (1.79); pinball-fast-locked 0.46 (0.34); pinball-distance 0.68 (0.47); pinball-edge 0.53 (0.44)
+6. F does not contradict it: HOLDS. Median change -0.72 per minute (beside, the medians 4.30 > 3.24)
+   per minute, S > Z by start: 3.93 > 3.21; 4.65 > 3.22; 4.29 > 3.22; 4.66 > 3.58; 4.30 > 3.59; 3.95 > 3.23; 4.31 > 3.60; 3.96 > 3.24
+
+ALL SIX HOLD
+
+beside, clip by clip: interruptions over the eight starts [distinct moments]; seconds without a fresh pose per minute, median of the starts (the longest wait); second tries run / kept [distinct frames kept]
+   T pinball-bench: S 49 [9], 19.54 s (0.76 s); Z 14 [4], 13.80 s (0.76 s); 57 / 43 [12]
+   T pinball-bench-table: S 11 [2], 7.91 s (1.60 s); Z 0 [0], 6.39 s (1.60 s); 11 / 11 [4]
+   T pinball-fast: S 65 [6], 7.25 s (0.15 s); Z 36 [5], 6.12 s (0.27 s); 60 / 24 [4]
+   T pinball-fast-locked: S 12 [2], 2.85 s (0.15 s); Z 8 [1], 2.76 s (0.16 s); 12 / 4 [1]
+   T pinball-distance: S 28 [5], 0.88 s (0.15 s); Z 0 [0], 0.00 s (0.00 s); 28 / 28 [7]
+   T pinball-edge: S 28 [5], 1.68 s (0.15 s); Z 4 [1], 0.25 s (0.16 s); 20 / 16 [3]
+   T all: S 193 [29], 4.19 s (1.60 s); Z 62 [11], 2.92 s (1.60 s); 188 / 126 [31]
+   F pinball-bench: S 12 [2], 11.94 s (0.60 s); Z 11 [2], 10.34 s (0.60 s); 31 / 20 [4]
+   F pinball-bench-table: S 0 [0], 6.39 s (1.60 s); Z 0 [0], 6.39 s (1.60 s); 0 / 0 [0]
+   F pinball-fast: S 75 [7], 8.57 s (0.15 s); Z 56 [5], 6.66 s (0.15 s); 91 / 35 [6]
+   F pinball-fast-locked: S 8 [1], 2.63 s (0.13 s); Z 8 [1], 2.63 s (0.13 s); 8 / 0 [0]
+   F pinball-distance: S 0 [0], 0.00 s (0.00 s); Z 0 [0], 0.00 s (0.00 s); 0 / 0 [0]
+   F pinball-edge: S 0 [0], 0.00 s (0.00 s); Z 0 [0], 0.00 s (0.00 s); 0 / 0 [0]
+   F all: S 95 [10], 3.35 s (1.60 s); Z 75 [8], 2.88 s (1.60 s); 130 / 55 [10]
+
+wrong poses, frame by frame
+   pinball-bench 271 T S: starts 0 4 5 7, 22.2 px in view, inliers 8
+   pinball-bench 271 T Z: starts 0 4 5 7, 22.2 px in view, inliers 8
+   pinball-bench 191 F S: starts 0 1 2 3 4 5 6 7, 24.6 px in view, inliers 8
+   pinball-bench 191 F Z: starts 0 1 2 3 4 5 6 7, 24.6 px in view, inliers 8
+   the worst accepted second try: 2.33 px in view, pinball-bench 92

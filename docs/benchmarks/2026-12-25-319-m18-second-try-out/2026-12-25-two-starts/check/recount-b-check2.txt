@@ -1,0 +1,11 @@
+runs recounted: 896; differing from recount-b.json: 0; largest difference in maxTargetPx: 1.7763568394002505e-15
+mirror clips recounted: 8; differing: 0
+safety Z D15: large 0; more 3 (pinball-bench seed 3: Z 2 > S 1; pinball-bench seed 5: Z 3 > S 1; exit seed 6: Z 6 > S 4); mirrorExtra 0 (every held state: 0); holds false
+safety Z D25: large 0; more 1 (exit seed 6: Z 6 > S 4); mirrorExtra 0 (every held state: 0); holds false
+safety W D15: large 0; more 2 (pinball-bench seed 5: W 2 > S 1; exit seed 6: W 6 > S 4); mirrorExtra 0 (every held state: 0); holds false
+safety W D25: large 0; more 1 (pinball-tilt-sweep seed 1: W 3 > S 2); mirrorExtra 0 (every held state: 0); holds false
+safety Zx D15: large 0; more 4 (pinball-bench seed 2: Zx 3 > S 2; pinball-bench seed 4: Zx 3 > S 2; pinball-bench seed 7: Zx 3 > S 2; exit seed 6: Zx 6 > S 4); mirrorExtra 0 (every held state: 0); holds false
+safety Zx D25: large 0; more 1 (exit seed 6: Zx 6 > S 4); mirrorExtra 0 (every held state: 0); holds false
+safety Wx D15: large 0; more 1 (exit seed 6: Wx 6 > S 4); mirrorExtra 0 (every held state: 0); holds false
+safety Wx D25: large 0; more 0; mirrorExtra 0 (every held state: 0); holds true
+safety cells rebuilt: 8; differing: 0

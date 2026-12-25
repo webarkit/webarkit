@@ -1,0 +1,14 @@
+TRACK share on T, the three clips, %, S > Z by start: 81.11 > 83.10; 79.64 > 82.85; 80.55 > 83.13; 80.40 > 82.41; 80.18 > 82.77; 80.96 > 82.75; 80.79 > 83.18; 80.84 > 82.74; medians 80.67 > 82.81; median of the paired differences 2.20 points; higher with Z on 8 starts of 8
+   hand-near: medians 90.45 > 91.89
+   hand-far: medians 71.07 > 71.38
+   hand-dim: medians 78.67 > 82.72
+TRACK share on F, the three clips, %, S > Z by start: 94.51 > 94.30; 94.06 > 93.84; 94.13 > 94.15; 93.91 > 94.05; 94.34 > 94.10; 94.45 > 94.19; 94.52 > 94.37; 94.33 > 94.06; medians 94.33 > 94.12; median of the paired differences -0.22 points; higher with Z on 2 starts of 8
+   hand-near: medians 97.31 > 97.31
+   hand-far: medians 87.69 > 87.80
+   hand-dim: medians 96.08 > 95.41
+condition 1, how many % fewer, by start: 36.2; 41.5; 38.8; 32.7; 37.3; 37.7; 34.8; 40.4; 30% or more on 8 starts of 8; the least 32.7
+condition 6, Z - S per minute by start: 0.00; -0.31; -0.31; -0.31; -0.31; 0.00; 0.00; 0.00; lower on 4, equal on 4, higher on 0
+hand-dim on F, after frame 1836 (61.2 s), arm S, by start: the lock is lost at frame > holds again (three TRACK in a row) at frame: 1836 > 1848 (0.40 s, 3 detections, 0 lost); 1836 > 1848 (0.40 s, 3 detections, 0 lost); 1836 > 1848 (0.40 s, 3 detections, 0 lost); 1836 > 1848 (0.40 s, 3 detections, 0 lost); 1836 > 1848 (0.40 s, 3 detections, 0 lost); 1836 > 1848 (0.40 s, 3 detections, 0 lost); 1836 > 1848 (0.40 s, 3 detections, 0 lost); 1836 > 1848 (0.40 s, 3 detections, 0 lost); seconds, median 0.40
+hand-dim on F, after frame 1836 (61.2 s), arm Z, by start: the lock is lost at frame > holds again (three TRACK in a row) at frame: 1838 > 1938 (3.33 s, 25 detections, 0 lost); 1838 > 1898 (2.00 s, 14 detections, 1 lost); 1838 > 1870 (1.07 s, 8 detections, 0 lost); 1838 > 1870 (1.07 s, 8 detections, 0 lost); 1838 > 1898 (2.00 s, 15 detections, 0 lost); 1838 > 1898 (2.00 s, 14 detections, 1 lost); 1838 > 1878 (1.33 s, 8 detections, 2 lost); 1838 > 1898 (2.00 s, 13 detections, 2 lost); seconds, median 2.00
+hand-dim on F, arm S: frames not TRACK over the eight starts 593, of which after frame 1836 24 (to frame 1911)
+hand-dim on F, arm Z: frames not TRACK over the eight starts 667, of which after frame 1836 112 (to frame 1911)

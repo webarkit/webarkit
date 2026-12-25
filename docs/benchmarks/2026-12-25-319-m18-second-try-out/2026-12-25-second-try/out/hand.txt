@@ -1,0 +1,56 @@
+00-fissato.md aebefc6ab7e53fdec19210ff57dd1c0ce33a7953991359f00e574e8d346ca3a8
+00-fissato-nota-1.md 0d3d55e373feeaf02dd3ba111e037bd2be10be6b14974062126b2dcd5db54797
+00-fissato-nota-2.md c711530786cc1505f14b2ece2938e9bc72765bb04cbd03e3602b3ce59e2f7855
+
+S alone on T, distinct moments (interruptions of any start less than 0.5 s apart): 46; the gate asks for 15: enough
+   hand-near: 12 moments, 96 interruptions over the eight starts; at 15.30 s, 22.09 s, 22.83 s, 24.63 s, 25.36 s, 26.93 s, 30.79 s, 38.29 s, 39.06 s, 49.35 s, 55.65 s, 58.12 s
+   hand-far: 18 moments, 157 interruptions over the eight starts; at 6.36 s, 13.13 s, 20.13 s, 21.73 s, 22.79 s, 24.33 s, 26.16 s, 28.86 s, 32.36 s, 32.96 s, 41.69 s, 42.85 s, 45.99 s, 47.25 s, 49.75 s, 55.02 s, 57.48 s, 59.88 s
+   hand-dim: 16 moments, 147 interruptions over the eight starts; at 13.03 s, 17.79 s, 19.96 s, 20.76 s, 22.19 s, 32.46 s, 39.05 s, 42.52 s, 45.85 s, 47.95 s, 49.95 s, 51.45 s, 57.88 s, 59.91 s, 61.21 s, 62.38 s
+
+F's check, the clips at 30 fps: PASSED. Clip frames advanced after a TRACK frame of S, and after a second try Z kept (all: 2: 23)
+   hand-near: S 1: 14048; Z, kept none
+   hand-far: S 1: 9144, 2: 16; Z, kept 2: 5
+   hand-dim: S 1: 14280; Z, kept 2: 18
+   hand-near: gaps shorter than 32.4 ms 0; clip frames S skipped after a TRACK frame on F, over the eight starts 0
+   hand-far: gaps shorter than 32.4 ms 2; clip frames S skipped after a TRACK frame on F, over the eight starts 16, distinct 1154 1248
+   hand-dim: gaps shorter than 32.4 ms 0; clip frames S skipped after a TRACK frame on F, over the eight starts 0
+   beside, T: S after TRACK 2: 15712; Z after a kept second try 2: 161
+
+1. fewer interruptions, T: HOLDS. Medians of the eight starts: 37.5% fewer, 5.87 fewer per minute; the clips' medians fall on 3 of 3, rise on 0
+   per minute, S > Z by start: 14.50 > 9.26; 16.36 > 9.57; 15.13 > 9.27; 15.14 > 10.20; 15.77 > 9.89; 16.39 > 10.21; 14.24 > 9.28; 16.10 > 9.60
+   hand-near: median change -4.61 per minute (beside, the medians 11.08 > 6.47)
+   hand-far: median change -7.03 per minute (beside, the medians 20.08 > 13.05)
+   hand-dim: median change -6.49 per minute (beside, the medians 16.00 > 9.51)
+2. no less tracking, T: HOLDS. Z higher on 8 starts of 8: 81.11 > 83.10; 79.64 > 82.85; 80.55 > 83.13; 80.40 > 82.41; 80.18 > 82.77; 80.96 > 82.75; 80.79 > 83.18; 80.84 > 82.74
+3. no wrong poses from the second try, T and F: HOLDS
+   T: HOLDS, distinct frames with an accepted second try 45, judged 45, wrong 0
+   F: HOLDS, distinct frames with an accepted second try 10, judged 10, wrong 0
+4. no more wrong poses overall, T and F: HOLDS
+   T: HOLDS, per 1,000 accepted steps S 0.13 (2 of 15732), Z 0.00 (0 of 16409); not judged S 0, Z 0; wrong frames S [hand-dim 1280, hand-near 1184], Z []
+   F: HOLDS, per 1,000 accepted steps S 0.00 (0 of 37496), Z 0.00 (0 of 37277); not judged S 16, Z 16; wrong frames S [], Z []
+5. the cost, T: HOLDS. Second tries per 100 processed frames, the worst start (beside, all pooled): hand-near 1.66 (1.40); hand-far 2.64 (2.25); hand-dim 2.87 (2.62)
+6. F does not contradict it: HOLDS. Median change -0.15 per minute (beside, the medians 5.10 > 4.95)
+   per minute, S > Z by start: 4.94 > 4.94; 5.56 > 5.25; 5.25 > 4.94; 4.94 > 4.64; 5.26 > 4.95; 4.95 > 4.95; 5.26 > 5.26; 4.95 > 4.95
+
+ALL SIX HOLD
+
+beside, conditions 3 and 4 at 3.75 px (note 2; it does not decide): no verdict changes
+   3 T: HOLDS, wrong 0 of 45 judged
+   4 T: HOLDS, per 1,000 accepted steps S 0.32 (5), Z 0.06 (1); wrong frames S [hand-dim 1158, hand-dim 1280, hand-dim 1897, hand-far 1284, hand-near 1184], Z [hand-far 1284]
+   3 F: HOLDS, wrong 0 of 10 judged
+   4 F: HOLDS, per 1,000 accepted steps S 0.00 (0), Z 0.00 (0); wrong frames S [], Z []
+
+beside, clip by clip: interruptions over the eight starts [distinct moments]; seconds without a fresh pose per minute, median of the starts (the longest wait); second tries run / kept [distinct frames kept]
+   T hand-near: S 96 [12], 10.52 s (2.92 s); Z 59 [9], 9.19 s (3.05 s); 101 / 42 [14]
+   T hand-far: S 157 [18], 22.86 s (4.53 s); Z 104 [14], 21.61 s (4.53 s); 125 / 21 [8]
+   T hand-dim: S 147 [16], 21.28 s (5.32 s); Z 87 [12], 17.92 s (5.50 s); 185 / 98 [23]
+   T all: S 400 [46], 18.11 s (5.32 s); Z 250 [35], 16.14 s (5.50 s); 411 / 161 [45]
+   F hand-near: S 24 [3], 5.81 s (3.05 s); Z 24 [3], 5.81 s (3.05 s); 24 / 0 [0]
+   F hand-far: S 61 [11], 16.11 s (4.53 s); Z 58 [10], 15.73 s (4.53 s); 63 / 5 [5]
+   F hand-dim: S 48 [7], 8.22 s (2.65 s); Z 47 [7], 9.52 s (2.64 s); 65 / 18 [5]
+   F all: S 133 [21], 9.86 s (4.53 s); Z 129 [20], 10.06 s (4.53 s); 152 / 23 [10]
+
+wrong poses, frame by frame
+   hand-near 1184 T S: starts 6, 7.0 px in view, inliers 8
+   hand-dim 1280 T S: starts 4, 5.3 px in view, inliers 8
+   the worst accepted second try: 2.83 px in view, hand-near 499

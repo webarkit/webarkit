@@ -1,0 +1,13 @@
+exit 0 T pinball-fast-locked S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-fast-locked.mp4
+exit 0 T pinball-edge S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-edge.mp4
+exit 0 T pinball-distance S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-distance.mp4
+exit 0 F pinball-fast-locked S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-fast-locked.mp4
+exit 0 F pinball-fast S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-fast.mp4
+exit 0 F pinball-bench S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-bench.mp4
+exit 0 T pinball-bench S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-bench.mp4
+exit 0 F pinball-edge S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-edge.mp4
+exit 0 T pinball-fast S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-fast.mp4
+exit 0 F pinball-bench-table S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-bench-table.mp4
+exit 0 T pinball-bench-table S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-bench-table.mp4
+exit 0 F pinball-distance S,Z D:/kalwalt-github/webarkit-wt/second-try/examples/videos/pinball-distance.mp4
+jobs 12, failed 0

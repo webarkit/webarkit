@@ -1,0 +1,15 @@
+head d294870461ec09c264d21639ae8719ccaa598733, node v24.21.0; T {"stepMs":13.4,"acquireMs":31.2,"detectMs":82.95}
+
+pinball-bench.mp4, 298 frames, 480x270
+  exports, eight runs pooled: TRACK 2883 of 5013, 57.51%; each 57.8 54.7 57.1 59.7 59.9 54.5 58.9 57.3; advance after TRACK 1: 630, 2: 2190, 3: 63; most frequent 2
+  replay on T, seed 1:        TRACK 228 of 440, 51.82%; advance after TRACK 2: 228; most frequent 2
+  difference -5.69 points: MORE THAN 5; the most frequent advance: 2 in both
+  beside, seeds 1 to 8 pooled: 53.31% (difference -4.20); each 51.8 55.8 56.1 54.5 49.5 49.5 55.8 53.2; most frequent advance 2
+
+pinball-bench-table.mp4, 267 frames, 203x360
+  exports, eight runs pooled: TRACK 4145 of 5048, 82.11%; each 83.2 80.3 78.8 81.4 83.5 80.9 83.7 84.5; advance after TRACK 1: 1498, 2: 2473, 3: 169, 4: 5; most frequent 2
+  replay on T, seed 1:        TRACK 402 of 468, 85.90%; advance after TRACK 2: 401; most frequent 2
+  difference 3.79 points: within 5; the most frequent advance: 2 in both
+  beside, seeds 1 to 8 pooled: 84.60% (difference 2.49); each 85.9 83.9 84.4 82.9 84.9 85.4 83.9 85.4; most frequent advance 2
+
+T'S CHECK FAILED

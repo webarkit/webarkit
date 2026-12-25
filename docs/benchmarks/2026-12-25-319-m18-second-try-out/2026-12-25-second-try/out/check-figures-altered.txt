@@ -1,0 +1,12 @@
+== altered copy 1
+NOT FOUND 14,16 |  meno attesa di una posa nuova:** da 18,11 a 14,16 secondi al minuto. Il gu
+123 figures looked for in 14 saved outputs, 1 not found; 18 table lines made again, 0 not in the report as made
+exit 1
+== altered copy 2
+NOT FOUND 64 | pondere:** S da solo, su T, si interrompe in 64 momenti distinti; ne ser
+123 figures looked for in 14 saved outputs, 1 not found; 18 table lines made again, 0 not in the report as made
+exit 1
+== altered copy 3
+TABLE LINE NOT AS MADE | | **T, insieme** | 15,45 → 9,58 | 46 → 35 | 18,11 → 16,14 | 411 / 161 (45) |
+123 figures looked for in 14 saved outputs, 0 not found; 18 table lines made again, 1 not in the report as made
+exit 1

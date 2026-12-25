@@ -1,0 +1,22 @@
+1: hand-dim 646, second try, 0.14 px, inliers 22, runs: T Z k0 second try T Z k1 second try T Z k2 second try T Z k3 second try T Z k4 second try T Z k6 second try T Z k7 second try
+2: hand-near 1184, wrong, 7.02 px, inliers 8, runs: T S k6
+3: hand-dim 1878, second try, 0.28 px, inliers 14, runs: T Z k4 second try
+4: hand-dim 1737, second try, 0.14 px, inliers 12, runs: T Z k0 second try T Z k1 second try T Z k2 second try T Z k4 second try T Z k5 second try T Z k6 second try T Z k7 second try
+5: hand-dim 1798, second try, 0.26 px, inliers 18, runs: T Z k0 second try T Z k1 second try T Z k2 second try T Z k4 second try T Z k5 second try T Z k6 second try T Z k7 second try
+6: hand-near 739, second try, 0.08 px, inliers 27, runs: T Z k0 second try T Z k1 second try T Z k3 second try T Z k5 second try T Z k6 second try T Z k7 second try
+7: hand-dim 974, second try, 0.20 px, inliers 15, runs: T Z k0 second try T Z k1 second try T Z k2 second try T Z k3 second try T Z k4 second try T Z k5 second try T Z k6 second try T Z k7 second try
+8: hand-dim 599, second try, 0.26 px, inliers 18, runs: T Z k0 second try T Z k1 second try T Z k2 second try T Z k3 second try T Z k4 second try T Z k6 second try T Z k7 second try
+9: hand-dim 546, second try, 0.19 px, inliers 28, runs: T Z k0 second try T Z k2 second try T Z k4 second try T Z k6 second try
+10: hand-dim 1172, second try, 0.13 px, inliers 21, runs: T Z k0 second try T Z k1 second try T Z k2 second try T Z k3 second try T Z k4 second try T Z k5 second try T Z k6 second try T Z k7 second try
+11: hand-dim 1738, second try, 0.27 px, inliers 16, runs: T Z k3 second try
+12: hand-dim 1836, second try, 0.21 px, inliers 14, runs: F Z k0 second try F Z k1 second try F Z k2 second try F Z k3 second try F Z k4 second try F Z k5 second try F Z k6 second try F Z k7 second try
+13: hand-near 704, second try, 0.15 px, inliers 19, runs: T Z k2 second try T Z k4 second try
+14: hand-near 499, second try, 2.83 px, inliers 10, runs: T Z k0 second try T Z k6 second try
+15: hand-dim 1855, second try, 0.13 px, inliers 27, runs: T Z k1 second try T Z k2 second try T Z k4 second try T Z k5 second try T Z k6 second try T Z k7 second try
+16: hand-dim 1500, second try, 0.39 px, inliers 10, runs: T Z k0 second try T Z k1 second try T Z k2 second try T Z k4 second try T Z k5 second try T Z k6 second try T Z k7 second try
+17: hand-far 190, second try, 0.18 px, inliers 23, runs: F Z k1 second try
+18: hand-near 459, second try, 0.27 px, inliers 23, runs: T Z k1 second try T Z k3 second try T Z k5 second try T Z k7 second try
+19: hand-near 487, second try, 0.35 px, inliers 15, runs: T Z k2 second try
+20: hand-far 1319, second try, 0.40 px, inliers 14, runs: F Z k0 second try
+21: hand-dim 1280, wrong, 5.25 px, inliers 8, runs: T S k4
+22: hand-near 663, second try, 0.18 px, inliers 14, runs: T Z k2 second try T Z k4 second try

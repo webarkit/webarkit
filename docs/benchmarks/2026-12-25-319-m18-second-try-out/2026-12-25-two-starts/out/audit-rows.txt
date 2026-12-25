@@ -1,0 +1,12 @@
+summaries 104, runs 976, rows 2566977; second starts 148876, kept 24251; rows charged 88999; rows whose lock poses were checked (rule H) 140526
+
+fatal check 2, exact: each arm's first difference from S (same clip, schedule and seed)
+   B: a kept second start on S's frame, after a shipped start equal to S's 31; another frame than S's, moved by exactly the charge on the row before 5
+   Sp: another frame than S's, moved by exactly the charge on the row before 108; no difference 28
+   W: a kept second start on S's frame, after a shipped start equal to S's 124; another frame than S's, moved by exactly the charge on the row before 31; no difference 9
+   Wx: a kept second start on S's frame, after a shipped start equal to S's 119; another frame than S's, moved by exactly the charge on the row before 29; no difference 4
+   Z: a kept second start on S's frame, after a shipped start equal to S's 114; no difference 10; another frame than S's, moved by exactly the charge on the row before 40
+   Z0: a kept second start on S's frame, after a shipped start equal to S's 7; no difference 1
+   Zx: a kept second start on S's frame, after a shipped start equal to S's 110; another frame than S's, moved by exactly the charge on the row before 38; no difference 4
+
+ALL ROWS AS THE RULES SAY

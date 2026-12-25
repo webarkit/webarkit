@@ -1,0 +1,2 @@
+table, 203x360, 8 exports: 4145 TRACK frames, step 12.70, rest 32.70, together 45.40 ms; 248 DETECT frames, detection 82.70 ms
+wall, 480x270, 8 exports: 2883 TRACK frames, step 14.60, rest 26.60, together 41.20 ms; 816 DETECT frames, detection 83.00 ms

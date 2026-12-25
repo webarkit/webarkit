@@ -1,0 +1,3 @@
+hand-near S on T, gate run and full run: identical
+hand-far S on T, gate run and full run: identical
+hand-dim S on T, gate run and full run: identical

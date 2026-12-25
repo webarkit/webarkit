@@ -1,0 +1,9 @@
+hand-near: 432c489a46d8223273779b3b6f6e1c1edb16e7ba29911d7f2158471306057978
+   stored 1280x720, rotation -90, shown 720x1280, processed 203x360; 1955 frames, 65.11 s; gaps 32.645 to 34.033 ms, 0 beyond 0.9 ms, 0 shorter than F's 32.4
+   AS ASKED
+hand-far: 0d59440de239f0fd37b7eed690c99259e562b30a36f6520e81bfc76a477036f6
+   stored 1280x720, rotation -90, shown 720x1280, processed 203x360; 1798 frames, 59.88 s; gaps 32.111 to 34.589 ms, 4 beyond 0.9 ms, 2 shorter than F's 32.4
+   AS ASKED
+hand-dim: 30c6f804f7e8e5a46eeeff810cd6c2af276c341febadbe1f756f95c948aadc26
+   stored 1280x720, rotation -90, shown 720x1280, processed 203x360; 2086 frames, 69.48 s; gaps 33.044 to 33.622 ms, 0 beyond 0.9 ms, 0 shorter than F's 32.4
+   AS ASKED

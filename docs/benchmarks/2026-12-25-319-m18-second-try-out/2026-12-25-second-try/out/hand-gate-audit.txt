@@ -1,0 +1,2 @@
+runs 24, rows 19528, held steps 15712, second tries 0, kept 0; held steps whose two poses were checked 15712
+ALL ROWS AS THE RULES SAY

@@ -1,0 +1,356 @@
+{
+ "Z": {
+  "D15": {
+   "rows": [
+    {
+     "clip": "pinball-bench",
+     "with": 0.9900990099010016,
+     "without": 0.995024875621894,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-bench-table",
+     "with": 0.43478260869564167,
+     "without": 0.43859649122806843,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-fast",
+     "with": 0.9607520195399673,
+     "without": 0.9625018293163379,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-fast-locked",
+     "with": 0.11054743501638598,
+     "without": 0.11105078084599995,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-distance",
+     "with": 0.2705436387162621,
+     "without": 0.2706359945872805,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-edge",
+     "with": 0.17730496453900457,
+     "without": 0.17761989342805862,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "exit",
+     "with": 0.045749207203179765,
+     "without": 0.04583273902914442,
+     "crossS": 64,
+     "crossArm": 64,
+     "crossTrackS": 64,
+     "crossTrackArm": 64
+    },
+    {
+     "clip": "exit-board",
+     "with": 0.412367649419906,
+     "without": 0.41322314049587305,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    }
+   ],
+   "up": [],
+   "down": [],
+   "holds": false,
+   "upWith": [],
+   "downWith": [],
+   "holdsWith": false,
+   "moved": 0.004925865720892375
+  },
+  "D25": {
+   "rows": [
+    {
+     "clip": "pinball-bench",
+     "with": 8.086239492159375,
+     "without": 8.128784350256169,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-bench-table",
+     "with": 1.1227673927902728,
+     "without": 1.1310169092786424,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-fast",
+     "with": 0.6769995944175164,
+     "without": 0.6799457276485796,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-fast-locked",
+     "with": 0.10912939849421832,
+     "without": 0.1097557820665429,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-distance",
+     "with": 0.2702702702702737,
+     "without": 0.2706359945872805,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-edge",
+     "with": 0.17636017787184244,
+     "without": 0.1769877941631961,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "exit",
+     "with": 0.045749207203179765,
+     "without": 0.04583273902914442,
+     "crossS": 64,
+     "crossArm": 64,
+     "crossTrackS": 64,
+     "crossTrackArm": 64
+    },
+    {
+     "clip": "exit-board",
+     "with": 0.4115226337448661,
+     "without": 0.41322314049587305,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    }
+   ],
+   "up": [
+    "pinball-bench",
+    "pinball-bench-table"
+   ],
+   "down": [],
+   "holds": true,
+   "upWith": [
+    "pinball-bench",
+    "pinball-bench-table"
+   ],
+   "downWith": [],
+   "holdsWith": true,
+   "moved": 0.04254485809679309
+  }
+ },
+ "W": {
+  "D15": {
+   "rows": [
+    {
+     "clip": "pinball-bench",
+     "with": 0.1534475940060176,
+     "without": 0.15990131958226783,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-bench-table",
+     "with": 0.43478260869564167,
+     "without": 0.43859649122806843,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-fast",
+     "with": 0.9607520195399673,
+     "without": 0.9625018293163379,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-fast-locked",
+     "with": 0.11054743501638598,
+     "without": 0.11105078084599995,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-distance",
+     "with": 0.2705436387162621,
+     "without": 0.2706359945872805,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-edge",
+     "with": 0.17730496453900457,
+     "without": 0.17761989342805862,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "exit",
+     "with": 0.045749207203179765,
+     "without": 0.04583273902914442,
+     "crossS": 64,
+     "crossArm": 64,
+     "crossTrackS": 64,
+     "crossTrackArm": 64
+    },
+    {
+     "clip": "exit-board",
+     "with": 0.412367649419906,
+     "without": 0.41322314049587305,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    }
+   ],
+   "up": [],
+   "down": [],
+   "holds": false,
+   "upWith": [],
+   "downWith": [],
+   "holdsWith": false,
+   "moved": 0.0064537255762502355
+  },
+  "D25": {
+   "rows": [
+    {
+     "clip": "pinball-bench",
+     "with": 8.086239492159375,
+     "without": 8.128784350256169,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-bench-table",
+     "with": 1.674986330774992,
+     "without": 1.6930462217490572,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-fast",
+     "with": 0.6769995944175164,
+     "without": 0.6799457276485796,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-fast-locked",
+     "with": 0.10912939849421832,
+     "without": 0.1097557820665429,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-distance",
+     "with": 0.26990405039185816,
+     "without": 0.2706359945872805,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "pinball-edge",
+     "with": 0.17636017787184244,
+     "without": 0.1769877941631961,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    },
+    {
+     "clip": "exit",
+     "with": -10.52978778165928,
+     "without": -10.554429268806672,
+     "crossS": 64,
+     "crossArm": 64,
+     "crossTrackS": 64,
+     "crossTrackArm": 64
+    },
+    {
+     "clip": "exit-board",
+     "with": -7.285062840618394,
+     "without": -7.27908455181182,
+     "crossS": 32,
+     "crossArm": 32,
+     "crossTrackS": 0,
+     "crossTrackArm": 0
+    }
+   ],
+   "up": [
+    "pinball-bench",
+    "pinball-bench-table"
+   ],
+   "down": [
+    "exit",
+    "exit-board"
+   ],
+   "holds": false,
+   "upWith": [
+    "pinball-bench",
+    "pinball-bench-table"
+   ],
+   "downWith": [
+    "exit",
+    "exit-board"
+   ],
+   "holdsWith": false,
+   "moved": 0.04254485809679309
+  }
+ }
+}

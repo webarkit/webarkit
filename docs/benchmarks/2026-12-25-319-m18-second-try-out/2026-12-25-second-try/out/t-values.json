@@ -1,0 +1,12 @@
+{
+  "stepMs": 13.4,
+  "acquireMs": 31.2,
+  "detectMs": 82.95,
+  "trackFrames": 7028,
+  "detectFrames": 1064,
+  "raw": {
+    "step": 13.400000005960464,
+    "rest": 31.19999998807907,
+    "detect": 82.95000000298023
+  }
+}

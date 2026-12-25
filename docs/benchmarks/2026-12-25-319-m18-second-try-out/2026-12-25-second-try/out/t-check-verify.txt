@@ -1,0 +1,18 @@
+1. clip frames advanced after each kind of frame (busy time ÷ the clip's frame gap, rounded up)
+   25 fps, T: {"track":2,"step refused, detection":4,"no lock, detection":3}
+   25 fps, D15: {"track":1,"step refused, detection":3,"no lock, detection":3}
+   25 fps, D25: {"track":2,"step refused, detection":4,"no lock, detection":3}
+   25 fps, a second try kept / refused: T 2 / 4, D25 2 / 4
+   30 fps, T: {"track":2,"step refused, detection":4,"no lock, detection":4}
+   30 fps, D15: {"track":2,"step refused, detection":4,"no lock, detection":4}
+   30 fps, D25: {"track":2,"step refused, detection":4,"no lock, detection":4}
+   30 fps, a second try kept / refused: T 2 / 5, D25 3 / 5
+   the first check's arm S, pinball-bench, D25, seeds 1 to 8: 228/440 51.8; 252/452 55.8; 256/456 56.1; 244/448 54.5; 216/436 49.5; 216/436 49.5; 252/452 55.8; 236/444 53.2; pooled 53.31%
+   the first check's arm S, pinball-bench-table, D15, seeds 1 to 8: 402/468 85.9; 386/460 83.9; 390/462 84.4; 378/456 82.9; 394/464 84.9; 398/466 85.4; 386/460 83.9; 398/466 85.4; pooled 84.60%
+   the first check's arm S, pinball-bench-table, D25, seeds 1 to 8: 402/468 85.9; 386/460 83.9; 390/462 84.4; 378/456 82.9; 394/464 84.9; 398/466 85.4; 386/460 83.9; 398/466 85.4; pooled 84.60%
+
+2 and 3. the exports
+   wall: frames 5013, TRACK 2883, DETECT 816, LOST 1314; TRACK share 57.51%
+      medians, ms: step 14.60, rest of a TRACK frame 26.60, whole TRACK frame 41.60; detection on DETECT frames 83.00, on LOST frames 44.20; whole LOST frame 73.00
+   table: frames 5048, TRACK 4145, DETECT 248, LOST 655; TRACK share 82.11%
+      medians, ms: step 12.70, rest of a TRACK frame 32.70, whole TRACK frame 45.80; detection on DETECT frames 82.70, on LOST frames 79.70; whole LOST frame 118.50

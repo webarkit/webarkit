@@ -1,0 +1,6 @@
+exit 0 T hand-near S,Z D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-near.mp4
+exit 0 T hand-far S,Z D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-far.mp4
+exit 0 T hand-dim S,Z D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-dim.mp4
+exit 0 F hand-far S,Z D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-far.mp4
+exit 0 F hand-near S,Z D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-near.mp4
+exit 0 F hand-dim S,Z D:/kalwalt-github/media-originals/tab9-2026-12-25/hand-dim.mp4

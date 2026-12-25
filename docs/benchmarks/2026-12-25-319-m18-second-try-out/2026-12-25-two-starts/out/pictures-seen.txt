@@ -1,0 +1,61 @@
+What the pictures of the far poses show, looked at one by one (pictures/sheet-01.png to sheet-04.png; six of
+them also at full size: 010, 017, 020, 022, 023, 033). Green: the accepted pose. Yellow: SIFT's ESTIMATE.
+Written by hand after looking; out/pictures-list.txt says which arms, schedules and seeds accept each pose.
+A reading of a picture is a judgement by eye, at 2x the processing size, not a measurement.
+
+Three kinds:
+  IN VIEW   the pose and the estimate lie on each other over the part of the poster that is in the frame; they
+            part only beyond the frame's edge, where neither is held by anything. Not a visibly wrong pose.
+  CORNER    the pose lies on the poster, with one corner or one side a few pixels off. A small error.
+  WRONG     the outline is plainly not the poster's.
+
+001 exit 766                IN VIEW   a strip of the poster at the left edge, under the lamp's glare
+002 exit 772                IN VIEW   the same passage
+003 exit 773                IN VIEW
+004 exit 773                IN VIEW
+005 exit 774                IN VIEW
+006 exit 774                IN VIEW
+007 exit 778                IN VIEW
+008 exit 778                IN VIEW
+009 exit 779                IN VIEW
+010 exit 780                IN VIEW   seen at full size: the two outlines part by about 10 picture px at the picture's left border, outside the frame
+011 exit 782                IN VIEW
+012 exit 801                IN VIEW
+013 exit 1625               IN VIEW   the top of the poster at the bottom edge
+014 exit 1636               IN VIEW   the same
+015 pinball-bench 90        CORNER    the bottom-left corner inside the poster; the poster is small and blurred
+016 pinball-bench 90        CORNER    the same
+017 pinball-bench 91        CORNER    seen at full size: three corners on the estimate's, the bottom-left one 3 to 4 frame px inside. A lock the second start saved
+018 pinball-bench 91        CORNER
+019 pinball-bench 91        CORNER
+020 pinball-bench 91        CORNER    seen at full size: as 017. A pose of the second start that replaced the shipped one; arm S's own pose on that frame is drawn beside it and is no nearer
+021 pinball-bench 92        CORNER
+022 pinball-bench 92        CORNER    seen at full size: the bottom-left corner about 4 frame px inside. A lock the second start saved
+023 pinball-bench 92        CORNER    seen at full size: the left side about 5 frame px outside the poster at the top, more at the bottom. A pose of the shipped start (arms Z and Sp). First written as WRONG, and moved: see the note below
+024 pinball-bench 191       WRONG     the top side far above the frame. The shipped start's pose (arms S, Z, Zx, Sp); W, Wx and B do not have it
+025 pinball-bench 271       WRONG     the same shape. The shipped start's pose (arms S, Z, Zx, Sp); W and Wx do not have it
+026 pinball-bench-table 56  WRONG     a smaller, skewed outline inside the poster. Arm S's own, every frame
+027 pinball-bench-table 60  WRONG     a larger, skewed outline. Arm S's own
+028 pinball-bench-table 64  CORNER    the top side a little off
+029 pinball-distance 678    CORNER    the left side a little off. Arm B only
+030 pinball-tilt-sweep 0    CORNER    the bottom-left corner a few px off
+031 pinball-tilt-sweep 1    CORNER    the same. Arm S's own
+032 pinball-tilt-sweep 2    CORNER    very near the estimate. A lock the second start saved across the loop, arm B
+033 pinball-tilt-sweep 3    CORNER    seen at full size: the outline is smaller than the poster, its right side and top 3 to 4 frame px inside. A lock the second start saved across the loop
+034 pinball-tilt-sweep 4    CORNER
+035 pinball-tilt-sweep 8    WRONG     the bottom-right corner well outside the poster. Arm S's own, every frame
+036 pinball-tilt-sweep 14   WRONG     the top side tilted. Arm S's own, every frame
+037 pinball-tilt-sweep 25   CORNER    Arm S's own
+038 pinball-tilt-sweep 28   CORNER
+
+Counts: 38 pictures. IN VIEW 14 (all of exit). CORNER 18. WRONG 6.
+The 6 WRONG are poses the shipped tracker has (arm S on that frame): 024, 025, 026, 027, 035, 036.
+
+Note, the same day, after a reviewer of the report pointed at it: 023 (21.0 target px, 3.47 px in view; a pose of the
+shipped start) had been written as WRONG, while 033 (20.5 target px, 3.20 px in view; a lock a second start saved) and
+031 and 032 (22.8 and 22.0 target px) were CORNER. Looked at again side by side, 023 and 033 are the same size of
+error, one side a few px off, so 023 is CORNER too. The first reading was made knowing which arm each pose came
+from, and it drew the line between CORNER and WRONG where the second start's poses fell on the mild side. So the
+classes are a judgement by eye and the report does not rest on them: it gives the measured error in view instead
+(out/tables.txt, section 3: the second start's own far poses 0.55 to 3.44 px in view, arm S's up to 24.62).
+The poses a second start itself gave (a saved or a replacing one) that are far: 010 exit 780 (IN VIEW), and 003 exit 773 in the every-frame run (IN VIEW); 017, 020 and 022 on pinball-bench (CORNER); 032 and 033 on pinball-tilt-sweep, across the loop (CORNER). None is WRONG.
