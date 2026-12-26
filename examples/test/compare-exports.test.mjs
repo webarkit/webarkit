@@ -155,9 +155,10 @@ describe("compareExports", () => {
     });
 });
 
-// #243: the filter is a tracker option; it changes the pose, never the footage. Neither
-// compareExports nor compare-bench.mjs reads tracker.options today: this guards against a
-// future refusal of a pair that differs there.
+// #243: the filter is a tracker option; it changes the pose, never the footage. Of
+// tracker.options, compareExports and compare-bench.mjs read secondTry alone (#320,
+// second-try-option.test.mjs), to name each arm: this guards against a future refusal of a pair
+// that differs there.
 describe("two exports of the same footage that differ only in the pose filter", () => {
     const times = [0.1, 0.35, 0.6, 0.85];
     const withFilter = (mode, pdx) =>

@@ -414,7 +414,9 @@ summaries and the corners' jitter and spread on the frames both posed
 side by side, on the same footage. It refuses — one line, exit 1 — exports it
 cannot align: a webcam run (its media time is the stream's), an export from
 before `metricsVersion` 1, or of a version the module does not read
-(`READABLE_METRICS_VERSIONS`), another clip, another processing size.
+(`READABLE_METRICS_VERSIONS`), another clip, another processing size, or one
+whose second-try option (`?secondTry=`, below) the tracker would refuse, or
+whose frames do not bear it out. A row names each run's second-try arm.
 
 **`metricsVersion` 2 adds a stability metric of the pose.** Each frame gains `H`,
 at full precision, and `poseCorners`, the target's corners through
@@ -465,8 +467,8 @@ and `?camera=`: `?mode=`, `?target=`, `?window=` (10–2000 frames) and
 `?clip=` (a bundled clip's file name, which also selects that source) — e.g.
 `bench-nft.html?mode=tracking&window=300&clip=pinball-static.mp4`
 (tracking defaults to `target=wnft`); and `?detection=`, `?loops=`,
-`?run=`, `?seed=` and `?poseFilter=`, below. A value of one of those five that
-cannot be read refuses Start rather than fall back to a default.
+`?run=`, `?seed=`, `?poseFilter=` and `?secondTry=`, below. A value of one of
+those six that cannot be read refuses Start rather than fall back to a default.
 
 **Seeded RANSAC: `?seed=`.** An integer in [-4294967295, 4294967295] seeds
 every detection's RANSAC from the seed and the media time of the frame it
@@ -506,6 +508,28 @@ so a filtered export replays filtered, with the parameters it recorded, but
 on the clip's media time in milliseconds, not the device's wall time.
 `replay-clips.mjs --transfer`, which replays with its own options, refuses an
 export recorded with the filter on rather than replay it unfiltered.
+
+**The second try: `?secondTry=`.** `last-pose` runs `NftTracker` with its
+`secondTry` option on, `{ mode: "last-pose" }` (#320): a held step that is
+refused runs once more on the same frame, from the last pose
+([`packages/nft-tracker/README.md`](../packages/nft-tracker/README.md)). `off`,
+or no `?secondTry=`, runs without it, as the page always has. It runs in the
+tracking mode, on both detection paths, since the step is the main thread's in
+either. Anything else refuses Start, and so does `last-pose` in the two modes
+with no step to try again: the stateless one, which has no tracker, and
+detection-only, which holds no lock. The export records the option in
+`tracker.options.secondTry`; an export older than it has none there, and ran
+without. With the option on every frame carries `secondTry`: `null` when no
+second try ran on it, or `{ kept, loss }`, whether its pose was kept and, if
+not, why it was refused. With it off no frame has the key. A frame with a second
+try has the time of both steps in its `trackerTimings`, so `trackStepMs`, taken
+over the TRACK frames, includes it where it was kept; a refused one's time is
+in its frame's `trackerTimings` and in `frameMs`. A frame that a second try saved
+counts in `heldLockSteps.n` and not in `lost`. The page's definitions do
+not change with the option, and neither does `metricsVersion`.
+`compare-bench.mjs` names each run's arm, `replay-clips.mjs --sequence` replays
+an export with the option it recorded, and `--transfer`, which replays with its
+own options, refuses one recorded with it on, or whose frames say it was.
 
 ### Detection off the frame loop: `?detection=worker`
 
