@@ -457,6 +457,7 @@
         parseRunParams,
         percentile,
         poseFilterOption,
+        secondTryOption,
         provenanceFindings,
         provenanceRefusal,
         servedShapeError,
@@ -521,6 +522,15 @@
         DEFAULT_POSE_FILTER_TRANSLATION_BETA,
         DEFAULT_POSE_FILTER_D_CUTOFF,
       });
+      /**
+       * `?secondTry=` (#320): the `secondTry` option every tracker this page
+       * builds runs with (secondTryOption), `{ mode: "last-pose" }` or
+       * `{ mode: "off" }`, on both detection paths: the tracker is the main
+       * thread's in either. The one object the constructor and the export's
+       * `tracker.options` read, as POSE_FILTER is. Start refuses it on in the
+       * two modes with no held step.
+       */
+      const SECOND_TRY = secondTryOption(TUNING.secondTry);
       /** The worker's module, which imports the packages from this page's bundle by URL. */
       const WORKER_MODULE = "js/detection-worker.mjs";
       const DETECTION_POLICY = "on-demand, one in flight, dropped not queued";
@@ -1266,7 +1276,8 @@
        * page does not override, except the scene keypoint budget. Recorded in
        * the export so a run stays readable after a default changes. Its
        * `poseFilter` is POSE_FILTER, the object the tracker was built with, the
-       * filter's parameters written out when it is on.
+       * filter's parameters written out when it is on, and its `secondTry` is
+       * SECOND_TRY.
        */
       function trackerOptions(maxKeypoints, mode, detectionPath) {
         return {
@@ -1279,6 +1290,7 @@
           ...TRACKER_DEFAULTS,
           ...TUNING.trackerOverrides,
           poseFilter: POSE_FILTER,
+          secondTry: SECOND_TRY,
         };
       }
 
@@ -1334,6 +1346,7 @@
                 detectionOnly: mode === "detection-only",
                 externalDetection: run.path === "worker",
                 poseFilter: POSE_FILTER,
+                secondTry: SECOND_TRY,
                 clock,
                 // Called by the tracker only when it detects itself (never in a
                 // worker run, whose worker builds the same generator).
@@ -1704,6 +1717,8 @@
           // was built with (?poseFilter=, #243): { mode: "one-euro" } with the
           // filter's parameters written out, or { mode: "off" }.
           // Absent from options in exports older than #243, which all ran off.
+          // secondTry likewise (?secondTry=, #320): with { mode: "last-pose" }
+          // every frame carries secondTry, and with { mode: "off" } none does.
           tracker: lastTracker,
           // How the run detected (detectionRecord); absent in exports older
           // than the worker path, which all detected on the frame loop.
@@ -1956,6 +1971,7 @@
                   seed: SEED,
                   backend: cv.capabilities,
                   poseFilter: TUNING.poseFilter,
+                  secondTry: TUNING.secondTry,
                 });
           if (refusal) {
             showError(refusal);

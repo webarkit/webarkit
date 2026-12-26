@@ -35,6 +35,7 @@
  */
 
 import { READABLE_METRICS_VERSIONS } from "./bench-definitions.mjs";
+import { exportSecondTry } from "./bench-export-checks.mjs";
 import { mediaKey } from "./bench-loops.mjs";
 import { percentile } from "./bench-stats.mjs";
 
@@ -45,7 +46,9 @@ import { percentile } from "./bench-stats.mjs";
  * recorded processing size, and its detection must have run on the frame loop
  * (`detection.path` not `"worker"`): a worker run's frames wait for detections
  * the sequence replay never hands in, so it would answer the frames the
- * worker's detection locked with `no-detection`.
+ * worker's detection locked with `no-detection`. And its record of
+ * the second try must be one `exportSecondTry` gives no `error` for (#320), or
+ * the replay could run the other arm, or fail once the clip is decoded.
  */
 export function sequenceRefusal(e, { sha256, clips }) {
     if (e?.mode !== "tracking") return `it is a ${e?.mode ?? "(no mode)"} run, not a tracking run`;
@@ -70,6 +73,8 @@ export function sequenceRefusal(e, { sha256, clips }) {
     if (!e.tracker?.options) {
         return "it records no tracker options, so the replay could not run the tracker it ran";
     }
+    const { error } = exportSecondTry(e);
+    if (error) return `it ${error}`;
     return null;
 }
 

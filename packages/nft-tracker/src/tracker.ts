@@ -51,7 +51,9 @@
  * as deep as the patches start), fits a homography to them
  * (`robustHomography`) and judges it (`trackFrame`). A step that fails drops
  * the lock, says why (`trackLoss`), and the same frame is detected again; a
- * detection that fails is `"LOST"`.
+ * detection that fails is `"LOST"`. With the `secondTry` option on, off by
+ * default, a refused step whose lock had a previous pose is first tried again
+ * from the last one ({@link SecondTryOptions}).
  *
  * **Detection-only.** With `detectionOnly`, or a target that cannot be
  * tracked — no patches ("the tracker then runs in detection-only mode",
@@ -459,6 +461,46 @@ export type PoseGuardOptions =
 export const DEFAULT_POSE_GUARD: PoseGuardOptions = Object.freeze({ mode: "off" });
 
 /**
+ * A second try from the last pose (#320, M18): `"off"`, the default, or
+ * `"last-pose"`. When `trackFrame` refuses the step of a lock with a
+ * `previous` pose, the step runs once more on the same frame with
+ * `previous = null`, so it starts from the last pose instead of the
+ * prediction, with the same options.
+ *
+ * - **Accepted,** its result is the frame's result, and the lock is what any
+ *   accepted step leaves: the old current pose, then the new one.
+ * - **Refused,** the frame goes on as without the option: the lock drops, and
+ *   `trackLoss` and `tracking` are the first step's.
+ *
+ * It never follows an accepted step; nor a lock's first step or the step that
+ * confirms a consumed detection, which have no prediction to be wrong; nor a
+ * refusal by the `conditioning` option, which reads an accepted step. A second
+ * try the step accepts is read by `conditioning` like any accepted step. Each
+ * result carries what became of it as `secondTry` ({@link SecondTryReading}).
+ *
+ * **Measured on desktop replays only** (#319), with a tablet's pace modelled:
+ * whether it is worth its time on a device is #321's question, and it stays off
+ * until that is answered.
+ *
+ * An unknown mode, and a key the option does not read, are each a
+ * `RangeError` at construction.
+ */
+export type SecondTryOptions = { readonly mode: "off" } | { readonly mode: "last-pose" };
+
+/** Off: a refused step drops the lock at once, as before the option existed. */
+export const DEFAULT_SECOND_TRY: SecondTryOptions = Object.freeze({ mode: "off" });
+
+/**
+ * What became of a frame's second try, with the `secondTry` option on.
+ * `kept: true` says the frame's result is the second try's. `kept: false`
+ * says it is not, and `loss` why: the step's own reason, or
+ * `"conditioning"` when the step accepted it and that option refused it.
+ */
+export type SecondTryReading =
+    | { readonly kept: true; readonly loss: null }
+    | { readonly kept: false; readonly loss: TrackLoss };
+
+/**
  * `"closed-form-below"`'s threshold, degrees, when it is omitted: where both
  * rules first hold at the grid of the characterisation's table, a construction
  * that renders and estimates with the same `K` (see {@link PoseGuardOptions}).
@@ -589,6 +631,8 @@ export interface NftTrackerOptions {
      * given with `mode: "off"` is refused, as `poseFilter` refuses a parameter.
      */
     readonly poseGuard?: PoseGuardOptions;
+    /** See {@link SecondTryOptions} and {@link DEFAULT_SECOND_TRY}. */
+    readonly secondTry?: SecondTryOptions;
     /**
      * A clock in milliseconds, e.g. `() => performance.now()`. When given,
      * every result carries {@link TrackTimings}; the tracker reads no clock of
@@ -627,9 +671,11 @@ export interface TrackTimings {
      * The tracking step when it ran — prediction, cull, pyramid, alignment,
      * fit, judgement; the pose (a backend call) is not in it. On `"TRACK"`
      * frames, ADR-0001 point 5's "tracker-side TypeScript compute in the
-     * tracking state". Else 0. A frame that drops its lock and then confirms
-     * a consumed detection runs two steps, and this is their sum (as are
-     * the three parts below).
+     * tracking state". Else 0. A frame may run more than one step, and this
+     * is the sum of those that ran (as are the three parts below): a second
+     * one when it drops its lock and then confirms a consumed detection, and
+     * one more when the `secondTry` option tried its refused step again,
+     * whether or not that was kept. Three at most.
      */
     readonly trackMs: number;
     /** Part of `trackMs` building the frame pyramid: ADR-0001 point 3's first candidate for the backend. */
@@ -647,12 +693,15 @@ export interface TrackTimings {
 /** Fields every result carries in M2, on both branches. */
 interface TrackingFields {
     /**
-     * Why the last tracking step run this frame dropped its lock; `null` if
-     * it held, or no step ran. A frame that drops its lock is detected again
-     * at once, so this can accompany a `"DETECT"` result as well as a `"LOST"`
-     * one. Two steps run only on a frame that drops its lock and then
-     * confirms a consumed detection (see `consume`): both fields then
-     * describe the confirming step, and its `"TRACK"` result has `null` here.
+     * Why this frame's tracking step dropped its lock; `null` if it held, or
+     * no step ran. A frame that drops its lock is detected again at once, so
+     * this can accompany a `"DETECT"` result as well as a `"LOST"` one. On a
+     * frame that drops its lock and then confirms a consumed
+     * detection (see `consume`), this and `tracking` describe the confirming
+     * step, and its `"TRACK"` result has `null` here. On a frame the
+     * `secondTry` option tried again, both describe the second try if the
+     * step accepted it, and the first step if not: {@link secondTry} has the
+     * second one's reason.
      */
     readonly trackLoss: TrackLoss | null;
     /**
@@ -662,8 +711,19 @@ interface TrackingFields {
      * `conditioning`. `null` whenever `trackLoss` is anything else.
      */
     readonly trackLossConditioning: ConditioningReading | null;
-    /** The last tracking step's patch counts, when one ran this frame; else `null`. */
+    /**
+     * The patch counts of the tracking step {@link trackLoss} describes, when
+     * one ran this frame; else `null`.
+     */
     readonly tracking: TrackStats | null;
+    /**
+     * What became of the frame's second try ({@link SecondTryReading}):
+     * `null` when none ran. It is about the step the frame's lock ran, so on
+     * a frame that then confirmed a consumed detection it still says why the
+     * second try was refused, beside the confirming step's `trackLoss`.
+     * Absent with the `secondTry` option off.
+     */
+    readonly secondTry?: SecondTryReading | null;
     /** `null` without the `clock` option. */
     readonly timings: TrackTimings | null;
     /**
@@ -813,6 +873,8 @@ export class NftTracker {
     private readonly poseFilter: PoseFilter | null;
     /** The guard's threshold, degrees, with the `poseGuard` option on; else `null`. */
     private readonly poseGuardThresholdDeg: number | null;
+    /** Whether a refused held step is tried again from the last pose: the `secondTry` option. */
+    private readonly triesAgain: boolean;
     /** The target's patches with their geometry, when this tracker tracks. */
     private readonly track: TrackTarget | null;
     private readonly trackOptions: TrackFrameOptions;
@@ -884,6 +946,7 @@ export class NftTracker {
         this.conditioningMode = tracking.conditioning.mode;
         this.poseFilter = tracking.poseFilter === null ? null : new PoseFilter(tracking.poseFilter);
         this.poseGuardThresholdDeg = tracking.poseGuardThresholdDeg;
+        this.triesAgain = tracking.triesAgain;
         const [width, height] = target.pyramid.levelSizes[0];
         this.grid = targetGrid(width, height);
     }
@@ -980,11 +1043,24 @@ export class NftTracker {
         let trackLoss: TrackLoss | null = null;
         let trackLossConditioning: ConditioningReading | null = null;
         let tracking: TrackStats | null = null;
-        let step: TrackStepTimings | null = null;
-        if (this.lock !== null && this.track !== null) {
-            const r = this.step(frame);
+        let secondTry: SecondTryReading | null = null;
+        const steps: (TrackStepTimings | null)[] = [];
+        const lock = this.lock;
+        if (lock !== null && this.track !== null) {
+            let r = this.step(frame, lock);
+            steps.push(r.timings);
+            if (this.triesAgain && !r.ok && lock.previous !== null) {
+                // The same step, from the last pose: a lock with no previous
+                // one predicts that pose. Accepted, the step leaves the lock
+                // with the old current pose as its previous one, as ever.
+                const second = this.step(frame, { previous: null, current: lock.current });
+                steps.push(second.timings);
+                secondTry = second.ok
+                    ? { kept: true, loss: null }
+                    : { kept: false, loss: second.loss };
+                if (second.ok) r = second;
+            }
             tracking = r.stats;
-            step = r.timings;
             // The conditioning signal reads the fit before the pose step; a
             // refusal is a loss of the step like any other below.
             const c = r.ok ? this.condition(r.H) : null;
@@ -994,14 +1070,16 @@ export class NftTracker {
                     timestampMs,
                     NO_KEYPOINTS,
                     start,
-                    [step],
+                    steps,
                     {
                         detectionUse: detection ? "ignored" : "none",
                         detectionLatencyMs: null,
+                        ...this.secondTryKey(secondTry),
                     },
                     c === null ? null : c.reading,
                 );
             }
+            if (r.ok && secondTry !== null) secondTry = { kept: false, loss: "conditioning" };
             // The lock goes, and this same frame gets whatever detection
             // there is below: a target moved out of the step's reach is
             // often still in view.
@@ -1018,7 +1096,8 @@ export class NftTracker {
                 trackLoss,
                 trackLossConditioning,
                 tracking,
-                step,
+                steps,
+                this.secondTryKey(secondTry),
             );
         }
         if (this.externalDetection) {
@@ -1037,7 +1116,8 @@ export class NftTracker {
                 trackLoss,
                 trackLossConditioning,
                 tracking,
-                timings: this.timings(start, 0, [step]),
+                ...this.secondTryKey(secondTry),
+                timings: this.timings(start, 0, steps),
                 needsDetection: true,
                 detectionUse: "none",
                 detectionLatencyMs: null,
@@ -1055,7 +1135,8 @@ export class NftTracker {
             trackLoss,
             trackLossConditioning,
             tracking,
-            timings: this.timings(start, detectMs, [step]),
+            ...this.secondTryKey(secondTry),
+            timings: this.timings(start, detectMs, steps),
             needsDetection: false,
             detectionUse: "internal",
             detectionLatencyMs: null,
@@ -1072,8 +1153,10 @@ export class NftTracker {
      * is what carries a pose from the detected frame to this one, and what
      * checks it. A detection-only tracker returns it as `"DETECT"`, as M2
      * does its own; a failed detection is `"LOST"` with its reason. `first*`
-     * describe a tracking step this frame already ran and lost, so that a
-     * result reports the last step run.
+     * describe what this frame's lock already ran and lost, for a result with
+     * no confirming step to report: `firstSteps` the times of its step, and of
+     * its second try when there was one. `second` is that try's key, on every
+     * result with the option on.
      */
     private consume(
         d: Detection,
@@ -1083,16 +1166,18 @@ export class NftTracker {
         firstLoss: TrackLoss | null,
         firstLossConditioning: ConditioningReading | null,
         firstStats: TrackStats | null,
-        firstStep: TrackStepTimings | null,
+        firstSteps: readonly (TrackStepTimings | null)[],
+        second: Pick<TrackingFields, "secondTry">,
     ): TrackResult {
         const use = {
             detectionUse: "consumed",
             detectionLatencyMs: timestampMs - d.timestampMs,
+            ...second,
         } as const;
         if (d.ok && this.track !== null) {
             this.lock = { previous: null, current: d.H };
-            const r = this.step(frame);
-            const steps = [firstStep, r.timings];
+            const r = this.step(frame, this.lock);
+            const steps = [...firstSteps, r.timings];
             const c = r.ok ? this.condition(r.H) : null;
             if (r.ok && !(c !== null && c.refused)) {
                 return this.tracked(
@@ -1136,19 +1221,24 @@ export class NftTracker {
             trackLoss: firstLoss,
             trackLossConditioning: firstLossConditioning,
             tracking: firstStats,
-            timings: this.timings(start, 0, [firstStep]),
+            timings: this.timings(start, 0, firstSteps),
             needsDetection: this.externalDetection,
             ...use,
         };
         return detected.ok ? { ...detected, ...fields } : { ...detected, ...fields };
     }
 
+    /** The result's `secondTry` key; no key with the option off. */
+    private secondTryKey(reading: SecondTryReading | null): Pick<TrackingFields, "secondTry"> {
+        return this.triesAgain ? { secondTry: reading } : {};
+    }
+
     /**
-     * One tracking step from the lock, which it advances when the step holds
-     * and drops when it fails. Called only with a lock and a trackable target.
+     * One tracking step from `lock`, the tracker's own or, for a second try,
+     * its last pose alone. It leaves the tracker's lock advanced when the step
+     * holds and dropped when it fails. Called only with a trackable target.
      */
-    private step(frame: GrayImage): TrackFrameResult {
-        const lock = this.lock!;
+    private step(frame: GrayImage, lock: NonNullable<NftTracker["lock"]>): TrackFrameResult {
         const r = trackFrame(
             frame,
             this.track!,
@@ -1168,7 +1258,7 @@ export class NftTracker {
         sceneKeypoints: readonly Keypoint[],
         start: number,
         steps: readonly (TrackStepTimings | null)[],
-        use: Pick<TrackingFields, "detectionUse" | "detectionLatencyMs">,
+        use: Pick<TrackingFields, "detectionUse" | "detectionLatencyMs" | "secondTry">,
         reading: ConditioningReading | null,
     ): TrackResult {
         // The correspondences the fit weighed above 0, in the fit's order.
@@ -1273,7 +1363,7 @@ export class NftTracker {
         };
     }
 
-    /** The frame's timings, the tracking steps it ran summed (two, at most: see `consume`). */
+    /** The frame's timings, the tracking steps it ran summed: none to three (see {@link TrackTimings.trackMs}). */
     private timings(
         start: number,
         detectMs: number,
@@ -1313,6 +1403,7 @@ function resolveTrackingOptions(options: NftTrackerOptions | undefined): {
     readonly conditioning: ConditioningOptions;
     readonly poseFilter: PoseFilterLayers | null;
     readonly poseGuardThresholdDeg: number | null;
+    readonly triesAgain: boolean;
 } {
     const o = options ?? {};
     // A cutoff is a finite number > 0, Hz; a beta a finite number >= 0. NaN,
@@ -1337,8 +1428,8 @@ function resolveTrackingOptions(options: NftTrackerOptions | undefined): {
     // A key the pose filter does not read is refused by name, inside
     // `poseFilter` and its `rotation` and `translation` (the maintainer's
     // ruling of 2026-10-30 on #199): a misspelt parameter would otherwise run
-    // at its default without a word. Only there; the other options keep
-    // ignoring keys they do not read.
+    // at its default without a word. There, in `poseGuard` and in
+    // `secondTry`; the other options keep ignoring keys they do not read.
     const knownKeys = (path: string, v: object, keys: readonly string[]): void => {
         for (const k of Object.keys(v)) {
             if (keys.includes(k)) continue;
@@ -1454,6 +1545,16 @@ function resolveTrackingOptions(options: NftTrackerOptions | undefined): {
             `NftTracker: poseGuard.mode must be "off" or "closed-form-below", got ${String(p.mode)}`,
         );
     };
+    // The second try's mode, its only key, refused as `poseGuard`'s is.
+    const secondTryOn = (v: unknown): boolean => {
+        const p = typeof v === "object" && v !== null ? (v as { mode?: unknown }) : {};
+        knownKeys("secondTry", p, ["mode"]);
+        if (p.mode === "off") return false;
+        if (p.mode === "last-pose") return true;
+        throw new RangeError(
+            `NftTracker: secondTry.mode must be "off" or "last-pose", got ${String(p.mode)}`,
+        );
+    };
     // A threshold is a number >= 0; +Infinity leaves that quantity unbounded.
     // NaN, a negative number, -Infinity and a non-number are refused.
     const threshold = (name: string, v: unknown): number => {
@@ -1531,6 +1632,7 @@ function resolveTrackingOptions(options: NftTrackerOptions | undefined): {
         conditioning: conditioningOptions(o.conditioning ?? DEFAULT_CONDITIONING),
         poseFilter: poseFilterLayers(o.poseFilter ?? DEFAULT_POSE_FILTER),
         poseGuardThresholdDeg: poseGuardThreshold(o.poseGuard ?? DEFAULT_POSE_GUARD),
+        triesAgain: secondTryOn(o.secondTry ?? DEFAULT_SECOND_TRY),
         track: {
             maxFrameLevels: integer(
                 "maxFrameLevels",

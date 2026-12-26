@@ -14,6 +14,23 @@ release pull request's body and the GitHub Release's notes.
 
 ## [Unreleased]
 
+### Added
+
+- `@webarkit/nft-tracker` has a `secondTry` option, **off by default**. With
+  `{ mode: "last-pose" }`, a held step that is refused runs once more on the same frame, from the
+  last pose instead of the prediction, before the lock drops, and every result says what became of
+  it, as `secondTry` ([#320](https://github.com/webarkit/webarkit/issues/320)). With the option off
+  no result changes and none carries the key. It is measured on desktop replays only
+  ([#319](https://github.com/webarkit/webarkit/issues/319),
+  [its record](docs/benchmarks/2026-12-25-319-m18-second-try.md)); the tablet decides in
+  [#321](https://github.com/webarkit/webarkit/issues/321).
+- `examples/bench-nft.html` takes `?secondTry=last-pose`, which turns that option on in the
+  tracking mode, on both detection paths. The export records it in `tracker.options`, and each
+  frame of such a run carries `secondTry`; `metricsVersion` stays 2, since no definition changes
+  meaning. `scripts/compare-bench.mjs` names each run's arm, and `replay-clips.mjs --transfer`
+  refuses an export that ran it. Those two and `--sequence` refuse an export whose frames do not
+  bear out the option it records ([#320](https://github.com/webarkit/webarkit/issues/320)).
+
 ## [0.9.3] - 2026-12-21
 
 A patch with no package change: the records of the two milestones that closed on their Stage 1s

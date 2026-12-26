@@ -49,7 +49,8 @@
  *   404, and is the outcome of the click;
  * - a synchronous run on a tilt clip that `?clip=` picks, stopped and
  *   exported (#243): the export names the clip, with its duration, and its
- *   `tracker.options.poseFilter` is `{ mode: "off" }`, no `?poseFilter=`;
+ *   `tracker.options.poseFilter` is `{ mode: "off" }`, no `?poseFilter=`, and
+ *   so is its `secondTry`, no frame carrying the field (#320);
  * - a synchronous run on each Tab 9 clip that `?clip=` picks, stopped and
  *   exported: the fast clip (#279), and the distance, edge and fast-locked
  *   clips (#289): the export names the clip, with its duration; and the pose
@@ -58,11 +59,16 @@
  *   and exported (#243): its `tracker.options.poseFilter` is the filter with
  *   every parameter written out, the built package's `DEFAULT_POSE_FILTER_*`,
  *   and it tracked and posed with the filter on;
+ * - a synchronous run and a worker run on the static clip with
+ *   `?secondTry=last-pose`, each stopped and exported (#320): its
+ *   `tracker.options.secondTry` is `{ mode: "last-pose" }`, and every frame
+ *   carries the field, as only a tracker running the option writes it;
  * - and the page guards #120 found untested (part A): a sync run without
  *   `?loops=`, with the same fabricated step back, refused at Download; the
  *   `protocol` of the `?loops=1` and worker exports; Start under a `?tracker=`
  *   it cannot read, a `?poseFilter=` it cannot read, and `?poseFilter=one-euro` in
- *   the stateless mode; Start's provenance check on a `?run=1` session run, under
+ *   the stateless mode, and the same two of `?secondTry=` (#320), refused in the
+ *   detection-only mode too; Start's provenance check on a `?run=1` session run, under
  *   nine faults, one per Start; a worker run whose detection post throws; and
  *   the worker failing while the source starts, at the page's first Start;
  * - Start's provenance check throwing, on a resource-timing entry whose name
@@ -1089,6 +1095,7 @@ async function syncTiltClip(browser, base) {
     const names = [
         `sync run on ?clip=${TILT_CLIP}: the export's bundledClip is that clip, and its clipDurationS the README's ${TILT_CLIP_S} s`,
         `sync run on ?clip=${TILT_CLIP}, no ?poseFilter=: the export's tracker.options.poseFilter is { mode: "off" }`,
+        `sync run on ?clip=${TILT_CLIP}, no ?secondTry=: the export's tracker.options.secondTry is { mode: "off" }, and no frame carries secondTry`,
     ];
     await scenario(names, async (check) => {
         const p = await openPage(
@@ -1123,6 +1130,10 @@ async function syncTiltClip(browser, base) {
             await check(names[1], async () => {
                 const e = await p.read.lastExport();
                 expectPoseFilter(e, "off");
+            });
+            await check(names[2], async () => {
+                const e = await p.read.lastExport();
+                expectSecondTry(e, "off");
             });
         } finally {
             await p.close();
@@ -1295,6 +1306,75 @@ async function syncPoseFilter(browser, base) {
 }
 
 /**
+ * That export `e` records the second try `mode` and that its frames bear it out (#320): the
+ * tracker writes the field on every frame with the option on, and on none with it off, so the
+ * frames say what the tracker ran, whatever the record says.
+ */
+function expectSecondTry(e, mode) {
+    const got = JSON.stringify(e.tracker?.options?.secondTry);
+    expect(got === JSON.stringify({ mode }), `tracker.options.secondTry ${got}, not ${mode}`);
+    const carrying = e.frames.filter((f) => Object.hasOwn(f, "secondTry")).length;
+    expect(
+        e.frames.length > 0 && carrying === (mode === "off" ? 0 : e.frames.length),
+        `${carrying} of ${e.frames.length} frames carry secondTry`,
+    );
+}
+
+/**
+ * `?secondTry=last-pose` (#320) on detection path `path`: the tracker runs with the option on,
+ * and the export says so. The run {@link syncPoseFilter} makes, stopped once it holds a lock.
+ * What a second try does to a frame is the package's tests' to check: on this clip no step need
+ * be refused.
+ */
+async function secondTryRun(browser, base, path) {
+    const names = [
+        `${path} run on ?clip=${STATIC_CLIP} with ?secondTry=last-pose: stopped, it tracked, the export's tracker.options.secondTry is { mode: "last-pose" }, and every frame carries secondTry`,
+    ];
+    await scenario(names, async (check) => {
+        const p = await openPage(
+            browser,
+            base,
+            `mode=tracking&target=wnft&detection=${path}&clip=${STATIC_CLIP}&window=2000&secondTry=last-pose`,
+        );
+        try {
+            await p.waitReady();
+            await p.click("start");
+            // A failed run ends the wait at once: the check below reads its status.
+            await p.waitFor(
+                () =>
+                    document.querySelector("#stats dd")?.textContent === "tracking" ||
+                    document.getElementById("status")?.textContent === "failed",
+                RUN_MS,
+                'status row "tracking", or a failed run',
+            );
+            if ((await p.read.status()) !== "failed") {
+                await waitFrames(p, 10);
+                await p.click("stop");
+            }
+            await check(names[0], async () => {
+                const status = await p.read.status();
+                expect(status === "stopped", `status "${status}" after Stop`);
+                expect(p.pageErrors.length === 0, `page errors: ${p.pageErrors.join(" | ")}`);
+                await p.click("download");
+                expect(
+                    (await p.read.exports()) === 1,
+                    `Download exported nothing: "${await p.read.error()}"`,
+                );
+                const e = await p.read.lastExport();
+                expect(e.detection?.path === path, `detection.path ${e.detection?.path}`);
+                expectSecondTry(e, "last-pose");
+                expect(
+                    e.frames.some((f) => f.state === "TRACK"),
+                    "no TRACK frame",
+                );
+            });
+        } finally {
+            await p.close();
+        }
+    });
+}
+
+/**
  * Start with a URL parameter the page cannot read (#120, PG1): refused with
  * the parameter's own error, which the page showed at load, and no run
  * starts. Read without it, `?tracker=` would run the tracker's defaults under
@@ -1305,6 +1385,9 @@ async function syncParamRefusal(browser, base) {
         "Start under a ?tracker= the page cannot read: refused with the parameter's error, and no run starts",
         "Start under a ?poseFilter= the page cannot read: refused with the parameter's error, and no run starts",
         "Start in the stateless mode under ?poseFilter=one-euro: refused, no tracker to filter, and no run starts",
+        "Start under a ?secondTry= the page cannot read: refused with the parameter's error, and no run starts",
+        "Start in the stateless mode under ?secondTry=last-pose: refused, no tracker, and no run starts",
+        "Start in the detection-only mode under ?secondTry=last-pose: refused, no lock to step from, and no run starts",
     ];
     await scenario(names, async (check) => {
         const p = await openPage(
@@ -1360,6 +1443,22 @@ async function syncParamRefusal(browser, base) {
             names[2],
             "mode=stateless&clip=pinball-static.mp4&poseFilter=one-euro",
             "?poseFilter=one-euro filters NftTracker's pose, and the stateless mode has no tracker: choose tracking or detection-only.",
+        );
+        // #320: the same two refusals, and the detection-only mode's.
+        await refused(
+            names[3],
+            "mode=tracking&target=wnft&clip=pinball-static.mp4&secondTry=bogus",
+            "?secondTry=bogus: expected last-pose or off, with no parameters",
+        );
+        await refused(
+            names[4],
+            "mode=stateless&clip=pinball-static.mp4&secondTry=last-pose",
+            "?secondTry=last-pose tries NftTracker's refused step again, and the stateless mode has no tracker: choose tracking.",
+        );
+        await refused(
+            names[5],
+            "mode=detection-only&target=wnft&clip=pinball-static.mp4&secondTry=last-pose",
+            "?secondTry=last-pose tries NftTracker's refused step again, and the detection-only mode holds no lock to step from: choose tracking.",
         );
     });
 }
@@ -2168,6 +2267,8 @@ async function main() {
             await syncSessionClip(browser, base, clip, durationS);
         }
         await syncPoseFilter(browser, base);
+        await secondTryRun(browser, base, "sync");
+        await secondTryRun(browser, base, "worker");
         await syncParamRefusal(browser, base);
         await syncProvenanceFaults(browser, base);
         await syncProvenanceThrows(browser, base);

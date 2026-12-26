@@ -122,6 +122,12 @@ function poseCornersOf(pose, K, points) {
  * consumed one; this frame, with `framesAgo: 0`, when the tracker detected on
  * it — and is `null` when no detection was used.
  *
+ * `secondTry` is on a frame only when the tracker's result carries it, which it
+ * does on every frame of a tracker with that option on (#320): `null`, no second
+ * try on this frame, or `{ kept, loss }`, copied. With the option off no frame
+ * has the key. A kept one's `tracking` is the second step's, and its
+ * `trackerTimings` the sum of both.
+ *
  * `K` is required, and a missing one throws: `poseCorners` are in its pixels, and a default
  * would change a figure without saying so. `H` is copied whole, at full precision, never
  * rounded (`DEFINITIONS.H`), and `poseCorners` read the result's `pose`
@@ -169,6 +175,9 @@ export function frameRecord({
         quality: tracker ? result.quality : null,
         trackLoss: tracker ? result.trackLoss : null,
         tracking: tracker && result.tracking ? { ...result.tracking } : null,
+        ...(result.secondTry === undefined
+            ? {}
+            : { secondTry: result.secondTry && { ...result.secondTry } }),
         trackerTimings: tracker && result.timings ? { ...result.timings } : null,
         needsDetection: tracker ? (result.needsDetection ?? false) : false,
         detectionUse,

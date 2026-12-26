@@ -34,7 +34,8 @@
  * media times both have `poseCorners`, `poseCornerDistancePx` included, or one
  * row saying why there is none (`compareExports` and `DEFINITIONS` in
  * examples/js/bench-metrics.mjs define every number printed here). Only what
- * those already compute is printed.
+ * those already compute is printed. A row names each run's second-try arm
+ * (`?secondTry=`, #320): the two arms compare, and are not one.
  *
  *     node scripts/compare-bench.mjs <first.json> <second.json>
  *
@@ -92,6 +93,8 @@ const counts = (s) => `${s.frames} (${s.states.LOST} / ${s.states.DETECT} / ${s.
 const rows = [
     ["run", name(first, firstPath), name(second, secondPath)],
     ["footage", first.bundledClip ?? first.source, second.bundledClip ?? second.source],
+    // Named in every comparison, so two arms are never read as one (#320); "—", no tracker.
+    ["second try (`?secondTry=`)", aligned.secondTry.first ?? "—", aligned.secondTry.second ?? "—"],
     ["frames (LOST / DETECT / TRACK)", counts(a), counts(b)],
     ["TRACK share", share(a.trackShare), share(b.trackShare)],
     [
