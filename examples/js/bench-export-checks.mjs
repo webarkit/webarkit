@@ -99,24 +99,50 @@ export function exportDetectionPath(e) {
  * `tracker.options.secondTry`'s, `"off"` for an export older than the option,
  * which all ran without it, and `null` for a stateless run, which has no
  * tracker. `error` is `null`, or what says that `mode` is not to be trusted, a
- * phrase whose subject is the export: an option that cannot be read, or frames
- * that do not bear it out. A tracker with the option on says on every frame
- * what became of a second try, and one with it off on none ({@link frameRecord},
+ * phrase whose subject is the export: a frame that is not an object, a stateless
+ * run that records the option or whose frames carry its field, an option that
+ * cannot be read or that `NftTracker` refuses at construction, or frames that do
+ * not bear it out. A tracker with the option on says on every frame what became
+ * of a second try, and one with it off on none ({@link frameRecord},
  * `bench-frames.mjs`), so the frames are a second witness of the arm.
  */
 export function exportSecondTry(e) {
-    if (e?.mode === "stateless") return { mode: null, error: null };
+    const refused = (error) => ({ mode: null, error });
+    const frames = Array.isArray(e?.frames) ? e.frames : [];
+    const broken = frames.findIndex((f) => f === null || typeof f !== "object" || Array.isArray(f));
+    if (broken !== -1) {
+        return refused(
+            `has a frame that is not an object: frames[${broken}] is ${JSON.stringify(frames[broken])}`,
+        );
+    }
+    const carrying = frames.filter((f) => Object.hasOwn(f, "secondTry")).length;
     const options = e?.tracker?.options;
     const recorded = options != null && Object.hasOwn(options, "secondTry");
+    if (e?.mode === "stateless") {
+        const stateless = "is a stateless run, which has no tracker, and";
+        if (recorded) {
+            return refused(
+                `${stateless} records tracker.options.secondTry ${JSON.stringify(options.secondTry)}`,
+            );
+        }
+        if (carrying > 0) {
+            return refused(
+                `${stateless} ${carrying} of its ${frames.length} frames ${carrying === 1 ? "carries" : "carry"} a secondTry`,
+            );
+        }
+        return { mode: null, error: null };
+    }
     const mode = recorded ? options.secondTry?.mode : "off";
     if (!SECOND_TRIES.includes(mode)) {
-        return {
-            mode: null,
-            error: `records a tracker.options.secondTry that cannot be read: ${JSON.stringify(options.secondTry)}`,
-        };
+        return refused(
+            `records a tracker.options.secondTry that cannot be read: ${JSON.stringify(options.secondTry)}`,
+        );
     }
-    const frames = Array.isArray(e?.frames) ? e.frames : [];
-    const carrying = frames.filter((f) => Object.hasOwn(f, "secondTry")).length;
+    if (recorded && Object.keys(options.secondTry).some((key) => key !== "mode")) {
+        return refused(
+            `records a tracker.options.secondTry with a key other than mode, which the tracker refuses: ${JSON.stringify(options.secondTry)}`,
+        );
+    }
     const wrong = mode === "off" ? carrying : frames.length - carrying;
     if (wrong === 0) return { mode, error: null };
     const says = recorded
@@ -441,8 +467,9 @@ function transferProfile(path, named) {
  *    registration's to decide (#243, step 4), which may lift this refusal.
  *    An export that ran the second try, `tracker.options.secondTry` present
  *    with a `mode` other than `off` (#320), is refused for the same reason:
- *    the transfer would replay it as the other arm. So is one that records the
- *    option off, or none, and whose frames say it ran ({@link exportSecondTry});
+ *    the transfer would replay it as the other arm. So is one whose record of
+ *    it is not to be trusted ({@link exportSecondTry}), as when it records the
+ *    option off, or none, and its frames say it ran;
  * 4. a worker export whose `detection.accounting` fails {@link accountingError},
  *    or that records none: checked again on reading, as the page checked it
  *    before exporting, since a session holding an invalid run is an invalid

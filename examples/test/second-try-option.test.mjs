@@ -321,6 +321,80 @@ describe("two exports that differ in the second try", () => {
         }
     });
 
+    /** Exports no page writes, each with what is wrong with it: a phrase whose subject is the export. */
+    const refused = {
+        "an option the tracker refuses at construction, on": [
+            run({ mode: "last-pose", tries: 2 }, null),
+            'records a tracker.options.secondTry with a key other than mode, which the tracker refuses: {"mode":"last-pose","tries":2}',
+        ],
+        "an option the tracker refuses at construction, off": [
+            run({ mode: "off", tries: 2 }),
+            'records a tracker.options.secondTry with a key other than mode, which the tracker refuses: {"mode":"off","tries":2}',
+        ],
+        ...Object.fromEntries(
+            [null, 7, "TRACK", []].map((frame) => [
+                `a frame that is ${JSON.stringify(frame)}`,
+                [
+                    { ...off, frames: [off.frames[0], frame, ...off.frames.slice(1)] },
+                    `has a frame that is not an object: frames[1] is ${JSON.stringify(frame)}`,
+                ],
+            ]),
+        ),
+    };
+    const refusedStateless = {
+        "a stateless run that records the option": [
+            { ...stateless, tracker: { options: { secondTry: OFF } } },
+            'is a stateless run, which has no tracker, and records tracker.options.secondTry {"mode":"off"}',
+        ],
+        "a stateless run whose frames carry the field": [
+            {
+                ...stateless,
+                frames: stateless.frames.map((f, i) => (i < 3 ? { ...f, secondTry: null } : f)),
+            },
+            "is a stateless run, which has no tracker, and 3 of its 4 frames carry a secondTry",
+        ],
+        "a stateless run with a frame that is null": [
+            { ...stateless, frames: [null] },
+            "has a frame that is not an object: frames[0] is null",
+        ],
+    };
+
+    it("must fire: the tracker does refuse the option with another key", async () => {
+        const cv = await createJsfeatNextBackend();
+        const target = shippedTarget();
+        const K = intrinsics(CAMERA.width, CAMERA.height);
+        for (const mode of ["last-pose", "off"]) {
+            expect(() => new NftTracker(cv, target, K, { secondTry: { mode, tries: 2 } })).toThrow(
+                /secondTry\.tries is not a known key/,
+            );
+        }
+    });
+
+    it.each(Object.entries({ ...refused, ...refusedStateless }))(
+        "are refused on %s",
+        (_, [e, why]) => {
+            expect(exportSecondTry(e)).toEqual({ mode: null, error: why });
+            expect(() => compareExports(e, off)).toThrow(
+                `cannot compare these exports: the first ${why}`,
+            );
+            expect(() => compareExports(off, e)).toThrow(
+                `cannot compare these exports: the second ${why}`,
+            );
+        },
+    );
+
+    it("are refused in one line by scripts/compare-bench.mjs, not with a stack trace", () => {
+        const dir = mkdtempSync(join(tmpdir(), "compare-bench-second-try-"));
+        const [e, why] = refused["a frame that is null"];
+        writeFileSync(join(dir, "a.json"), JSON.stringify(e));
+        writeFileSync(join(dir, "b.json"), JSON.stringify(off));
+        const r = spawnSync(process.execPath, [CLI, join(dir, "a.json"), join(dir, "b.json")], {
+            encoding: "utf8",
+        });
+        expect(r.status).toBe(1);
+        expect(r.stderr).toBe(`cannot compare these exports: the first ${why}\n`);
+    });
+
     it("are named in scripts/compare-bench.mjs's table, beside the footage", () => {
         const dir = mkdtempSync(join(tmpdir(), "compare-bench-second-try-"));
         const write = (name, e) => {
@@ -361,5 +435,6 @@ describe("two exports that differ in the second try", () => {
         expect(refusal(run({ mode: "twice" }))).toBe(
             'it records a tracker.options.secondTry that cannot be read: {"mode":"twice"}',
         );
+        for (const [e, why] of Object.values(refused)) expect(refusal(e)).toBe(`it ${why}`);
     });
 });

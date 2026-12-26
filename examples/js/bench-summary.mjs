@@ -287,8 +287,8 @@ function posePart(first, second) {
  *
  * `secondTry` names each export's arm (`exportSecondTry`'s `mode`), so that a
  * run with the tracker's second try and one without it, which do compare, are
- * not read as two runs of one arm (#320). An export whose option cannot be read,
- * or whose frames do not bear it out, is refused: its arm is not known.
+ * not read as two runs of one arm (#320). An export for which it gives an
+ * `error` is refused: its arm is not known.
  */
 export function compareExports(first, second) {
     const refuse = (why) => {

@@ -3959,6 +3959,26 @@ describe("transferPlan: what --transfer reads from a session's page exports", ()
             }
         });
 
+        it("is refused in one line on an option the tracker refuses, and on a frame that is not an object", () => {
+            const extra = withSecondTry(pageExport("sync", syncFrames()), {
+                mode: "off",
+                tries: 2,
+            });
+            const broken = pageExport("sync", [...syncFrames(), null]);
+            const n = broken.frames.length;
+            for (const [sync, why] of [
+                [
+                    extra,
+                    'records a tracker.options.secondTry with a key other than mode, which the tracker refuses: {"mode":"off","tries":2}',
+                ],
+                [broken, `has a frame that is not an object: frames[${n - 1}] is null`],
+            ]) {
+                expect(plan([workerExport(), sync]).refusal).toBe(
+                    `pinball-bench.mp4: export-1.json ${why}`,
+                );
+            }
+        });
+
         it("plans an export recorded off, and one older than the option, as before", () => {
             const off = withSecondTry(pageExport("sync", syncFrames()), { mode: "off" });
             const older = pageExport("sync", syncFrames());

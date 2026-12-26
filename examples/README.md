@@ -415,8 +415,8 @@ side by side, on the same footage. It refuses — one line, exit 1 — exports i
 cannot align: a webcam run (its media time is the stream's), an export from
 before `metricsVersion` 1, or of a version the module does not read
 (`READABLE_METRICS_VERSIONS`), another clip, another processing size, or one
-whose frames do not bear out the second-try option it records (`?secondTry=`,
-below). A row names each run's second-try arm.
+whose second-try option (`?secondTry=`, below) the tracker would refuse, or
+whose frames do not bear it out. A row names each run's second-try arm.
 
 **`metricsVersion` 2 adds a stability metric of the pose.** Each frame gains `H`,
 at full precision, and `poseCorners`, the target's corners through

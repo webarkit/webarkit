@@ -710,7 +710,9 @@ the same frame, from the last pose and with the same options.
   slower of the two paces tried it interrupted the tracking 37.5% fewer times per
   minute. At the faster one it gained almost nothing, and two readings got slightly
   worse: the `TRACK` share, 94.33% to 94.12%, and the wait for a new pose, 9.86 to
-  10.06 s per minute. No device has run it. Whether it is worth its time on one is
+  10.06 s per minute. A first check of the same idea, on the clips already in the
+  repository, ended with a no by its own rule; the second, on new footage, held. No
+  device has run it. Whether it is worth its time on one is
   [#321](https://github.com/webarkit/webarkit/issues/321)'s question, which decides
   the default.
 

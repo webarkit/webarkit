@@ -534,6 +534,63 @@ describe("the secondTry option on: the second step's arguments, and its failure"
     });
 });
 
+// A first or a confirming step that throws has not yet touched the lock it started from, and
+// the option changes neither: `{}` is the tracker as it was before the option.
+describe.each([
+    ["off", {}],
+    ["on", ON],
+] as [string, NftTrackerOptions][])("a step that throws, with the secondTry option %s", (_, o) => {
+    /** An external tracker, and `failing`: a call whose step throws, on its first read of the clock. */
+    function failable() {
+        let left = Infinity;
+        const clock = () => {
+            if (left-- === 0) throw new Error("the clock failed");
+            return 0;
+        };
+        const tracker = new NftTracker(cv, target, K, { ...o, externalDetection: true, clock });
+        const failing = (call: () => TrackResult) => {
+            left = 1; // process's own read comes first.
+            expect(call).toThrow("the clock failed");
+            left = Infinity;
+        };
+        return { tracker, failing };
+    }
+
+    it("a first step that throws leaves the lock the frame began with", () => {
+        const d0 = detectionOf(braking, 0);
+        const frames = framesOf(braking, BRAKES_AT).map((r) => r.frame);
+        const last = BRAKES_AT - 1;
+        const { tracker, failing } = failable();
+        const undisturbed = failable().tracker;
+        const run = (t: NftTracker, i: number) =>
+            t.process(frames[i], timeOf(i), i === 0 ? d0 : null);
+        for (let i = 0; i < last; i++) {
+            run(tracker, i);
+            run(undisturbed, i);
+        }
+        failing(() => run(tracker, last));
+        // The same frame again gives what it gives a tracker whose step never threw: the
+        // lock's two poses are both still there.
+        const again = run(tracker, last);
+        expect(again.state).toBe("TRACK");
+        expect(firstDifference(again, run(undisturbed, last))).toBeNull();
+    });
+
+    it("a confirming step that throws leaves the detection's pose as the lock", () => {
+        const d0 = detectionOf(braking, 0);
+        if (!d0.ok) throw new Error("the braking path's first frame does not detect");
+        const [f0, f1] = framesOf(braking, 2).map((r) => r.frame);
+        const { tracker, failing } = failable();
+        failing(() => tracker.process(f0, timeOf(0), d0));
+        const next = tracker.process(f1, timeOf(1));
+        const step = stepFrom(f1, null, d0.H);
+        if (!step.ok) throw new Error("the detection's pose does not track the next frame");
+        expect(next.state).toBe("TRACK");
+        expect(firstDifference(poseOf(next), step.H)).toBeNull();
+        expect(next.tracking).toEqual(step.stats);
+    });
+});
+
 describe("the secondTry option on: with conditioning", () => {
     it("reads a second try the step accepts like any accepted step, and its refusal drops the lock", () => {
         const plain = play(tilted, BRAKES_AT + 1, ON).results[BRAKES_AT];
