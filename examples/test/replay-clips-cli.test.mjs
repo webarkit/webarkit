@@ -181,18 +181,18 @@ describe("replay-clips.mjs command line", () => {
     );
 
     // #289: the Tab 9 clips of 2026-12-09 are each a `--clips` form of their own, beside
-    // `tilt` and `fast`. A form the script did not register would be refused as unknown, so a
+    // `tilt` and `fast`; #321's hand-held clip is one more. A form the script did not register would be refused as unknown, so a
     // refusal naming the form shows it registered; none of these decodes a clip.
     describe("--clips forms", () => {
         it("refuses an unknown form, naming every form it takes", () => {
             const r = run("--clips", "nope");
             expect(r.status).toBe(2);
             expect(r.stderr.trim()).toBe(
-                'replay-clips: --clips expects tilt, fast, distance, edge, fast-locked, got "nope"',
+                'replay-clips: --clips expects tilt, fast, distance, edge, fast-locked, hand-far, got "nope"',
             );
         });
 
-        it.each(["tilt", "fast", "distance", "edge", "fast-locked"])(
+        it.each(["tilt", "fast", "distance", "edge", "fast-locked", "hand-far"])(
             "takes --clips %s as a form of its own, refusing --external with it",
             (form) => {
                 const r = run("--clips", form, "--external", "70");
@@ -203,7 +203,7 @@ describe("replay-clips.mjs command line", () => {
             },
         );
 
-        it.each(["distance", "edge", "fast-locked"])(
+        it.each(["distance", "edge", "fast-locked", "hand-far"])(
             "refuses --tracking-only with --clips %s, which runs tracking runs only",
             (form) => {
                 const r = run("--clips", form, "--tracking-only");

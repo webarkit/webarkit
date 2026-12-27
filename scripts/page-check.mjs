@@ -52,9 +52,9 @@
  *   `tracker.options.poseFilter` is `{ mode: "off" }`, no `?poseFilter=`, and
  *   so is its `secondTry`, no frame carrying the field (#320);
  * - a synchronous run on each Tab 9 clip that `?clip=` picks, stopped and
- *   exported: the fast clip (#279), and the distance, edge and fast-locked
- *   clips (#289): the export names the clip, with its duration; and the pose
- *   demo's source list offers it;
+ *   exported: the fast clip (#279), the distance, edge and fast-locked clips
+ *   (#289), and the hand-held clip (#321): the export names the clip, with its
+ *   duration; and the pose demo's source list offers it;
  * - a synchronous run on the static clip with `?poseFilter=one-euro`, stopped
  *   and exported (#243): its `tracker.options.poseFilter` is the filter with
  *   every parameter written out, the built package's `DEFAULT_POSE_FILTER_*`,
@@ -1143,18 +1143,19 @@ async function syncTiltClip(browser, base) {
 
 /**
  * The Tab 9 clips `?clip=` names in {@link syncSessionClip}, each with its duration as
- * examples/README.md gives it (ffprobe), s: the fast clip of 2026-11-26 (#279) and the three
- * clips of 2026-12-09 (#289).
+ * examples/README.md gives it (ffprobe), s: the fast clip of 2026-11-26 (#279), the three
+ * clips of 2026-12-09 (#289) and the hand-held clip of 2026-12-25 (#321).
  */
 const SESSION_CLIPS = [
     ["pinball-fast.mp4", 29.923678],
     ["pinball-distance.mp4", 49.517978],
     ["pinball-edge.mp4", 37.8549],
     ["pinball-fast-locked.mp4", 30.157389],
+    ["pinball-hand-far.mp4", 15.995],
 ];
 
 /**
- * A Tab 9 clip offered on both pages (#279, #289): on the bench page `?clip=`
+ * A Tab 9 clip offered on both pages (#279, #289, #321): on the bench page `?clip=`
  * picks it and the export records it with its duration, by the run
  * {@link syncTiltClip} makes; the pose demo's source list offers it. Reads no
  * tracking figure: only the clip, its duration and that frames were processed.

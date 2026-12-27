@@ -731,6 +731,12 @@ the same reason `startAtSeconds` does.
   as in `pinball-fast.mp4`, with the camera's exposure locked: #289's footage
   for fast moves at a steady exposure. SHA-256
   `a8918b3411de9b639c54bb3c629105fff896edae1835f71ec6bf5e02fdc9dd63`.
+- **`pinball-hand-far.mp4`** — 16.00s (15.995000), 720×1280, 480 frames, ~1.3
+  MB (1,311,540 bytes). The printed target on a wall, the tablet hand-held in
+  portrait and moved, the target small in the image: the third clip of the
+  tablet session of [#321](https://github.com/webarkit/webarkit/issues/321),
+  which decides the `secondTry` option. SHA-256
+  `ec982701225dcb02d2c33799ae37ba468fec965eaa3d9adbf9cf7b192d46e09a`.
 
 The first two are re-encoded from a phone-captured original with `-an` (audio dropped;
 nothing here reads it) and `-crf 28` (visually lossless at this content and
@@ -946,6 +952,36 @@ criterion:
 The medians are below the noise floor's on every corner. `distance`'s TL and BL
 p99s, 2.61 and 8.32 px, are its largest; how many frames carry them was not
 checked.
+
+`pinball-hand-far.mp4` is seconds 5 to 21 of `hand-far.mp4`, recorded on
+2026-12-25 on the same Tab_9_WiFi for M18's second desktop check, focus locked,
+exposure automatic
+([its record](../docs/benchmarks/2026-12-25-319-m18-second-try.md), "The clips").
+The source is kept outside every repository: 61,021,800 bytes, SHA-256
+`0d59440de239f0fd37b7eed690c99259e562b30a36f6520e81bfc76a477036f6`, 1,798
+frames stored at 1280×720 with a rotation of −90°. The piece was chosen in #321's
+brief, before anyone looked at what the option does in it; why this clip and why
+16 seconds are in the
+[registration](../docs/benchmarks/2026-12-27-321-registration.md). The page's
+dropdown offers it after `pinball-fast-locked.mp4`, the pose demo's source list
+too, and `?clip=` takes it; `scripts/replay-clips.mjs` reads it only through
+`--clips hand-far`, whose device schedules borrow the static clip's acquisition
+(`HAND_FAR_BORROWED_ACQUIRE_MS`), not measured. It is encoded with ffmpeg 9.0.2:
+
+```bash
+# pinball-hand-far.mp4 -- 5.031689 is the time of the source's first frame at or after second 5
+ffmpeg -ss 5.031689 -to 21 -i hand-far.mp4 -an -map_metadata -1 -fps_mode passthrough -enc_time_base demux -video_track_timescale 90000 -c:v libx264 -preset medium -crf 28 -movflags +faststart videos/pinball-hand-far.mp4
+```
+
+- **Upright, with no rotation tag:** there is no `-vf`, so ffmpeg applies the
+  source's rotation itself and stores 720×1280, as for the table clip.
+- **The timestamps are the source's, exactly,** on all 480 frames, moved so that
+  the first is at 0.
+- **CRF 28, as `pinball-bench-table.mp4`.** Per-frame luma PSNR against the
+  source: median 44.11 dB, minimum 40.56 dB; SSIM median 0.9914, minimum 0.9789.
+  The pose that SIFT reads on the encode is 0.09 px from the one it reads on the
+  source in the median and 1.42 px at most, in the tracker's 203×360 image. The
+  encode is deterministic: a second run gave the same bytes.
 
 `pinball-bench.mp4` has an [ADR-0001](../docs/adr/0001-nft-tracker-ts-reference-above-cvbackend.md)
 action item 6 baseline measured against it, run **on** the reference device
