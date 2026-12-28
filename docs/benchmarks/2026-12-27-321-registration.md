@@ -315,14 +315,17 @@ before anything else runs, in an addendum to this page. Neither the driver nor t
 attempt: if the ruling allows one, the addendum says how it is read, before it is made. The failed attempt's
 journal stays, and the record names the run, the time and the reason.
 
-**A pair counts only whole.** No figure is read before a block's sixteenth run has passed: the analysis
-refuses to. Nothing read decides a new run.
+**A pair counts only whole. No figure of an arm is read before the 48th run has passed,** not only a block's
+sixteenth (the maintainer, 2026-12-28): until all 48 stand, the analysis refuses `--block` as it does `--session`.
+`--checks-only` prints no figure, and may be given at any time. Nothing read decides a new run. If the campaign ends
+early, the maintainer rules on what is read.
 
 ## The session: one command, and nobody at the tablet
 
 ```bash
 bash docs/benchmarks/2026-12-27-321-session.sh <output folder>             # the counted runs left in the block
 bash docs/benchmarks/2026-12-27-321-session.sh <output folder> preflight   # the pre-flight's two runs
+bash docs/benchmarks/2026-12-27-321-session.sh <output folder> prova       # a static run, the first and then the second
 bash docs/benchmarks/2026-12-27-321-session.sh <output folder> stato       # what is done and what is next
 bash docs/benchmarks/2026-12-27-321-session.sh <output folder> --dry-run   # what it would do
 ```
@@ -358,9 +361,10 @@ from where it was.**
    adb command is sent while the counted loops play.**
 4. It waits five clip lengths and ten seconds, attaches again, and checks that it is the same page, not
    reloaded, and that the page says `done`. It ends the link monitor there.
-5. It presses Download, copies the export and compares the two hashes. It reads the clip's hash again, closes
-   the page's tab and moves the export into a folder of its own on the tablet (`Download/webarkit-m18`). Then
-   it runs the run check.
+5. It presses Download, copies the export and compares the two hashes. It takes only a name that the page can write
+   for this session's label, `bench-nft-tracking-Tab-9-WiFi-<milliseconds>.json`, and ignores any other in that
+   folder. It reads the clip's hash again, closes the page's tab and moves the export into a folder of its own on the
+   tablet (`Download/webarkit-m18`). Then it runs the run check.
 
 DevTools is used for `Runtime.evaluate` alone, with no domain enabled. It changes no setting of the
 tablet. On the PC it moves, renames and deletes nothing.
@@ -383,8 +387,8 @@ maintainer to look at the tablet, touch "Scarica" if Chrome asks, and give the c
 has landed meanwhile is taken as it is.
 
 **Asked of the maintainer, not changed by the driver:** the screen that stays on while charging ("Rimani
-attivo", in the developer options), the battery saver off, and the PC's sleep off. The session's record says
-how they were set.
+attivo", in the developer options), the battery saver off, Chrome's automatic update off in the Play Store, and the
+PC's sleep off. The session's record says how they were set.
 
 **Expected length,** from the clips' durations, the 120 seconds of idle and about 25 seconds around each run:
 
@@ -403,7 +407,8 @@ What may not change from the pre-flight's first run to the last export:
   detached at `dev`'s merge of this page's pull request, never committed into; the exports are committed from
   another one;
 - the node of `.nvmrc`, v24.21.0;
-- the tablet's Chrome and Android versions. Chrome's automatic update is the likely offender;
+- the tablet's Chrome and Android versions. Chrome's automatic update is the likely offender, so it is turned off in
+  the Play Store before the pre-flight and stays off until the last export;
 - the driver, the run check, the analysis, the rule, the readings, the judge and the session table, and M9's
   link monitor and run check, by their SHA-256;
 - the clips and the target. `examples/targets/pinball.wnft` keeps the SHA-256 of M9 from the pre-flight until
@@ -412,6 +417,20 @@ What may not change from the pre-flight's first run to the last export:
 The pre-flight writes all of it but the last line into `freeze.json`, with the manifest beside it, in the
 output folder. The driver compares it before every run and stops if anything differs. V4 holds the clips and
 the target.
+
+## Before the pre-flight: the tablet restarted, and two static runs
+
+The maintainer's order for the day (2026-12-28). It is not optional.
+
+1. Chrome's automatic update is turned off in the Play Store, until the last export.
+2. The tablet is restarted, and unlocked.
+3. Two runs of `pinball-static.mp4`, off arm, are made as in "The trial", in an output folder of their own:
+   `bash docs/benchmarks/2026-12-27-321-session.sh <another folder> prova`, given twice.
+4. Then the pre-flight.
+
+It is the only cheap way to tell the tablet's own state from the new Chrome, which "The trial" could not. If the times
+come back to M9's, it was the tablet's state. If they do not, a restart does not mend it, and Chrome is the likelier
+cause. **The result decides nothing:** the session goes on at whichever pace the tablet has, and the record says which.
 
 ## The pre-flight, for the next brief
 
@@ -462,7 +481,8 @@ because the comparison's own page server had been stopped too soon.
 - **It is not the newer build:** M9's own is as slow today.
 - **It is not driving the page:** a run started by a tap gives the driver's figures, with the page in the same place.
 - **What is left is Chrome, 156 then and 159 now, or the tablet's own state.** The tablet had not been restarted since
-  before M9. The two were not told apart: that needs the older Chrome, or a restart.
+  before M9. The two were not told apart: that needs the older Chrome, or a restart, which now comes before the
+  pre-flight.
 - **Where the page is scrolled changes the pace.** With the camera's picture off the screen the tablet shows 14.6
   frames a second and not 18.8. M9's runs left about 5 ms between one frame's work and the next, as the runs at the top do
   (4), and not 31. The driver opens a new page for every run and leaves it at its top, so the picture is on the screen in
@@ -473,6 +493,8 @@ in M9: on this clip a frame's rest is 33 to 34 ms, against 29. The off arm besid
 the pace may be slower than the slower desktop one.
 
 ## The exports' storage: a proposal
+
+**Decided on 2026-12-28: plain JSON.** What follows is the proposal as it was made.
 
 The README's rule ("How exports are stored") says that new exports switch to gzip once `docs/benchmarks` passes
 about 20 MB stored in git. Measured with its command on `7171f93`, in a fresh and repacked bare clone:
@@ -497,12 +519,23 @@ maintainer decides,** before the exports are committed, and the README's rule is
 ## Left to the maintainer
 
 1. The form of the exports, above.
-2. Whether the rule stands as written. **It has one outcome more than the brief's table:** none, if in any counted loop the two
-   runs of a pair never track at one time. Two limits are worth a look, and neither was changed here: R5 does not see the
-   wrong poses that follow a wrong second try, and R4 lets a small harm on one clip through. The smallest change
-   for the first would be a stop, with no outcome, if the on arm has more wrong poses per 1,000 accepted steps than
-   the off arm.
+2. Whether the rule stands as written. **It has one outcome more than the brief's table:** none, if in any counted
+   loop the two runs of a pair never track at one time. Two limits are worth a look, and neither was changed here: R5
+   does not see the wrong poses that follow a wrong second try, and R4 lets a small harm on one clip through. The
+   smallest change for the first would be a stop, with no outcome, if the on arm has more wrong poses per 1,000
+   accepted steps than the off arm.
 3. After the session, the option itself.
+
+**Ruled by the maintainer on 2026-12-28, before any counted run:**
+
+- **The 48 exports stay plain JSON.** The README's rule is corrected in the pull request that commits them.
+- **The rule stands as registered,** with its fourth outcome, "none".
+- **No stop on wrong poses per 1,000 accepted steps.** It would compare two small counts: M9's off runs have 6 wrong in
+  2,244 on the wall clip. With no real difference between the arms, the on arm would have more of them close to half of
+  the time, and the session would end with no outcome for nothing. They are read beside the rule, in both arms, with the
+  frames named, and the maintainer looks at them before ruling.
+- **No figure of an arm is read before the 48th run has passed,** as "Validity" now says.
+- **The tablet is restarted before the pre-flight,** as "Before the pre-flight" says.
 
 ## What this session will not show
 
@@ -557,9 +590,8 @@ with its own code, the exact counts of the first table of error rates, over the 
   sessions and not in 80%, because a wait cannot go below 0. They are now searched on the sessions themselves.
 
 **What it found and was left as it is.** The two limits of R4 and R5 are the brief's rule, and are left to the
-maintainer. `--block` gives a block's figures after its sixteenth run, as the brief allows, so whoever reads them knows the
-direction before the session ends; nothing read decides a run. One thing it could not settle: at the common
-start one run's lock is
+maintainer. So was `--block`, which gave a block's figures after its sixteenth run, and with them the direction before the
+session's end; the maintainer has since closed that. One thing it could not settle: at the common start one run's lock is
 often newer than the other's, and a newer lock might be lost sooner or later than an older one. M9's eight runs a clip
 point one way on the table clip and the other on the wall clip.
 
@@ -568,6 +600,17 @@ try kept across a wrap would have counted against the on arm alone. Closing that
 detection opened the opposite case, which the maintainer saw; the common start closes both. It also found that an export
 changed on the PC after it was pulled was treated as a failed attempt; it now stops the reading. R5's "none, if fewer than
 20" is redundant: it is the brief's wording, and harmless.
+
+**Two findings of the pull request's own review,** by Qodo, both right and both corrected on 2026-12-28, before the
+freeze:
+
+- **A file name from the tablet's shared download folder went into a shell command unchecked.** A name with a quote in
+  it, written there by another program, could have run commands on the tablet. The driver now takes only the names the
+  page can write, and checks again one it reads back from a journal.
+- **A loop without a common start was left out, and its minutes were not.** This page says "of the counted loops that have
+  a start"; the code divided by all four. On M9's run 25 with one loop so dropped, 20.07 interruptions per minute read
+  15.05. It touches only the case in which the rule gives no outcome. The error rates, run again, are the same byte for
+  byte.
 
 **The driver, reviewed** by a second agent, on a fake tablet and without touching the real one. It found no
 overwrite, no Start pressed twice and no attempt counted twice. It found that a run already over could be lost

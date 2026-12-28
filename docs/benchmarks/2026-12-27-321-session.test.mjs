@@ -44,7 +44,7 @@ import { monitorBegin, monitorEnd } from "./2026-11-11-243-link-monitor.mjs";
 import { checksOnly } from "./2026-12-27-321-analysis.mjs";
 import { FREEZE, TABLE, exportOf } from "./2026-12-27-321-fixtures.mjs";
 import { CLIP_SHA256 } from "./2026-12-27-321-run-check.mjs";
-import { makeDriver, minutesOf } from "./2026-12-27-321-session.mjs";
+import { makeDriver, minutesOf, pageNames } from "./2026-12-27-321-session.mjs";
 import { Refused } from "./2026-12-27-321-tablet.mjs";
 
 const root = mkdtempSync(join(tmpdir(), "m18-session-"));
@@ -83,6 +83,8 @@ class World {
         this.said = [];
         this.noted = [];
         this.log = [];
+        /** Every command that reached adb, as text. */
+        this.commands = [];
         this.server = { up: true, noStore: true, manifest: sha(MANIFEST) };
         this.checkoutIs = { head: FREEZE.head, clean: true, bundle: FREEZE.bundle.sha256, manifest: MANIFEST, preflight: { ok: true, text: "" } };
         this.attached = 0;
@@ -158,6 +160,7 @@ class World {
         };
     }
     any(args) {
+        this.commands.push(args.join(" "));
         this.sent?.push(this.t);
         if (args[0] === "-s") args = args.slice(2);
         if (args[0] === "--version") return { ok: true, out: "Android Debug Bridge version 1.0.41\n" };
@@ -166,6 +169,7 @@ class World {
     }
     /** A file's bytes. A garbled copy is one the cable spoiled. */
     raw(args) {
+        this.commands.push(args.join(" "));
         this.t += 30;
         assert.equal(args[0], "exec-out");
         const text = this.downloads.get(/([^/]+)'$/.exec(args[1])[1]);
@@ -180,6 +184,7 @@ class World {
         this.tabs = [];
     }
     adb(args) {
+        this.commands.push(args.join(" "));
         this.t += 30;
         this.sent?.push(this.t);
         const no = { ok: false, out: "error: device not found" };
@@ -275,7 +280,7 @@ class Page {
                 click: () => {
                     assert.ok(gesture, "Download without a gesture");
                     w.log.push(`download ${this.row.run}`);
-                    if (!w.noDownload && !(w.asks && w.asks--)) w.downloads.set(`bench-nft-tracking-Tab-9-WiFi-${w.t}.json`, w.exportFor(this.row));
+                    if (!w.noDownload && !(w.asks && w.asks--)) w.downloads.set(`bench-nft-tracking-Tab-9-WiFi-${Math.floor(w.t)}.json`, w.exportFor(this.row));
                 },
             },
         };
@@ -752,6 +757,54 @@ test("an export that lands after the driver has stopped is taken as it is, with 
     await stopped(w, /bloccato/);
     assert.match(w.journal(COUNTED[0]), / pulled bench-nft-tracking-Tab-9-WiFi-7\.json /);
     assert.equal(w.log.filter((l) => l === "download 1").length, asked);
+});
+
+/** Names in the tablet's shared folder that this session's page cannot have written. */
+const NOT_THE_PAGES = [
+    "bench-nft-tracking-Tab-9-WiFi-1'; touch evil; '.json",
+    "bench-nft-tracking-Tab-9-WiFi-'evil'-1.json",
+    "bench-nft-tracking-Tab-9-WiFi-$(evil)1.json",
+    "bench-nft-tracking-Tab-9-WiFi-1 (evil).json",
+    "bench-nft-tracking-evil-1.json",
+    "bench-nft-tracking-evil\nbench-nft-tracking-Tab-9-WiFi-1.json",
+];
+
+test("the names the page can write for the session's label, and no other", () => {
+    const own = pageNames(TABLE.device.label);
+    // The trial's two, as the tablet had them.
+    for (const f of ["bench-nft-tracking-Tab-9-WiFi-1798410785722.json", "bench-nft-tracking-Tab-9-WiFi-1798410988871.json"]) assert.ok(own.test(f), f);
+    for (const f of [...NOT_THE_PAGES, "bench-nft-tracking-Tab_9_WiFi-1.json", "bench-nft-tracking-Tab-9-WiFi-1.json.crdownload", "bench-nft-tracking-Tab-9-WiFi-.json", "x-bench-nft-tracking-Tab-9-WiFi-1.json"]) assert.ok(!own.test(f), f);
+    // The page's own two lines: were they to change, no export would be found.
+    const page = readFileSync(new URL("../../examples/bench-nft.html", import.meta.url), "utf8");
+    assert.ok(page.includes('return ($("deviceLabel").value || "device").replace(/[^a-z0-9-]+/gi, "-");'));
+    assert.ok(page.includes("saveJson(payload, `bench-nft-${payload.mode}-${deviceSlug()}-${Date.now()}.json`);"));
+});
+
+test("a file that is not the page's, new in the tablet's downloads: ignored, and its name never reaches adb", async () => {
+    for (const when of [/: start$/, /: asked /]) {
+        const w = await ready();
+        // There before the page's own export, so that it would be the first one found.
+        w.on.note = (s) => when.test(s) && NOT_THE_PAGES.forEach((f) => w.downloads.set(f, "{}"));
+        w.on.start = () => starts(w).length === 2 && (w.locked = true);
+        await stopped(w, /bloccato/);
+        assert.match(w.journal(COUNTED[0]), / pulled bench-nft-tracking-Tab-9-WiFi-\d+\.json [0-9a-f]{64}\n\S+ valid\n$/);
+        assert.doesNotMatch(w.journal(COUNTED[0]), /evil/);
+        assert.deepEqual(w.commands.filter((c) => c.includes("evil")), []);
+        assert.ok(NOT_THE_PAGES.every((f) => w.downloads.has(f)), "and it is left where it is");
+    }
+});
+
+test("a file name in a journal that is not one of the page's: a stop, and it never reaches adb", async () => {
+    for (const f of NOT_THE_PAGES.slice(0, 5)) {
+        const w = await ready();
+        await killedAt(w, /: pulled /);
+        const journal = join(w.out, "counted", `${COUNTED[0].exportName}.steps.txt`);
+        writeFileSync(journal, readFileSync(journal, "utf8").replace(/ pulled \S+ /, () => ` pulled ${f} `));
+        w.commands.length = 0;
+        await stopped(w, /nome di file che la pagina non scrive.*[Dd]illo all'agente/);
+        assert.deepEqual(w.commands.filter((c) => c.includes("evil")), [], f);
+        assert.doesNotMatch(w.journal(COUNTED[0]), /failed|valid/, "the run is not spent");
+    }
 });
 
 test("a run that was over, then Chrome closed: the next command starts Chrome, finds the page anew and makes the run again", async () => {

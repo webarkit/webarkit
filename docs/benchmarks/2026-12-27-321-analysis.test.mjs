@@ -205,9 +205,20 @@ test("--checks-only on an on run in which no second try ran says so, and fails",
 
 // A block, a session.
 
-test("a block is not read before its sixteenth run has passed", () => {
-    const dir = some(block("table").slice(0, 15));
-    assert.throws(() => blockReport(dir, "table", FREEZE), /run 16, .*: no export/);
+test("no figure of an arm is read before the 48th run has passed, of a whole block either", () => {
+    const not = (dir, re) => {
+        for (const read of [() => blockReport(dir, "table", FREEZE), () => sessionReport(dir, FREEZE)])
+            assert.throws(read, (e) => e instanceof FatalCheck && /^no figure is read before the 48 runs have passed: /.test(e.message) && re.test(e.message));
+    };
+    not(some(block("table").slice(0, 15)), /run 16, .*: no export/);
+    not(some(block("table")), /run 17, .*: no export/);
+    not(some(TABLE.counted.slice(0, 47)), /run 48, .*: no export/);
+    not(some(TABLE.counted.filter((r) => r.run !== 20)), /run 20, .*: no export/);
+    // There, and not passed: collected, and killed before its verdict.
+    const dir = some(TABLE.counted);
+    const last = join(dir, `${TABLE.counted[47].exportName}.steps.txt`);
+    writeFileSync(last, readFileSync(last, "utf8").replace(/\S+ valid\n$/, ""));
+    not(dir, /run 48, .*: pulled /);
 });
 
 test("a whole block gives its pairs, its two arms and what is read beside, and no outcome", () => {
@@ -299,7 +310,10 @@ test("the command: 0 with a report, 1 on a check that fails and nothing of an ar
     const run = (...args) => spawnSync(process.execPath, [SCRIPT, "--manifest", manifest, ...args], { encoding: "utf8" });
     const good = run("--dir", WHOLE, "--block", "table");
     assert.equal(good.status, 0, good.stdout + good.stderr);
-    const dir = some(block("table"));
+    const early = run("--dir", some(TABLE.counted.slice(0, 47)), "--block", "table");
+    assert.deepEqual([early.status, early.stdout], [1, ""], "47 of the 48");
+    assert.match(early.stderr, /no figure is read before the 48 runs have passed: run 48/);
+    const dir = some(TABLE.counted);
     const e = JSON.parse(readFileSync(join(dir, `${ON.exportName}.json`), "utf8"));
     Object.assign(e.frames[300], { state: "DETECT", secondTry: null });
     // Broken on purpose, twice: in place, which its hash shows, and with a journal to match, which V11 shows.

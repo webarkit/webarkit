@@ -75,6 +75,12 @@ const LEAST_BATTERY = 20;
 /** Where the driver puts its own exports on the tablet once they are pulled and their hashes agree. */
 const ASIDE = "/sdcard/Download/webarkit-m18";
 const DOWNLOADS = "/sdcard/Download";
+/**
+ * The names the bench page can give a tracking export made under `label`: its own `deviceSlug()` and
+ * the time in milliseconds. The tablet's download folder is shared, and these names go into commands
+ * for its shell: with letters, digits and hyphens alone, none can say anything to it.
+ */
+export const pageNames = (label) => new RegExp(`^bench-nft-tracking-${label.replace(/[^a-z0-9-]+/gi, "-")}-\\d+\\.json$`);
 /** What is held from the pre-flight to the last export, besides the serving checkout's head. */
 const FROZEN_SCRIPTS = [
     ...["analysis.mjs", "judge.json", "readings.mjs", "rule.mjs", "run-check.mjs", "session-table.json", "session.mjs", "session.sh", "tablet.mjs"].map((f) => `2026-12-27-321-${f}`),
@@ -462,10 +468,18 @@ export function makeDriver({ table, form, out, io }) {
         device();
         throw new Refused(why);
     }
+    const own = pageNames(table.device.label);
+    /** The page's exports in the tablet's downloads. Any other name is ignored: whoever wrote it, it was not the page. */
     const downloads = () => {
         const r = shell(`ls ${DOWNLOADS}/bench-nft-tracking-*.json 2>/dev/null || true`);
         if (!r.ok) throw new Refused("i Download del tablet non si leggono");
-        return r.out.split("\n").filter(Boolean).map((p) => basename(p.trim()));
+        const inside = `${DOWNLOADS}/`;
+        return r.out
+            .split("\n")
+            .map((p) => p.trim())
+            .filter((p) => p.startsWith(inside))
+            .map((p) => p.slice(inside.length))
+            .filter((f) => own.test(f));
     };
     const hashOf = (path) => /^[0-9a-f]{64}/.exec(shell(`sha256sum '${path}'`).out)?.[0] ?? null;
     /** The export on this PC: Download pressed, unless the export has landed since it was; copied, and its hash compared. */
@@ -520,6 +534,7 @@ export function makeDriver({ table, form, out, io }) {
     /** From `pulled` to the verdict, each thing once, whoever began it. */
     async function verdict(row, stem) {
         const [file, whole] = told(stem, "pulled").split(" ");
+        if (!own.test(file)) throw new Stop(`il diario del ${name(row)} ha un nome di file che la pagina non scrive`, "Dillo all'agente.");
         const bytes = readFileSync(`${stem}.json`);
         if (sha256(bytes) !== whole) throw new Stop(`l'esportazione del ${name(row)} sul PC non è più quella copiata dal tablet`, "Dillo all'agente.");
         if (!has(`${stem}.clip.txt`, /\n.*\n/)) clipLine(stem, table.clips[row.clip].file);

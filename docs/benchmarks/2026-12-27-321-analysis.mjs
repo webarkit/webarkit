@@ -34,8 +34,10 @@
  *         --dir <the session's folder> <one of the three>
  *
  *     --checks-only counted|preflight|trial   every check, and no figure of an arm
- *     --block table|wall|handfar              one block's pairs, once its sixteen runs have passed
+ *     --block table|wall|handfar              one block's pairs
  *     --session                               the rule on the three blocks, and what is read beside it
+ *
+ * The last two are refused until all 48 runs have passed: no figure of an arm is read before.
  *
  * Exit 0 with a report; 1 when a check fails, with the reason on standard error and nothing on
  * standard output, or when `--checks-only` ends in FAIL, with its lines saying which run and why;
@@ -237,6 +239,15 @@ function readBlock(dir, clip, freeze, judge) {
             return { ...derive(p.e, r, judge), first: p.first };
         });
 }
+/** The three blocks, by clip. A block alone asks for them too: no figure of an arm is read before the 48th run has passed. */
+function readBlocks(dir, freeze, judge) {
+    try {
+        return Object.fromEntries(CLIPS.map((c) => [c, readBlock(dir, c, freeze, judge)]));
+    } catch (err) {
+        if (!(err instanceof FatalCheck)) throw err;
+        return fatal(`no figure is read before the 48 runs have passed: ${err.message}`);
+    }
+}
 const armOf = (runs, arm) => runs.filter((r) => r.row.arm === arm);
 /** A clip's eight pairs: the two runs, and `read`, the rule's figures of the two together. */
 const pairsOf = (runs) =>
@@ -370,9 +381,9 @@ function beside(clip, runs) {
     return [...lines, notes.length === 0 ? "No second attempt, no hidden page, no pair apart." : `To know: ${notes.join("; ")}.`, ""];
 }
 
-/** One block's report. */
+/** One block's report, once the whole session has passed. */
 export function blockReport(dir, clip, freeze) {
-    const runs = readBlock(dir, clip, freeze, theJudge());
+    const runs = readBlocks(dir, freeze, theJudge())[clip];
     return [`# M18, block ${clip}: ${runs.length} runs, freeze head ${freeze.head}`, "", "Every run passes V1 to V8 and V11.", "", ...pairsTable(clip, runs), ...beside(clip, runs)];
 }
 
@@ -383,7 +394,7 @@ export function blockReport(dir, clip, freeze) {
 /** The rule on the whole session: `{ lines, result }`. */
 export function sessionReport(dir, freeze) {
     const judge = theJudge();
-    const blocks = Object.fromEntries(CLIPS.map((c) => [c, readBlock(dir, c, freeze, judge)]));
+    const blocks = readBlocks(dir, freeze, judge);
     const kept = keptFrames(Object.values(blocks).flatMap((runs) => runs.flatMap((r) => r.kept)));
     const pairs = Object.fromEntries(CLIPS.map((c) => [c, pairsOf(blocks[c])]));
     const by = (of, key) => Object.fromEntries(CLIPS.map((c) => [c, of(pairs[c], key)]));

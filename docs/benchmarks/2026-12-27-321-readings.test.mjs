@@ -214,6 +214,18 @@ test("a pair: a loop in which the two runs never track together is left out of b
     assert.throws(() => pairFigures(counted(make([FULL, FULL, FULL, FULL, FULL])), { ...counted(make([FULL, FULL, FULL, FULL, FULL])), clipDurationS: 2 }), /not of one clip/);
 });
 
+test("a pair: a loop left out takes its minutes with it, so one of four equal loops dropped changes no figure", () => {
+    const loop = "LDTTTLLDTT";
+    const whole = pairOf(Array(4).fill(loop), Array(4).fill(loop));
+    near(whole.off.interruptions, 4 / PER);
+    near(whole.off.wait, (4 * 0.35) / PER);
+    for (const k of [0, 3]) {
+        const p = pairOf(Array(4).fill(loop), Array.from({ length: 4 }, (_, i) => (i === k ? "LLLLLLLLLL" : loop)));
+        assert.equal(p.starts[k], null);
+        for (const arm of ["off", "on"]) for (const f of ["interruptions", "wait", "share"]) near(p[arm][f], whole[arm][f], `loop ${k + 1} dropped, ${arm}, ${f}`);
+    }
+});
+
 test("M9's sixteen runs: each of the 64 counted loops opens on a detection", () => {
     for (const [clip, from] of [["table", 17], ["wall", 25]])
         for (let n = from; n < from + 8; n++) {

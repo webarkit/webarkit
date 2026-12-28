@@ -127,10 +127,9 @@ export function stepTimes(e) {
     };
 }
 
-/** What a pair's reading needs of an export: the counted loops' frames, and the clip time they play. */
+/** What a pair's reading needs of an export: the counted loops' frames, and the clip's duration. */
 export const counted = (e) => ({
     clipDurationS: e.clipDurationS,
-    minutes: minutes(e),
     loops: loops(e).map((l) => l.map(({ loop, index, state, ok, timestampMs, mediaTimeSeconds, timings }) => ({ loop, index, state, ok, timestampMs, mediaTimeSeconds, timings: { total: timings.total } }))),
 });
 
@@ -152,20 +151,21 @@ export function commonStart(a, b) {
 /**
  * The rule's three figures of a pair, `off` and `on` as `counted` gives them. In each loop both runs
  * are read from their common start; what comes before is left out of both, and so is a loop that has
- * none. Rates are per minute of the counted loops' clip time, the same for the two. `starts` has, per
- * loop, the clip time each run is read from, or null.
+ * none, with its minutes. Rates are per minute of the clip time of the loops that have a start, whole:
+ * the same for the two. `starts` has, per loop, the clip time each run is read from, or null.
  */
 export function pairFigures(off, on) {
     if (off.clipDurationS !== on.clipDurationS || off.loops.length !== on.loops.length) refuse("the two runs are not of one clip and as many loops");
     const from = off.loops.map((l, k) => commonStart(l, on.loops[k]));
     if (from.every((s) => s === null)) refuse("no loop in which both runs track at one time");
+    const minutesRead = (from.filter((s) => s !== null).length * off.clipDurationS) / 60;
     const read = (run, side) => {
         const parts = run.loops.map((l, k) => (from[k] === null ? [] : l.slice(from[k][side])));
         const W = parts.flatMap(waitsIn);
         const frames = parts.flat();
         return {
-            interruptions: W.filter((w) => w.interruption).length / run.minutes,
-            wait: sum(W.map((w) => w.ms)) / 1000 / run.minutes,
+            interruptions: W.filter((w) => w.interruption).length / minutesRead,
+            wait: sum(W.map((w) => w.ms)) / 1000 / minutesRead,
             share: (100 * frames.filter((f) => f.state === "TRACK").length) / frames.length,
         };
     };
