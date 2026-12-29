@@ -41,6 +41,7 @@
  *     node scripts/replay-clips.mjs --clips distance [--seed <n>] [--out <dir>]
  *     node scripts/replay-clips.mjs --clips edge [--seed <n>] [--out <dir>]
  *     node scripts/replay-clips.mjs --clips fast-locked [--seed <n>] [--out <dir>]
+ *     node scripts/replay-clips.mjs --clips hand-far [--seed <n>] [--out <dir>]
  *
  * Every form takes `--seed <n>` and, with it, `--seed-policy <run|frame>`
  * (default `frame`); see the tuning rounds below.
@@ -242,6 +243,11 @@
  * device schedules model an acquisition **borrowed from the wall clip, not measured**, one shared
  * constant, `SESSION_2026_12_09_BORROWED_ACQUIRE_MS`: all three are 1280×720 landscape, as the wall
  * clip is, and every such export's `schedule` says so.
+ *
+ * **The hand-held clip of 2026-12-25** (#321). `--clips hand-far` is the same form on
+ * `HAND_FAR_CLIPS`, which `CLIPS` does not hold, for the same reason. Its device schedules model an
+ * acquisition **borrowed from the static clip, not measured**, `HAND_FAR_BORROWED_ACQUIRE_MS`: the
+ * clip is 720×1280 portrait, as the static clip is, and every such export's `schedule` says so.
  */
 
 import { execFileSync } from "node:child_process";
@@ -296,6 +302,8 @@ const FAST_CLIPS = ["pinball-fast.mp4"];
 const DISTANCE_CLIPS = ["pinball-distance.mp4"];
 const EDGE_CLIPS = ["pinball-edge.mp4"];
 const FAST_LOCKED_CLIPS = ["pinball-fast-locked.mp4"];
+/** `--clips hand-far`'s clip, read by that form alone (#321). */
+const HAND_FAR_CLIPS = ["pinball-hand-far.mp4"];
 /**
  * acquire + gray p50 on Tab_9_WiFi (docs/benchmarks/README.md): the wall clip
  * 18.9 + 1.5 ms (2026-09-19); the static and table clips 35.9–36.0 + 0.9 and
@@ -338,6 +346,11 @@ const FAST_BORROWED_ACQUIRE_MS = 20.4;
  * three, since the three borrow the same value for the same reason.
  */
 const SESSION_2026_12_09_BORROWED_ACQUIRE_MS = 20.4;
+/**
+ * `--clips hand-far`'s device schedules' acquisition: BORROWED from `DEVICE_ACQUIRE_MS`'s static
+ * clip, whose size and orientation (720×1280, portrait) the clip shares, not measured.
+ */
+const HAND_FAR_BORROWED_ACQUIRE_MS = 36.9;
 /** The `--clips` forms: each one's clips, its borrowed acquisition and the clip it is borrowed from. */
 const CLIP_FORMS = {
     tilt: {
@@ -369,6 +382,12 @@ const CLIP_FORMS = {
         clips: FAST_LOCKED_CLIPS,
         acquireMs: SESSION_2026_12_09_BORROWED_ACQUIRE_MS,
         from: "the wall clip's",
+    },
+    "hand-far": {
+        title: "the hand-held clip",
+        clips: HAND_FAR_CLIPS,
+        acquireMs: HAND_FAR_BORROWED_ACQUIRE_MS,
+        from: "the static clip's",
     },
 };
 /** `--external`'s loops per run: loop 0 warms up, loops 1 to 4 are counted, loop 5 closes them (`trackTimeShare`). */
@@ -1160,8 +1179,8 @@ async function externalArms() {
 }
 
 /**
- * `--clips tilt`, `fast`, `distance`, `edge` and `fast-locked`: the three schedules on each of the form's clips
- * (`CLIP_FORMS`), over `M3_LOOPS` loops with the summary read over the counted ones, as
+ * `--clips tilt`, `fast`, `distance`, `edge`, `fast-locked` and `hand-far`: the three schedules on
+ * each of the form's clips (`CLIP_FORMS`), over `M3_LOOPS` loops with the summary read over the counted ones, as
  * `--external`'s synchronous arms are.
  */
 async function clipFormArms({ title, clips, acquireMs, from }) {

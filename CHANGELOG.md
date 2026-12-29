@@ -30,6 +30,11 @@ release pull request's body and the GitHub Release's notes.
   meaning. `scripts/compare-bench.mjs` names each run's arm, and `replay-clips.mjs --transfer`
   refuses an export that ran it. Those two and `--sequence` refuse an export whose frames do not
   bear out the option it records ([#320](https://github.com/webarkit/webarkit/issues/320)).
+- One bench clip, `pinball-hand-far.mp4`: 16 seconds of the target filmed by hand from farther away,
+  in portrait. Both pages offer it, and `scripts/replay-clips.mjs` reads it through a form of its
+  own, `--clips hand-far`, whose device schedules borrow the static clip's acquisition, not
+  measured. It is the third clip of the tablet session that decides `secondTry`
+  ([#321](https://github.com/webarkit/webarkit/issues/321)); no tracker result is claimed on it.
 
 ## [0.9.3] - 2026-12-21
 
