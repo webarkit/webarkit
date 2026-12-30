@@ -418,6 +418,34 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     into large wrong ones.
 
   This entry changes no decision of this ADR.
+- What M18 — a second try from the last pose when a held step is refused,
+  first on desktop replays, then in a session on the tablet — found,
+  recorded on 2026-12-30
+  ([the desktop checks](../benchmarks/2026-12-25-319-m18-second-try.md),
+  [the session](../benchmarks/2026-12-29-321-m18-tablet-session.md),
+  [#321](https://github.com/webarkit/webarkit/issues/321)). Five facts:
+  - Of two desktop checks, the first said no by its rule, and the second,
+    on new footage and with another measure, said yes.
+  - On the tablet, over 48 runs of three clips and by a rule registered
+    before them, with the second try the tracking is interrupted 8.06 times a
+    minute instead of 16.78, and the wait for a new pose is 11.35 seconds a
+    minute instead of 15.06, each loop read from the moment both runs of a
+    pair track. No second try that was kept, on 70 different clip frames, gave a
+    wrong pose.
+  - The second try goes on by default, by the maintainer's ruling of
+    2026-12-29, in a pull request of its own.
+  - The gain is large on the two clips on which the idea was first seen,
+    54% and 91% fewer interruptions, and 16% on the third. It is one
+    target, one tablet, one day and recorded video; a faster device was
+    not measured.
+  - For point 5's 8 ms: the median step on this tablet, without the second
+    try and as the mean of the runs' medians, is 17.5 ms on the table clip,
+    where M9 had 12.8, 20.5 on the wall clip, where M9 had 15.9, and 20.2 on
+    the third. On a frame that tries twice, the two steps take 23 to 30 ms
+    more than one. Point 5 reads the 95th percentile, which over the frames is
+    23.8, 24.7 and 25.0 ms.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 

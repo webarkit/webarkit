@@ -1934,14 +1934,20 @@ git rev-list --objects HEAD -- docs/benchmarks \
   | awk '$1 == "blob" { s += $2 } END { printf "%.1f MB stored\n", s / 1e6 }'
 ```
 
-**When the stored size passes about 20 MB, new exports switch to gzip**
-(about 9 times smaller; `scripts/compare-bench.mjs` and
-`replay-clips.mjs --sequence` then learn to read `.json.gz`). The trigger is
-early relative to any pain, on purpose: gzip helps only the files committed
-after the switch, because history keeps every earlier version, so converting
-old exports later reclaims nothing — and neither does deleting them. Not
-before then: `.json.gz` is opaque to `git diff` and to GitHub's viewer, a
-real cost against a problem that does not exist yet.
+**New exports stay plain JSON, and at about 50 MB stored the maintainer
+decides again.** Moving them out of this repository is one of the choices
+then. History keeps every earlier version, so neither converting old exports
+nor deleting them reclaims anything.
+
+(Corrected on 2026-12-30, by the maintainer. The rule was that past about
+20 MB stored new exports switch to gzip, as "about 9 times smaller". On disk
+they are smaller, but not in git, which already compresses the exports
+against each other: M9's sixteen table and wall exports take 2.86 MB stored
+as plain JSON and 3.17 as `.json.gz`
+([the measure and the ruling of 2026-12-28](2026-12-27-321-registration.md)).
+The 50 MB is the maintainer's choice, made with this correction. The
+directory was at 20.14 MB before M18's tablet session, and is at 33.86 with
+[its exports and readings](2026-12-29-321-m18-tablet-session.md).)
 
 ### What adopting a result means
 
