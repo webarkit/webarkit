@@ -67,7 +67,8 @@ makes all the levels above look better than whole loops do, in both arms.** The 
 
 And the wait, each run alone, when the one from a loop's last pose to the next loop's first is counted too: 21.71 → 17.49
 seconds a minute on `table`, 34.79 → 29.03 on `wall`, 31.30 → 29.13 on `handfar`. That is 14% less over the three clips,
-where the rule's own reading gives 25%.
+where the rule's own reading gives 25%. The seconds saved are about the same, 4.05 a minute and 3.70: what is added is
+how each loop begins, and before a run's first lock the option does nothing.
 
 ## 4. The second tries
 
@@ -114,7 +115,9 @@ next frame is a `TRACK` 0.5 px from the estimate.
 
 ## 6. What it costs
 
-The step's time in ms, median (95th percentile), over the counted frames that ran a step:
+The step's time in ms, median (95th percentile). The table reads every counted frame that ran a step, those whose step
+was refused included; over the off arm's frames that end in `TRACK` alone, the eight runs of a clip put together, it is
+17.2 (22.7) on `table`, 18.7 (23.7) on `wall` and 19.3 (23.6) on `handfar`.
 
 | | `table` | `wall` | `handfar` |
 | --- | ---: | ---: | ---: |
@@ -175,8 +178,17 @@ Chrome.
    ([the second check](2026-12-25-319-m18-second-try.md), "The words, as fixed before the runs"); here its median is
    17.5 to 20.5.
 3. **A faster device was not measured.**
-4. **The long waits on `wall` do not fall.** Waits of half a second or more: 1.72 a minute off and 2.19 on. They are few,
-   and have no interval. On `table` they go from 5.90 to 3.16, and on `handfar` from 1.41 to 0.94.
+4. **The long waits, half a second or more, say nothing about the second try.** The maintainer was given them as a limit,
+   since on `wall` they do not fall, and they are not one. There are 88 in the counted loops, and 86 come before the
+   run's first `TRACK` of that loop, where there is no lock and the option does nothing. The other two are on `handfar`,
+   in the off arm. So neither the rise on `wall` nor the fall on `table` is the option's doing.
+
+   | waits of half a second or more, off and on | in all | before the first `TRACK` | after it | a minute |
+   | --- | ---: | ---: | ---: | ---: |
+   | `table` | 28 and 15 | 28 and 15 | 0 and 0 | 5.90 and 3.16 |
+   | `wall` | 11 and 14 | 11 and 14 | 0 and 0 | 1.72 and 2.19 |
+   | `handfar` | 12 and 8 | 10 and 8 | 2 and 0 | 1.41 and 0.94 |
+
 5. **One step alone is already over the 8 ms of [ADR-0001](../adr/0001-nft-tracker-ts-reference-above-cvbackend.md),
    point 5,** without the option, and was in M9.
 6. **One target, one tablet, one day, recorded video.** Each clip is one recording, played again and again: the
@@ -244,9 +256,9 @@ Some names and a few words in them are Italian: "lista" and "elenco" are list, "
 | 3 | the differences, the whole loops and the waits from loop to loop, `reading/session.txt`; the first table's levels, `recount/risultato.md` |
 | 4 | `reading/session.txt`, `recount/risultato.md`, `poses/frames.txt` |
 | 5 | `poses/`; M9's, the registration |
-| 6 | `reading/session.txt`; the frames a second, `pace/pace-sessione.txt` |
+| 6 | `reading/session.txt`; the frames that end in `TRACK`, the last command below; the frames a second, `pace/pace-sessione.txt` |
 | 7 | `pace/`, `static-2026-12-27/trial-cause/read.txt` |
-| 8 | `reading/session.txt`; the desktop's figures, the registration, "What is already known"; the paces, [the second check](2026-12-25-319-m18-second-try.md) |
+| 8 | `reading/session.txt`; where the long waits are, the last command below; the desktop's figures, the registration, "What is already known"; the paces, [the second check](2026-12-25-319-m18-second-try.md) |
 | 9 | `session/session.log`, `session/freeze.json`, `static-2026-12-29/session.log` |
 
 **To make them again,** from the repository's root, in a POSIX shell, with the Node of `.nvmrc`:
@@ -258,13 +270,45 @@ A="node docs/benchmarks/2026-12-27-321-analysis.mjs --manifest $D/session/proven
 $A --checks-only counted        # the 48 runs' validity, and no figure
 $A --session                    # the rule, and what is read beside it
 $A --block table                # one block; also wall and handfar
-sh $D/again.sh <new folder>     # these five, the recount, the poses and the pace, each compared with the saved output
+sh $D/again.sh ../m18-again     # these five, the recount, the poses and the pace, each compared with the saved output
 ```
 
-`again.sh` takes about 20 seconds and ends with "18 the same, 0 different". The scripts are committed as they ran, with
+`../m18-again` is the folder that `again.sh` works in, and it must not exist yet. The script takes about 20 seconds and
+ends with "18 the same, 0 different". The scripts are committed as they ran, with
 the paths of the machine they ran on; it runs copies with those paths replaced. It was written for this record, on
 2026-12-30, and two outputs that the session had printed and not saved were made with it: `poses/frames.txt` and
 `recount/verifica.txt`. Every other file has the bytes of its source.
+
+The long waits, and the step on the frames that end in `TRACK`, with M9's beside it, are in no saved output. This prints
+them, from the exports and with the readings' own functions:
+
+```sh
+node --input-type=module -e '
+import { readFileSync } from "node:fs";
+import { LONG_MS, loops, waits } from "./docs/benchmarks/2026-12-27-321-readings.mjs";
+import { stats } from "./examples/js/bench-metrics.mjs";
+const B = "docs/benchmarks/", E = B + "2026-12-29-321-m18-tablet-session-out/session/counted/";
+const json = (path) => JSON.parse(readFileSync(path, "utf8"));
+const step = (name, runs) => {
+    const tracked = runs.flatMap((e) => loops(e).flat()).filter((f) => f.state === "TRACK" && !f.secondTry);
+    const { n, p50, p95 } = stats(tracked.map((f) => f.trackerTimings.trackMs));
+    console.log(name, "step on", n, "TRACK frames, ms: median", p50.toFixed(1), "p95", p95.toFixed(1));
+};
+const { counted } = json(B + "2026-12-27-321-session-table.json");
+for (const clip of ["table", "wall", "handfar"])
+    for (const arm of ["off", "on"]) {
+        const runs = counted.filter((r) => r.clip === clip && r.arm === arm).map((r) => json(E + r.exportName + ".json"));
+        const long = runs.flatMap((e) => {
+            const first = new Map(loops(e).map((l) => [l[0].loop, l.find((f) => f.state === "TRACK")?.index ?? Infinity]));
+            return waits(e).filter((w) => w.ms >= LONG_MS).map((w) => w.index <= first.get(w.loop));
+        });
+        console.log(clip, arm, "long waits", long.length, "before the first TRACK", long.filter(Boolean).length);
+        if (arm === "off") step(clip + " off", runs);
+    }
+for (const [clip, from] of [["table", 17], ["wall", 25]])
+    step("M9 " + clip, [0, 1, 2, 3, 4, 5, 6, 7].map((i) => json(B + "2026-11-12-tab9-m9-" + clip + "-" + (from + i) + ".json")));
+'
+```
 
 **The six more static runs of 2026-12-27,** all off arm, on Chrome 159. The build is in each export, as
 `provenance.manifest.head`; how each was started is in its name, and `cause.mjs` is the script that made them.

@@ -438,12 +438,13 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     54% and 91% fewer interruptions, and 16% on the third. It is one
     target, one tablet, one day and recorded video; a faster device was
     not measured.
-  - For point 5's 8 ms: the median step on this tablet, without the second
-    try and as the mean of the runs' medians, is 17.5 ms on the table clip,
-    where M9 had 12.8, 20.5 on the wall clip, where M9 had 15.9, and 20.2 on
-    the third. On a frame that tries twice, the two steps take 23 to 30 ms
-    more than one. Point 5 reads the 95th percentile, which over the frames is
-    23.8, 24.7 and 25.0 ms.
+  - For point 5's 8 ms: on this tablet, without the second try and over the
+    frames that end in `TRACK`, the eight runs of a clip put together, the
+    step's 95th percentile is 22.7 ms on the table clip, 23.7 on the wall
+    clip and 23.6 on the third. Its median on the same frames is 17.2, 18.7
+    and 19.3 ms, where M9 had 12.6 on the table clip and 14.5 on the wall
+    clip. On a frame that tries twice, the two steps take 23 to 30 ms more
+    than one, between the medians of all the frames that ran a step.
 
   This entry changes no decision of this ADR.
 
