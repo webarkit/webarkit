@@ -20,10 +20,14 @@ release pull request's body and the GitHub Release's notes.
   `{ mode: "last-pose" }`, a held step that is refused runs once more on the same frame, from the
   last pose instead of the prediction, before the lock drops, and every result says what became of
   it, as `secondTry` ([#320](https://github.com/webarkit/webarkit/issues/320)). With the option off
-  no result changes and none carries the key. It is measured on desktop replays only
+  no result changes and none carries the key. It was measured on desktop replays
   ([#319](https://github.com/webarkit/webarkit/issues/319),
-  [its record](docs/benchmarks/2026-12-25-319-m18-second-try.md)); the tablet decides in
-  [#321](https://github.com/webarkit/webarkit/issues/321).
+  [its record](docs/benchmarks/2026-12-25-319-m18-second-try.md)), and then on the tablet
+  ([#321](https://github.com/webarkit/webarkit/issues/321),
+  [its record](docs/benchmarks/2026-12-29-321-m18-tablet-session.md)), where, with one
+  target, the tracking is interrupted 52% less often over three clips, from 16% to 91% by clip, and
+  no second try that was kept gave a wrong pose. The maintainer ruled it on by default on
+  2026-12-29; the default itself has not changed yet.
 - `examples/bench-nft.html` takes `?secondTry=last-pose`, which turns that option on in the
   tracking mode, on both detection paths. The export records it in `tracker.options`, and each
   frame of such a run carries `secondTry`; `metricsVersion` stays 2, since no definition changes
@@ -34,7 +38,7 @@ release pull request's body and the GitHub Release's notes.
   in portrait. Both pages offer it, and `scripts/replay-clips.mjs` reads it through a form of its
   own, `--clips hand-far`, whose device schedules borrow the static clip's acquisition, not
   measured. It is the third clip of the tablet session that decides `secondTry`
-  ([#321](https://github.com/webarkit/webarkit/issues/321)); no tracker result is claimed on it.
+  ([#321](https://github.com/webarkit/webarkit/issues/321)).
 
 ## [0.9.3] - 2026-12-21
 

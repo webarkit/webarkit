@@ -1,0 +1,866 @@
+2026-12-29T12:21:22Z session driver, node v24.21.0, serving D:\kalwalt-github\webarkit-wt\m18-serve, Android Debug Bridge version 1.0.41, Version 35.0.1-11580240
+2026-12-29T12:21:22Z Blocco preflight: 2 run da fare, circa 7 min. Non toccare il tablet.
+2026-12-29T12:21:23Z Avvio il server della pagina.
+2026-12-29T12:21:27Z tablet: stay=7, low=0, usb=true, level=100, temperature=215, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T12:21:27Z forward made
+2026-12-29T12:21:27Z forward removed
+2026-12-29T12:21:28Z forward made
+2026-12-29T12:21:29Z page ready, focus true
+2026-12-29T12:21:29Z run 1 (wall, on): parte.
+2026-12-29T12:21:29Z 2026-12-27-321-preflight-wall-on: opened
+2026-12-29T12:21:29Z 2026-12-27-321-preflight-wall-on: start
+2026-12-29T12:21:30Z forward removed
+2026-12-29T12:21:30Z 2026-12-27-321-preflight-wall-on: detached 1798546887249.2
+2026-12-29T12:22:40Z forward made
+2026-12-29T12:22:40Z 2026-12-27-321-preflight-wall-on: done
+2026-12-29T12:22:40Z 2026-12-27-321-preflight-wall-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T12:22:43Z 2026-12-27-321-preflight-wall-on: pulled bench-nft-tracking-Tab-9-WiFi-1798546959776.json 3e335fbd375d09f6bd5b7ac9f8650547707eb6680c0aa98883e167610ef0c940
+2026-12-29T12:22:43Z forward removed
+2026-12-29T12:22:43Z 2026-12-27-321-preflight-wall-on: valid
+2026-12-29T12:22:43Z run 1 (wall, on): valido. Ne restano 1 nel blocco, circa 4 min.
+2026-12-29T12:24:44Z tablet: stay=7, low=0, usb=true, level=100, temperature=218, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T12:24:44Z forward made
+2026-12-29T12:24:44Z forward removed
+2026-12-29T12:24:45Z forward made
+2026-12-29T12:24:46Z page ready, focus true
+2026-12-29T12:24:46Z run 2 (handfar, off): parte.
+2026-12-29T12:24:46Z 2026-12-27-321-preflight-handfar-off: opened
+2026-12-29T12:24:46Z 2026-12-27-321-preflight-handfar-off: start
+2026-12-29T12:24:47Z forward removed
+2026-12-29T12:24:47Z 2026-12-27-321-preflight-handfar-off: detached 1798547084105
+2026-12-29T12:26:17Z forward made
+2026-12-29T12:26:17Z 2026-12-27-321-preflight-handfar-off: done
+2026-12-29T12:26:17Z 2026-12-27-321-preflight-handfar-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T12:26:20Z 2026-12-27-321-preflight-handfar-off: pulled bench-nft-tracking-Tab-9-WiFi-1798547176582.json 9d9bde26b97accad09da406915f037372ff7402db8fe01b43fd48e32b2535734
+2026-12-29T12:26:20Z forward removed
+2026-12-29T12:26:20Z 2026-12-27-321-preflight-handfar-off: valid
+2026-12-29T12:26:20Z run 2 (handfar, off): valido.
+2026-12-29T12:26:20Z Blocco preflight finito: 2 run validi. Tutti i 2 run sono fatti.
+2026-12-29T13:52:03Z session driver, node v24.21.0, serving D:\kalwalt-github\webarkit-wt\m18-serve, Android Debug Bridge version 1.0.41, Version 35.0.1-11580240
+2026-12-29T13:52:03Z Blocco table: 16 run da fare, circa 51 min. Non toccare il tablet.
+2026-12-29T13:52:04Z Avvio il server della pagina.
+2026-12-29T13:52:06Z tablet: stay=7, low=0, usb=true, level=100, temperature=223, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T13:52:07Z forward made
+2026-12-29T13:52:07Z forward removed
+2026-12-29T13:52:07Z forward made
+2026-12-29T13:52:08Z page ready, focus true
+2026-12-29T13:52:08Z run 1 (table, off): parte.
+2026-12-29T13:52:08Z 2026-12-27-321-table-1-off: opened
+2026-12-29T13:52:09Z 2026-12-27-321-table-1-off: start
+2026-12-29T13:52:09Z forward removed
+2026-12-29T13:52:09Z 2026-12-27-321-table-1-off: detached 1798552326710.3
+2026-12-29T13:53:04Z forward made
+2026-12-29T13:53:04Z 2026-12-27-321-table-1-off: done
+2026-12-29T13:53:04Z 2026-12-27-321-table-1-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T13:53:07Z 2026-12-27-321-table-1-off: pulled bench-nft-tracking-Tab-9-WiFi-1798552383763.json db141ed7f83d59e6c949854372ddb8770d550c403181340c3edf07c2386aa336
+2026-12-29T13:53:07Z forward removed
+2026-12-29T13:53:07Z 2026-12-27-321-table-1-off: valid
+2026-12-29T13:53:07Z run 1 (table, off): valido. Ne restano 15 nel blocco, circa 47 min.
+2026-12-29T13:55:08Z tablet: stay=7, low=0, usb=true, level=100, temperature=223, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T13:55:08Z forward made
+2026-12-29T13:55:08Z forward removed
+2026-12-29T13:55:09Z forward made
+2026-12-29T13:55:10Z page ready, focus true
+2026-12-29T13:55:10Z run 2 (table, on): parte.
+2026-12-29T13:55:10Z 2026-12-27-321-table-2-on: opened
+2026-12-29T13:55:10Z 2026-12-27-321-table-2-on: start
+2026-12-29T13:55:11Z forward removed
+2026-12-29T13:55:11Z 2026-12-27-321-table-2-on: detached 1798552507996.8
+2026-12-29T13:56:05Z forward made
+2026-12-29T13:56:05Z 2026-12-27-321-table-2-on: done
+2026-12-29T13:56:05Z 2026-12-27-321-table-2-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T13:56:08Z 2026-12-27-321-table-2-on: pulled bench-nft-tracking-Tab-9-WiFi-1798552565041.json 24fcb78b56bb14b64cc026f3fd4a66a5b29f84424a5b3f466f15eb5416809aa4
+2026-12-29T13:56:08Z forward removed
+2026-12-29T13:56:08Z 2026-12-27-321-table-2-on: valid
+2026-12-29T13:56:08Z run 2 (table, on): valido. Ne restano 14 nel blocco, circa 44 min.
+2026-12-29T13:58:09Z tablet: stay=7, low=0, usb=true, level=100, temperature=224, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T13:58:09Z forward made
+2026-12-29T13:58:09Z forward removed
+2026-12-29T13:58:10Z forward made
+2026-12-29T13:58:11Z page ready, focus true
+2026-12-29T13:58:11Z run 3 (table, on): parte.
+2026-12-29T13:58:11Z 2026-12-27-321-table-3-on: opened
+2026-12-29T13:58:11Z 2026-12-27-321-table-3-on: start
+2026-12-29T13:58:12Z forward removed
+2026-12-29T13:58:12Z 2026-12-27-321-table-3-on: detached 1798552688900.8
+2026-12-29T13:59:06Z forward made
+2026-12-29T13:59:06Z 2026-12-27-321-table-3-on: done
+2026-12-29T13:59:06Z 2026-12-27-321-table-3-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T13:59:09Z 2026-12-27-321-table-3-on: pulled bench-nft-tracking-Tab-9-WiFi-1798552745953.json ad9260e9db03da5bcda4f44fa05be582c6e79faa20fefbf78d2a45ff3567fc6e
+2026-12-29T13:59:09Z forward removed
+2026-12-29T13:59:09Z 2026-12-27-321-table-3-on: valid
+2026-12-29T13:59:09Z run 3 (table, on): valido. Ne restano 13 nel blocco, circa 41 min.
+2026-12-29T14:01:10Z tablet: stay=7, low=0, usb=true, level=100, temperature=225, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:01:10Z forward made
+2026-12-29T14:01:10Z forward removed
+2026-12-29T14:01:11Z forward made
+2026-12-29T14:01:12Z page ready, focus true
+2026-12-29T14:01:12Z run 4 (table, off): parte.
+2026-12-29T14:01:12Z 2026-12-27-321-table-4-off: opened
+2026-12-29T14:01:12Z 2026-12-27-321-table-4-off: start
+2026-12-29T14:01:13Z forward removed
+2026-12-29T14:01:13Z 2026-12-27-321-table-4-off: detached 1798552869999.7
+2026-12-29T14:02:07Z forward made
+2026-12-29T14:02:07Z 2026-12-27-321-table-4-off: done
+2026-12-29T14:02:07Z 2026-12-27-321-table-4-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:02:10Z 2026-12-27-321-table-4-off: pulled bench-nft-tracking-Tab-9-WiFi-1798552926964.json a62c943128e7456aa7b5b6ec9226b5148b77faef4c4163f52c7e391fbcb1daca
+2026-12-29T14:02:10Z forward removed
+2026-12-29T14:02:10Z 2026-12-27-321-table-4-off: valid
+2026-12-29T14:02:10Z run 4 (table, off): valido. Ne restano 12 nel blocco, circa 38 min.
+2026-12-29T14:04:11Z tablet: stay=7, low=0, usb=true, level=100, temperature=226, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:04:11Z forward made
+2026-12-29T14:04:11Z forward removed
+2026-12-29T14:04:12Z forward made
+2026-12-29T14:04:13Z page ready, focus true
+2026-12-29T14:04:13Z run 5 (table, on): parte.
+2026-12-29T14:04:13Z 2026-12-27-321-table-5-on: opened
+2026-12-29T14:04:13Z 2026-12-27-321-table-5-on: start
+2026-12-29T14:04:13Z forward removed
+2026-12-29T14:04:14Z 2026-12-27-321-table-5-on: detached 1798553050939.5
+2026-12-29T14:05:08Z forward made
+2026-12-29T14:05:08Z 2026-12-27-321-table-5-on: done
+2026-12-29T14:05:08Z 2026-12-27-321-table-5-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:05:11Z 2026-12-27-321-table-5-on: pulled bench-nft-tracking-Tab-9-WiFi-1798553107873.json 3ed5d83d46283a3ef1506a30f68b97bf41b02278f54920b874bffaa3a7bf659b
+2026-12-29T14:05:11Z forward removed
+2026-12-29T14:05:11Z 2026-12-27-321-table-5-on: valid
+2026-12-29T14:05:11Z run 5 (table, on): valido. Ne restano 11 nel blocco, circa 35 min.
+2026-12-29T14:07:12Z tablet: stay=7, low=0, usb=true, level=100, temperature=227, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:07:12Z forward made
+2026-12-29T14:07:12Z forward removed
+2026-12-29T14:07:13Z forward made
+2026-12-29T14:07:14Z page ready, focus true
+2026-12-29T14:07:14Z run 6 (table, off): parte.
+2026-12-29T14:07:14Z 2026-12-27-321-table-6-off: opened
+2026-12-29T14:07:14Z 2026-12-27-321-table-6-off: start
+2026-12-29T14:07:14Z forward removed
+2026-12-29T14:07:14Z 2026-12-27-321-table-6-off: detached 1798553231929.7
+2026-12-29T14:08:09Z forward made
+2026-12-29T14:08:09Z 2026-12-27-321-table-6-off: done
+2026-12-29T14:08:09Z 2026-12-27-321-table-6-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:08:12Z 2026-12-27-321-table-6-off: pulled bench-nft-tracking-Tab-9-WiFi-1798553288964.json ad5bff4fe41e832f0affe05cd3771e1f4dcf4380fdc2cc4660171759f461ee6b
+2026-12-29T14:08:12Z forward removed
+2026-12-29T14:08:12Z 2026-12-27-321-table-6-off: valid
+2026-12-29T14:08:12Z run 6 (table, off): valido. Ne restano 10 nel blocco, circa 32 min.
+2026-12-29T14:10:13Z tablet: stay=7, low=0, usb=true, level=100, temperature=229, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:10:13Z forward made
+2026-12-29T14:10:13Z forward removed
+2026-12-29T14:10:14Z forward made
+2026-12-29T14:10:15Z page ready, focus true
+2026-12-29T14:10:15Z run 7 (table, off): parte.
+2026-12-29T14:10:15Z 2026-12-27-321-table-7-off: opened
+2026-12-29T14:10:15Z 2026-12-27-321-table-7-off: start
+2026-12-29T14:10:15Z forward removed
+2026-12-29T14:10:15Z 2026-12-27-321-table-7-off: detached 1798553412827.4
+2026-12-29T14:11:10Z forward made
+2026-12-29T14:11:10Z 2026-12-27-321-table-7-off: done
+2026-12-29T14:11:10Z 2026-12-27-321-table-7-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:11:13Z 2026-12-27-321-table-7-off: pulled bench-nft-tracking-Tab-9-WiFi-1798553469761.json f55372499f32dbafe9895f2cf6324a566a75de5afa67a652df54d4fa26f067d3
+2026-12-29T14:11:13Z forward removed
+2026-12-29T14:11:13Z 2026-12-27-321-table-7-off: valid
+2026-12-29T14:11:13Z run 7 (table, off): valido. Ne restano 9 nel blocco, circa 28 min.
+2026-12-29T14:13:14Z tablet: stay=7, low=0, usb=true, level=100, temperature=229, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:13:14Z forward made
+2026-12-29T14:13:14Z forward removed
+2026-12-29T14:13:15Z forward made
+2026-12-29T14:13:16Z page ready, focus true
+2026-12-29T14:13:16Z run 8 (table, on): parte.
+2026-12-29T14:13:16Z 2026-12-27-321-table-8-on: opened
+2026-12-29T14:13:16Z 2026-12-27-321-table-8-on: start
+2026-12-29T14:13:16Z forward removed
+2026-12-29T14:13:16Z 2026-12-27-321-table-8-on: detached 1798553593841.9
+2026-12-29T14:14:11Z forward made
+2026-12-29T14:14:11Z 2026-12-27-321-table-8-on: done
+2026-12-29T14:14:11Z 2026-12-27-321-table-8-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:14:14Z 2026-12-27-321-table-8-on: pulled bench-nft-tracking-Tab-9-WiFi-1798553650746.json 437114a57bde54376b3ae822a8fc106dc19c2b79ef43ac217ab49b81d8e5acea
+2026-12-29T14:14:14Z forward removed
+2026-12-29T14:14:14Z 2026-12-27-321-table-8-on: valid
+2026-12-29T14:14:14Z run 8 (table, on): valido. Ne restano 8 nel blocco, circa 25 min.
+2026-12-29T14:16:15Z tablet: stay=7, low=0, usb=true, level=100, temperature=230, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:16:15Z forward made
+2026-12-29T14:16:15Z forward removed
+2026-12-29T14:16:16Z forward made
+2026-12-29T14:16:17Z page ready, focus true
+2026-12-29T14:16:17Z run 9 (table, off): parte.
+2026-12-29T14:16:17Z 2026-12-27-321-table-9-off: opened
+2026-12-29T14:16:17Z 2026-12-27-321-table-9-off: start
+2026-12-29T14:16:18Z forward removed
+2026-12-29T14:16:18Z 2026-12-27-321-table-9-off: detached 1798553774940.4
+2026-12-29T14:17:12Z forward made
+2026-12-29T14:17:12Z 2026-12-27-321-table-9-off: done
+2026-12-29T14:17:12Z 2026-12-27-321-table-9-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:17:15Z 2026-12-27-321-table-9-off: pulled bench-nft-tracking-Tab-9-WiFi-1798553831881.json bb813e82bd138d4087f3d081149bda70d3dba582a7e0ad3c69b9c6e5bd61dd15
+2026-12-29T14:17:15Z forward removed
+2026-12-29T14:17:15Z 2026-12-27-321-table-9-off: valid
+2026-12-29T14:17:15Z run 9 (table, off): valido. Ne restano 7 nel blocco, circa 22 min.
+2026-12-29T14:19:16Z tablet: stay=7, low=0, usb=true, level=100, temperature=230, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:19:16Z forward made
+2026-12-29T14:19:16Z forward removed
+2026-12-29T14:19:17Z forward made
+2026-12-29T14:19:18Z page ready, focus true
+2026-12-29T14:19:18Z run 10 (table, on): parte.
+2026-12-29T14:19:18Z 2026-12-27-321-table-10-on: opened
+2026-12-29T14:19:18Z 2026-12-27-321-table-10-on: start
+2026-12-29T14:19:19Z forward removed
+2026-12-29T14:19:19Z 2026-12-27-321-table-10-on: detached 1798553955932.9
+2026-12-29T14:20:13Z forward made
+2026-12-29T14:20:13Z 2026-12-27-321-table-10-on: done
+2026-12-29T14:20:13Z 2026-12-27-321-table-10-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:20:16Z 2026-12-27-321-table-10-on: pulled bench-nft-tracking-Tab-9-WiFi-1798554012897.json 503bae93c960bd6fa8a1dfc9853ad298fafc85ba700ed3f418c57f881d26c80c
+2026-12-29T14:20:16Z forward removed
+2026-12-29T14:20:16Z 2026-12-27-321-table-10-on: valid
+2026-12-29T14:20:16Z run 10 (table, on): valido. Ne restano 6 nel blocco, circa 19 min.
+2026-12-29T14:22:17Z tablet: stay=7, low=0, usb=true, level=100, temperature=231, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:22:17Z forward made
+2026-12-29T14:22:17Z forward removed
+2026-12-29T14:22:18Z forward made
+2026-12-29T14:22:19Z page ready, focus true
+2026-12-29T14:22:19Z run 11 (table, on): parte.
+2026-12-29T14:22:19Z 2026-12-27-321-table-11-on: opened
+2026-12-29T14:22:19Z 2026-12-27-321-table-11-on: start
+2026-12-29T14:22:19Z forward removed
+2026-12-29T14:22:20Z 2026-12-27-321-table-11-on: detached 1798554136818
+2026-12-29T14:23:14Z forward made
+2026-12-29T14:23:14Z 2026-12-27-321-table-11-on: done
+2026-12-29T14:23:14Z 2026-12-27-321-table-11-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:23:17Z 2026-12-27-321-table-11-on: pulled bench-nft-tracking-Tab-9-WiFi-1798554193801.json 6204485cdd43ce641a38f8927a5c085e9b3df3eaa51174bcf1494f2806728e85
+2026-12-29T14:23:17Z forward removed
+2026-12-29T14:23:17Z 2026-12-27-321-table-11-on: valid
+2026-12-29T14:23:17Z run 11 (table, on): valido. Ne restano 5 nel blocco, circa 16 min.
+2026-12-29T14:25:18Z tablet: stay=7, low=0, usb=true, level=100, temperature=231, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:25:18Z forward made
+2026-12-29T14:25:18Z forward removed
+2026-12-29T14:25:19Z forward made
+2026-12-29T14:25:20Z page ready, focus true
+2026-12-29T14:25:20Z run 12 (table, off): parte.
+2026-12-29T14:25:20Z 2026-12-27-321-table-12-off: opened
+2026-12-29T14:25:20Z 2026-12-27-321-table-12-off: start
+2026-12-29T14:25:21Z forward removed
+2026-12-29T14:25:21Z 2026-12-27-321-table-12-off: detached 1798554318135.7
+2026-12-29T14:26:16Z forward made
+2026-12-29T14:26:16Z 2026-12-27-321-table-12-off: done
+2026-12-29T14:26:16Z 2026-12-27-321-table-12-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:26:18Z 2026-12-27-321-table-12-off: pulled bench-nft-tracking-Tab-9-WiFi-1798554375517.json b2c607bc7ac4d9d61a5c2f01d2806bf07bf96c98f433435f3303c0edc951869d
+2026-12-29T14:26:19Z forward removed
+2026-12-29T14:26:19Z 2026-12-27-321-table-12-off: valid
+2026-12-29T14:26:19Z run 12 (table, off): valido. Ne restano 4 nel blocco, circa 13 min.
+2026-12-29T14:28:20Z tablet: stay=7, low=0, usb=true, level=100, temperature=231, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:28:20Z forward made
+2026-12-29T14:28:20Z forward removed
+2026-12-29T14:28:21Z forward made
+2026-12-29T14:28:22Z page ready, focus true
+2026-12-29T14:28:22Z run 13 (table, on): parte.
+2026-12-29T14:28:22Z 2026-12-27-321-table-13-on: opened
+2026-12-29T14:28:22Z 2026-12-27-321-table-13-on: start
+2026-12-29T14:28:22Z forward removed
+2026-12-29T14:28:23Z 2026-12-27-321-table-13-on: detached 1798554499866.3
+2026-12-29T14:29:17Z forward made
+2026-12-29T14:29:17Z 2026-12-27-321-table-13-on: done
+2026-12-29T14:29:17Z 2026-12-27-321-table-13-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:29:20Z 2026-12-27-321-table-13-on: pulled bench-nft-tracking-Tab-9-WiFi-1798554556849.json ac4fe48300ef255fc5348d2bb870d5b911c0ffc79942065d5b6e8221125a3a30
+2026-12-29T14:29:20Z forward removed
+2026-12-29T14:29:20Z 2026-12-27-321-table-13-on: valid
+2026-12-29T14:29:20Z run 13 (table, on): valido. Ne restano 3 nel blocco, circa 9 min.
+2026-12-29T14:31:21Z tablet: stay=7, low=0, usb=true, level=100, temperature=232, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:31:21Z forward made
+2026-12-29T14:31:21Z forward removed
+2026-12-29T14:31:22Z forward made
+2026-12-29T14:31:23Z page ready, focus true
+2026-12-29T14:31:23Z run 14 (table, off): parte.
+2026-12-29T14:31:23Z 2026-12-27-321-table-14-off: opened
+2026-12-29T14:31:23Z 2026-12-27-321-table-14-off: start
+2026-12-29T14:31:24Z forward removed
+2026-12-29T14:31:24Z 2026-12-27-321-table-14-off: detached 1798554680965.5
+2026-12-29T14:32:18Z forward made
+2026-12-29T14:32:18Z 2026-12-27-321-table-14-off: done
+2026-12-29T14:32:18Z 2026-12-27-321-table-14-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:32:21Z 2026-12-27-321-table-14-off: pulled bench-nft-tracking-Tab-9-WiFi-1798554738014.json cb33f932bd776477b09ab2ee83724ef7161a7bb2718b67953fb47ebb2943fea1
+2026-12-29T14:32:21Z forward removed
+2026-12-29T14:32:21Z 2026-12-27-321-table-14-off: valid
+2026-12-29T14:32:21Z run 14 (table, off): valido. Ne restano 2 nel blocco, circa 6 min.
+2026-12-29T14:34:22Z tablet: stay=7, low=0, usb=true, level=100, temperature=233, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:34:22Z forward made
+2026-12-29T14:34:22Z forward removed
+2026-12-29T14:34:23Z forward made
+2026-12-29T14:34:24Z page ready, focus true
+2026-12-29T14:34:24Z run 15 (table, off): parte.
+2026-12-29T14:34:24Z 2026-12-27-321-table-15-off: opened
+2026-12-29T14:34:24Z 2026-12-27-321-table-15-off: start
+2026-12-29T14:34:24Z forward removed
+2026-12-29T14:34:24Z 2026-12-27-321-table-15-off: detached 1798554861862.4
+2026-12-29T14:35:19Z forward made
+2026-12-29T14:35:19Z 2026-12-27-321-table-15-off: done
+2026-12-29T14:35:19Z 2026-12-27-321-table-15-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:35:22Z 2026-12-27-321-table-15-off: pulled bench-nft-tracking-Tab-9-WiFi-1798554918874.json 19a896b37ea5e289b867e63e2a2ac18bf9d7878c1984ca9f48fe6dd931aa10be
+2026-12-29T14:35:22Z forward removed
+2026-12-29T14:35:22Z 2026-12-27-321-table-15-off: valid
+2026-12-29T14:35:22Z run 15 (table, off): valido. Ne restano 1 nel blocco, circa 3 min.
+2026-12-29T14:37:23Z tablet: stay=7, low=0, usb=true, level=100, temperature=233, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:37:23Z forward made
+2026-12-29T14:37:23Z forward removed
+2026-12-29T14:37:24Z forward made
+2026-12-29T14:37:25Z page ready, focus true
+2026-12-29T14:37:25Z run 16 (table, on): parte.
+2026-12-29T14:37:25Z 2026-12-27-321-table-16-on: opened
+2026-12-29T14:37:25Z 2026-12-27-321-table-16-on: start
+2026-12-29T14:37:26Z forward removed
+2026-12-29T14:37:26Z 2026-12-27-321-table-16-on: detached 1798555042934.9
+2026-12-29T14:38:20Z forward made
+2026-12-29T14:38:20Z 2026-12-27-321-table-16-on: done
+2026-12-29T14:38:20Z 2026-12-27-321-table-16-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:38:23Z 2026-12-27-321-table-16-on: pulled bench-nft-tracking-Tab-9-WiFi-1798555099845.json dd83999593d2453dd3c63584d04a1c188cc0360bcc27855661733c938a93dbab
+2026-12-29T14:38:23Z forward removed
+2026-12-29T14:38:23Z 2026-12-27-321-table-16-on: valid
+2026-12-29T14:38:23Z run 16 (table, on): valido.
+2026-12-29T14:38:23Z Blocco table finito: 16 run validi. Il prossimo è wall, circa 55 min: ridai lo stesso comando quando vuoi.
+2026-12-29T14:38:48Z session driver, node v24.21.0, serving D:\kalwalt-github\webarkit-wt\m18-serve, Android Debug Bridge version 1.0.41, Version 35.0.1-11580240
+2026-12-29T14:38:48Z Blocco wall: 16 run da fare, circa 55 min. Non toccare il tablet.
+2026-12-29T14:40:23Z Avvio il server della pagina.
+2026-12-29T14:40:26Z tablet: stay=7, low=0, usb=true, level=100, temperature=233, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:40:26Z forward made
+2026-12-29T14:40:26Z forward removed
+2026-12-29T14:40:27Z forward made
+2026-12-29T14:40:28Z page ready, focus true
+2026-12-29T14:40:28Z run 17 (wall, off): parte.
+2026-12-29T14:40:28Z 2026-12-27-321-wall-17-off: opened
+2026-12-29T14:40:28Z 2026-12-27-321-wall-17-off: start
+2026-12-29T14:40:29Z forward removed
+2026-12-29T14:40:29Z 2026-12-27-321-wall-17-off: detached 1798555226087.3
+2026-12-29T14:41:38Z forward made
+2026-12-29T14:41:38Z 2026-12-27-321-wall-17-off: done
+2026-12-29T14:41:39Z 2026-12-27-321-wall-17-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:41:41Z 2026-12-27-321-wall-17-off: pulled bench-nft-tracking-Tab-9-WiFi-1798555298319.json 8acec2aedb6949b30fb6346fe20040b58cf96481554512593800a075044d03e6
+2026-12-29T14:41:41Z forward removed
+2026-12-29T14:41:42Z 2026-12-27-321-wall-17-off: valid
+2026-12-29T14:41:42Z run 17 (wall, off): valido. Ne restano 15 nel blocco, circa 51 min.
+2026-12-29T14:43:43Z tablet: stay=7, low=0, usb=true, level=100, temperature=234, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:43:43Z forward made
+2026-12-29T14:43:43Z forward removed
+2026-12-29T14:43:44Z forward made
+2026-12-29T14:43:45Z page ready, focus true
+2026-12-29T14:43:45Z run 18 (wall, on): parte.
+2026-12-29T14:43:45Z 2026-12-27-321-wall-18-on: opened
+2026-12-29T14:43:45Z 2026-12-27-321-wall-18-on: start
+2026-12-29T14:43:46Z forward removed
+2026-12-29T14:43:46Z 2026-12-27-321-wall-18-on: detached 1798555423048.8
+2026-12-29T14:44:55Z forward made
+2026-12-29T14:44:55Z 2026-12-27-321-wall-18-on: done
+2026-12-29T14:44:56Z 2026-12-27-321-wall-18-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:44:58Z 2026-12-27-321-wall-18-on: pulled bench-nft-tracking-Tab-9-WiFi-1798555495380.json b13bf8786a03405e74ed8254ae4e6a58d3fb8cca1e155c8210b435358e8c3ca2
+2026-12-29T14:44:58Z forward removed
+2026-12-29T14:44:59Z 2026-12-27-321-wall-18-on: valid
+2026-12-29T14:44:59Z run 18 (wall, on): valido. Ne restano 14 nel blocco, circa 48 min.
+2026-12-29T14:47:00Z tablet: stay=7, low=0, usb=true, level=100, temperature=235, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:47:00Z forward made
+2026-12-29T14:47:00Z forward removed
+2026-12-29T14:47:01Z forward made
+2026-12-29T14:47:02Z page ready, focus true
+2026-12-29T14:47:02Z run 19 (wall, on): parte.
+2026-12-29T14:47:02Z 2026-12-27-321-wall-19-on: opened
+2026-12-29T14:47:02Z 2026-12-27-321-wall-19-on: start
+2026-12-29T14:47:02Z forward removed
+2026-12-29T14:47:02Z 2026-12-27-321-wall-19-on: detached 1798555619954.5
+2026-12-29T14:48:12Z forward made
+2026-12-29T14:48:12Z 2026-12-27-321-wall-19-on: done
+2026-12-29T14:48:12Z 2026-12-27-321-wall-19-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:48:15Z 2026-12-27-321-wall-19-on: pulled bench-nft-tracking-Tab-9-WiFi-1798555692154.json 85d16ff3fabb3cc7993fde86435ad5fd924c1eae87d4b633504d52454453aefd
+2026-12-29T14:48:15Z forward removed
+2026-12-29T14:48:16Z 2026-12-27-321-wall-19-on: valid
+2026-12-29T14:48:16Z run 19 (wall, on): valido. Ne restano 13 nel blocco, circa 44 min.
+2026-12-29T14:50:17Z tablet: stay=7, low=0, usb=true, level=100, temperature=236, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:50:17Z forward made
+2026-12-29T14:50:17Z forward removed
+2026-12-29T14:50:18Z forward made
+2026-12-29T14:50:19Z page ready, focus true
+2026-12-29T14:50:19Z run 20 (wall, off): parte.
+2026-12-29T14:50:19Z 2026-12-27-321-wall-20-off: opened
+2026-12-29T14:50:19Z 2026-12-27-321-wall-20-off: start
+2026-12-29T14:50:19Z forward removed
+2026-12-29T14:50:19Z 2026-12-27-321-wall-20-off: detached 1798555816951.7
+2026-12-29T14:51:29Z forward made
+2026-12-29T14:51:29Z 2026-12-27-321-wall-20-off: done
+2026-12-29T14:51:29Z 2026-12-27-321-wall-20-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:51:32Z 2026-12-27-321-wall-20-off: pulled bench-nft-tracking-Tab-9-WiFi-1798555889177.json 7385672dd69d3f0599ffcc26db6d9c14daeee63a42b4eb19c6d4a0130e868ac0
+2026-12-29T14:51:32Z forward removed
+2026-12-29T14:51:33Z 2026-12-27-321-wall-20-off: valid
+2026-12-29T14:51:33Z run 20 (wall, off): valido. Ne restano 12 nel blocco, circa 41 min.
+2026-12-29T14:53:34Z tablet: stay=7, low=0, usb=true, level=100, temperature=237, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:53:34Z forward made
+2026-12-29T14:53:35Z forward removed
+2026-12-29T14:53:35Z forward made
+2026-12-29T14:53:36Z page ready, focus true
+2026-12-29T14:53:36Z run 21 (wall, on): parte.
+2026-12-29T14:53:36Z 2026-12-27-321-wall-21-on: opened
+2026-12-29T14:53:36Z 2026-12-27-321-wall-21-on: start
+2026-12-29T14:53:37Z forward removed
+2026-12-29T14:53:37Z 2026-12-27-321-wall-21-on: detached 1798556014521.1
+2026-12-29T14:54:47Z forward made
+2026-12-29T14:54:47Z 2026-12-27-321-wall-21-on: done
+2026-12-29T14:54:47Z 2026-12-27-321-wall-21-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:54:50Z 2026-12-27-321-wall-21-on: pulled bench-nft-tracking-Tab-9-WiFi-1798556086863.json d0ac750f8ad83de475a8e56f4d05c8d65433a517f72df757aeb41e183cc97d81
+2026-12-29T14:54:50Z forward removed
+2026-12-29T14:54:50Z 2026-12-27-321-wall-21-on: valid
+2026-12-29T14:54:50Z run 21 (wall, on): valido. Ne restano 11 nel blocco, circa 38 min.
+2026-12-29T14:56:51Z tablet: stay=7, low=0, usb=true, level=100, temperature=238, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T14:56:51Z forward made
+2026-12-29T14:56:51Z forward removed
+2026-12-29T14:56:52Z forward made
+2026-12-29T14:56:53Z page ready, focus true
+2026-12-29T14:56:53Z run 22 (wall, off): parte.
+2026-12-29T14:56:53Z 2026-12-27-321-wall-22-off: opened
+2026-12-29T14:56:53Z 2026-12-27-321-wall-22-off: start
+2026-12-29T14:56:53Z forward removed
+2026-12-29T14:56:53Z 2026-12-27-321-wall-22-off: detached 1798556210853.1
+2026-12-29T14:58:03Z forward made
+2026-12-29T14:58:03Z 2026-12-27-321-wall-22-off: done
+2026-12-29T14:58:03Z 2026-12-27-321-wall-22-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T14:58:06Z 2026-12-27-321-wall-22-off: pulled bench-nft-tracking-Tab-9-WiFi-1798556283048.json ef952a302086969fb4869cb84443afc9688ee023ae2d63ba719bd79f4129ed07
+2026-12-29T14:58:06Z forward removed
+2026-12-29T14:58:06Z 2026-12-27-321-wall-22-off: valid
+2026-12-29T14:58:06Z run 22 (wall, off): valido. Ne restano 10 nel blocco, circa 34 min.
+2026-12-29T15:00:07Z tablet: stay=7, low=0, usb=true, level=100, temperature=239, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:00:07Z forward made
+2026-12-29T15:00:07Z forward removed
+2026-12-29T15:00:08Z forward made
+2026-12-29T15:00:09Z page ready, focus true
+2026-12-29T15:00:09Z run 23 (wall, off): parte.
+2026-12-29T15:00:09Z 2026-12-27-321-wall-23-off: opened
+2026-12-29T15:00:09Z 2026-12-27-321-wall-23-off: start
+2026-12-29T15:00:10Z forward removed
+2026-12-29T15:00:10Z 2026-12-27-321-wall-23-off: detached 1798556407199.7
+2026-12-29T15:01:19Z forward made
+2026-12-29T15:01:20Z 2026-12-27-321-wall-23-off: done
+2026-12-29T15:01:20Z 2026-12-27-321-wall-23-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:01:22Z 2026-12-27-321-wall-23-off: pulled bench-nft-tracking-Tab-9-WiFi-1798556479423.json f0c235685b3ac8badc5e5620f191d828db4e362ba76a9bd94cf92de7ef72ae22
+2026-12-29T15:01:22Z forward removed
+2026-12-29T15:01:23Z 2026-12-27-321-wall-23-off: valid
+2026-12-29T15:01:23Z run 23 (wall, off): valido. Ne restano 9 nel blocco, circa 31 min.
+2026-12-29T15:03:24Z tablet: stay=7, low=0, usb=true, level=100, temperature=239, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:03:24Z forward made
+2026-12-29T15:03:24Z forward removed
+2026-12-29T15:03:25Z forward made
+2026-12-29T15:03:26Z page ready, focus true
+2026-12-29T15:03:26Z run 24 (wall, on): parte.
+2026-12-29T15:03:26Z 2026-12-27-321-wall-24-on: opened
+2026-12-29T15:03:26Z 2026-12-27-321-wall-24-on: start
+2026-12-29T15:03:26Z forward removed
+2026-12-29T15:03:26Z 2026-12-27-321-wall-24-on: detached 1798556603838.2
+2026-12-29T15:04:36Z forward made
+2026-12-29T15:04:36Z 2026-12-27-321-wall-24-on: done
+2026-12-29T15:04:36Z 2026-12-27-321-wall-24-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:04:39Z 2026-12-27-321-wall-24-on: pulled bench-nft-tracking-Tab-9-WiFi-1798556676035.json 9a588ec9a6f8634a91a149c5d7e0ad7b5d403fa27680efd0fa11f58572d2ec66
+2026-12-29T15:04:39Z forward removed
+2026-12-29T15:04:39Z 2026-12-27-321-wall-24-on: valid
+2026-12-29T15:04:39Z run 24 (wall, on): valido. Ne restano 8 nel blocco, circa 27 min.
+2026-12-29T15:06:40Z tablet: stay=7, low=0, usb=true, level=100, temperature=239, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:06:40Z forward made
+2026-12-29T15:06:40Z forward removed
+2026-12-29T15:06:41Z forward made
+2026-12-29T15:06:42Z page ready, focus true
+2026-12-29T15:06:42Z run 25 (wall, off): parte.
+2026-12-29T15:06:42Z 2026-12-27-321-wall-25-off: opened
+2026-12-29T15:06:42Z 2026-12-27-321-wall-25-off: start
+2026-12-29T15:06:42Z forward removed
+2026-12-29T15:06:42Z 2026-12-27-321-wall-25-off: detached 1798556799959.9
+2026-12-29T15:07:52Z forward made
+2026-12-29T15:07:52Z 2026-12-27-321-wall-25-off: done
+2026-12-29T15:07:52Z 2026-12-27-321-wall-25-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:07:55Z 2026-12-27-321-wall-25-off: pulled bench-nft-tracking-Tab-9-WiFi-1798556872144.json ac0881e7fed881ec7494638f565bc3e8d19bf79e8e3934caf87e91d82e696d70
+2026-12-29T15:07:55Z forward removed
+2026-12-29T15:07:56Z 2026-12-27-321-wall-25-off: valid
+2026-12-29T15:07:56Z run 25 (wall, off): valido. Ne restano 7 nel blocco, circa 24 min.
+2026-12-29T15:09:57Z tablet: stay=7, low=0, usb=true, level=100, temperature=240, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:09:57Z forward made
+2026-12-29T15:09:57Z forward removed
+2026-12-29T15:09:58Z forward made
+2026-12-29T15:09:59Z page ready, focus true
+2026-12-29T15:09:59Z run 26 (wall, on): parte.
+2026-12-29T15:09:59Z 2026-12-27-321-wall-26-on: opened
+2026-12-29T15:09:59Z 2026-12-27-321-wall-26-on: start
+2026-12-29T15:09:59Z forward removed
+2026-12-29T15:10:00Z 2026-12-27-321-wall-26-on: detached 1798556996979.1
+2026-12-29T15:11:09Z forward made
+2026-12-29T15:11:09Z 2026-12-27-321-wall-26-on: done
+2026-12-29T15:11:09Z 2026-12-27-321-wall-26-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:11:12Z 2026-12-27-321-wall-26-on: pulled bench-nft-tracking-Tab-9-WiFi-1798557069217.json 7a7e9a4f2c09ff4fd9c8ff63dbf427d16a3c1a5573fd52c3b3ae54e012d3d4c4
+2026-12-29T15:11:12Z forward removed
+2026-12-29T15:11:13Z 2026-12-27-321-wall-26-on: valid
+2026-12-29T15:11:13Z run 26 (wall, on): valido. Ne restano 6 nel blocco, circa 20 min.
+2026-12-29T15:13:14Z tablet: stay=7, low=0, usb=true, level=100, temperature=240, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:13:14Z forward made
+2026-12-29T15:13:14Z forward removed
+2026-12-29T15:13:15Z forward made
+2026-12-29T15:13:16Z page ready, focus true
+2026-12-29T15:13:16Z run 27 (wall, on): parte.
+2026-12-29T15:13:16Z 2026-12-27-321-wall-27-on: opened
+2026-12-29T15:13:16Z 2026-12-27-321-wall-27-on: start
+2026-12-29T15:13:16Z forward removed
+2026-12-29T15:13:16Z 2026-12-27-321-wall-27-on: detached 1798557193848
+2026-12-29T15:14:26Z forward made
+2026-12-29T15:14:26Z 2026-12-27-321-wall-27-on: done
+2026-12-29T15:14:26Z 2026-12-27-321-wall-27-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:14:29Z 2026-12-27-321-wall-27-on: pulled bench-nft-tracking-Tab-9-WiFi-1798557266125.json c3528bf337d1d33377eaf6411f9d6a4c419b974ac59713b0ec14c430e12e5dda
+2026-12-29T15:14:29Z forward removed
+2026-12-29T15:14:30Z 2026-12-27-321-wall-27-on: valid
+2026-12-29T15:14:30Z run 27 (wall, on): valido. Ne restano 5 nel blocco, circa 17 min.
+2026-12-29T15:16:31Z tablet: stay=7, low=0, usb=true, level=100, temperature=240, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:16:31Z forward made
+2026-12-29T15:16:31Z forward removed
+2026-12-29T15:16:32Z forward made
+2026-12-29T15:16:33Z page ready, focus true
+2026-12-29T15:16:33Z run 28 (wall, off): parte.
+2026-12-29T15:16:33Z 2026-12-27-321-wall-28-off: opened
+2026-12-29T15:16:33Z 2026-12-27-321-wall-28-off: start
+2026-12-29T15:16:33Z forward removed
+2026-12-29T15:16:33Z 2026-12-27-321-wall-28-off: detached 1798557390934.6
+2026-12-29T15:17:43Z forward made
+2026-12-29T15:17:43Z 2026-12-27-321-wall-28-off: done
+2026-12-29T15:17:43Z 2026-12-27-321-wall-28-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:17:46Z 2026-12-27-321-wall-28-off: pulled bench-nft-tracking-Tab-9-WiFi-1798557463138.json bfdd372b55ac551e007f52a91ebd84083e2357f6cbc36824297d15ac08d7e3a4
+2026-12-29T15:17:46Z forward removed
+2026-12-29T15:17:47Z 2026-12-27-321-wall-28-off: valid
+2026-12-29T15:17:47Z run 28 (wall, off): valido. Ne restano 4 nel blocco, circa 14 min.
+2026-12-29T15:19:48Z tablet: stay=7, low=0, usb=true, level=100, temperature=240, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:19:48Z forward made
+2026-12-29T15:19:48Z forward removed
+2026-12-29T15:19:49Z forward made
+2026-12-29T15:19:50Z page ready, focus true
+2026-12-29T15:19:50Z run 29 (wall, on): parte.
+2026-12-29T15:19:50Z 2026-12-27-321-wall-29-on: opened
+2026-12-29T15:19:50Z 2026-12-27-321-wall-29-on: start
+2026-12-29T15:19:50Z forward removed
+2026-12-29T15:19:51Z 2026-12-27-321-wall-29-on: detached 1798557587921.6
+2026-12-29T15:21:00Z forward made
+2026-12-29T15:21:00Z 2026-12-27-321-wall-29-on: done
+2026-12-29T15:21:00Z 2026-12-27-321-wall-29-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:21:03Z 2026-12-27-321-wall-29-on: pulled bench-nft-tracking-Tab-9-WiFi-1798557660153.json 4d0fdfe3f39de84257bbd68f354a3045dd66bff33aff293e885ee92beecb88fe
+2026-12-29T15:21:03Z forward removed
+2026-12-29T15:21:04Z 2026-12-27-321-wall-29-on: valid
+2026-12-29T15:21:04Z run 29 (wall, on): valido. Ne restano 3 nel blocco, circa 10 min.
+2026-12-29T15:23:05Z tablet: stay=7, low=0, usb=true, level=100, temperature=240, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:23:05Z forward made
+2026-12-29T15:23:05Z forward removed
+2026-12-29T15:23:06Z forward made
+2026-12-29T15:23:07Z page ready, focus true
+2026-12-29T15:23:07Z run 30 (wall, off): parte.
+2026-12-29T15:23:07Z 2026-12-27-321-wall-30-off: opened
+2026-12-29T15:23:07Z 2026-12-27-321-wall-30-off: start
+2026-12-29T15:23:07Z forward removed
+2026-12-29T15:23:07Z 2026-12-27-321-wall-30-off: detached 1798557784839.1
+2026-12-29T15:24:17Z forward made
+2026-12-29T15:24:17Z 2026-12-27-321-wall-30-off: done
+2026-12-29T15:24:17Z 2026-12-27-321-wall-30-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:24:20Z 2026-12-27-321-wall-30-off: pulled bench-nft-tracking-Tab-9-WiFi-1798557857044.json e82e8d7752259333f5d0a7f657beb1ce4af7b2ec35d7cf87ae0ea44839e45b00
+2026-12-29T15:24:20Z forward removed
+2026-12-29T15:24:20Z 2026-12-27-321-wall-30-off: valid
+2026-12-29T15:24:20Z run 30 (wall, off): valido. Ne restano 2 nel blocco, circa 7 min.
+2026-12-29T15:26:22Z tablet: stay=7, low=0, usb=true, level=100, temperature=241, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:26:22Z forward made
+2026-12-29T15:26:22Z forward removed
+2026-12-29T15:26:23Z forward made
+2026-12-29T15:26:24Z page ready, focus true
+2026-12-29T15:26:24Z run 31 (wall, off): parte.
+2026-12-29T15:26:24Z 2026-12-27-321-wall-31-off: opened
+2026-12-29T15:26:24Z 2026-12-27-321-wall-31-off: start
+2026-12-29T15:26:25Z forward removed
+2026-12-29T15:26:25Z 2026-12-27-321-wall-31-off: detached 1798557982222.3
+2026-12-29T15:27:34Z forward made
+2026-12-29T15:27:35Z 2026-12-27-321-wall-31-off: done
+2026-12-29T15:27:35Z 2026-12-27-321-wall-31-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:27:37Z 2026-12-27-321-wall-31-off: pulled bench-nft-tracking-Tab-9-WiFi-1798558054411.json df5984d5a350135a74880049b9a71540b83293a5d15fa038984585acddedc5bf
+2026-12-29T15:27:37Z forward removed
+2026-12-29T15:27:38Z 2026-12-27-321-wall-31-off: valid
+2026-12-29T15:27:38Z run 31 (wall, off): valido. Ne restano 1 nel blocco, circa 3 min.
+2026-12-29T15:29:39Z tablet: stay=7, low=0, usb=true, level=100, temperature=241, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:29:39Z forward made
+2026-12-29T15:29:39Z forward removed
+2026-12-29T15:29:40Z forward made
+2026-12-29T15:29:41Z page ready, focus true
+2026-12-29T15:29:41Z run 32 (wall, on): parte.
+2026-12-29T15:29:41Z 2026-12-27-321-wall-32-on: opened
+2026-12-29T15:29:41Z 2026-12-27-321-wall-32-on: start
+2026-12-29T15:29:41Z forward removed
+2026-12-29T15:29:41Z 2026-12-27-321-wall-32-on: detached 1798558178915.3
+2026-12-29T15:30:51Z forward made
+2026-12-29T15:30:51Z 2026-12-27-321-wall-32-on: done
+2026-12-29T15:30:51Z 2026-12-27-321-wall-32-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:30:54Z 2026-12-27-321-wall-32-on: pulled bench-nft-tracking-Tab-9-WiFi-1798558251146.json 6d6f894426b1d3e70abb5ecea79466c1b6eb2f1f432d458b12049cea2e67dec3
+2026-12-29T15:30:54Z forward removed
+2026-12-29T15:30:55Z 2026-12-27-321-wall-32-on: valid
+2026-12-29T15:30:55Z run 32 (wall, on): valido.
+2026-12-29T15:30:55Z Blocco wall finito: 16 run validi. Il prossimo è handfar, circa 60 min: ridai lo stesso comando quando vuoi.
+2026-12-29T15:31:11Z session driver, node v24.21.0, serving D:\kalwalt-github\webarkit-wt\m18-serve, Android Debug Bridge version 1.0.41, Version 35.0.1-11580240
+2026-12-29T15:31:11Z Blocco handfar: 16 run da fare, circa 60 min. Non toccare il tablet.
+2026-12-29T15:32:55Z Avvio il server della pagina.
+2026-12-29T15:33:06Z tablet: stay=7, low=0, usb=true, level=100, temperature=241, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:33:07Z forward made
+2026-12-29T15:33:07Z forward removed
+2026-12-29T15:33:07Z forward made
+2026-12-29T15:33:08Z page ready, focus true
+2026-12-29T15:33:08Z run 33 (handfar, off): parte.
+2026-12-29T15:33:08Z 2026-12-27-321-handfar-33-off: opened
+2026-12-29T15:33:08Z 2026-12-27-321-handfar-33-off: start
+2026-12-29T15:33:09Z forward removed
+2026-12-29T15:33:09Z 2026-12-27-321-handfar-33-off: detached 1798558386602.9
+2026-12-29T15:34:39Z forward made
+2026-12-29T15:34:39Z 2026-12-27-321-handfar-33-off: done
+2026-12-29T15:34:39Z 2026-12-27-321-handfar-33-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:34:42Z 2026-12-27-321-handfar-33-off: pulled bench-nft-tracking-Tab-9-WiFi-1798558479036.json 3205f2bd1746bde91d2bbc0365aa7662a7892b8352314ee9f8d6ece98da4bfd2
+2026-12-29T15:34:42Z forward removed
+2026-12-29T15:34:43Z 2026-12-27-321-handfar-33-off: valid
+2026-12-29T15:34:43Z run 33 (handfar, off): valido. Ne restano 15 nel blocco, circa 56 min.
+2026-12-29T15:36:44Z tablet: stay=7, low=0, usb=true, level=100, temperature=240, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:36:44Z forward made
+2026-12-29T15:36:44Z forward removed
+2026-12-29T15:36:45Z forward made
+2026-12-29T15:36:46Z page ready, focus true
+2026-12-29T15:36:46Z run 34 (handfar, on): parte.
+2026-12-29T15:36:46Z 2026-12-27-321-handfar-34-on: opened
+2026-12-29T15:36:46Z 2026-12-27-321-handfar-34-on: start
+2026-12-29T15:36:46Z forward removed
+2026-12-29T15:36:47Z 2026-12-27-321-handfar-34-on: detached 1798558603915.7
+2026-12-29T15:38:16Z forward made
+2026-12-29T15:38:16Z 2026-12-27-321-handfar-34-on: done
+2026-12-29T15:38:17Z 2026-12-27-321-handfar-34-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:38:19Z 2026-12-27-321-handfar-34-on: pulled bench-nft-tracking-Tab-9-WiFi-1798558696338.json 49ba991f444f6b403ae10c6ed021e9cf4c86a031d6ba963898dae6e662426e7e
+2026-12-29T15:38:19Z forward removed
+2026-12-29T15:38:20Z 2026-12-27-321-handfar-34-on: valid
+2026-12-29T15:38:20Z run 34 (handfar, on): valido. Ne restano 14 nel blocco, circa 52 min.
+2026-12-29T15:40:21Z tablet: stay=7, low=0, usb=true, level=100, temperature=239, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:40:21Z forward made
+2026-12-29T15:40:21Z forward removed
+2026-12-29T15:40:22Z forward made
+2026-12-29T15:40:23Z page ready, focus true
+2026-12-29T15:40:23Z run 35 (handfar, on): parte.
+2026-12-29T15:40:23Z 2026-12-27-321-handfar-35-on: opened
+2026-12-29T15:40:23Z 2026-12-27-321-handfar-35-on: start
+2026-12-29T15:40:23Z forward removed
+2026-12-29T15:40:24Z 2026-12-27-321-handfar-35-on: detached 1798558820918
+2026-12-29T15:41:53Z forward made
+2026-12-29T15:41:53Z 2026-12-27-321-handfar-35-on: done
+2026-12-29T15:41:54Z 2026-12-27-321-handfar-35-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:41:56Z 2026-12-27-321-handfar-35-on: pulled bench-nft-tracking-Tab-9-WiFi-1798558913313.json 1c7f762f72c59ce61b0af099b45bc3caa3d0fb51b75a3e0668b24009f0a17821
+2026-12-29T15:41:56Z forward removed
+2026-12-29T15:41:57Z 2026-12-27-321-handfar-35-on: valid
+2026-12-29T15:41:57Z run 35 (handfar, on): valido. Ne restano 13 nel blocco, circa 49 min.
+2026-12-29T15:43:58Z tablet: stay=7, low=0, usb=true, level=100, temperature=239, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:43:58Z forward made
+2026-12-29T15:43:58Z forward removed
+2026-12-29T15:43:59Z forward made
+2026-12-29T15:44:00Z page ready, focus true
+2026-12-29T15:44:00Z run 36 (handfar, off): parte.
+2026-12-29T15:44:00Z 2026-12-27-321-handfar-36-off: opened
+2026-12-29T15:44:00Z 2026-12-27-321-handfar-36-off: start
+2026-12-29T15:44:00Z forward removed
+2026-12-29T15:44:01Z 2026-12-27-321-handfar-36-off: detached 1798559037850.2
+2026-12-29T15:45:30Z forward made
+2026-12-29T15:45:30Z 2026-12-27-321-handfar-36-off: done
+2026-12-29T15:45:31Z 2026-12-27-321-handfar-36-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:45:33Z 2026-12-27-321-handfar-36-off: pulled bench-nft-tracking-Tab-9-WiFi-1798559130373.json c6007283df211fdd75547fb5b89fd7fa0ad1303c2714a8079ad85436aae8753b
+2026-12-29T15:45:33Z forward removed
+2026-12-29T15:45:34Z 2026-12-27-321-handfar-36-off: valid
+2026-12-29T15:45:34Z run 36 (handfar, off): valido. Ne restano 12 nel blocco, circa 45 min.
+2026-12-29T15:47:35Z tablet: stay=7, low=0, usb=true, level=100, temperature=238, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:47:35Z forward made
+2026-12-29T15:47:35Z forward removed
+2026-12-29T15:47:36Z forward made
+2026-12-29T15:47:37Z page ready, focus true
+2026-12-29T15:47:37Z run 37 (handfar, on): parte.
+2026-12-29T15:47:37Z 2026-12-27-321-handfar-37-on: opened
+2026-12-29T15:47:37Z 2026-12-27-321-handfar-37-on: start
+2026-12-29T15:47:37Z forward removed
+2026-12-29T15:47:38Z 2026-12-27-321-handfar-37-on: detached 1798559254954.5
+2026-12-29T15:49:07Z forward made
+2026-12-29T15:49:07Z 2026-12-27-321-handfar-37-on: done
+2026-12-29T15:49:08Z 2026-12-27-321-handfar-37-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:49:10Z 2026-12-27-321-handfar-37-on: pulled bench-nft-tracking-Tab-9-WiFi-1798559347397.json 8b790e5d59b14c9ec39fd796321a768749b1710d0b9550c856268a626fac4688
+2026-12-29T15:49:11Z forward removed
+2026-12-29T15:49:11Z 2026-12-27-321-handfar-37-on: valid
+2026-12-29T15:49:11Z run 37 (handfar, on): valido. Ne restano 11 nel blocco, circa 41 min.
+2026-12-29T15:51:12Z tablet: stay=7, low=0, usb=true, level=100, temperature=238, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:51:12Z forward made
+2026-12-29T15:51:12Z forward removed
+2026-12-29T15:51:13Z forward made
+2026-12-29T15:51:14Z page ready, focus true
+2026-12-29T15:51:14Z run 38 (handfar, off): parte.
+2026-12-29T15:51:14Z 2026-12-27-321-handfar-38-off: opened
+2026-12-29T15:51:14Z 2026-12-27-321-handfar-38-off: start
+2026-12-29T15:51:14Z forward removed
+2026-12-29T15:51:14Z 2026-12-27-321-handfar-38-off: detached 1798559471828
+2026-12-29T15:52:44Z forward made
+2026-12-29T15:52:44Z 2026-12-27-321-handfar-38-off: done
+2026-12-29T15:52:45Z 2026-12-27-321-handfar-38-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:52:47Z 2026-12-27-321-handfar-38-off: pulled bench-nft-tracking-Tab-9-WiFi-1798559564258.json 6f69f4e84ba78fb5513d66c304c7fab100aecd53860696fe9e3388be2671ddf9
+2026-12-29T15:52:47Z forward removed
+2026-12-29T15:52:48Z 2026-12-27-321-handfar-38-off: valid
+2026-12-29T15:52:48Z run 38 (handfar, off): valido. Ne restano 10 nel blocco, circa 37 min.
+2026-12-29T15:54:49Z tablet: stay=7, low=0, usb=true, level=100, temperature=236, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:54:49Z forward made
+2026-12-29T15:54:49Z forward removed
+2026-12-29T15:54:50Z forward made
+2026-12-29T15:54:51Z page ready, focus true
+2026-12-29T15:54:51Z run 39 (handfar, off): parte.
+2026-12-29T15:54:51Z 2026-12-27-321-handfar-39-off: opened
+2026-12-29T15:54:51Z 2026-12-27-321-handfar-39-off: start
+2026-12-29T15:54:52Z forward removed
+2026-12-29T15:54:52Z 2026-12-27-321-handfar-39-off: detached 1798559689129.6
+2026-12-29T15:56:22Z forward made
+2026-12-29T15:56:22Z 2026-12-27-321-handfar-39-off: done
+2026-12-29T15:56:22Z 2026-12-27-321-handfar-39-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T15:56:25Z 2026-12-27-321-handfar-39-off: pulled bench-nft-tracking-Tab-9-WiFi-1798559781559.json 7933457ecfcd09e3391e1b5e187f853f3ccccdcfa26910ba76c5f95ce0f2f8d2
+2026-12-29T15:56:25Z forward removed
+2026-12-29T15:56:25Z 2026-12-27-321-handfar-39-off: valid
+2026-12-29T15:56:25Z run 39 (handfar, off): valido. Ne restano 9 nel blocco, circa 34 min.
+2026-12-29T15:58:26Z tablet: stay=7, low=0, usb=true, level=100, temperature=236, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T15:58:26Z forward made
+2026-12-29T15:58:26Z forward removed
+2026-12-29T15:58:27Z forward made
+2026-12-29T15:58:28Z page ready, focus true
+2026-12-29T15:58:28Z run 40 (handfar, on): parte.
+2026-12-29T15:58:28Z 2026-12-27-321-handfar-40-on: opened
+2026-12-29T15:58:28Z 2026-12-27-321-handfar-40-on: start
+2026-12-29T15:58:28Z forward removed
+2026-12-29T15:58:29Z 2026-12-27-321-handfar-40-on: detached 1798559905895.1
+2026-12-29T15:59:58Z forward made
+2026-12-29T15:59:58Z 2026-12-27-321-handfar-40-on: done
+2026-12-29T15:59:59Z 2026-12-27-321-handfar-40-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:00:01Z 2026-12-27-321-handfar-40-on: pulled bench-nft-tracking-Tab-9-WiFi-1798559998333.json 16b3d4f5cbd405ae1c6b78e4cb0dcc176574667ed7117f53e1f50fbefb53c8b1
+2026-12-29T16:00:01Z forward removed
+2026-12-29T16:00:02Z 2026-12-27-321-handfar-40-on: valid
+2026-12-29T16:00:02Z run 40 (handfar, on): valido. Ne restano 8 nel blocco, circa 30 min.
+2026-12-29T16:02:03Z tablet: stay=7, low=0, usb=true, level=100, temperature=235, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T16:02:03Z forward made
+2026-12-29T16:02:03Z forward removed
+2026-12-29T16:02:04Z forward made
+2026-12-29T16:02:05Z page ready, focus true
+2026-12-29T16:02:05Z run 41 (handfar, off): parte.
+2026-12-29T16:02:05Z 2026-12-27-321-handfar-41-off: opened
+2026-12-29T16:02:05Z 2026-12-27-321-handfar-41-off: start
+2026-12-29T16:02:05Z forward removed
+2026-12-29T16:02:05Z 2026-12-27-321-handfar-41-off: detached 1798560122826.2
+2026-12-29T16:03:35Z forward made
+2026-12-29T16:03:35Z 2026-12-27-321-handfar-41-off: done
+2026-12-29T16:03:36Z 2026-12-27-321-handfar-41-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:03:38Z 2026-12-27-321-handfar-41-off: pulled bench-nft-tracking-Tab-9-WiFi-1798560215262.json 46964f8327c4795793af3c4a5e317c9fe932466258b60c1eaa6ab9c0827ad566
+2026-12-29T16:03:38Z forward removed
+2026-12-29T16:03:39Z 2026-12-27-321-handfar-41-off: valid
+2026-12-29T16:03:39Z run 41 (handfar, off): valido. Ne restano 7 nel blocco, circa 26 min.
+2026-12-29T16:05:40Z tablet: stay=7, low=0, usb=true, level=100, temperature=235, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T16:05:40Z forward made
+2026-12-29T16:05:40Z forward removed
+2026-12-29T16:05:41Z forward made
+2026-12-29T16:05:42Z page ready, focus true
+2026-12-29T16:05:42Z run 42 (handfar, on): parte.
+2026-12-29T16:05:42Z 2026-12-27-321-handfar-42-on: opened
+2026-12-29T16:05:42Z 2026-12-27-321-handfar-42-on: start
+2026-12-29T16:05:42Z forward removed
+2026-12-29T16:05:42Z 2026-12-27-321-handfar-42-on: detached 1798560339811.5
+2026-12-29T16:07:12Z forward made
+2026-12-29T16:07:12Z 2026-12-27-321-handfar-42-on: done
+2026-12-29T16:07:12Z 2026-12-27-321-handfar-42-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:07:15Z 2026-12-27-321-handfar-42-on: pulled bench-nft-tracking-Tab-9-WiFi-1798560432212.json 97966ba6ec155bfc6a0eee8bc71d361e5d7e20af72d2cc2c877191118b7d54e8
+2026-12-29T16:07:15Z forward removed
+2026-12-29T16:07:16Z 2026-12-27-321-handfar-42-on: valid
+2026-12-29T16:07:16Z run 42 (handfar, on): valido. Ne restano 6 nel blocco, circa 22 min.
+2026-12-29T16:09:17Z tablet: stay=7, low=0, usb=true, level=100, temperature=234, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T16:09:17Z forward made
+2026-12-29T16:09:17Z forward removed
+2026-12-29T16:09:18Z forward made
+2026-12-29T16:09:19Z page ready, focus true
+2026-12-29T16:09:19Z run 43 (handfar, on): parte.
+2026-12-29T16:09:19Z 2026-12-27-321-handfar-43-on: opened
+2026-12-29T16:09:19Z 2026-12-27-321-handfar-43-on: start
+2026-12-29T16:09:19Z forward removed
+2026-12-29T16:09:20Z 2026-12-27-321-handfar-43-on: detached 1798560556888.5
+2026-12-29T16:10:49Z forward made
+2026-12-29T16:10:49Z 2026-12-27-321-handfar-43-on: done
+2026-12-29T16:10:50Z 2026-12-27-321-handfar-43-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:10:52Z 2026-12-27-321-handfar-43-on: pulled bench-nft-tracking-Tab-9-WiFi-1798560649346.json 73a281a28d7bf41d8e3904db5bb2a18a4c16259b8cd3e45bdcfb8f36a68e4a39
+2026-12-29T16:10:52Z forward removed
+2026-12-29T16:10:53Z 2026-12-27-321-handfar-43-on: valid
+2026-12-29T16:10:53Z run 43 (handfar, on): valido. Ne restano 5 nel blocco, circa 19 min.
+2026-12-29T16:12:54Z tablet: stay=7, low=0, usb=true, level=100, temperature=234, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T16:12:54Z forward made
+2026-12-29T16:12:54Z forward removed
+2026-12-29T16:12:55Z forward made
+2026-12-29T16:12:56Z page ready, focus true
+2026-12-29T16:12:56Z run 44 (handfar, off): parte.
+2026-12-29T16:12:56Z 2026-12-27-321-handfar-44-off: opened
+2026-12-29T16:12:56Z 2026-12-27-321-handfar-44-off: start
+2026-12-29T16:12:56Z forward removed
+2026-12-29T16:12:57Z 2026-12-27-321-handfar-44-off: detached 1798560773935.6
+2026-12-29T16:14:26Z forward made
+2026-12-29T16:14:26Z 2026-12-27-321-handfar-44-off: done
+2026-12-29T16:14:27Z 2026-12-27-321-handfar-44-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:14:29Z 2026-12-27-321-handfar-44-off: pulled bench-nft-tracking-Tab-9-WiFi-1798560866370.json 6de47a6af4fe3ccd18c0249723ca7cbd90a77fbb58e110ea31d7122bf7e1d8b6
+2026-12-29T16:14:30Z forward removed
+2026-12-29T16:14:30Z 2026-12-27-321-handfar-44-off: valid
+2026-12-29T16:14:30Z run 44 (handfar, off): valido. Ne restano 4 nel blocco, circa 15 min.
+2026-12-29T16:16:31Z tablet: stay=7, low=0, usb=true, level=100, temperature=234, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T16:16:31Z forward made
+2026-12-29T16:16:31Z forward removed
+2026-12-29T16:16:32Z forward made
+2026-12-29T16:16:33Z page ready, focus true
+2026-12-29T16:16:33Z run 45 (handfar, on): parte.
+2026-12-29T16:16:33Z 2026-12-27-321-handfar-45-on: opened
+2026-12-29T16:16:33Z 2026-12-27-321-handfar-45-on: start
+2026-12-29T16:16:33Z forward removed
+2026-12-29T16:16:34Z 2026-12-27-321-handfar-45-on: detached 1798560990910.3
+2026-12-29T16:18:03Z forward made
+2026-12-29T16:18:03Z 2026-12-27-321-handfar-45-on: done
+2026-12-29T16:18:04Z 2026-12-27-321-handfar-45-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:18:06Z 2026-12-27-321-handfar-45-on: pulled bench-nft-tracking-Tab-9-WiFi-1798561083325.json 72fde2833420e904bed9a9760cf6e657fba3197a7155e701cf714c286053c2f8
+2026-12-29T16:18:06Z forward removed
+2026-12-29T16:18:07Z 2026-12-27-321-handfar-45-on: valid
+2026-12-29T16:18:07Z run 45 (handfar, on): valido. Ne restano 3 nel blocco, circa 11 min.
+2026-12-29T16:20:08Z tablet: stay=7, low=0, usb=true, level=100, temperature=234, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T16:20:08Z forward made
+2026-12-29T16:20:08Z forward removed
+2026-12-29T16:20:09Z forward made
+2026-12-29T16:20:10Z page ready, focus true
+2026-12-29T16:20:10Z run 46 (handfar, off): parte.
+2026-12-29T16:20:10Z 2026-12-27-321-handfar-46-off: opened
+2026-12-29T16:20:10Z 2026-12-27-321-handfar-46-off: start
+2026-12-29T16:20:10Z forward removed
+2026-12-29T16:20:11Z 2026-12-27-321-handfar-46-off: detached 1798561207960.8
+2026-12-29T16:21:40Z forward made
+2026-12-29T16:21:40Z 2026-12-27-321-handfar-46-off: done
+2026-12-29T16:21:41Z 2026-12-27-321-handfar-46-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:21:43Z 2026-12-27-321-handfar-46-off: pulled bench-nft-tracking-Tab-9-WiFi-1798561300378.json 94b0305b8ab048939495d99bd9bf80cac31593ca11b35cdb66627aa140444907
+2026-12-29T16:21:44Z forward removed
+2026-12-29T16:21:44Z 2026-12-27-321-handfar-46-off: valid
+2026-12-29T16:21:44Z run 46 (handfar, off): valido. Ne restano 2 nel blocco, circa 7 min.
+2026-12-29T16:23:45Z tablet: stay=7, low=0, usb=true, level=100, temperature=233, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T16:23:45Z forward made
+2026-12-29T16:23:45Z forward removed
+2026-12-29T16:23:46Z forward made
+2026-12-29T16:23:47Z page ready, focus true
+2026-12-29T16:23:47Z run 47 (handfar, off): parte.
+2026-12-29T16:23:47Z 2026-12-27-321-handfar-47-off: opened
+2026-12-29T16:23:47Z 2026-12-27-321-handfar-47-off: start
+2026-12-29T16:23:47Z forward removed
+2026-12-29T16:23:48Z 2026-12-27-321-handfar-47-off: detached 1798561424925.1
+2026-12-29T16:25:17Z forward made
+2026-12-29T16:25:17Z 2026-12-27-321-handfar-47-off: done
+2026-12-29T16:25:18Z 2026-12-27-321-handfar-47-off: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:25:20Z 2026-12-27-321-handfar-47-off: pulled bench-nft-tracking-Tab-9-WiFi-1798561517330.json 4ae4b5ee41ca7b4fb96877c5470071b032e8c6cff590ffe2a7f9ae9d1a1174b9
+2026-12-29T16:25:20Z forward removed
+2026-12-29T16:25:21Z 2026-12-27-321-handfar-47-off: valid
+2026-12-29T16:25:21Z run 47 (handfar, off): valido. Ne restano 1 nel blocco, circa 4 min.
+2026-12-29T16:27:22Z tablet: stay=7, low=0, usb=true, level=100, temperature=233, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T16:27:22Z forward made
+2026-12-29T16:27:22Z forward removed
+2026-12-29T16:27:23Z forward made
+2026-12-29T16:27:24Z page ready, focus true
+2026-12-29T16:27:24Z run 48 (handfar, on): parte.
+2026-12-29T16:27:24Z 2026-12-27-321-handfar-48-on: opened
+2026-12-29T16:27:24Z 2026-12-27-321-handfar-48-on: start
+2026-12-29T16:27:25Z forward removed
+2026-12-29T16:27:25Z 2026-12-27-321-handfar-48-on: detached 1798561641959.3
+2026-12-29T16:28:54Z forward made
+2026-12-29T16:28:54Z 2026-12-27-321-handfar-48-on: done
+2026-12-29T16:28:55Z 2026-12-27-321-handfar-48-on: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T16:28:57Z 2026-12-27-321-handfar-48-on: pulled bench-nft-tracking-Tab-9-WiFi-1798561734405.json ec31cd889a95dbd1dc1dfbe106d655eb6db7771797fc2b2d28f6e4d0d591a2bc
+2026-12-29T16:28:58Z forward removed
+2026-12-29T16:28:58Z 2026-12-27-321-handfar-48-on: valid
+2026-12-29T16:28:58Z run 48 (handfar, on): valido.
+2026-12-29T16:28:58Z Blocco handfar finito: 16 run validi. Tutti i 48 run sono fatti.

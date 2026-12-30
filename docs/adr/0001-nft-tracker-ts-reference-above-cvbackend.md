@@ -418,6 +418,35 @@ The expected cost of Option A on a WASM backend is small but unmeasured: trackin
     into large wrong ones.
 
   This entry changes no decision of this ADR.
+- What M18 — a second try from the last pose when a held step is refused,
+  first on desktop replays, then in a session on the tablet — found,
+  recorded on 2026-12-30
+  ([the desktop checks](../benchmarks/2026-12-25-319-m18-second-try.md),
+  [the session](../benchmarks/2026-12-29-321-m18-tablet-session.md),
+  [#321](https://github.com/webarkit/webarkit/issues/321)). Five facts:
+  - Of two desktop checks, the first said no by its rule, and the second,
+    on new footage and with another measure, said yes.
+  - On the tablet, over 48 runs of three clips and by a rule registered
+    before them, with the second try the tracking is interrupted 8.06 times a
+    minute instead of 16.78, and the wait for a new pose is 11.35 seconds a
+    minute instead of 15.06, each loop read from the moment both runs of a
+    pair track. No second try that was kept, on 70 different clip frames, gave a
+    wrong pose.
+  - The second try goes on by default, by the maintainer's ruling of
+    2026-12-29, in a pull request of its own.
+  - The gain is large on the two clips on which the idea was first seen,
+    54% and 91% fewer interruptions, and 16% on the third. It is one
+    target, one tablet, one day and recorded video; a faster device was
+    not measured.
+  - For point 5's 8 ms: on this tablet, without the second try and over the
+    frames that end in `TRACK`, the eight runs of a clip put together, the
+    step's 95th percentile is 22.7 ms on the table clip, 23.7 on the wall
+    clip and 23.6 on the third. Its median on the same frames is 17.2, 18.7
+    and 19.3 ms, where M9 had 12.6 on the table clip and 14.5 on the wall
+    clip. On a frame that tries twice, the two steps take 23 to 30 ms more
+    than one, between the medians of all the frames that ran a step.
+
+  This entry changes no decision of this ADR.
 
 ## Action items
 

@@ -1,0 +1,2 @@
+pairs 24; figures compared 269, equal 269, different 0
+outcome: on by default | "on by default" | R5: ["0","70"] {"table":{"distinct":15,"wrong":0,"sharePct":0},"wall":{"distinct":28,"wrong":0,"sharePct":0},"handfar":{"distinct":27,"wrong":0,"sharePct":0},"all":{"distinct":70,"wrong":0,"sharePct":0}}

@@ -1,0 +1,22 @@
+ok   t(0.975;7) 2.3646242515927813
+ok   t(0.975;10) 2.228138851986274
+ok   t(0.975;21) 2.079613844727678
+ok   t, nu = 13.37, by Simpson 2.1543069524308622
+    table TRACK 6938 median distance: as is 0.1375 | scaled source->processed 180.608 | scaled processed->source 962.719
+    wall TRACK 5392 median distance: as is 0.1089 | scaled source->processed 200.339 | scaled processed->source 534.382
+    handfar TRACK 11563 median distance: as is 0.1169 | scaled source->processed 141.177 | scaled processed->source 501.496
+ok   corners from H 0
+ok   swap 0 0
+ok   loop 0 and loop 5 never enter 
+ok   each file: loops 0..5 
+ok   loops 1..4 = runSummary.frames 
+ok   naive reading agrees loops 96, worst 0, negative waits 0, TRACK poses closing a wait after a gap 0
+    base                     {"wrong":[[39,35,5,0],[76,84,7,6],[26,30,0,0]],"r5":[70,0],"outcome":"on by default"}
+    inside: 0..w-1, 0..h-1   {"wrong":[[39,35,5,0],[76,84,7,6],[26,30,0,0]],"r5":[70,0],"outcome":"on by default"}
+    inside: -0.5..w-0.5      {"wrong":[[39,35,5,0],[76,84,7,6],[26,30,0,0]],"r5":[70,0],"outcome":"on by default"}
+    grid centres - 0.5       {"wrong":[[39,35,5,0],[76,84,7,6],[26,30,0,0]],"r5":[70,0],"outcome":"on by default"}
+    no inside test           {"wrong":[[39,35,5,0],[76,84,7,6],[26,30,0,0]],"r5":[70,0],"outcome":"on by default"}
+    loops where a frame carried over the wrap would start the reading earlier: 0
+    TRACK share per loop then averaged: D 4.817517237685661 vs 4.696188393372103
+    kept tries within 1 px of the 5 px line: []
+    all poses within 0.01 px of the line: 0 | poses with no centre inside: 0
