@@ -1,0 +1,61 @@
+# M18, block table: 16 runs, freeze head 08c978510de3b1e5bec36b8915cedd847c9b5943
+
+Every run passes V1 to V8 and V11.
+
+| pair | runs | interruptions a minute: off, on, difference | wait, s a minute: off, on, difference | `TRACK` share, %: off, on, difference |
+| --- | --- | --- | --- | --- |
+| 1 | 1 off, 2 on | 18.54, 1.69, -16.85 | 6.18, 2.54, -3.65 | 94.88, 98.07, +3.19 |
+| 2 | 4 off, 3 on | 16.85, 1.69, -15.17 | 5.06, 1.15, -3.90 | 95.94, 99.21, +3.27 |
+| 3 | 6 off, 5 on | 11.80, 1.69, -10.11 | 4.39, 1.17, -3.22 | 96.51, 99.16, +2.65 |
+| 4 | 7 off, 8 on | 20.22, 1.69, -18.54 | 6.65, 1.16, -5.49 | 94.56, 99.18, +4.62 |
+| 5 | 9 off, 10 on | 10.11, 3.37, -6.74 | 2.55, 1.54, -1.00 | 98.05, 98.89, +0.84 |
+| 6 | 12 off, 11 on | 8.43, 0.00, -8.43 | 1.76, 0.00, -1.76 | 98.61, 100.00, +1.39 |
+| 7 | 14 off, 13 on | 10.11, 0.00, -10.11 | 4.78, 0.00, -4.78 | 96.20, 100.00, +3.80 |
+| 8 | 15 off, 16 on | 15.17, 0.00, -15.17 | 4.32, 0.00, -4.32 | 96.53, 100.00, +3.47 |
+
+| the loops' starts, mean (least to most) | off | on |
+| --- | --- | --- |
+| left out by the rule, s a loop | 3.06 (2.80 to 3.60) | 3.06 (2.77 to 3.60) |
+| to the run's own first detection, s a loop | 1.77 (1.07 to 2.50) | 2.00 (1.83 to 2.10) |
+| loops without a detection | 0 | 0 |
+| loops that open on a lock carried across the wrap | 0 | 0 |
+| loops in which the run never tracks | 0 | 0 |
+| `TRACK` share of every counted frame, % | 82.00 | 85.20 |
+
+The step's time, ms, on the frames that ran one. `trackStepMs` in the export adds the two steps up where there is a second one.
+
+| frames | n | p50 | p95 |
+| --- | --- | --- | --- |
+| off arm | 2937 | 17.5 | 23.8 |
+| on arm, without a second try | 3011 | 17.4 | 23.4 |
+| on arm, with a second try kept | 56 | 45.6 | 56.6 |
+| on arm, with one refused | 38 | 47.5 | 69.4 |
+
+Second tries a minute: 19.80 run, 11.80 kept. An interruption of the off arm lasts 216 ms on average, so the frames kept would have cost 2.54 s a minute.
+
+| mean of eight runs, each alone | off | on |
+| --- | --- | --- |
+| interruptions of half a second or more, a minute | 0.00 | 0.00 |
+| waits of half a second or more, a minute | 5.90 | 3.16 |
+| their time, s a minute | 3.85 | 1.84 |
+| interruptions a minute, the wraps' counted | 21.07 | 8.01 |
+| wait across the wraps, s a minute | 21.71 | 17.49 |
+
+Wrong poses per 1,000 accepted steps:
+
+| arm | accepted | wrong | per 1,000 | clip frames |
+| --- | --- | --- | --- | --- |
+| off | 2720 | 6 | 2.21 | 84 (2×, up to 5.8 px), 204 (1×, up to 5.7 px), 224 (1×, up to 12.7 px), 227 (2×, up to 9.1 px) |
+| on | 2967 | 0 | 0.00 | none |
+
+In run order: `acquire` p50, ms: 36.5, 35.8, 35.4, 37.3, 37.1, 36.9, 37.6, 37.3, 36.9, 37.5, 37.2, 37.3, 37.5, 37.8, 37.3, 37.4. The step's p50 without a second try, ms: 17.5, 17.5, 17.2, 17.4, 17.5, 17.4, 17.8, 17.6, 17.4, 17.4, 17.2, 17.2, 17.4, 17.5, 17.5, 17.2.
+
+The off arm beside M9's eight runs of the same clip, each run alone, means of eight. The build differs; the registration says in what.
+
+|  | interruptions a minute | wait, s a minute | `TRACK` share, % | `acquire` p50, ms | step p50, ms |
+| --- | --- | --- | --- | --- | --- |
+| M9 | 10.53 | 6.71 | 82.20 | 31.9 | 12.8 |
+| M18, off | 14.33 | 11.13 | 82.00 | 37.2 | 17.5 |
+
+No second attempt, no hidden page, no pair apart.
+

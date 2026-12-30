@@ -1,0 +1,3 @@
+table kept 56 distinct frames 15 px p50 0.22 max 0.75 | inliers min 10 p50 25
+wall kept 123 distinct frames 28 px p50 0.10 max 1.40 | inliers min 8 p50 34
+handfar kept 60 distinct frames 27 px p50 0.17 max 0.49 | inliers min 10 p50 21

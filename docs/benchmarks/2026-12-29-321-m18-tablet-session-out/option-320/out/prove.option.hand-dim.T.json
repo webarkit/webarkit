@@ -1,0 +1,178 @@
+{
+ "tag": "hand-dim",
+ "schedule": "T",
+ "head": "d52db5e2742c19ff6e81bfa4eb2c4ae4c1135989",
+ "dirty": "M packages/nft-tracker/src/index.ts\n M packages/nft-tracker/src/tracker.ts\n?? packages/nft-tracker/test/tracker_second_try.test.ts",
+ "node": "v24.21.0",
+ "trackerSha256": "ee4a552239ba75893ae7c91f2a5e2a51e6fe0317f3fe8082e8e27d95a3af242d",
+ "seen": {
+  "kept": 98,
+  "refused": 87,
+  "levels": {
+   "1+1": 185
+  },
+  "depthsDiffer": 0
+ },
+ "files": [
+  {
+   "start": 0,
+   "arm": "S",
+   "rows": 861,
+   "kept": 0,
+   "second": 0,
+   "equal": true,
+   "sha256": "c4227586b4e1d41d458424782c4a7125b724bd37f584942ebaafa0839b520ca3",
+   "first": null
+  },
+  {
+   "start": 0,
+   "arm": "Z",
+   "rows": 882,
+   "kept": 11,
+   "second": 21,
+   "equal": true,
+   "sha256": "09a19447a540436d564fad27a19342bf87f6eac6b693202451cd3561276fc61d",
+   "first": null
+  },
+  {
+   "start": 1,
+   "arm": "S",
+   "rows": 858,
+   "kept": 0,
+   "second": 0,
+   "equal": true,
+   "sha256": "4ce67c6b8e9c1cad97617232894d69f8b13333c1b1bbef69149d10bdafefe69d",
+   "first": null
+  },
+  {
+   "start": 1,
+   "arm": "Z",
+   "rows": 882,
+   "kept": 12,
+   "second": 23,
+   "equal": true,
+   "sha256": "a010ddf6eea292c3bec83771cee7ce67e88a97e44d2292f9f99692a353bf186f",
+   "first": null
+  },
+  {
+   "start": 2,
+   "arm": "S",
+   "rows": 860,
+   "kept": 0,
+   "second": 0,
+   "equal": true,
+   "sha256": "805eeaf6fe6af76a52c313aaf2f7973a0b128756f60f8e6c4c1880fbd9d92d06",
+   "first": null
+  },
+  {
+   "start": 2,
+   "arm": "Z",
+   "rows": 885,
+   "kept": 12,
+   "second": 22,
+   "equal": true,
+   "sha256": "a1e23b46d92e03acabec2c2da7d97c64e800ba05097438d7ce58c1ca8df3fefd",
+   "first": null
+  },
+  {
+   "start": 3,
+   "arm": "S",
+   "rows": 858,
+   "kept": 0,
+   "second": 0,
+   "equal": true,
+   "sha256": "4f5a794ec46fe57d728b3365bbb5f111a7566d92dac52494a5b8c52c9acdc104",
+   "first": null
+  },
+  {
+   "start": 3,
+   "arm": "Z",
+   "rows": 884,
+   "kept": 13,
+   "second": 24,
+   "equal": true,
+   "sha256": "667f410d7db9b180b4273b42f55e95b99695e7fc4a17b171ef70285cf8bbdece",
+   "first": null
+  },
+  {
+   "start": 4,
+   "arm": "S",
+   "rows": 855,
+   "kept": 0,
+   "second": 0,
+   "equal": true,
+   "sha256": "9ce73bbdbe94804859dee450d06bb045c9e7d3477daf0017cde53faae020a3fd",
+   "first": null
+  },
+  {
+   "start": 4,
+   "arm": "Z",
+   "rows": 887,
+   "kept": 14,
+   "second": 25,
+   "equal": true,
+   "sha256": "4ecaa4fb0bf6766e059b918253251bbe4a08a45b8034694653e4ebcc918f5ef9",
+   "first": null
+  },
+  {
+   "start": 5,
+   "arm": "S",
+   "rows": 862,
+   "kept": 0,
+   "second": 0,
+   "equal": true,
+   "sha256": "f61b01028c1b3bc773089b26d9f15d06c29c8fe3647f870a9ba0c4df56c8090c",
+   "first": null
+  },
+  {
+   "start": 5,
+   "arm": "Z",
+   "rows": 871,
+   "kept": 12,
+   "second": 25,
+   "equal": true,
+   "sha256": "807334b7523b0af2f0c458526fd16f70faced3cb6a140f1d7eaf35d0a08ecaa4",
+   "first": null
+  },
+  {
+   "start": 6,
+   "arm": "S",
+   "rows": 852,
+   "kept": 0,
+   "second": 0,
+   "equal": true,
+   "sha256": "3c1e0bd29471a829111bcb4cfec956c42e747f22a863f6ad7f55ebfa3b62478b",
+   "first": null
+  },
+  {
+   "start": 6,
+   "arm": "Z",
+   "rows": 884,
+   "kept": 12,
+   "second": 22,
+   "equal": true,
+   "sha256": "f298e768aae9ea58d63b0320ede8746b85380d0f72ac7b8e8cd2b6084f375496",
+   "first": null
+  },
+  {
+   "start": 7,
+   "arm": "S",
+   "rows": 858,
+   "kept": 0,
+   "second": 0,
+   "equal": true,
+   "sha256": "c311f14f0d90d285a0ef00b1fd75aa87cc97ccde1f3558c140137b96d403b9d7",
+   "first": null
+  },
+  {
+   "start": 7,
+   "arm": "Z",
+   "rows": 881,
+   "kept": 12,
+   "second": 23,
+   "equal": true,
+   "sha256": "c7fb044c2e8ff6b32fddae0349bea6b641f7891f05d89d126b1e28daa1d27c32",
+   "first": null
+  }
+ ]
+}

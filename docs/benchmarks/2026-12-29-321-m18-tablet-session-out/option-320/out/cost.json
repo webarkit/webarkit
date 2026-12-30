@@ -1,0 +1,12 @@
+{
+ "secondTries": 90,
+ "kept": 48,
+ "medianStepOnAHeldFrameMs": 5.055600000001505,
+ "medianFirstStepMs": 6.63379999999961,
+ "medianSecondTryMs": 6.443849999999657,
+ "ratioSecondToFirst": 0.953747731149164,
+ "ratioSecondToAHeldStep": 1.2745964870634028,
+ "pyramidShareOfSecondTries": 0.0002279043617956829,
+ "medianPyramidMs": 0.0011000000013154931,
+ "maxPyramidMs": 0.006000000001222361
+}

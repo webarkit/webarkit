@@ -1,0 +1,31 @@
+table off: 2720 accepted, 6 wrong (second try 0, follows 0, shipped 6); second tries kept 0
+table on: 2967 accepted, 0 wrong (second try 0, follows 0, shipped 0); second tries kept 56
+wall off: 1855 accepted, 7 wrong (second try 0, follows 0, shipped 7); second tries kept 0
+wall on: 2349 accepted, 6 wrong (second try 0, follows 6, shipped 0); second tries kept 123
+handfar off: 4397 accepted, 0 wrong (second try 0, follows 0, shipped 0); second tries kept 0
+handfar on: 4689 accepted, 0 wrong (second try 0, follows 0, shipped 0); second tries kept 60
+
+wrong, 19:
+- table frame 84 (2.800 s) run 4 off loop 1: 5.8 px, 10 inliers, SIFT 590; shipped
+- table frame 227 (7.567 s) run 4 off loop 4: 9.1 px, 8 inliers, SIFT 1023; shipped
+- table frame 227 (7.567 s) run 7 off loop 1: 9.1 px, 8 inliers, SIFT 1023; shipped
+- table frame 204 (6.800 s) run 7 off loop 4: 5.7 px, 13 inliers, SIFT 835; shipped
+- table frame 84 (2.800 s) run 12 off loop 3: 5.8 px, 10 inliers, SIFT 590; shipped
+- table frame 224 (7.467 s) run 15 off loop 3: 12.7 px, 8 inliers, SIFT 875; shipped
+- wall frame 271 (10.876 s) run 17 off loop 1: 20.9 px, 8 inliers, SIFT 470; shipped
+- wall frame 199 (7.987 s) run 19 on loop 2: 34.1 px, 8 inliers, SIFT 195; follows by 28 frames one at 0.1 px
+- wall frame 271 (10.876 s) run 22 off loop 4: 20.9 px, 8 inliers, SIFT 470; shipped
+- wall frame 159 (6.381 s) run 23 off loop 3: 7.6 px, 8 inliers, SIFT 368; shipped
+- wall frame 271 (10.876 s) run 24 on loop 4: 20.9 px, 8 inliers, SIFT 470; follows by 6 frames one at 0.1 px
+- wall frame 271 (10.876 s) run 27 on loop 3: 20.9 px, 8 inliers, SIFT 470; follows by 3 frames one at 0.1 px
+- wall frame 271 (10.876 s) run 27 on loop 4: 20.9 px, 8 inliers, SIFT 470; follows by 18 frames one at 0.1 px
+- wall frame 272 (10.916 s) run 28 off loop 4: 20.5 px, 8 inliers, SIFT 462; shipped
+- wall frame 271 (10.876 s) run 29 on loop 4: 20.9 px, 8 inliers, SIFT 470; follows by 6 frames one at 0.1 px
+- wall frame 271 (10.876 s) run 30 off loop 2: 20.9 px, 8 inliers, SIFT 470; shipped
+- wall frame 271 (10.876 s) run 30 off loop 3: 20.9 px, 8 inliers, SIFT 470; shipped
+- wall frame 271 (10.876 s) run 31 off loop 1: 20.9 px, 8 inliers, SIFT 470; shipped
+- wall frame 271 (10.876 s) run 32 on loop 3: 20.9 px, 8 inliers, SIFT 470; follows by 7 frames one at 0.1 px
+
+the farthest right second tries:
+- wall frame 206 (8.268 s) run 21 on loop 4: 1.4 px, 16 inliers, SIFT 24; second try
+- table frame 134 (4.467 s) run 13 on loop 4: 0.8 px, 21 inliers, SIFT 588; second try

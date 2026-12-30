@@ -1,0 +1,45 @@
+2026-12-29T12:10:52Z session driver, node v24.21.0, serving D:\kalwalt-github\webarkit-wt\m18-serve, Android Debug Bridge version 1.0.41, Version 35.0.1-11580240
+2026-12-29T12:10:52Z Blocco trial-1: 1 run da fare, circa 3 min. Non toccare il tablet.
+2026-12-29T12:10:53Z Avvio il server della pagina.
+2026-12-29T12:11:07Z Il collegamento è di poco fa: attendo 4 min.
+2026-12-29T12:14:31Z adb reverse made
+2026-12-29T12:14:32Z tablet: stay=7, low=0, usb=true, level=100, temperature=212, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T12:14:32Z Chrome was closed: started
+2026-12-29T12:14:40Z forward made
+2026-12-29T12:14:40Z forward removed
+2026-12-29T12:14:41Z forward made
+2026-12-29T12:14:42Z page ready, focus true
+2026-12-29T12:14:42Z run 1 (static, off): parte.
+2026-12-29T12:14:42Z 2026-12-27-321-trial-static-1: opened
+2026-12-29T12:14:42Z 2026-12-27-321-trial-static-1: start
+2026-12-29T12:14:43Z forward removed
+2026-12-29T12:14:43Z 2026-12-27-321-trial-static-1: detached 1798546480367.9
+2026-12-29T12:15:54Z forward made
+2026-12-29T12:15:54Z 2026-12-27-321-trial-static-1: done
+2026-12-29T12:15:54Z 2026-12-27-321-trial-static-1: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T12:15:57Z 2026-12-27-321-trial-static-1: pulled bench-nft-tracking-Tab-9-WiFi-1798546553933.json 3b86e9a9febef5c1841f17271c181d0545d081350c6123f5b15e15972a64dcd9
+2026-12-29T12:15:57Z forward removed
+2026-12-29T12:15:58Z 2026-12-27-321-trial-static-1: valid
+2026-12-29T12:15:58Z run 1 (static, off): valido.
+2026-12-29T12:15:58Z Blocco trial-1 finito: 1 run valido. Il prossimo è trial-2, circa 3 min: ridai lo stesso comando quando vuoi.
+2026-12-29T12:16:07Z session driver, node v24.21.0, serving D:\kalwalt-github\webarkit-wt\m18-serve, Android Debug Bridge version 1.0.41, Version 35.0.1-11580240
+2026-12-29T12:16:07Z Blocco trial-2: 1 run da fare, circa 3 min. Non toccare il tablet.
+2026-12-29T12:17:58Z Avvio il server della pagina.
+2026-12-29T12:18:01Z tablet: stay=7, low=0, usb=true, level=100, temperature=214, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-29T12:18:01Z forward made
+2026-12-29T12:18:01Z forward removed
+2026-12-29T12:18:02Z forward made
+2026-12-29T12:18:03Z page ready, focus true
+2026-12-29T12:18:03Z run 2 (static, off): parte.
+2026-12-29T12:18:03Z 2026-12-27-321-trial-static-2: opened
+2026-12-29T12:18:03Z 2026-12-27-321-trial-static-2: start
+2026-12-29T12:18:04Z forward removed
+2026-12-29T12:18:04Z 2026-12-27-321-trial-static-2: detached 1798546681054.7
+2026-12-29T12:19:14Z forward made
+2026-12-29T12:19:15Z 2026-12-27-321-trial-static-2: done
+2026-12-29T12:19:15Z 2026-12-27-321-trial-static-2: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-29T12:19:17Z 2026-12-27-321-trial-static-2: pulled bench-nft-tracking-Tab-9-WiFi-1798546754492.json 1e5a33ab3812ddcf97acb377e62b515775c4ac3b9ba5549512fa9a9c64ab8a56
+2026-12-29T12:19:18Z forward removed
+2026-12-29T12:19:18Z 2026-12-27-321-trial-static-2: valid
+2026-12-29T12:19:18Z run 2 (static, off): valido.
+2026-12-29T12:19:18Z Blocco trial-2 finito: 1 run valido. Tutti i 2 run sono fatti.

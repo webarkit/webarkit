@@ -1,0 +1,42 @@
+2026-12-27T22:31:46Z session driver, node v24.21.0, serving D:\kalwalt-github\webarkit-wt\321-trial-serve, Android Debug Bridge version 1.0.41, Version 35.0.1-11580240
+2026-12-27T22:31:46Z Blocco trial-1: 1 run da fare, circa 3 min. Non toccare il tablet.
+2026-12-27T22:31:47Z Avvio il server della pagina.
+2026-12-27T22:31:51Z tablet: stay=7, low=0, usb=true, level=100, temperature=216, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-27T22:31:51Z forward made
+2026-12-27T22:31:51Z forward removed
+2026-12-27T22:31:52Z forward made
+2026-12-27T22:31:53Z page ready, focus true
+2026-12-27T22:31:53Z run 1 (static, off): parte.
+2026-12-27T22:31:53Z 2026-12-27-321-trial-static-1: opened
+2026-12-27T22:31:53Z 2026-12-27-321-trial-static-1: start
+2026-12-27T22:31:54Z forward removed
+2026-12-27T22:31:54Z 2026-12-27-321-trial-static-1: detached 1798410711826.3
+2026-12-27T22:33:05Z forward made
+2026-12-27T22:33:05Z 2026-12-27-321-trial-static-1: done
+2026-12-27T22:33:05Z 2026-12-27-321-trial-static-1: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-27T22:33:08Z 2026-12-27-321-trial-static-1: pulled bench-nft-tracking-Tab-9-WiFi-1798410785722.json 724c086db54f6192b98e35ce1968a7515102c86f6a59eec4db3c01519d7e0f39
+2026-12-27T22:33:08Z forward removed
+2026-12-27T22:33:09Z 2026-12-27-321-trial-static-1: valid
+2026-12-27T22:33:09Z run 1 (static, off): valido.
+2026-12-27T22:33:09Z Blocco trial-1 finito: 1 run valido. Il prossimo è trial-2, circa 3 min: ridai lo stesso comando quando vuoi.
+2026-12-27T22:34:35Z session driver, node v24.21.0, serving D:\kalwalt-github\webarkit-wt\321-trial-serve, Android Debug Bridge version 1.0.41, Version 35.0.1-11580240
+2026-12-27T22:34:35Z Blocco trial-2: 1 run da fare, circa 3 min. Non toccare il tablet.
+2026-12-27T22:35:11Z Avvio il server della pagina.
+2026-12-27T22:35:14Z tablet: stay=7, low=0, usb=true, level=100, temperature=218, mWakefulness=Awake, isKeyguardShowing=false, Failed to write while dumping service power: Broken pipe, Failed to write while dumping service window: Broken pipe
+2026-12-27T22:35:14Z forward made
+2026-12-27T22:35:15Z forward removed
+2026-12-27T22:35:15Z forward made
+2026-12-27T22:35:16Z page ready, focus true
+2026-12-27T22:35:16Z run 2 (static, off): parte.
+2026-12-27T22:35:16Z 2026-12-27-321-trial-static-2: opened
+2026-12-27T22:35:17Z 2026-12-27-321-trial-static-2: start
+2026-12-27T22:35:17Z forward removed
+2026-12-27T22:35:17Z 2026-12-27-321-trial-static-2: detached 1798410915120.4
+2026-12-27T22:36:28Z forward made
+2026-12-27T22:36:28Z 2026-12-27-321-trial-static-2: done
+2026-12-27T22:36:28Z 2026-12-27-321-trial-static-2: asked ["bench-nft-tracking-Tab-9-WiFi-1794510384810.json","bench-nft-tracking-Tab-9-WiFi-1794510623700.json","bench-nft-tracking-Tab-9-WiFi-1794510858745.json","bench-nft-tracking-Tab-9-WiFi-1794511154932.json","bench-nft-tracking-Tab-9-WiFi-1794511431534.json","bench-nft-tracking-Tab-9-WiFi-1794511692033.json","bench-nft-tracking-Tab-9-WiFi-1794511931872.json","bench-nft-tracking-Tab-9-WiFi-1794512156470.json","bench-nft-tracking-Tab-9-WiFi-1794512414318.json"]
+2026-12-27T22:36:32Z 2026-12-27-321-trial-static-2: pulled bench-nft-tracking-Tab-9-WiFi-1798410988871.json 5fa682ebf97d11689fd87f8954c8927669213a63072c68e2e7aa7323a9a0eb6b
+2026-12-27T22:36:32Z forward removed
+2026-12-27T22:36:32Z 2026-12-27-321-trial-static-2: valid
+2026-12-27T22:36:32Z run 2 (static, off): valido.
+2026-12-27T22:36:32Z Blocco trial-2 finito: 1 run valido. Tutti i 2 run sono fatti.

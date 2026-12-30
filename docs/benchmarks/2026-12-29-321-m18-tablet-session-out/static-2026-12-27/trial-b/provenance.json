@@ -1,0 +1,401 @@
+{
+  "schema": "webarkit-bench-provenance/1",
+  "builtAt": "2026-12-27T17:30:21.533Z",
+  "head": "7171f93e049426414feefe760129366b4ee6b25e",
+  "clean": true,
+  "dirtyPaths": [],
+  "bundle": {
+    "path": "examples/dist/webarkit-packages.mjs",
+    "sha256": "8c1ead53d67545b6746d08e896a65fb688f2e95160ccd78cec40bbdf681e5c1a",
+    "bytes": 352565,
+    "entry": "examples/js/packages-bundle.mjs"
+  },
+  "sources": {
+    "package-lock.json": {
+      "sha256": "5e12ce4a91cef1d2822de97fd9411d1e593696a9bc06577f588f001c78a5d642",
+      "blob": "2aae0c2771ef414b6ba673312ec7adb22cf0f804"
+    },
+    "packages/cv-backend-jsfeatnext/package.json": {
+      "sha256": "10af809299f3f5bc06cc539197d9c1acf847b9a4e9b8190425172524a7080ec1",
+      "blob": "e65d38ff603d28e923943b5cc9c8fe57a5d56c01"
+    },
+    "packages/cv-backend-jsfeatnext/src/index.ts": {
+      "sha256": "1b9c6f5df8b9b7856ffab7f5b44d93b9588a9f370a3ba2707adf6ec97cce7c4d",
+      "blob": "2fce48eeffd7fb1b040f37d0569776ed5e877c1e"
+    },
+    "packages/cv-backend-jsfeatnext/src/jsfeatnext_backend.ts": {
+      "sha256": "7c1976bedabb5cb524d9b620e43b6c9c08ab026c3596cb7df6c8dd0ff086cf9e",
+      "blob": "7aacd969e461c5ae6a67614219a0f3141f045191"
+    },
+    "packages/cv-backend-jsfeatnext/tsconfig.json": {
+      "sha256": "5a9f2c7f9ce7ce4162759f3ebb29f79f5b9ce6160d79a2dc47e3b742625070cf",
+      "blob": "b81a82b7493e73b07ada9fdc030900b40c0bdc16"
+    },
+    "packages/cv-backend-jsfeatnext/tsconfig.test.json": {
+      "sha256": "c5988fcabec37e414c5d0469949ad282300c7fe27a86f4b4b7f88470c15b6e3b",
+      "blob": "2e4983801e0e0b38d8185b6abb4a33c8d0e41c9a"
+    },
+    "packages/cv-backend-spec/package.json": {
+      "sha256": "c9b5f7fa0e62191cfe9a4d81a6ed0d54e8e379b25274344bc89b3ec47d44e0b8",
+      "blob": "6e9b1ec23497c1e83974a9c4eff8948e6e48a13d"
+    },
+    "packages/cv-backend-spec/src/cv_backend.ts": {
+      "sha256": "fc63727dad09dbba466666f0be08c60688e2f1bd9fdefdf8fa7e049cb1a3ba80",
+      "blob": "2f9acdcffebd7eceada0c3448d599981eea6379d"
+    },
+    "packages/cv-backend-spec/src/errors.ts": {
+      "sha256": "165ead4f39e462c4568ca09eeb33fc4299f6454264cea4fe398a47a5c6f692bc",
+      "blob": "090670570a6a3dbeca6448706640ca5c29b305be"
+    },
+    "packages/cv-backend-spec/src/index.ts": {
+      "sha256": "2b3a008a52faa412725eaa4716c48b870318736520e2984c9757f12b5514aa4d",
+      "blob": "d9506c99d653e06dae753fe49de72bb68f652f82"
+    },
+    "packages/cv-backend-spec/src/purity.ts": {
+      "sha256": "6c44beeacdd7e4b187aa9c06fa0d9028e29416f0434fc599a793963cb05f11cd",
+      "blob": "40a6ee2fc48f3978616f71e272115c86179edb53"
+    },
+    "packages/cv-backend-spec/tsconfig.json": {
+      "sha256": "5a9f2c7f9ce7ce4162759f3ebb29f79f5b9ce6160d79a2dc47e3b742625070cf",
+      "blob": "b81a82b7493e73b07ada9fdc030900b40c0bdc16"
+    },
+    "packages/cv-backend-spec/tsconfig.test.json": {
+      "sha256": "ae1f66fda1b6f5f0b3e9c07a5a37d0cd6493f5e687e076a0af9b2ca7782cb40b",
+      "blob": "4bfb08df160cab98cf01b6aa473fe179947daed2"
+    },
+    "packages/nft-tracker/package.json": {
+      "sha256": "0483b5ef5853c4ba4643b753f69f7ed1551d1488d661ac28063d25d9996870ff",
+      "blob": "a1473815d0846d81c24d6a64347a63883a51cc86"
+    },
+    "packages/nft-tracker/src/detection.ts": {
+      "sha256": "fc2204241c1b7fbd2c4fd77758bc160ec6bbd9bf7f78a1b3690fa42c3efe8cda",
+      "blob": "812ed0a3f9ca95587c4c21ed138c8ff7b18eaa78"
+    },
+    "packages/nft-tracker/src/index.ts": {
+      "sha256": "1b71d6687b939a0ec6d89952e9b655ade1a41911f1107667951557ff189f3451",
+      "blob": "4469911ce16db870cf57cfb1884bd0361b89a418"
+    },
+    "packages/nft-tracker/src/pose/closed_form.ts": {
+      "sha256": "67785373d15cb183ad5bc78fe6154d891505a31756b238e8c1d408ef97e97f2e",
+      "blob": "4fe6885716dd42b69ac099171fdf1c702e8abe8e"
+    },
+    "packages/nft-tracker/src/pose/conditioning.ts": {
+      "sha256": "b8d9e5d29e50b81f57a650c3f6f58dea7e9a61467c0f20a92bd2e76720206d03",
+      "blob": "c745dea07649862248495bb8b58288be32f89464"
+    },
+    "packages/nft-tracker/src/pose/ippe.ts": {
+      "sha256": "2ef08bc0c9769afdaf7a85310fc3369e70c98217f623c60ed1d57734f150c707",
+      "blob": "03ca3267cb4481c2ac459264a4ff5a3a615d5e11"
+    },
+    "packages/nft-tracker/src/pose/pose_filter.ts": {
+      "sha256": "39b0543507b6be5462d9e0492e4fde5a14ca4ee960f1048f987174b712622c05",
+      "blob": "eb111dd26e9d1f0e7dbdf7ecaaa29d84481f97f8"
+    },
+    "packages/nft-tracker/src/pose/pose_guard.ts": {
+      "sha256": "cf8c15ab577dbd71db8530ffc0bb97809822b92eaceb73b277dfbd637c05fbfd",
+      "blob": "c0a7cc5485eaeef2094c30cd027ca7ee903ae75e"
+    },
+    "packages/nft-tracker/src/pose/select_pose.ts": {
+      "sha256": "b59d3abf139954589dc85dcc0e47cf74b342025d56a9f49db5be633f3331e3fc",
+      "blob": "42ddd1fddcc33c44ea14f9da161a7544e5951512"
+    },
+    "packages/nft-tracker/src/target/build_from_image.ts": {
+      "sha256": "3a2a5b014a4e8c068a8c95ead3dbd26b80bb795db6a5a8b7d53f562da68763e4",
+      "blob": "9263f82b0888705a76d5fe3ab04c9415495a5998"
+    },
+    "packages/nft-tracker/src/target/format/arrays.ts": {
+      "sha256": "626900b3c5fc1d1b2c248ec9cc180919a70be568d9edaf6b44b8211a0bf07f64",
+      "blob": "afc5f195db7178ae877b2fcf17afdf981cb306d7"
+    },
+    "packages/nft-tracker/src/target/format/canonical-json.ts": {
+      "sha256": "bdc7cb932d5b5882c2e5bcc6e7f93afe6457b0525e4440c4d24b53f6c7a7e6c9",
+      "blob": "a84d984d68ee96c373a95152aa963c60b6e70340"
+    },
+    "packages/nft-tracker/src/target/format/consistency.ts": {
+      "sha256": "e34d80cfd61b2b1152466ec77aae7c463706f5be0aef64fb4773bba920ce174a",
+      "blob": "3e783a57ace4603041f3f5cbfca6f53d8566c1d4"
+    },
+    "packages/nft-tracker/src/target/format/container.ts": {
+      "sha256": "2e8b21bac3f2e18199260e80d5ae5b18c62c2f73249434fa148b6f8170174149",
+      "blob": "a3a373003c55e199c58218f6348eea301d3ac83b"
+    },
+    "packages/nft-tracker/src/target/format/crc32.ts": {
+      "sha256": "9b42b25da56a7f256bb85bf7269e0e3dff24e8aeca704021e76a46a4d36d51f2",
+      "blob": "6a8902264af6f09f3fb16d80f1a05e59abc5deb2"
+    },
+    "packages/nft-tracker/src/target/format/decode.ts": {
+      "sha256": "635f56a53d31e830547c2b684229d219492e2872dc0f7f5d781fe553fa8a8bbe",
+      "blob": "97b3451f55ddeb97007b2c2181f086a850787cd1"
+    },
+    "packages/nft-tracker/src/target/format/encode.ts": {
+      "sha256": "82dcee6dd5cae93cc6378d1471594970b4d7b3a85f42168c2f381cd2592dfc2e",
+      "blob": "3e4feb5c67705e269956bf0429f9b631f9b734e0"
+    },
+    "packages/nft-tracker/src/target/format/errors.ts": {
+      "sha256": "f59863081deb64b0afaf0f8cbc01606678e96b526c3196acbf8dd36f5ad2edec",
+      "blob": "c219dde6957cd253c320e8bbb20dcae4b7ca4696"
+    },
+    "packages/nft-tracker/src/target/format/ijson.ts": {
+      "sha256": "529202ce910bad1762b43b1f6ba9f7e916bbe3f884b01a3a4806a5b41ba9edc4",
+      "blob": "78b5472e53bcb062da6f39db1f4bd894bf64e367"
+    },
+    "packages/nft-tracker/src/target/format/index.ts": {
+      "sha256": "499fa8df291bead2f2a0cc7b25cb0b73e7998211ef60a1afb2b021f0b74f8535",
+      "blob": "9177153521bcb4d52604f3dd26d2e2b7cd8460c2"
+    },
+    "packages/nft-tracker/src/target/format/known.ts": {
+      "sha256": "c4658aa965e027f87e599c4f1ce5f8fda99c62387ce7971029c4e03a86d4c5f3",
+      "blob": "4707cbba2a16141efb67bdb27ccd66522a3577e6"
+    },
+    "packages/nft-tracker/src/target/format/limits.ts": {
+      "sha256": "e8ab502dd6e9e69fa03c3ef6d2ff29bbf19a3ebb9b788150bdd73f7a6d8293fc",
+      "blob": "c1c102056d6fe528c0bf62c6e12a20fc10ac7d2d"
+    },
+    "packages/nft-tracker/src/target/format/manifest.ts": {
+      "sha256": "701e6a5c840ed5e5313cc5bfd2c7bd8a3784743a53977ef6e91ebd0072a4a01e",
+      "blob": "54963897937e93ef90ad8685bd6b7d232f220129"
+    },
+    "packages/nft-tracker/src/target/format/validate-target.ts": {
+      "sha256": "2922c487e10ab6ddb694229294130640265c083c50b3935e20daf0efccd47b48",
+      "blob": "4abc5140289877b5d0f74217ad90b0d0b6d8c3b0"
+    },
+    "packages/nft-tracker/src/target/types.ts": {
+      "sha256": "b236fa1fa35a793f3add80596289dfd1374732e05a227c7b5b80134bbc4690ee",
+      "blob": "856b632ed91f4c6193662761752993e1a3353b49"
+    },
+    "packages/nft-tracker/src/tracker.ts": {
+      "sha256": "33ed5780af24e896d6739fa17cdb52128ee8f2aa032c057a7b484e3dd847ad6c",
+      "blob": "db2c1ca0a584706f27a3ba70c7394e42700dc711"
+    },
+    "packages/nft-tracker/src/tracking/align_patch.ts": {
+      "sha256": "8918ac9cf940737728909399410ac79b98b2a832cbc4a9504063f7be05b9d7c9",
+      "blob": "e84228c8f34735f07e40f802fa7e6d6e70d7af3c"
+    },
+    "packages/nft-tracker/src/tracking/frame_levels.ts": {
+      "sha256": "6fb2a713118316eff859cbefdb2fe86cb4c81294aa6e1f89b5a6f4c6a1c5a306",
+      "blob": "d94f4763399d1cec008715e5f80f594998fe98b0"
+    },
+    "packages/nft-tracker/src/tracking/frame_pyramid.ts": {
+      "sha256": "f2b2650a418417a184571990add44dd2fc12989981e9bb698498f2005cbbe547",
+      "blob": "c08aada0ac94f26fd13f0131fdf39ff38ec740ee"
+    },
+    "packages/nft-tracker/src/tracking/level_scale.ts": {
+      "sha256": "2cdd6477d6304451a69ad3105a98949d4b90ab90bf03d3d3104cd1338824b177",
+      "blob": "576f47b484dc02df61adfd40c20b2ad17b6d598e"
+    },
+    "packages/nft-tracker/src/tracking/mat3.ts": {
+      "sha256": "988595ca16ad6afbfc0a31ed15364becb512e1eef3749a6cabab49a7688f8541",
+      "blob": "ab36cbc5d2227bede97479211596eb5b484f04dc"
+    },
+    "packages/nft-tracker/src/tracking/predict_homography.ts": {
+      "sha256": "386ef5c0917a69c65abfb8b07bd729cd319713859545fc6121804c47ed7d738a",
+      "blob": "92d3d58930b06e8d6eaf9a48d49d394362b19adf"
+    },
+    "packages/nft-tracker/src/tracking/robust_homography.ts": {
+      "sha256": "e83aa5dc2cd9bd6e88ca2a5780066d74b44629efe55e01d05e89f39874fcd485",
+      "blob": "7bd563bd7338b944a289953da274365737a5def8"
+    },
+    "packages/nft-tracker/src/tracking/select_patches.ts": {
+      "sha256": "c2ceed16f4677521bb8108c71c3f4f925babcbf8e0d82e57892c865e5c50e0b6",
+      "blob": "7b53f8845e874b50a4ffd4299a8c313b6d596667"
+    },
+    "packages/nft-tracker/src/tracking/track_frame.ts": {
+      "sha256": "160fc29f069243faa302ad9b6851f9365b5a3e152f223d27ab712ccf83486a5d",
+      "blob": "ab72988e6fdf0dd872e9f93a47acfbbeb158b565"
+    },
+    "packages/nft-tracker/src/tracking/types.ts": {
+      "sha256": "e856dac74087dc5307bc4fdb9de19c2eb0ba0defb5acad05ec104f15766035c6",
+      "blob": "d58fd23ce69cf39b20b542a67d6418df163c5ef4"
+    },
+    "packages/nft-tracker/tsconfig.json": {
+      "sha256": "5a1ce3eef1c954dbd45d86aaef4325e6b9f54e77a0a8fcc31724e2b86eeb7b44",
+      "blob": "6d17abc85bf602bc634b838a7b49827ee3c80ded"
+    },
+    "packages/nft-tracker/tsconfig.test.json": {
+      "sha256": "7661a8f7d662459f7e64f3f30825ec934a84376e2a46c65ac65d31a5d0ad63d3",
+      "blob": "31d1109d8772a3ed5fa197f4f648dd46c6bbe5d9"
+    }
+  },
+  "build": {
+    "scripts/build-provenance.mjs": {
+      "sha256": "48e60475c13efba2536bf66792e2342778c6bba71a801fa31080e1a0f2f365ba",
+      "blob": "14106858a4926a30589ac17770439c89e8dc7165"
+    },
+    "package.json": {
+      "sha256": "e34fbb7be28e2fa9467760e54bebe15479a278f2cb32cc66c523362470163709",
+      "blob": "2b17637ec94fad23069962880e7ad52fbc845686"
+    }
+  },
+  "served": {
+    "examples/bench-nft.html": {
+      "sha256": "ad29186514e4e77de576ab34160d0f9c212c51ba9af56cf305a30760cf87df51",
+      "blob": "12075521f83066e1163844255a65d4fe2394f153",
+      "side": "page"
+    },
+    "examples/js/bench-definitions.mjs": {
+      "sha256": "00e31a7aff148b14d2490be831d92eb1747be95b717c3c8c1526f6c00fa4b364",
+      "blob": "b5023d3b71e7b320a58558177388b53d1e5aa9ab",
+      "side": "both"
+    },
+    "examples/js/bench-detection.mjs": {
+      "sha256": "51fa6c38bcb17f3fe63c57cfb5bbeab1585e9bc9dac742855ad82f26d0c84933",
+      "blob": "1b877e6cd9bffb1457bbaf6061a21977c71d0907",
+      "side": "both"
+    },
+    "examples/js/bench-export-checks.mjs": {
+      "sha256": "e7ecc8bafd44dc9ea9e28b74d29ee2749531a366bc6f78c26d65f11f87425c84",
+      "blob": "a7b04ae98c73f86a355a510f51e10149001d8eb6",
+      "side": "both"
+    },
+    "examples/js/bench-frames.mjs": {
+      "sha256": "1b603f870be9de0a077907f03bc8085123699a067a69e35a7081d65e24b07306",
+      "blob": "127d165962b74c00d8eef5d38a74ebea76733d6a",
+      "side": "both"
+    },
+    "examples/js/bench-locks.mjs": {
+      "sha256": "abb19729d5695f8a113a24251905788eb9c2ea79f9932cdd6ed9831ad9938ee8",
+      "blob": "420d42dd871bdee50e0214c74316800f4f07b803",
+      "side": "both"
+    },
+    "examples/js/bench-loops.mjs": {
+      "sha256": "98a554d9198df9195677a398a52f31612c8e2a8a0f460a19d76462fb7eb1a998",
+      "blob": "f24c08e8da99da9a156c90c160cfea443c93fe68",
+      "side": "both"
+    },
+    "examples/js/bench-metrics.mjs": {
+      "sha256": "680a6b4790ab7841410fcdbdf84241b0a5b9ae9849982788f01d2b85f611fcd7",
+      "blob": "64336425ec45e7082e5ffc9ab0fbb53a3d72b478",
+      "side": "both"
+    },
+    "examples/js/bench-params.mjs": {
+      "sha256": "39c3df5b6ed8d65d7b5e33c4344c89fb4cc7872b4f83c16060de4451f3f2cf0c",
+      "blob": "eaa1d365ae0ff6a4eadf02b8ff2c2f3b13a095d4",
+      "side": "both"
+    },
+    "examples/js/bench-probe-replay.mjs": {
+      "sha256": "b51fd021b154683fbcadfee864172913eac9a014a0bceb113332d27f8369021e",
+      "blob": "a5245f85098b016df67b3156d50c58e2ad9c8398",
+      "side": "both"
+    },
+    "examples/js/bench-provenance.mjs": {
+      "sha256": "35cec20ac624fa19474e761703f5f627e8a175e863f8f746be8d99c03faf226c",
+      "blob": "ff1407114116e400cade7236c0b1562ebf6448b3",
+      "side": "both"
+    },
+    "examples/js/bench-stateless.mjs": {
+      "sha256": "c43b013793460aac90dbd2f139b258f406b8d72297b59e2d36a19114ffd2476c",
+      "blob": "816a3938e5083ce1efa59c7daeac68ac2cc44a1a",
+      "side": "page"
+    },
+    "examples/js/bench-stats.mjs": {
+      "sha256": "3f30574bda9503b04c54efc9bef57b9d497ab16f925026ff79228fa159a0338b",
+      "blob": "deb1263d29d69da930df1748f6caaeefb6c73493",
+      "side": "both"
+    },
+    "examples/js/bench-summary.mjs": {
+      "sha256": "1f0f82c44de3cc7b6f36b7c9c6b469e23e2cc9d54c4a7cc812af8cd7e374168d",
+      "blob": "12f0825e783b697986deee51935bdffc131d3e7f",
+      "side": "both"
+    },
+    "examples/js/detection-policy.mjs": {
+      "sha256": "e6cbd9fa177200e28bbc8b8d72a64ab3e9f8ae983179d15b8526f5004c58af41",
+      "blob": "0e088c6592ffe91ef1514ba3275f27933c2bab9a",
+      "side": "page"
+    },
+    "examples/js/detection-replies.mjs": {
+      "sha256": "69e1906959a8357a7768351a854f1204a7b5311a0fe3b2e7f5350400a7f3d0b9",
+      "blob": "3ab4a657f600b1aab10ce39ed429456b5ccf62c7",
+      "side": "page"
+    },
+    "examples/js/detection-worker-core.mjs": {
+      "sha256": "fe9210f0e4a55a5fab9f44d7363f385be430e30794ac3c06ddf4769995b6fee7",
+      "blob": "185dfc353a6302c06326abf03deeafd9654b2805",
+      "side": "worker"
+    },
+    "examples/js/detection-worker.mjs": {
+      "sha256": "d67c0685173b4519b490ad7e45eb1ddc5f6a442229d11cc2d45bef61ed7086de",
+      "blob": "31ce2e96b9f177fa2ef77439bc43c94630418e6b",
+      "side": "worker"
+    },
+    "examples/js/frame-rng.mjs": {
+      "sha256": "7b434126ed8bc5751c06e6188004c8eaf8ab97fbe8b39b51a01bb7a3a57cfacd",
+      "blob": "8806d4ee550d209fb53b3f9ea5472884a5966f23",
+      "side": "both"
+    },
+    "examples/js/instrument-backend.mjs": {
+      "sha256": "b30888a7a0ebf0f9ec7def35aa59265245482ccaa0b6e5bc426f1d4cfae04401",
+      "blob": "a0ce484b5bbbe8bb8eb680148056e5ede1643ca2",
+      "side": "both"
+    },
+    "examples/js/packages-bundle.mjs": {
+      "sha256": "1ec09877ea3f59b1e407a33c767d428c3c90946cd4e624e47833fe5d41d2c06d",
+      "blob": "4141d790cbb7d71212f9f50132eacfaed9334283",
+      "side": "bundled"
+    },
+    "examples/js/pinball-shared.mjs": {
+      "sha256": "1c0c1adfcd0074e8d59fafcc7473f06920778240adcfba84f3f6f6d0ccf4b4bb",
+      "blob": "387aca266d1f37b061daf4acd79ad5d129228fb9",
+      "side": "page"
+    },
+    "examples/js/run-lifecycle.mjs": {
+      "sha256": "7271b40d4cc5c0272262a7a900746a756509b5b49f2a9d05526367b9435d6ce2",
+      "blob": "31e6055383d29e8b2e199a9fe7258be0f929c418",
+      "side": "page"
+    }
+  },
+  "bundledInputs": {
+    "packages/cv-backend-spec/dist/cv_backend.js": "076ce252e776c28168c2e42bf826c0f39f85ed57c1dffb9ad685b2103cdee1b6",
+    "packages/cv-backend-spec/dist/errors.js": "512385cdf30efa76ae420c78d38bf52868b6cfac40d0d1bf6b7bdeb22d908dd1",
+    "packages/cv-backend-spec/dist/index.js": "9d3b23e0e7d7bcac90f2eb29e05e0fc304912428b66434f0d449c0bcf97ea5fc",
+    "node_modules/@webarkit/jsfeat-next/dist/jsfeatNext.mjs": "aa973db5d8c153787e259bb4f06a45b807594e087bf2a941e0fc3700bb8267db",
+    "packages/cv-backend-jsfeatnext/dist/jsfeatnext_backend.js": "8ab3b6a4af4a9caa396d446e38e4d569bf7cc76020b6c35955ada2e98ca2de49",
+    "packages/cv-backend-jsfeatnext/dist/index.js": "c90d4dfdc0eebcb085a4dbfc46c62cc4cd28618b55e7c9298a8bf3808f463649",
+    "packages/nft-tracker/dist/pose/closed_form.js": "102a8b1acbcde493a6740229505e97328d5369a11b374c5c5c8f2b56ec4715b8",
+    "packages/nft-tracker/dist/pose/ippe.js": "787fff9ec3ed06b7e17f064a756f765954d98a2d4efe8d3809731a67884014ab",
+    "packages/nft-tracker/dist/pose/select_pose.js": "595746771ce5be70a7c4e6e17b2475e6616fb44e252c75fb91dd9a374d56a806",
+    "packages/nft-tracker/dist/detection.js": "ecead800cdfbd4360267f09b9fa1983fe32c8556706a93bcb89a82e702cf5211",
+    "packages/nft-tracker/dist/target/build_from_image.js": "d754b8f7a5cd3a54209eceb63f86f0edb21ccd3b4611696d740d439722023b03",
+    "packages/nft-tracker/dist/pose/conditioning.js": "a80614eb1a9a225d752698136befb1e88d070c84c66e0f89178b397a84618d3a",
+    "packages/nft-tracker/dist/pose/pose_filter.js": "958384cb22e9d87be13dd0d047d4691892d1146531fd8a9d935540950febd613",
+    "packages/nft-tracker/dist/pose/pose_guard.js": "663c368734ccf707d5fc4241b2b2abcae337277314007b1fa5954d4c3fac425b",
+    "packages/nft-tracker/dist/tracking/level_scale.js": "5a0ea05795f8c1ab37e54eafa3595bc9f8d953c436f6055435b53d4b9531aa41",
+    "packages/nft-tracker/dist/tracking/frame_pyramid.js": "69d8b8ddd1856661e0d3900c44cfe7c78d0e5f5b684304fd640e9c2fcfb16a0c",
+    "packages/nft-tracker/dist/tracking/align_patch.js": "6ca81dd95ad68ca5e48e4e80fb1c2caafad814abececa6f88a9582733a7af791",
+    "packages/nft-tracker/dist/tracking/frame_levels.js": "e498ebbd8bf043077fd5475faec0014bbdde77c51ecba6d4caba8d7586acb526",
+    "packages/nft-tracker/dist/tracking/mat3.js": "586972340f7fbfebbea8fd28b51cbc11e3060550806117a8fbf434eb41ad2b36",
+    "packages/nft-tracker/dist/tracking/predict_homography.js": "5499dbf8e4d4709e583158a2f1658501b7c238c910981237e672f16e30ea529d",
+    "packages/nft-tracker/dist/tracking/robust_homography.js": "edec4c20cdd886e085180d1682b664b0582aaaca6fbeda914213745aaeb14962",
+    "packages/nft-tracker/dist/tracking/track_frame.js": "4f08c199361151635f922612366c5a504923aabba2deee7755ccb71a76d19f76",
+    "packages/nft-tracker/dist/tracker.js": "42c8e58101772f33838c2cc278a430873832f2229fe52c0e8cbcef0967fd7843",
+    "packages/nft-tracker/dist/tracking/select_patches.js": "b41458204a7e36a4172ef742a3f607a720f2be454653931d79b7f2f5aa0009ee",
+    "packages/nft-tracker/dist/target/format/errors.js": "be5f73b91a16e462744b78d56ea6eb1d0d5dd7a80006b6c80552b34cf7524bef",
+    "packages/nft-tracker/dist/target/format/ijson.js": "a77b647b1d3d56d34fe38e5fcb01a7fe44e1e0b4e75aebc866f49e34b88ec6fb",
+    "packages/nft-tracker/dist/target/format/known.js": "914207771dfd8781ca70d80f5f73b77c233ce6781855d24398d2ff1c2460a8e4",
+    "packages/nft-tracker/dist/target/format/manifest.js": "0570f2f1a0ebfc560317dd4119e5708c98bedc704354f95772b72122a7797923",
+    "packages/nft-tracker/dist/target/format/arrays.js": "05444c3c308f98cee6f27868fab884a5cba66563293f19fd6d7f880cd39dbb50",
+    "packages/nft-tracker/dist/target/format/consistency.js": "6c744c3cc7ead5fefbbd9220ded25960a3ff6867e97ddca399023bdf2c7c76d9",
+    "packages/nft-tracker/dist/target/format/crc32.js": "74d172f84b605ea813ec19bf7bd6c3287f8aca87a2c8ae02b2245a3219fb6b20",
+    "packages/nft-tracker/dist/target/format/container.js": "d7b0b62814d1b7c3bbe24a967c8f3d79fa27ca4085693248c2146deca273ef5f",
+    "packages/nft-tracker/dist/target/format/limits.js": "dec451115ee46aa60f6adcd9a02ba6a3dfb9a954be1d53cf257c5451f00d268d",
+    "packages/nft-tracker/dist/target/format/decode.js": "7a07c2fa1fe92ac74e02fb36332ae3c165bad8ea908eeba69dc0988d5bcc6380",
+    "packages/nft-tracker/dist/target/format/canonical-json.js": "91a3a035390da9637520dd4254c638b243d947f9c79e8895b7581ad6090d23a1",
+    "packages/nft-tracker/dist/target/format/validate-target.js": "9ef8c54178e08a51b008f1d7c0db93a110acf7b4cf8013d51628cb730e7bf06a",
+    "packages/nft-tracker/dist/target/format/encode.js": "f2725cf04fda6a14b0cbfadbddee2416bd09b3ee3123aee04eed28612b5e726f",
+    "packages/nft-tracker/dist/target/format/index.js": "dbea70528a9f75e194e90c76ce8923173e3a98d29c76ee09fab7ccc04579bd04",
+    "packages/nft-tracker/dist/index.js": "8302a16d69e2f154b3fadd42627a026310253388389c203aa23e36f779db779d"
+  },
+  "dependencies": {
+    "@webarkit/jsfeat-next": {
+      "version": "1.2.0",
+      "resolved": "https://registry.npmjs.org/@webarkit/jsfeat-next/-/jsfeat-next-1.2.0.tgz",
+      "integrity": "sha512-MOfkFcA40Nv6k7v1lQrr7vMQQu9N9KKMZ5dZMFoID6TMxFRL0L80c1tC8GKLKJq7xU65C858iRmURYUbuMO//w==",
+      "installedVersion": "1.2.0",
+      "file": "node_modules/@webarkit/jsfeat-next/dist/jsfeatNext.mjs",
+      "sha256": "aa973db5d8c153787e259bb4f06a45b807594e087bf2a941e0fc3700bb8267db"
+    }
+  },
+  "toolchain": {
+    "node": "v24.21.0",
+    "esbuild": "0.28.2"
+  }
+}

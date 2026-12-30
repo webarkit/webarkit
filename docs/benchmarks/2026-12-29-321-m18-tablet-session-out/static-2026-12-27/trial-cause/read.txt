@@ -1,0 +1,16 @@
+2026-11-12-tab9-m9-static-1.json         acquire 28.1 step 9.3 rest 29.3 fps 19.66 between frames 5.7 TRACK 100.0
+2026-11-12-tab9-m9-static-2.json         acquire 27.6 step 9.3 rest 28.8 fps 20.55 between frames 5.3 TRACK 100.0
+2026-11-12-tab9-m9-static-3.json         acquire 27.7 step 9.3 rest 28.9 fps 20.28 between frames 5.3 TRACK 100.0
+2026-11-12-tab9-m9-static-4.json         acquire 28.3 step 9.4 rest 29.5 fps 20.01 between frames 5.4 TRACK 100.0
+2026-11-12-tab9-m9-static-5.json         acquire 27.9 step 9.5 rest 29.0 fps 20.47 between frames 5.2 TRACK 100.0
+2026-11-12-tab9-m9-static-6.json         acquire 27.8 step 9.3 rest 29.0 fps 20.36 between frames 5.3 TRACK 100.0
+2026-11-12-tab9-m9-static-7.json         acquire 27.5 step 9.3 rest 28.7 fps 20.61 between frames 5.2 TRACK 100.0
+2026-11-12-tab9-m9-static-8.json         acquire 27.8 step 9.4 rest 29.0 fps 20.47 between frames 5.3 TRACK 100.0
+2026-12-27-321-trial-static-1.json       acquire 33.0 step 12.8 rest 34.0 fps 18.21 between frames 4.4 TRACK 100.0
+2026-12-27-321-trial-static-2.json       acquire 31.8 step 12.7 rest 32.7 fps 18.68 between frames 4.2 TRACK 100.0
+m9-dt-901.json                           acquire 31.3 step 12.7 rest 32.3 fps 18.76 between frames 4.2 TRACK 100.0
+m9-scroll-902.json                       acquire 22.6 step 12.6 rest 23.7 fps 14.59 between frames 30.8 TRACK 100.0
+new-dt-904.json                          acquire 31.5 step 12.7 rest 32.5 fps 18.78 between frames 4.2 TRACK 100.0
+new-scroll-903.json                      acquire 22.6 step 12.7 rest 23.6 fps 14.59 between frames 30.9 TRACK 100.0
+new-scroll-905.json                      acquire 22.8 step 12.8 rest 23.8 fps 14.57 between frames 30.3 TRACK 100.0
+new-tap-906.json                         acquire 22.7 step 12.5 rest 23.7 fps 14.63 between frames 30.7 TRACK 100.0

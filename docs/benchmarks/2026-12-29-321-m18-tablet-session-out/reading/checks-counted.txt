@@ -1,0 +1,52 @@
+# 2026-12-27-321-analysis.mjs, checks only: 48 counted runs, freeze head 08c978510de3b1e5bec36b8915cedd847c9b5943
+
+- 2026-12-27-321-table-1-off: V1 to V8 pass, V11 passes; 511 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-2-on: V1 to V8 pass, V11 passes; 534 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-3-on: V1 to V8 pass, V11 passes; 548 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-4-off: V1 to V8 pass, V11 passes; 491 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-5-on: V1 to V8 pass, V11 passes; 532 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-6-off: V1 to V8 pass, V11 passes; 518 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-7-off: V1 to V8 pass, V11 passes; 491 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-8-on: V1 to V8 pass, V11 passes; 539 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-9-off: V1 to V8 pass, V11 passes; 526 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-10-on: V1 to V8 pass, V11 passes; 527 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-11-on: V1 to V8 pass, V11 passes; 559 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-12-off: V1 to V8 pass, V11 passes; 511 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-13-on: V1 to V8 pass, V11 passes; 508 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-14-off: V1 to V8 pass, V11 passes; 513 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-15-off: V1 to V8 pass, V11 passes; 510 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-table-16-on: V1 to V8 pass, V11 passes; 533 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-17-off: V1 to V8 pass, V11 passes; 564 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-18-on: V1 to V8 pass, V11 passes; 575 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-19-on: V1 to V8 pass, V11 passes; 593 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-20-off: V1 to V8 pass, V11 passes; 546 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-21-on: V1 to V8 pass, V11 passes; 579 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-22-off: V1 to V8 pass, V11 passes; 514 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-23-off: V1 to V8 pass, V11 passes; 533 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-24-on: V1 to V8 pass, V11 passes; 559 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-25-off: V1 to V8 pass, V11 passes; 526 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-26-on: V1 to V8 pass, V11 passes; 577 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-27-on: V1 to V8 pass, V11 passes; 569 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-28-off: V1 to V8 pass, V11 passes; 546 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-29-on: V1 to V8 pass, V11 passes; 546 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-30-off: V1 to V8 pass, V11 passes; 523 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-31-off: V1 to V8 pass, V11 passes; 530 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-wall-32-on: V1 to V8 pass, V11 passes; 575 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-33-off: V1 to V8 pass, V11 passes; 980 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-34-on: V1 to V8 pass, V11 passes; 1025 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-35-on: V1 to V8 pass, V11 passes; 1029 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-36-off: V1 to V8 pass, V11 passes; 950 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-37-on: V1 to V8 pass, V11 passes; 991 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-38-off: V1 to V8 pass, V11 passes; 976 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-39-off: V1 to V8 pass, V11 passes; 985 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-40-on: V1 to V8 pass, V11 passes; 983 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-41-off: V1 to V8 pass, V11 passes; 944 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-42-on: V1 to V8 pass, V11 passes; 978 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-43-on: V1 to V8 pass, V11 passes; 955 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-44-off: V1 to V8 pass, V11 passes; 941 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-45-on: V1 to V8 pass, V11 passes; 1000 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-46-off: V1 to V8 pass, V11 passes; 949 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-47-off: V1 to V8 pass, V11 passes; 958 frames of the window's 2000; every field the analysis reads is there
+- 2026-12-27-321-handfar-48-on: V1 to V8 pass, V11 passes; 986 frames of the window's 2000; every field the analysis reads is there
+
+checks only: PASS

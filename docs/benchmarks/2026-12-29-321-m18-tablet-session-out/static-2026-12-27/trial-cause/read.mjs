@@ -1,0 +1,7 @@
+// The medians of the static runs: M9's eight, the trial's two, and the comparison's six.
+import { readFileSync, readdirSync } from "node:fs"; import { pathToFileURL } from "node:url";
+const D = "D:/kalwalt-github/webarkit-wt/321-tablet-plan/docs/benchmarks/", R = "D:/kalwalt-github/webarkit/_reports/2026-12-27-321-plan/";
+const { loops } = await import(pathToFileURL(D + "2026-12-27-321-readings.mjs").href);
+const med = (x) => { x = [...x].sort((a, b) => a - b); const k = (x.length - 1) / 2; return (x[Math.floor(k)] + x[Math.ceil(k)]) / 2; };
+const L = [...[1, 2, 3, 4, 5, 6, 7, 8].map((i) => `${D}2026-11-12-tab9-m9-static-${i}.json`), ...[1, 2].map((i) => `${R}trial-b/trial/2026-12-27-321-trial-static-${i}.json`), ...readdirSync(R + "trial-cause").filter((f) => f.endsWith(".json")).map((f) => `${R}trial-cause/${f}`)];
+for (const f of L) { const e = JSON.parse(readFileSync(f)); const ls = loops(e); const F = ls.flat(), T = F.filter((x) => x.state === "TRACK"); const gap = ls.flatMap((l) => l.slice(1).map((x, i) => x.timestampMs - l[i].timestampMs - l[i].timings.total)); console.log(f.split("/").pop().padEnd(40), "acquire", med(F.map((x) => x.timings.acquire)).toFixed(1), "step", med(T.map((x) => x.trackerTimings.trackMs)).toFixed(1), "rest", med(T.map((x) => x.timings.total - x.trackerTimings.trackMs)).toFixed(1), "fps", (F.length / ls.length / e.clipDurationS).toFixed(2), "between frames", med(gap).toFixed(1), "TRACK", ((100 * T.length) / F.length).toFixed(1)); }
