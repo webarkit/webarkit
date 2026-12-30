@@ -54,7 +54,7 @@ import { describe, it, expect, beforeAll } from "vitest";
 import type { CvBackend, GrayImage, Mat3 } from "@webarkit/cv-backend-spec";
 import { createJsfeatNextBackend, intrinsics } from "@webarkit/cv-backend-jsfeatnext";
 import { NftTracker } from "../src/tracker.js";
-import type { TrackResult } from "../src/tracker.js";
+import type { NftTrackerOptions, TrackResult } from "../src/tracker.js";
 import { detectTarget, prepareDetection } from "../src/detection.js";
 import type { Detection, DetectionSetup } from "../src/detection.js";
 import type { TargetDb } from "../src/target/types.js";
@@ -153,7 +153,7 @@ beforeAll(async () => {
 });
 
 /** An external-mode tracker on a counting backend. */
-function external(options: { detectionOnly?: boolean } = {}) {
+function external(options: Pick<NftTrackerOptions, "detectionOnly" | "secondTry"> = {}) {
     const counted = countingBackend(cv);
     const tracker = new NftTracker(counted.cv, target, K, {
         externalDetection: true,
@@ -273,7 +273,7 @@ describe("NftTracker with a detection handed in (M3)", () => {
         const failed = withSeededRng(cv, SEED, (rng) =>
             detectTarget(cv, setup, flat, 66, rng),
         ).value;
-        const a = external();
+        const a = external({ secondTry: { mode: "off" } });
         a.tracker.process(f0, 0);
         expect(a.tracker.process(f1, 33, d0).state).toBe("TRACK");
         const r = a.tracker.process(flat, 66, failed);
@@ -304,7 +304,11 @@ describe("NftTracker with a detection handed in (M3)", () => {
         single.process(f0, 0);
         const oneStep = single.process(f1, 33, d0);
         expect(oneStep.state).toBe("TRACK");
-        const b = new NftTracker(cv, target, K, { externalDetection: true, clock });
+        const b = new NftTracker(cv, target, K, {
+            externalDetection: true,
+            secondTry: { mode: "off" },
+            clock,
+        });
         b.process(f0, 0);
         expect(b.process(f1, 33, d0).state).toBe("TRACK");
         const s = b.process(jumped, 66, dJumped);
@@ -400,10 +404,14 @@ type Path = (i: number) => Pose;
 /**
  * M2 on a path, each frame under its own seed `SEED + i` — so that frame
  * `i`'s detection, when M2 runs one, draws exactly what `runExternal`'s
- * caller draws when it detects frame `i`.
+ * caller draws when it detects frame `i`. M2 had no second try, so it is off
+ * here, and in `runExternal`, which is held to it.
  */
 function runM2(t: TargetDb, path: Path, n: number) {
-    const tracker = new NftTracker(cv, t, K, { rngFor: seeded.rngFor });
+    const tracker = new NftTracker(cv, t, K, {
+        secondTry: { mode: "off" },
+        rngFor: seeded.rngFor,
+    });
     const results = Array.from(
         { length: n },
         (_, i) => seeded.run(SEED + i, () => tracker.process(frameAt(path(i), i), i * 33)).value,
@@ -418,7 +426,11 @@ function runM2(t: TargetDb, path: Path, n: number) {
  * `process` `latency` frames later. The tracker's own calls draw nothing.
  */
 function runExternal(t: TargetDb, path: Path, n: number, latency: number) {
-    const tracker = new NftTracker(cv, t, K, { externalDetection: true, rngFor: seeded.rngFor });
+    const tracker = new NftTracker(cv, t, K, {
+        externalDetection: true,
+        secondTry: { mode: "off" },
+        rngFor: seeded.rngFor,
+    });
     const detections = new Map<number, Detection>();
     let pending: { due: number; detection: Detection } | null = null;
     const results: TrackResult[] = [];

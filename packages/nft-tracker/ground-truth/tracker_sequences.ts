@@ -156,6 +156,10 @@ export const settlePath = (i: number): Pose => ({
  * (webarkit/webarkit#188), on a backend that must declare
  * `deterministicRansac`, and no read of the global `Math.random` allowed.
  * An `rngFor` in `options` is replaced. States as "D", "T", "L".
+ *
+ * The second try is off unless `options` turns it on: the figures read from
+ * these runs were measured without it, before it was the tracker's default
+ * (webarkit/webarkit#321).
  */
 export function run(
     cv: CvBackend,
@@ -166,7 +170,11 @@ export function run(
     options?: NftTrackerOptions,
 ) {
     const seeded = seededSource(cv);
-    const tracker = new NftTracker(cv, t, K, { ...options, rngFor: seeded.rngFor });
+    const tracker = new NftTracker(cv, t, K, {
+        ...options,
+        secondTry: options?.secondTry ?? { mode: "off" },
+        rngFor: seeded.rngFor,
+    });
     const truths: Mat3[] = [];
     const { value: results } = seeded.run(SEED, () =>
         Array.from({ length: n }, (_, i) => {
@@ -219,6 +227,9 @@ export function centreMax(A: Mat3, B: Mat3): number {
  * 8.2 px at its far point, where the 64 of M2 were 1.2 and 2.5; the part in
  * view stays within 0.36 px (docs/benchmarks/README.md, round 4). Pinned below
  * about 1.25 times the measured value, as elsewhere in this file.
+ *
+ * It follows the target compiler's defaults, not the tracker's second try,
+ * which is off here as in every `run` that does not name it.
  */
 export function shippedTarget(): TargetDb {
     const SHIPPED = fileURLToPath(

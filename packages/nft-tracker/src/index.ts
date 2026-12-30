@@ -128,8 +128,8 @@ export { DEFAULT_POSE_GUARD, DEFAULT_POSE_GUARD_THRESHOLD_DEG } from "./tracker.
 export type { PoseGuardOptions } from "./tracker.js";
 export type { PoseGuardReading } from "./pose/pose_guard.js";
 
-// The second try from the last pose (#320, M18): the tracker's option, off by
-// default, and what a result says of it.
+// The second try from the last pose (#320, M18): the tracker's option, on by
+// default (#321), and what a result says of it.
 export { DEFAULT_SECOND_TRY } from "./tracker.js";
 export type { SecondTryOptions, SecondTryReading } from "./tracker.js";
 

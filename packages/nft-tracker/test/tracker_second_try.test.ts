@@ -76,6 +76,7 @@ import {
     centreRms,
     frameAt,
     leaveAndReturn,
+    run,
     SEED,
     shippedTarget,
     velocityStep,
@@ -89,6 +90,8 @@ let target: TargetDb;
 let track: TrackTarget;
 
 const ON = { secondTry: { mode: "last-pose" } } as const;
+/** The tracker without the second try. The default is `ON`, so an arm without it names it. */
+const OFF = { secondTry: { mode: "off" } } as const;
 
 /** The step's options at the package's defaults, written out: what the second try must run with too. */
 const STEP: TrackFrameOptions = {
@@ -190,7 +193,7 @@ function poseOf(r: TrackResult): Mat3 {
     return r.H;
 }
 
-/** A result without the option's key: what the tracker without the option may be held to. */
+/** A result without the option's key: what the tracker with the option off may be held to. */
 function withoutKey(r: TrackResult): Omit<TrackResult, "secondTry"> {
     const { secondTry: _s, ...rest } = r;
     return rest;
@@ -239,44 +242,150 @@ beforeAll(async () => {
 }, 120_000);
 
 describe("the secondTry option: its default", () => {
-    it("is off, frozen, and exported from the package's index", () => {
-        expect(DEFAULT_SECOND_TRY).toEqual({ mode: "off" });
+    it("is the last pose, frozen, and exported from the package's index", () => {
+        expect(DEFAULT_SECOND_TRY).toEqual({ mode: "last-pose" });
         expect(Object.isFrozen(DEFAULT_SECOND_TRY)).toBe(true);
         expect(index.DEFAULT_SECOND_TRY).toBe(DEFAULT_SECOND_TRY);
     });
 });
 
-describe("the secondTry option: off is the option absent", () => {
-    it("holds every result of four sequences equal, recursively, Object.is on each leaf, with no new key", () => {
-        const sequences: [string, (i: number) => Pose, number][] = [
-            ["leaveAndReturn", leaveAndReturn, 106],
-            ["wander", wander, 40],
-            ["starting", starting, STARTING_FRAMES],
-            ["braking", braking, BRAKING_FRAMES],
-        ];
-        for (const [name, path, n] of sequences) {
+/** Four sequences: a second try kept (braking), refused (starting, leaveAndReturn), and never run (wander). */
+const SEQUENCES: [string, (i: number) => Pose, number][] = [
+    ["leaveAndReturn", leaveAndReturn, 106],
+    ["wander", wander, 40],
+    ["starting", starting, STARTING_FRAMES],
+    ["braking", braking, BRAKING_FRAMES],
+];
+
+describe("the secondTry option absent (#321)", () => {
+    it.each(SEQUENCES)(
+        "gives what last-pose gives, recursively, Object.is on each leaf, times included: %s",
+        (name, path, n) => {
             const absent = play(path, n, { clock: ticking() }).results;
-            const off = play(path, n, { clock: ticking(), secondTry: { mode: "off" } }).results;
-            expect(off.length).toBe(n);
+            const on = play(path, n, { clock: ticking(), ...ON }).results;
+            expect(absent.length).toBe(n);
             absent.forEach((r, k) => {
-                expect(firstDifference(r, off[k], `${name}[${k}]`)).toBeNull();
-                expect("secondTry" in r).toBe(false);
-                expect("secondTry" in off[k]).toBe(false);
+                expect("secondTry" in r, `${name}[${k}]`).toBe(true);
+                expect(firstDifference(r, on[k], `${name}[${k}]`)).toBeNull();
             });
+        },
+        120_000,
+    );
+
+    it("keeps a second try on the braking path's frame, and refuses one on the starting path's", () => {
+        const kept = play(braking, BRAKING_FRAMES).results;
+        expect(states(kept)).toBe("DTTTTTTTT");
+        expect(kept[BRAKES_AT].secondTry).toEqual({ kept: true, loss: null });
+        const refused = play(starting, STARTING_FRAMES).results;
+        expect(states(refused)).toBe("DTTTTDDDDDDDDDD");
+        expect(refused[STARTS_AT].secondTry?.kept).toBe(false);
+    }, 60_000);
+
+    it("runs it in external mode too, on the same frames", () => {
+        for (const [path, n, at, kept] of [
+            [braking, BRAKING_FRAMES, BRAKES_AT, true],
+            [starting, STARTS_AT + 2, STARTS_AT, false],
+        ] as [(i: number) => Pose, number, number, boolean][]) {
+            const d0 = detectionOf(path, 0);
+            const run = (o: NftTrackerOptions) =>
+                play(path, n, { ...o, externalDetection: true, clock: ticking() }, (i) =>
+                    i === 0 ? d0 : null,
+                ).results;
+            const absent = run({});
+            const on = run(ON);
+            expect(absent[at].secondTry?.kept).toBe(kept);
+            absent.forEach((r, k) => expect(firstDifference(r, on[k], `[${k}]`)).toBeNull());
+        }
+    }, 60_000);
+
+    // A tracker that holds no lock was asked for no second try, and must not be refused for a
+    // default: it works as with the option off, and says `null` on every frame.
+    it.each([
+        ["detectionOnly", { detectionOnly: true }, () => target],
+        ["a target with no patches", {}, () => ({ ...target, patches: undefined })],
+    ] as [string, NftTrackerOptions, () => TargetDb][])(
+        "changes nothing on a tracker that only detects but the key, null: %s",
+        (_, o, db) => {
+            const run = (secondTry: NftTrackerOptions) => {
+                const seeded = seededSource(cv);
+                const tracker = new NftTracker(cv, db(), K, {
+                    ...o,
+                    ...secondTry,
+                    clock: ticking(),
+                    rngFor: seeded.rngFor,
+                });
+                expect(tracker.detectionOnly).toBe(true);
+                const frames = framesOf(braking, 3).map((r) => r.frame);
+                return seeded.run(SEED, () => frames.map((f, i) => tracker.process(f, timeOf(i))))
+                    .value;
+            };
+            const absent = run({});
+            const off = run(OFF);
+            expect(states(absent)).toBe("DDD");
+            absent.forEach((r, k) => {
+                expect(r.secondTry).toBeNull();
+                expect("secondTry" in off[k]).toBe(false);
+                expect(firstDifference(withoutKey(r), off[k], `[${k}]`)).toBeNull();
+            });
+        },
+    );
+});
+
+describe("the secondTry option off (#321)", () => {
+    it.each(SEQUENCES)(
+        "puts the key on no result: %s",
+        (_, path, n) => {
+            const off = play(path, n, OFF).results;
+            expect(off.length).toBe(n);
+            for (const r of off) expect("secondTry" in r).toBe(false);
+        },
+        120_000,
+    );
+
+    it("drops the lock on the frame whose held step is refused, saved or not by a second try", () => {
+        for (const [path, n, at] of [
+            [braking, BRAKING_FRAMES, BRAKES_AT],
+            [starting, STARTING_FRAMES, STARTS_AT],
+        ] as [(i: number) => Pose, number, number][]) {
+            const off = play(path, n, OFF);
+            const first = stepFrom(
+                off.frames[at],
+                poseOf(off.results[at - 2]),
+                poseOf(off.results[at - 1]),
+            );
+            if (first.ok) throw new Error("the held step of that frame is not refused");
+            const r = off.results[at];
+            expect(states(off.results.slice(0, at + 1))).toBe("D" + "T".repeat(at - 1) + "D");
+            expect(r.trackLoss).toBe(first.loss);
+            expect(r.tracking).toEqual(first.stats);
+            expect(r.detectionUse).toBe("internal");
         }
         // Must fire: the same comparison against the option on, whose braking
         // frame is another result even without its key.
-        const absent = play(braking, BRAKING_FRAMES).results[BRAKES_AT];
+        const off = play(braking, BRAKING_FRAMES, OFF).results[BRAKES_AT];
         const on = play(braking, BRAKING_FRAMES, ON).results[BRAKES_AT];
-        expect(firstDifference(absent, withoutKey(on))).not.toBeNull();
-    }, 120_000);
+        expect(firstDifference(off, withoutKey(on))).not.toBeNull();
+    }, 60_000);
+
+    it("in external mode, waits for a detection on that frame: LOST no-detection, no lock left", () => {
+        const d0 = detectionOf(braking, 0);
+        const off = play(braking, BRAKING_FRAMES, { ...OFF, externalDetection: true }, (i) =>
+            i === 0 ? d0 : null,
+        ).results;
+        expect(states(off)).toBe("TTTTTTLLL");
+        const r = off[BRAKES_AT];
+        expect(r.ok ? null : r.reason).toBe("no-detection");
+        expect(r.trackLoss).not.toBeNull();
+        expect(off[BRAKES_AT + 1].tracking).toBeNull();
+        for (const f of off) expect("secondTry" in f).toBe(false);
+    });
 });
 
 describe("the secondTry option on: a refused held step that the second try saves", () => {
     let off: Played;
     let on: Played;
     beforeAll(() => {
-        off = play(braking, BRAKING_FRAMES);
+        off = play(braking, BRAKING_FRAMES, OFF);
         on = play(braking, BRAKING_FRAMES, ON);
     }, 60_000);
 
@@ -340,8 +449,8 @@ describe("the secondTry option on: a refused held step that the second try saves
 });
 
 describe("the secondTry option on: a refused held step that the second try does not save", () => {
-    it("goes on as today: the first step's loss and stats, a detection, and a lock with no velocity", () => {
-        const off = play(starting, STARTING_FRAMES).results;
+    it("goes on as with the option off: the first step's loss and stats, a detection, and a lock with no velocity", () => {
+        const off = play(starting, STARTING_FRAMES, OFF).results;
         const on = play(starting, STARTING_FRAMES, ON);
         expect(states(on.results)).toBe("DTTTTDDDDDDDDDD");
         on.results.forEach((r, k) => {
@@ -356,6 +465,24 @@ describe("the secondTry option on: a refused held step that the second try does 
         expect(r.secondTry).toEqual({ kept: false, loss: second.loss });
         expect(r.trackLoss).toBe(first.loss);
         expect(r.tracking).toEqual(first.stats);
+    }, 60_000);
+
+    // The one refused step of the paths ground truth is pinned on: those runs name the option
+    // off (below), so this is what holds their figures to the tracker as it ships.
+    it("changes nothing but the key on leaveAndReturn, whose one second try is refused", () => {
+        const off = play(leaveAndReturn, 106, OFF).results;
+        const on = play(leaveAndReturn, 106, ON).results;
+        expect(on.filter((r) => r.secondTry).map((r) => r.secondTry?.kept)).toEqual([false]);
+        on.forEach((r, k) => {
+            expect(firstDifference(withoutKey(r), off[k], `[${k}]`)).toBeNull();
+        });
+    }, 60_000);
+
+    it("is not what ground truth's `run` measures, unless its options name it", () => {
+        const { results } = run(cv, K, target, starting, STARTING_FRAMES);
+        for (const r of results) expect("secondTry" in r).toBe(false);
+        const on = run(cv, K, target, starting, STARTING_FRAMES, ON).results;
+        expect(on[STARTS_AT].secondTry?.kept).toBe(false);
     }, 60_000);
 
     it("says why the second try was refused, beside the first step's own loss and stats", () => {
@@ -412,7 +539,7 @@ describe("the secondTry option on: a refused held step that the second try does 
 describe("the secondTry option on: the frames it leaves alone, by the clock's own count", () => {
     /** The two arms on one path, each with its own ticking clock: equal but for the key, times included. */
     function sameWork(path: (i: number) => Pose, n: number, o: NftTrackerOptions = {}) {
-        const off = play(path, n, { ...o, clock: ticking() }).results;
+        const off = play(path, n, { ...o, ...OFF, clock: ticking() }).results;
         const on = play(path, n, { ...o, ...ON, clock: ticking() }).results;
         return { off, on };
     }
@@ -446,7 +573,7 @@ describe("the secondTry option on: the frames it leaves alone, by the clock's ow
             play(path, 3, { ...o, externalDetection: true, clock: ticking() }, (i) =>
                 i === 1 ? d0 : null,
             ).results;
-        const off = arm({});
+        const off = arm(OFF);
         const on = arm(ON);
         const r = on[1];
         expect(r.ok ? null : r.reason).toBe("unconfirmed");
@@ -535,9 +662,9 @@ describe("the secondTry option on: the second step's arguments, and its failure"
 });
 
 // A first or a confirming step that throws has not yet touched the lock it started from, and
-// the option changes neither: `{}` is the tracker as it was before the option.
+// the option changes neither.
 describe.each([
-    ["off", {}],
+    ["off", OFF],
     ["on", ON],
 ] as [string, NftTrackerOptions][])("a step that throws, with the secondTry option %s", (_, o) => {
     /** An external tracker, and `failing`: a call whose step throws, on its first read of the clock. */
@@ -589,6 +716,27 @@ describe.each([
         expect(firstDifference(poseOf(next), step.H)).toBeNull();
         expect(next.tracking).toEqual(step.stats);
     });
+});
+
+// The pose filter resets on every result that is not "TRACK", so what the second try saves is
+// the filter's state too: with the default on, who turns the filter on gets the two together.
+describe("the secondTry option on: with the pose filter", () => {
+    it("filters a frame it saves like any tracked one, where a dropped lock resets the filter", () => {
+        const filter = { poseFilter: { mode: "one-euro" } } as const;
+        const at = (o: NftTrackerOptions) => {
+            const r = play(braking, BRAKING_FRAMES, o).results[BRAKES_AT];
+            if (!r.ok) throw new Error("no pose on the braking frame");
+            return r;
+        };
+        const plain = at(ON);
+        const on = at({ ...ON, ...filter });
+        expect(on.secondTry).toEqual({ kept: true, loss: null });
+        expect(firstDifference({ ...on, pose: plain.pose }, plain)).toBeNull();
+        expect(firstDifference(on.pose, on.poseSelection.pose)).not.toBeNull();
+        const off = at({ ...OFF, ...filter });
+        expect(off.state).toBe("DETECT");
+        expect(firstDifference(off.pose, off.poseSelection.pose)).toBeNull();
+    }, 60_000);
 });
 
 describe("the secondTry option on: with conditioning", () => {

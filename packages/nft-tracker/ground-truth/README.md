@@ -50,7 +50,7 @@ or a file, with tests that are free to change.
 
 **The next campaign's plan names these paths as inputs, with their hashes.**
 The table gives each file as it is now: as #130 left it, except
-`tracker_sequences.ts`, which #106 and #188 changed since, and
+`tracker_sequences.ts`, which #106, #188 and #321 changed since, and
 `seeded_rng.ts`, which #188 changed (below). Nothing checks it against the
 files, so the plan records the hashes at its own start rather than copying
 these.
@@ -65,7 +65,7 @@ these.
 | `fixtures/pinball-scene-640.pgm`  | `de5d5b1ffb4823b47e6e2904e12a8f4dbf6952c8ea8a6a58f3e96bc7d0fbbc7e` | not recorded; unchanged since `37dc6d4`                            |
 | `fixtures/make-fixtures.mjs`      | `30bb61bbe3c118e37419a00f3e8f0df11a60f48b96f51f6ab961ac309a139d78` | not recorded; unchanged since `37dc6d4`                            |
 | `tracking/track_frame_sweep.ts`   | `089491e0f52473dcc1527f4968de9ceea2cceee7a8bbb8491bd8bfd1fb6bab78` | new; split out of `test/tracking/track_frame.test.ts`              |
-| `tracker_sequences.ts`            | `b3a3bb3934911d02bb5781b848b0bdded9413dca840b490b27b0bd05ffde947d` | new; split out of `test/tracker_state_machine.test.ts`             |
+| `tracker_sequences.ts`            | `760b28d7a2131cf823f8c8151d4b9466db46fe874def95f2606af896034e77f2` | new; split out of `test/tracker_state_machine.test.ts`             |
 
 **`tracker_sequences.ts` changed after #130.** #106's Part 3 added the two
 paths the maintainer's ruling of 2026-10-29 registers beside the sequences, the
@@ -89,6 +89,16 @@ result, and every run's draw count, serialised before and after, is byte for
 byte the same (#188's pull request). Before #188 their SHA-256 were
 `fb7883c55c47ec31140fc7fc75d0543f5f4b59909887872c9869da5b0d691f82` and
 `62dffdd279de22a1e66c2a60e14fde926e9117dae54ffc48d1a3793a4f915d0d`.
+
+**`tracker_sequences.ts` changed in #321 (2026-12-30).** The tracker's second try
+is on by default since then, and every figure read from these sequences was
+measured without it. So `run` passes `secondTry: { mode: "off" }` unless its
+`options` name one, and gives the results it gave before. Before #321 the
+file's SHA-256 was
+`b3a3bb3934911d02bb5781b848b0bdded9413dca840b490b27b0bd05ffde947d`.
+The dated scripts in `docs/benchmarks/` are records and are not edited: one that
+builds an `NftTracker` and names no `secondTry` runs with it on at the tip, and
+reproduces its record on a commit before #321.
 
 M4 recorded two more hashes, of `test/tracking/track_frame.test.ts` and
 `test/tracker_state_machine.test.ts`. Those files were split, so their hashes

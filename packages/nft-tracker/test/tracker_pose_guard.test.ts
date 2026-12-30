@@ -136,14 +136,18 @@ const samePose = (
     a.R.every((v, i) => Object.is(v, b.R[i])) &&
     a.t.every((v, i) => Object.is(v, b.t[i]));
 
-/** One tracker over `n` frames of a path, returned with its counter. */
+/** One tracker over `n` frames of a path, returned with its counter; the second try off, as in `run`. */
 function counted(
     path: (i: number) => ReturnType<typeof restPath>,
     n: number,
     o?: NftTrackerOptions,
 ) {
     const seeded = seededSource(cv);
-    const tracker = new NftTracker(cv, target, K, { ...o, rngFor: seeded.rngFor });
+    const tracker = new NftTracker(cv, target, K, {
+        secondTry: { mode: "off" },
+        ...o,
+        rngFor: seeded.rngFor,
+    });
     const { value: results } = seeded.run(SEED, () =>
         Array.from({ length: n }, (_, i) => tracker.process(frameAt(path(i), i).frame, i * 33)),
     );
