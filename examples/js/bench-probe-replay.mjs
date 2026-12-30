@@ -82,7 +82,8 @@ export function sequenceRefusal(e, { sha256, clips }) {
  * How `--sequence` replays export `e` (one `sequenceRefusal` accepted): at its
  * own processing box, and with the tracker options it recorded — the page's
  * `maxKeypoints` among them — so the replay does the work the device did.
- * The replay adds only its own clock.
+ * The replay adds only its own clock, and the second try off for an export
+ * that records none (`replayTrackerOptions`, scripts/replay-run.mjs).
  */
 export function sequenceSettings(e) {
     return {

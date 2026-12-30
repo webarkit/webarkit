@@ -527,9 +527,11 @@
        * `?secondTry=` (#320): the `secondTry` option every tracker this page
        * builds runs with (secondTryOption), `{ mode: "last-pose" }` or
        * `{ mode: "off" }`, on both detection paths: the tracker is the main
-       * thread's in either. The one object the constructor and the export's
-       * `tracker.options` read, as POSE_FILTER is. Start refuses it on in the
-       * two modes with no held step.
+       * thread's in either. Off is this page's default and not the tracker's,
+       * which is on (#321): the exports stay comparable with the older ones, so
+       * the option is always passed in full. The one object the constructor and
+       * the export's `tracker.options` read, as POSE_FILTER is. Start refuses it
+       * on in the two modes with no held step.
        */
       const SECOND_TRY = secondTryOption(TUNING.secondTry);
       /** The worker's module, which imports the packages from this page's bundle by URL. */
@@ -1274,11 +1276,11 @@
 
       /**
        * The tracker's options as this page runs it: its own defaults, which the
-       * page does not override, except the scene keypoint budget. Recorded in
-       * the export so a run stays readable after a default changes. Its
-       * `poseFilter` is POSE_FILTER, the object the tracker was built with, the
-       * filter's parameters written out when it is on, and its `secondTry` is
-       * SECOND_TRY.
+       * page does not override, except the scene keypoint budget and the second
+       * try, which is off without `?secondTry=`. Recorded in the export so a
+       * run stays readable after a default changes. Its `poseFilter` is
+       * POSE_FILTER, the object the tracker was built with, the filter's
+       * parameters written out when it is on, and its `secondTry` is SECOND_TRY.
        */
       function trackerOptions(maxKeypoints, mode, detectionPath) {
         return {
@@ -1714,11 +1716,12 @@
           // from images/pinball.jpg in the page.
           target: lastTarget,
           // The tracker's options as it ran (null for the stateless pipeline):
-          // its defaults, except maxSceneKeypoints, and poseFilter, the option it
-          // was built with (?poseFilter=, #243): { mode: "one-euro" } with the
-          // filter's parameters written out, or { mode: "off" }.
+          // its defaults, except maxSceneKeypoints and secondTry, and poseFilter,
+          // the option it was built with (?poseFilter=, #243): { mode: "one-euro" }
+          // with the filter's parameters written out, or { mode: "off" }.
           // Absent from options in exports older than #243, which all ran off.
-          // secondTry likewise (?secondTry=, #320): with { mode: "last-pose" }
+          // secondTry likewise (?secondTry=, #320), off without the parameter where
+          // the tracker's own default is on (#321): with { mode: "last-pose" }
           // every frame carries secondTry, and with { mode: "off" } none does.
           tracker: lastTracker,
           // How the run detected (detectionRecord); absent in exports older

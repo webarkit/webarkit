@@ -81,7 +81,12 @@
  * - `--options k:v,…`: tracker option overrides, the page's `?tracker=` syntax
  *   (`parseTrackerOverrides`), applied to every run. Not with `--sequence`,
  *   which runs the export's own options, nor with `--transfer`, which replays
- *   a session's runs, all at the tracker's defaults.
+ *   a session's runs, all at the tracker's defaults with the second try off.
+ *   The second try is not one of these overrides, and is off in every run
+ *   (#321) but `--sequence`'s on an export that recorded it on: the runs a
+ *   replay reproduces were recorded without it unless their export says so, so
+ *   the package's default is never read (`replayTrackerOptions`,
+ *   scripts/replay-run.mjs). The exports' `trackerOptions` say so.
  * - `--seed <n>`: RANSAC seeded, so its draws in the detections repeat, and a
  *   candidate's run differs from the baseline's by the candidate, not by the
  *   draws. The generators reach the backend through the contract's
@@ -210,8 +215,8 @@
  * has gaps. Prints, per clip, each arm's `trackTimeShare` and the
  * difference, worker minus sync, in points. Not with `--external`,
  * `--sequence`, `--device-ratio` or `--options`: the session ran the
- * tracker's defaults, and the transfer replays what it ran; nor with
- * `--tracking-only`, which has nothing to skip.
+ * tracker's defaults with the second try off, and the transfer replays what
+ * it ran; nor with `--tracking-only`, which has nothing to skip.
  *
  * The transfer explains a device result and weighs in when the table clip is
  * inconclusive; it never overrides the device. Both modes run as external
@@ -280,7 +285,7 @@ import {
 import { mulberry32 } from "../examples/js/frame-rng.mjs";
 import { fitSize } from "../examples/js/pinball-shared.mjs";
 import { sequenceResolutionRefusal, trackTimeShareRefusal } from "./replay-checks.mjs";
-import { loopPeriod, loopTimes, replayRun } from "./replay-run.mjs";
+import { loopPeriod, loopTimes, replayRun, replayTrackerOptions } from "./replay-run.mjs";
 import {
     countGlobalRandomReads,
     DEFAULT_SEED_POLICY,
@@ -546,7 +551,7 @@ if (TRANSFER_DIR !== null) {
         "--device-ratio":
             "--transfer steps by the session's measured trackMs; --device-ratio scales the desktop's: the two cannot be combined",
         "--options":
-            "--transfer replays what the session ran, the tracker at its defaults; --options would change them: the two cannot be combined",
+            "--transfer replays what the session ran, the tracker at its defaults with the second try off; --options would change them: the two cannot be combined",
     };
     for (const [flag, why] of Object.entries(other)) if (arg(flag) !== null) usage(why);
 }
@@ -709,9 +714,10 @@ const targetRec = targetRecord({
  * One replay (`replayRun`, scripts/replay-run.mjs), inside the run's seed:
  * `order` is the frame indices to process, or null for the device schedule
  * over `loops` loops (`LOOPS` unless a caller says more); `options` are the
- * tracker's (its defaults unless an export recorded others). `acquireMs` is
- * the device schedule's acquisition (the clip's `DEVICE_ACQUIRE_MS` unless a
- * caller says another), and `unwrapped` stamps each frame with its time on the
+ * tracker's (its defaults unless an export recorded others, and the second try
+ * off unless one names it, `replayTrackerOptions`). `acquireMs` is the device
+ * schedule's acquisition (the clip's `DEVICE_ACQUIRE_MS` unless a caller says
+ * another), and `unwrapped` stamps each frame with its time on the
  * loops' continuous timeline rather than its media time, which goes back to
  * about 0 at every wrap: `--external`'s arms 1 and 4 set it, and the default
  * runs and `--sequence` stamp each frame `pts[i] * 1000`. Under
@@ -805,7 +811,7 @@ function replayExternal({
 }) {
     const latencyOf = typeof latencyMs === "function" ? latencyMs : () => latencyMs;
     const tracker = new NftTracker(cv, target, K, {
-        ...options,
+        ...replayTrackerOptions(options),
         externalDetection: true,
         clock: () => performance.now(),
         // Never called here: an externalDetection tracker does not detect
@@ -1028,7 +1034,7 @@ function armExport({
         console.error(`replay-clips: ${clip}, ${arm.schedule}: ${err.message}`);
         process.exit(1);
     }
-    e.trackerOptions = OVERRIDES;
+    e.trackerOptions = replayTrackerOptions(OVERRIDES);
     e.seed = SEED;
     e.seedPolicy = SEED_POLICY;
     e.loops = M3_COUNTED;
@@ -1452,7 +1458,7 @@ const outDir = arg("--out");
 if (outDir) mkdirSync(outDir, { recursive: true });
 const patchTable = target.patches;
 console.log(
-    `target ${targetFile} (sha256 ${targetRec.sha256.slice(0, 12)}…): ${patchTable ? `${patchTable.count} patches of ${patchTable.patchSize} × ${patchTable.patchSize}` : "no patches"}; options ${Object.keys(OVERRIDES).length > 0 ? JSON.stringify(OVERRIDES) : "defaults"}; seed ${SEED === null ? "none" : `${SEED}, policy ${SEED_POLICY}`}${TRANSFER_DIR === null ? `; device ratio ${DEVICE_RATIO}` : ""}
+    `target ${targetFile} (sha256 ${targetRec.sha256.slice(0, 12)}…): ${patchTable ? `${patchTable.count} patches of ${patchTable.patchSize} × ${patchTable.patchSize}` : "no patches"}; options ${Object.keys(OVERRIDES).length > 0 ? JSON.stringify(OVERRIDES) : "defaults"}, second try off; seed ${SEED === null ? "none" : `${SEED}, policy ${SEED_POLICY}`}${TRANSFER_DIR === null ? `; device ratio ${DEVICE_RATIO}` : ""}
 `,
 );
 if (TRANSFER_DIR !== null) {
@@ -1501,7 +1507,7 @@ for (const clip of CLIPS) {
         const e = exportOf(clip, run, { width, height }, records);
         // Every export names the configuration that produced it, whether or
         // not the probe ran on it.
-        e.trackerOptions = OVERRIDES;
+        e.trackerOptions = replayTrackerOptions(OVERRIDES);
         e.seed = SEED;
         e.seedPolicy = SEED_POLICY;
         if (probe) {
