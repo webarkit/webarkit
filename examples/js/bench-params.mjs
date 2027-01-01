@@ -103,7 +103,9 @@ export function poseFilterOption(poseFilter, pkg) {
 
 /**
  * The values `?secondTry=` takes (#320): `last-pose`, `NftTracker`'s
- * `secondTry` option on, and `off`, its default.
+ * `secondTry` option on, and `off`, the page's default. The tracker's is on
+ * (#321); the page keeps it off, so that its exports stay comparable with the
+ * older ones.
  */
 export const SECOND_TRIES = Object.freeze(["last-pose", "off"]);
 
@@ -111,8 +113,9 @@ export const SECOND_TRIES = Object.freeze(["last-pose", "off"]);
  * The `secondTry` option the page passes to `NftTracker`, and records in the
  * export's `tracker.options`, for `?secondTry=`'s value as
  * {@link parseRunParams} reads it: `{ mode: "last-pose" }`, or `{ mode: "off" }`
- * for `"off"` and `null` (no `?secondTry=`). One source for the tracker and the
- * record, as {@link poseFilterOption}'s is. A fresh frozen object each call.
+ * for `"off"` and `null` (no `?secondTry=`), so that the tracker's own default
+ * is never read. One source for the tracker and the record, as
+ * {@link poseFilterOption}'s is. A fresh frozen object each call.
  */
 export function secondTryOption(secondTry) {
     return Object.freeze({ mode: secondTry === "last-pose" ? "last-pose" : "off" });

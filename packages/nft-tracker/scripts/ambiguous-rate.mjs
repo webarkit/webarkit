@@ -58,7 +58,8 @@
  *   (`(r · 0.299 + g · 0.587 + b · 0.114) | 0`). ffmpeg's scaler is not the
  *   browser's `drawImage`, so the pixels are close to the page's, not equal;
  * - an `NftTracker` on the jsfeatNext backend, `K = intrinsics(width, height)`,
- *   the tracker's defaults, the shipped `examples/targets/pinball.wnft`,
+ *   the tracker's defaults but for the second try, off as when the figures
+ *   were measured (#321), the shipped `examples/targets/pinball.wnft`,
  *   processes every frame;
  * - reported: frames, frames with a pose, ambiguous frames among them, split
  *   DETECT and TRACK, every selection outcome's count, the rate, the frames on
@@ -165,7 +166,7 @@ async function main() {
         const size = fitSize(native.width, native.height, BOX.width, BOX.height);
         const { rgb, frames, bytesPerFrame } = decodeFrames(clip, size);
         const K = intrinsics(size.width, size.height);
-        const tracker = new NftTracker(cv, decoded.target, K);
+        const tracker = new NftTracker(cv, decoded.target, K, { secondTry: { mode: "off" } });
         const tilts = [];
         const counts = {
             frames,

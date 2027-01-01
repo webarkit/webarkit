@@ -48,11 +48,22 @@ export function loopTimes(pts, loops) {
 }
 
 /**
+ * The options a replay builds its tracker with: the caller's, and the second try
+ * off when they do not name one (#321). A replay reproduces a recorded run, and
+ * one recorded before the second try was the package's default ran without it,
+ * whether or not its export says so: the package's default never decides it.
+ */
+export function replayTrackerOptions(options) {
+    return { ...options, secondTry: options?.secondTry ?? { mode: "off" } };
+}
+
+/**
  * One replay: `order` is the frame indices to process, or null for the device
- * schedule over `loops` loops; `options` are the tracker's. `acquireMs` is the
- * device schedule's acquisition and `detectMs` its detection, and `unwrapped`
- * stamps each frame with its time on the loops' continuous timeline rather
- * than its media time, which goes back to about 0 at every wrap.
+ * schedule over `loops` loops; `options` are the tracker's, read through
+ * {@link replayTrackerOptions}. `acquireMs` is the device schedule's
+ * acquisition and `detectMs` its detection, and `unwrapped` stamps each frame
+ * with its time on the loops' continuous timeline rather than its media time,
+ * which goes back to about 0 at every wrap.
  *
  * `seeding` is `runSeeding`'s (scripts/replay-seeding.mjs), or null: the
  * tracker's `rngFor`, told before each `process` which frame it processes,
@@ -78,7 +89,7 @@ export function replayRun({
     seeding,
 }) {
     const tracker = new NftTracker(cv, target, K, {
-        ...options,
+        ...replayTrackerOptions(options),
         detectionOnly: mode === "detection-only",
         clock: () => performance.now(),
         rngFor: seeding?.rngFor,

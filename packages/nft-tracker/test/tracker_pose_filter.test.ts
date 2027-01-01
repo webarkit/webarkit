@@ -244,6 +244,7 @@ describe("the poseFilter option: every result reaches the filter, a LOST one inc
             withSeededRng(cv, SEED, (rng) => detectTarget(cv, setup, frame(i), ts, rng)).value;
         const tracker = new NftTracker(cv, target, K, {
             externalDetection: true,
+            secondTry: { mode: "off" },
             poseFilter: { mode: "one-euro" },
         });
         return [

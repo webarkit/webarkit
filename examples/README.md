@@ -207,7 +207,8 @@ parameters (`rotation` and `translation` `minCutOff` and `beta`, and
 constants. A change rebuilds the tracker, so the filter starts unseeded.
 The processing box is the bench page's default, 480×360, and every other
 tracker option is the package's default, as the bench page runs with no
-`?tracker=`.
+`?tracker=`, but for the second try: on here, as the tracker ships, and off
+there (**The second try**, below).
 
 **Timestamps.** For a bundled clip this page passes `process` the frame's
 media time in milliseconds, from `requestVideoFrameCallback`'s metadata, so
@@ -513,9 +514,14 @@ export recorded with the filter on rather than replay it unfiltered.
 `secondTry` option on, `{ mode: "last-pose" }` (#320): a held step that is
 refused runs once more on the same frame, from the last pose
 ([`packages/nft-tracker/README.md`](../packages/nft-tracker/README.md)). `off`,
-or no `?secondTry=`, runs without it, as the page always has. It runs in the
-tracking mode, on both detection paths, since the step is the main thread's in
-either. Anything else refuses Start, and so does `last-pose` in the two modes
+or no `?secondTry=`, runs without it. **That default is the page's, not the
+tracker's,** which has the second try on (#321): the page keeps it off, by the
+maintainer's choice, so that its exports stay comparable with the older ones, and
+passes the option in full either way. The pages that show the
+tracker rather than measure it, `pinball-pose-…` and `pinball-webcam-…`, name no
+`secondTry` and run it as it ships; the webcam one only detects, so it never tries
+again. The second try runs in the tracking mode, on both detection paths, since
+the step is the main thread's in either. Anything else refuses Start, and so does `last-pose` in the two modes
 with no step to try again: the stateless one, which has no tracker, and
 detection-only, which holds no lock. The export records the option in
 `tracker.options.secondTry`; an export older than it has none there, and ran
@@ -528,8 +534,10 @@ in its frame's `trackerTimings` and in `frameMs`. A frame that a second try save
 counts in `heldLockSteps.n` and not in `lost`. The page's definitions do
 not change with the option, and neither does `metricsVersion`.
 `compare-bench.mjs` names each run's arm, `replay-clips.mjs --sequence` replays
-an export with the option it recorded, and `--transfer`, which replays with its
-own options, refuses one recorded with it on, or whose frames say it was.
+an export with the option it recorded, off when it recorded none, and
+`--transfer`, which replays with its own options, refuses one recorded with it
+on, or whose frames say it was. Every other form of `replay-clips.mjs` runs with
+it off.
 
 ### Detection off the frame loop: `?detection=worker`
 
@@ -735,7 +743,7 @@ the same reason `startAtSeconds` does.
   MB (1,311,540 bytes). The printed target on a wall, the tablet hand-held in
   portrait and moved, the target small in the image: the third clip of the
   tablet session of [#321](https://github.com/webarkit/webarkit/issues/321),
-  which decides the `secondTry` option. SHA-256
+  which decided the `secondTry` option's default. SHA-256
   `ec982701225dcb02d2c33799ae37ba468fec965eaa3d9adbf9cf7b192d46e09a`.
 
 The first two are re-encoded from a phone-captured original with `-an` (audio dropped;

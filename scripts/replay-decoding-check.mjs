@@ -54,6 +54,13 @@
  *   from a second copy, whose bundle is the packages unchanged, it replays,
  *   exit 0.
  *
+ * - **The second try** (#321), no refusal: the exports RE2's run writes before
+ *   it stops, of a tracker that detects and of one in `externalDetection`
+ *   mode, say `secondTry: { mode: "off" }` in their `trackerOptions`, and no
+ *   frame of any carries the key, as every frame would under the package's
+ *   default. `npm test` drives the first tracker's
+ *   loop (`examples/test/replay-second-try.test.mjs`), and never the second's.
+ *
  * RE1, an `--external` arm whose detection accounting does not balance, has
  * no case: no input unbalances it (the tracker asks for a detection only
  * without a lock, so none is handed in while one holds). TPR1, the step
@@ -76,6 +83,7 @@ import {
     existsSync,
     mkdirSync,
     mkdtempSync,
+    readdirSync,
     readFileSync,
     rmSync,
     symlinkSync,
@@ -166,8 +174,12 @@ function rs2(dir) {
     );
 }
 
-function re2() {
-    const r = replay(["--external", "70", "--seed", "1", "--device-ratio", "100000"]);
+function re2(dir) {
+    const out = join(dir, "external");
+    const r = replay([
+        ...["--external", "70", "--seed", "1", "--device-ratio", "100000"],
+        ...["--out", out],
+    ]);
     check(
         "RE2 passing: the static clip's every-frame synchronous arm, which no ratio scales, prints its row",
         r.stdout.includes("| pinball-static.mp4, 203×360 | tracking, every frame, sync |")
@@ -182,6 +194,32 @@ function re2() {
             "replay-clips: pinball-static.mp4, device scaled step, sync: trackTimeShare is incomplete: the run does not reach loop 5",
         ),
     );
+    secondTryOff(out);
+}
+
+/** The exports of RE2's run, by the tracker that made them: each says the second try was off, and its frames bear it out (#321). */
+function secondTryOff(out) {
+    const written = (existsSync(out) ? readdirSync(out) : []).map((f) =>
+        JSON.parse(readFileSync(join(out, f), "utf8")),
+    );
+    for (const [what, external] of [
+        ["a tracker that detects", false],
+        ["an externalDetection tracker", true],
+    ]) {
+        const exports = written.filter((e) => e.detection.external === external);
+        const bad = exports.filter(
+            (e) =>
+                JSON.stringify(e.trackerOptions.secondTry) !== '{"mode":"off"}' ||
+                !e.frames.some((f) => f.state === "TRACK") ||
+                e.frames.some((f) => Object.hasOwn(f, "secondTry")),
+        );
+        check(
+            `second try: --external's exports of ${what} say it was off, tracked, and no frame carries secondTry`,
+            exports.length > 0 && bad.length === 0
+                ? null
+                : `${exports.length} exports, ${bad.length} otherwise`,
+        );
+    }
 }
 
 /**
@@ -270,7 +308,7 @@ function main() {
     const dir = mkdtempSync(join(tmpdir(), "replay-decoding-check-"));
     try {
         rs2(dir);
-        re2();
+        re2(dir);
         rg1(dir);
     } finally {
         rmSync(dir, { recursive: true, force: true });

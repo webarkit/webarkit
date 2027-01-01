@@ -16,18 +16,13 @@ release pull request's body and the GitHub Release's notes.
 
 ### Added
 
-- `@webarkit/nft-tracker` has a `secondTry` option, **off by default**. With
-  `{ mode: "last-pose" }`, a held step that is refused runs once more on the same frame, from the
-  last pose instead of the prediction, before the lock drops, and every result says what became of
-  it, as `secondTry` ([#320](https://github.com/webarkit/webarkit/issues/320)). With the option off
-  no result changes and none carries the key. It was measured on desktop replays
+- `@webarkit/nft-tracker` has a `secondTry` option, `{ mode: "last-pose" }` or `{ mode: "off" }`:
+  whether a held step that is refused runs once more from the last pose. Every result says what
+  became of it, as `secondTry`, and with the option off none carries the key
+  ([#320](https://github.com/webarkit/webarkit/issues/320)). It was measured on desktop replays
   ([#319](https://github.com/webarkit/webarkit/issues/319),
-  [its record](docs/benchmarks/2026-12-25-319-m18-second-try.md)), and then on the tablet
-  ([#321](https://github.com/webarkit/webarkit/issues/321),
-  [its record](docs/benchmarks/2026-12-29-321-m18-tablet-session.md)), where, with one
-  target, the tracking is interrupted 52% less often over three clips, from 16% to 91% by clip, and
-  no second try that was kept gave a wrong pose. The maintainer ruled it on by default on
-  2026-12-29; the default itself has not changed yet.
+  [its record](docs/benchmarks/2026-12-25-319-m18-second-try.md)), and then on the tablet, whose
+  session decided its default (below, under Changed).
 - `examples/bench-nft.html` takes `?secondTry=last-pose`, which turns that option on in the
   tracking mode, on both detection paths. The export records it in `tracker.options`, and each
   frame of such a run carries `secondTry`; `metricsVersion` stays 2, since no definition changes
@@ -37,8 +32,27 @@ release pull request's body and the GitHub Release's notes.
 - One bench clip, `pinball-hand-far.mp4`: 16 seconds of the target filmed by hand from farther away,
   in portrait. Both pages offer it, and `scripts/replay-clips.mjs` reads it through a form of its
   own, `--clips hand-far`, whose device schedules borrow the static clip's acquisition, not
-  measured. It is the third clip of the tablet session that decides `secondTry`
+  measured. It is the third clip of the tablet session that decided `secondTry`'s default
   ([#321](https://github.com/webarkit/webarkit/issues/321)).
+
+### Changed
+
+- **`@webarkit/nft-tracker` tries a refused step a second time, by default**
+  ([#321](https://github.com/webarkit/webarkit/issues/321)). When the step of a lock with a previous
+  pose is refused, it runs once more on the same frame, from the last pose instead of the
+  prediction, before the lock drops: `DEFAULT_SECOND_TRY` is `{ mode: "last-pose" }`. **What a user
+  sees, without asking for anything:** fewer lost locks, a longer step on a frame that tries twice,
+  and a `secondTry` key on every result, `null` when no second try ran. A tracker that only detects
+  gets the key and nothing else. **To go back,** pass `secondTry: { mode: "off" }`: the tracker is
+  then exactly the one of before, with no key. The maintainer ruled it on 2026-12-29, on
+  [the tablet session's record](docs/benchmarks/2026-12-29-321-m18-tablet-session.md): 52% fewer
+  interruptions of the tracking a minute over three clips, from 16% to 91% by clip, and no wrong
+  pose from a second try that was kept; on a frame that tries twice, the two steps took 23 to 30 ms
+  more than one. It was one target, one tablet and recorded video; the gain is large on the two
+  clips on which the idea was first seen, and small on the third; a faster device was not measured.
+  `examples/bench-nft.html` keeps it off without `?secondTry=last-pose`, and
+  `scripts/replay-clips.mjs` unless the export it replays recorded it on, so that their results
+  stay comparable with the older ones.
 
 ## [0.9.3] - 2026-12-21
 

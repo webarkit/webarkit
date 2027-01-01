@@ -148,7 +148,7 @@ This is an npm-workspaces monorepo — run these from the repo root; they cover 
     npm run check:replay
     ```
 
-    `npm test` checks their verdicts; this runs the script's own branches, each refusing and passing. It needs **ffmpeg and ffprobe** on the `PATH` and a build (`npm run build`), and exits 2 naming what is missing, never passing or skipping without them. **CI does not run it**, having no ffmpeg: run it after changing `scripts/replay-clips.mjs` or what it imports. About 30 s.
+    `npm test` checks their verdicts; this runs the script's own branches, each refusing and passing, and reads on `--external`'s exports that they ran with the tracker's second try off (#321). It needs **ffmpeg and ffprobe** on the `PATH` and a build (`npm run build`), and exits 2 naming what is missing, never passing or skipping without them. **CI does not run it**, having no ffmpeg: run it after changing `scripts/replay-clips.mjs` or what it imports. About 30 s.
 
 - **The benchmark scripts' tests** (`node --test` over `docs/benchmarks/*.test.mjs`, the scripts a measurement campaign keeps beside its record):
     ```powershell

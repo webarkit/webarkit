@@ -57,7 +57,8 @@
  *   worktree (`--control <path to its nft-tracker/dist/index.js>`), and the
  *   **treatment arm**, this branch's tracker, each over the whole clip once,
  *   each under the same seeded `Math.random`, with the same backend, target,
- *   intrinsics and defaults;
+ *   intrinsics and defaults, but for the second try, off in both as when the
+ *   figures were measured (#321; a control built before the option ignores it);
  * - builds each run's frame records with the frozen metrics module's own
  *   `frameRecord`, and compares the two with its `compareExports`, on common
  *   media times, as the plan requires. The metric is imported, read-only,
@@ -191,7 +192,7 @@ const tiltOf = (pose) => (Math.acos(Math.min(1, Math.max(-1, pose.R[8]))) * 180)
 /** One arm over one clip: the frame records, each with the arm's own pose tilt beside it. */
 function runArm(Tracker, cv, target, K, clip, size, name) {
     const { rgb, frames, bytesPerFrame } = clip;
-    const tracker = new Tracker(cv, target, K);
+    const tracker = new Tracker(cv, target, K, { secondTry: { mode: "off" } });
     const targetPoints = targetCorners(...target.pyramid.levelSizes[0]);
     const original = Math.random;
     Math.random = seeded(SEED);

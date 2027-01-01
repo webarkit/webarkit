@@ -332,9 +332,9 @@ the prediction puts them, fits a homography to them and judges it. A step that
 fails drops the lock and says why in `trackLoss` (`"no-prediction"`,
 `"too-few-patches"`, `"fit-failed"`, `"too-many-outliers"`, `"poor-fit"` or, in
 the conditioning signal's refusing state only, `"conditioning"`), and
-the same frame is detected again; a detection that fails is `LOST`. With the
-`secondTry` option on, a refused step whose lock had a previous pose first runs
-once more from the last one (below). Every result also carries `tracking`, the
+the same frame is detected again; a detection that fails is `LOST`. Before the
+lock drops, a refused step whose lock had a previous pose runs once more, from
+the last one (**The second try**, below). Every result also carries `tracking`, the
 step's patch counts (culled, attempted, observed, lost, unconverged, rejected,
 failed) and its fit's outcome (inliers, `rmsError`, `fitIterations`, and `fitConverged`, false when the fit stopped at
 its iteration cap), and `timings`, when a `clock`
@@ -395,10 +395,9 @@ than the frame — trusted, not checked. A frame that consumed a detection
 carries the **detected** frame's `sceneKeypoints`, `detectionLatencyMs` old,
 so an overlay can still draw them; on every other `"TRACK"` frame they are
 empty. `trackLoss` and `tracking` describe the last tracking step run this
-frame — two run only when a frame drops its lock and then confirms a
-consumed detection, and `timings.trackMs` sums them. With the `secondTry`
-option on, one more may run, in the same sum, and the two may then describe
-the step before it (below).
+frame: a frame that drops its lock and then confirms a consumed detection runs
+two, and `timings.trackMs` sums them. A second try (below) is one more step, in
+the same sum, and the two may then describe the step before it.
 
 With `externalDetection: true` the tracker never detects itself: a frame
 without a lock and without a handed-in detection is `"LOST"` with
@@ -414,8 +413,8 @@ pose for the wrong frame, and delay the check by one more frame of motion, on
 a path where most first steps already refuse. The default mode is not changed
 to do the same, because that would change its behaviour on frames with no
 detection handed in — `test/tracker_external_detection.test.ts` pins that at
-one frame of latency the external tracker reproduces M2's TRACK frames bit
-for bit, with M2's detections one frame later.
+one frame of latency the external tracker, with the second try off, reproduces
+M2's TRACK frames bit for bit, with M2's detections one frame later.
 
 **Detection-only.** With `detectionOnly: true`, or a target that cannot be
 tracked — no patches (format spec §5.7), fewer than `minTrackedPatches`, or
@@ -487,28 +486,28 @@ checks them but never detects with them: only what the worker passes
 the tracker was given, or its detections are not the ones the tracker would
 have made in the default mode.
 
-| Option                                     | Default           | What it bounds                                                                                                                                                                                            |
-| ------------------------------------------ | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `detectionOnly`                            | `false`           | Never track                                                                                                                                                                                               |
-| `externalDetection`                        | `false`           | Never detect: the application hands detections to `process`                                                                                                                                               |
-| `sceneLevels`                              | 1                 | Pyramid levels `detect` searches in the frame; an integer ≥ 1                                                                                                                                             |
-| `maxSceneKeypoints`                        | 300               | `detect`'s keypoint budget in the frame; an integer ≥ 1                                                                                                                                                   |
-| `ratio`                                    | 0.8               | `match`'s ratio test; in `(0, 1]`                                                                                                                                                                         |
-| `ransacThreshold`                          | 4 px              | `estimateHomography`'s inlier threshold; finite and > 0                                                                                                                                                   |
-| `maxFrameLevels`                           | 4                 | Frame pyramid levels; fewer are built when the patches start on fewer (one on the camera path)                                                                                                            |
-| `alignMaxIterations`, `alignEpsilon`       | 30, 0.01 px       | `alignPatch`'s cap and convergence step                                                                                                                                                                   |
-| `photometric`                              | `true`            | Gain and bias estimated per patch                                                                                                                                                                         |
-| `tukeyC`, `fitMaxIterations`, `fitEpsilon` | 4 px, 20, 1e-6 px | `robustHomography`'s cutoff, cap and tolerance                                                                                                                                                            |
-| `minTrackedPatches`                        | 8                 | Fewest correspondences, and fewest inliers, a frame may fit; up to 12 correspondences the inlier bound refuses before `maxOutlierShare` would, at 13–14 both refuse at the same count                     |
-| `maxOutlierShare`                          | 0.45              | Share of correspondences the fit may weigh 0: #64's breakdown                                                                                                                                             |
-| `maxFitRms`                                | 0.6 px            | The fit's weighted RMS residual                                                                                                                                                                           |
-| `minPatchZncc`                             | 0.6               | A converged patch's correlation with its window                                                                                                                                                           |
-| `conditioning`                             | `{ mode: "off" }` | The conditioning signal's state: `"off"`, `"report"`, or `"refuse"` with `maxDScale` and `maxDOrth`, both required, numbers ≥ 0, `Infinity` for no bound; a threshold in another state is refused (below) |
-| `poseFilter`                               | `{ mode: "off" }` | One Euro filtering of `pose`: `"off"`, or `"one-euro"` with `rotation`, `translation` (`{ minCutOff, beta }`) and `dCutOff`; an omitted one takes its derived value (below)                               |
-| `poseGuard`                                | `{ mode: "off" }` | The closed form below a tilt threshold: `"off"`, or `"closed-form-below"` with `thresholdDeg` in `[0, 180]`, 10 when omitted; no claim that 10° suits a real camera (below)                               |
-| `secondTry`                                | `{ mode: "off" }` | A second try from the last pose when the step of a lock with a previous pose is refused: `"off"` or `"last-pose"`. Measured on desktop replays only (below)                                               |
-| `clock`                                    | none              | `() => ms`, for `timings`                                                                                                                                                                                 |
-| `rngFor`                                   | none              | `({ timestampMs }) => rng`, called once per detection the tracker runs itself: the generator RANSAC draws from, passed on as `RansacOptions.rng`; `undefined` leaves the draw to the backend (below)      |
+| Option                                     | Default                 | What it bounds                                                                                                                                                                                            |
+| ------------------------------------------ | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `detectionOnly`                            | `false`                 | Never track                                                                                                                                                                                               |
+| `externalDetection`                        | `false`                 | Never detect: the application hands detections to `process`                                                                                                                                               |
+| `sceneLevels`                              | 1                       | Pyramid levels `detect` searches in the frame; an integer ≥ 1                                                                                                                                             |
+| `maxSceneKeypoints`                        | 300                     | `detect`'s keypoint budget in the frame; an integer ≥ 1                                                                                                                                                   |
+| `ratio`                                    | 0.8                     | `match`'s ratio test; in `(0, 1]`                                                                                                                                                                         |
+| `ransacThreshold`                          | 4 px                    | `estimateHomography`'s inlier threshold; finite and > 0                                                                                                                                                   |
+| `maxFrameLevels`                           | 4                       | Frame pyramid levels; fewer are built when the patches start on fewer (one on the camera path)                                                                                                            |
+| `alignMaxIterations`, `alignEpsilon`       | 30, 0.01 px             | `alignPatch`'s cap and convergence step                                                                                                                                                                   |
+| `photometric`                              | `true`                  | Gain and bias estimated per patch                                                                                                                                                                         |
+| `tukeyC`, `fitMaxIterations`, `fitEpsilon` | 4 px, 20, 1e-6 px       | `robustHomography`'s cutoff, cap and tolerance                                                                                                                                                            |
+| `minTrackedPatches`                        | 8                       | Fewest correspondences, and fewest inliers, a frame may fit; up to 12 correspondences the inlier bound refuses before `maxOutlierShare` would, at 13–14 both refuse at the same count                     |
+| `maxOutlierShare`                          | 0.45                    | Share of correspondences the fit may weigh 0: #64's breakdown                                                                                                                                             |
+| `maxFitRms`                                | 0.6 px                  | The fit's weighted RMS residual                                                                                                                                                                           |
+| `minPatchZncc`                             | 0.6                     | A converged patch's correlation with its window                                                                                                                                                           |
+| `conditioning`                             | `{ mode: "off" }`       | The conditioning signal's state: `"off"`, `"report"`, or `"refuse"` with `maxDScale` and `maxDOrth`, both required, numbers ≥ 0, `Infinity` for no bound; a threshold in another state is refused (below) |
+| `poseFilter`                               | `{ mode: "off" }`       | One Euro filtering of `pose`: `"off"`, or `"one-euro"` with `rotation`, `translation` (`{ minCutOff, beta }`) and `dCutOff`; an omitted one takes its derived value (below)                               |
+| `poseGuard`                                | `{ mode: "off" }`       | The closed form below a tilt threshold: `"off"`, or `"closed-form-below"` with `thresholdDeg` in `[0, 180]`, 10 when omitted; no claim that 10° suits a real camera (below)                               |
+| `secondTry`                                | `{ mode: "last-pose" }` | A second try from the last pose when the step of a lock with a previous pose is refused: `"last-pose"`, or `"off"`, which drops the lock at once (below)                                                  |
+| `clock`                                    | none                    | `() => ms`, for `timings`                                                                                                                                                                                 |
+| `rngFor`                                   | none                    | `({ timestampMs }) => rng`, called once per detection the tracker runs itself: the generator RANSAC draws from, passed on as `RansacOptions.rng`; `undefined` leaves the draw to the backend (below)      |
 
 **Seeding RANSAC.** The one random choice in the pipeline is RANSAC's
 minimal-sample draw inside `estimateHomography`. `detectTarget` takes an
@@ -678,43 +677,69 @@ has no tilt, and the frame keeps its selection. At 0 no frame is guarded.
 
 **The second try** ([#320](https://github.com/webarkit/webarkit/issues/320)).
 A step predicts this frame's homography from the last two. When the target
-brakes or turns, the prediction overshoots, the step is refused and the lock
-drops, although the target may still be close to where it was last seen. **Off by
-default** (`{ mode: "off" }`): nothing more runs, and no result carries a
-`secondTry` key. **On** (`{ mode: "last-pose" }`): when a held step, one
+brakes or turns, the prediction overshoots and the step is refused, although the
+target may still be close to where it was last seen. So when a held step, one
 whose lock has a previous pose beside the last, is refused, it runs once more on
-the same frame, from the last pose and with the same options.
+the same frame, from the last pose and with the same options, before the lock
+drops. **On by default** (`{ mode: "last-pose" }`), since
+[#321](https://github.com/webarkit/webarkit/issues/321); `{ mode: "off" }` turns
+it off.
 
 - **Accepted,** the second try's result is the frame's: `"TRACK"`, `trackLoss`
   `null`, `tracking` its counts, and the lock goes on with its velocity.
-- **Refused,** the frame goes on as with the option off: the lock drops,
-  `trackLoss` and `tracking` are the first step's, and a detection follows, or a
-  handed-in one is consumed.
+- **Refused,** by the step or by `conditioning` after it, the frame goes on as
+  with the option off: the lock drops, and a detection follows, or a handed-in one
+  is consumed. When the second step itself is refused, `trackLoss` and `tracking`
+  are the first step's. When the step accepts and `conditioning` refuses it,
+  `trackLoss` is `"conditioning"` and `tracking` is the second try's.
 - **It never follows** an accepted step, a lock's first step, the step that
   confirms a handed-in detection, or a refusal by `conditioning`. A second try
   the step accepts is read by `conditioning` like any accepted step.
-- **The result.** With the option on, every result carries `secondTry`: `null`
+- **The result.** Every result carries `secondTry`, unless the option is off: `null`
   when none ran, `{ kept: true, loss: null }` when the frame's result is the
   second try's, and `{ kept: false, loss }` when it is not, `loss` being the
   step's reason, or `"conditioning"`, which then is `trackLoss` too, `tracking`
   being the second try's. On a frame that then confirmed a handed-in
   detection, `trackLoss` and `tracking` are the confirming step's, as with the
   option off, and `secondTry` still says why the second try was refused.
+- **A tracker that only detects** holds no lock and never tries again. The default
+  puts `secondTry: null` on its results and changes nothing else in them.
 - **Its time** is one more step's, and is in `trackMs`, `pyramidMs`, `alignMs`
   and `fitMs`, kept or not.
 - **At construction** an unknown mode, and a key the option does not read, are
   each refused by name with a `RangeError`.
-- **Measured on desktop replays only**, with a tablet's pace modelled
+- **What a tablet showed**
+  ([its record](../../docs/benchmarks/2026-12-29-321-m18-tablet-session.md)): over
+  three clips, 52% fewer interruptions of the tracking a minute than with the
+  option off, from 16% to 91% fewer by clip, counted once both runs of a pair
+  tracked: before the first lock the option does nothing. No second try that was
+  kept gave a wrong pose, 5 px or more from a SIFT estimate of the frame, on 70
+  different frames of the clips: the farthest was 1.40 px from it. On a frame that
+  tries twice, the two steps took 23 to 30 ms more than one step, between the
+  medians. **The limits:** one target, one tablet, one day, recorded video and not
+  the camera; the gain is large on the two clips on which the idea was first seen,
+  and small on the third; and a faster device was not measured.
+- **The desktop checks before it**
   ([#319](https://github.com/webarkit/webarkit/issues/319),
-  [its record](../../docs/benchmarks/2026-12-25-319-m18-second-try.md)): at the
-  slower of the two paces tried it interrupted the tracking 37.5% fewer times per
-  minute. At the faster one it gained almost nothing, and two readings got slightly
-  worse: the `TRACK` share, 94.33% to 94.12%, and the wait for a new pose, 9.86 to
-  10.06 s per minute. A first check of the same idea, on the clips already in the
-  repository, ended with a no by its own rule; the second, on new footage, held. No
-  device has run it. Whether it is worth its time on one is
-  [#321](https://github.com/webarkit/webarkit/issues/321)'s question, which decides
-  the default.
+  [their record](../../docs/benchmarks/2026-12-25-319-m18-second-try.md)), with a
+  tablet's pace modelled: 37.5% fewer interruptions a minute at the slower of two
+  paces, and almost no gain at the faster, where two readings got slightly worse.
+  The first check, on the clips already in the repository, ended with a no by its
+  own rule; the second, on new footage, held.
+- **To turn it off,** pass `secondTry: { mode: "off" }`:
+
+    ```ts
+    const tracker = new NftTracker(cv, target, K, { secondTry: { mode: "off" } });
+    ```
+
+    A refused step then drops the lock at once, and no result carries the key:
+    the tracker as it was before the option. That is the choice when the time of a
+    single frame matters more than keeping the lock: a second try that is refused
+    adds its step to the frame, before the detection. One that is kept spares the
+    frame that detection, where the tracker detects itself.
+
+The figures from here to the end of **Known limitations** are of the tracker with
+the second try off, as they were measured.
 
 **What it survives**, measured on synthetic frames of the camera path (the
 pinball target at 0.45 in 270 × 360; `test/tracking/track_frame.test.ts`,
@@ -742,7 +767,8 @@ a median of 0.079 px.
   is detected again on every frame until it slows.
 - **A sudden rotation or change of scale can be tracked wrong for a frame or two.**
   From 4° of roll, or past 8% of scale, between two frames — on a step with
-  no velocity to predict it, such as a lock's first — one step may accept a
+  no velocity to predict it, such as a lock's first, or a second try, which
+  starts from the last pose — one step may accept a
   pose 0.55–1.6 px off (4–5° of roll; −4° already, on both views), up to
   9.4 px off (a target shrinking 8–11%) or 3.65 px off (growing 9%, one
   view), returned as `"TRACK"` with a quality of 0.12–0.20 (measured on 5

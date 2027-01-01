@@ -77,9 +77,9 @@ const CLI = fileURLToPath(new URL("../../scripts/compare-bench.mjs", import.meta
 const ON = { mode: "last-pose" };
 const OFF = { mode: "off" };
 
-describe("?secondTry=", () => {
-    const parse = (query) => parseRunParams(query, { bundledClips: [] });
+const parse = (query) => parseRunParams(query, { bundledClips: [] });
 
+describe("?secondTry=", () => {
     it("reads last-pose and off, and is null when absent or empty", () => {
         expect(SECOND_TRIES).toEqual(["last-pose", "off"]);
         expect(Object.isFrozen(SECOND_TRIES)).toBe(true);
@@ -118,8 +118,15 @@ describe("secondTryOption", () => {
         expect(secondTryOption("last-pose")).toEqual(ON);
         expect(secondTryOption("off")).toEqual(OFF);
         expect(secondTryOption(null)).toEqual(OFF);
-        // No ?secondTry= runs what a tracker without the option runs.
-        expect(secondTryOption(null)).toEqual(DEFAULT_SECOND_TRY);
+    });
+
+    // The page's own default, by the maintainer's choice (#321): its exports stay comparable
+    // with the older ones. The tracker's default is on, so the page must say off.
+    it("is off without ?secondTry=, where the tracker's own default is on", () => {
+        expect(DEFAULT_SECOND_TRY).toEqual(ON);
+        for (const query of ["", "?secondTry="]) {
+            expect(secondTryOption(parse(query).secondTry), query).toEqual(OFF);
+        }
     });
 
     it("is a fresh frozen object each call", () => {

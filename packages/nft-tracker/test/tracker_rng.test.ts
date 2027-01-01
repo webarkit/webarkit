@@ -109,6 +109,7 @@ describe("NftTracker's rngFor", () => {
         const asked: unknown[] = [];
         const rngs: (() => number)[] = [];
         const tracker = new NftTracker(backend, target, K, {
+            secondTry: { mode: "off" },
             rngFor: (f) => {
                 asked.push(f);
                 const rng = mulberry32(f.timestampMs);

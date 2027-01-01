@@ -51,9 +51,9 @@
  * as deep as the patches start), fits a homography to them
  * (`robustHomography`) and judges it (`trackFrame`). A step that fails drops
  * the lock, says why (`trackLoss`), and the same frame is detected again; a
- * detection that fails is `"LOST"`. With the `secondTry` option on, off by
- * default, a refused step whose lock had a previous pose is first tried again
- * from the last one ({@link SecondTryOptions}).
+ * detection that fails is `"LOST"`. Before the lock drops, a refused step
+ * whose lock had a previous pose is tried once more from the last one, by
+ * default: the `secondTry` option turns it off ({@link SecondTryOptions}).
  *
  * **Detection-only.** With `detectionOnly`, or a target that cannot be
  * tracked — no patches ("the tracker then runs in detection-only mode",
@@ -80,11 +80,11 @@
  * handed in while a lock holds is ignored (`detectionUse`). The tracker
  * keeps no request state and no frame: how many detections are in flight,
  * and of which frames, is the application's policy, and the worker is the
- * application's (ADR-0001 point 7). The default mode is M2's, unchanged:
- * the parity tests hold it there.
+ * application's (ADR-0001 point 7). Without the option the tracker is M2's,
+ * but for the second try, which M2 did not have.
  *
- * **What tracking survives**, measured on synthetic camera-path frames
- * (270 × 360, pinball at 0.45; track_frame.test.ts,
+ * **What tracking survives**, measured on synthetic camera-path frames with
+ * the second try off (270 × 360, pinball at 0.45; track_frame.test.ts,
  * tracker_state_machine.test.ts). One step recovers the pose — within 0.5 px
  * RMS at the patch centres — from a prediction up to 4 px, 3.5° of roll or 5%
  * of scale off, on every render measured. Past 4 px of translation it refuses
@@ -93,7 +93,7 @@
  * 4–5° of roll (−4° already, on both views), up to 9.4 px off when the
  * target shrinks 8–11% in one frame, and 3.65 px off when it grows 9% (one
  * view). That takes such a change on a step with no velocity to predict it —
- * a lock's first. After the 8–10% changes of scale and −4.5° of roll
+ * a lock's first, or a second try, which starts from the last pose. After the 8–10% changes of scale and −4.5° of roll
  * measured (5 renders × 2 views), the next step came within 0.9 px or
  * refused, and the one after within 0.25 px or re-detected; but the wrong
  * pose is returned as `"TRACK"` meanwhile, with a quality of 0.12–0.20. Right
@@ -461,16 +461,19 @@ export type PoseGuardOptions =
 export const DEFAULT_POSE_GUARD: PoseGuardOptions = Object.freeze({ mode: "off" });
 
 /**
- * A second try from the last pose (#320, M18): `"off"`, the default, or
- * `"last-pose"`. When `trackFrame` refuses the step of a lock with a
+ * A second try from the last pose (#320, M18): `"last-pose"`, the default
+ * (#321), or `"off"`. When `trackFrame` refuses the step of a lock with a
  * `previous` pose, the step runs once more on the same frame with
  * `previous = null`, so it starts from the last pose instead of the
  * prediction, with the same options.
  *
  * - **Accepted,** its result is the frame's result, and the lock is what any
  *   accepted step leaves: the old current pose, then the new one.
- * - **Refused,** the frame goes on as without the option: the lock drops, and
- *   `trackLoss` and `tracking` are the first step's.
+ * - **Refused,** by the step or by `conditioning` after it, the lock drops and
+ *   the frame goes on as with the option off. When the second step itself is
+ *   refused, `trackLoss` and `tracking` are the first step's. When the step
+ *   accepts and `conditioning` refuses it, `trackLoss` is `"conditioning"` and
+ *   `tracking` is the second try's.
  *
  * It never follows an accepted step; nor a lock's first step or the step that
  * confirms a consumed detection, which have no prediction to be wrong; nor a
@@ -478,17 +481,26 @@ export const DEFAULT_POSE_GUARD: PoseGuardOptions = Object.freeze({ mode: "off" 
  * try the step accepts is read by `conditioning` like any accepted step. Each
  * result carries what became of it as `secondTry` ({@link SecondTryReading}).
  *
- * **Measured on desktop replays only** (#319), with a tablet's pace modelled:
- * whether it is worth its time on a device is #321's question, and it stays off
- * until that is answered.
+ * With `"off"` a refused step drops the lock at once, as before the option
+ * existed, and no result has the `secondTry` key. A tracker that only detects
+ * holds no lock and never tries again: by default its results carry the key,
+ * `null`, and nothing else of them changes.
+ *
+ * **On by default for what a tablet measured**
+ * (docs/benchmarks/2026-12-29-321-m18-tablet-session.md): 52% fewer
+ * interruptions of the lock a minute over three clips, from 16% to 91% by clip,
+ * and on a frame that tries twice the two steps take 23 to 30 ms more than one.
+ * One target, one tablet, recorded video; the gain is large on the two clips on
+ * which the idea was first seen, and small on the third; a faster device was not
+ * measured.
  *
  * An unknown mode, and a key the option does not read, are each a
  * `RangeError` at construction.
  */
 export type SecondTryOptions = { readonly mode: "off" } | { readonly mode: "last-pose" };
 
-/** Off: a refused step drops the lock at once, as before the option existed. */
-export const DEFAULT_SECOND_TRY: SecondTryOptions = Object.freeze({ mode: "off" });
+/** On (#321): a refused step of a lock with a previous pose is tried once more, from the last pose. */
+export const DEFAULT_SECOND_TRY: SecondTryOptions = Object.freeze({ mode: "last-pose" });
 
 /**
  * What became of a frame's second try, with the `secondTry` option on.
