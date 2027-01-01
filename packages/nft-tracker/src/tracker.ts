@@ -469,8 +469,11 @@ export const DEFAULT_POSE_GUARD: PoseGuardOptions = Object.freeze({ mode: "off" 
  *
  * - **Accepted,** its result is the frame's result, and the lock is what any
  *   accepted step leaves: the old current pose, then the new one.
- * - **Refused,** the frame goes on as with the option off: the lock drops, and
- *   `trackLoss` and `tracking` are the first step's.
+ * - **Refused,** by the step or by `conditioning` after it, the lock drops and
+ *   the frame goes on as with the option off. When the second step itself is
+ *   refused, `trackLoss` and `tracking` are the first step's. When the step
+ *   accepts and `conditioning` refuses it, `trackLoss` is `"conditioning"` and
+ *   `tracking` is the second try's.
  *
  * It never follows an accepted step; nor a lock's first step or the step that
  * confirms a consumed detection, which have no prediction to be wrong; nor a

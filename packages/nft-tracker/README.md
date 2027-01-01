@@ -687,9 +687,11 @@ it off.
 
 - **Accepted,** the second try's result is the frame's: `"TRACK"`, `trackLoss`
   `null`, `tracking` its counts, and the lock goes on with its velocity.
-- **Refused,** the frame goes on as with the option off: the lock drops,
-  `trackLoss` and `tracking` are the first step's, and a detection follows, or a
-  handed-in one is consumed.
+- **Refused,** by the step or by `conditioning` after it, the frame goes on as
+  with the option off: the lock drops, and a detection follows, or a handed-in one
+  is consumed. When the second step itself is refused, `trackLoss` and `tracking`
+  are the first step's. When the step accepts and `conditioning` refuses it,
+  `trackLoss` is `"conditioning"` and `tracking` is the second try's.
 - **It never follows** an accepted step, a lock's first step, the step that
   confirms a handed-in detection, or a refusal by `conditioning`. A second try
   the step accepts is read by `conditioning` like any accepted step.

@@ -117,6 +117,7 @@ describe("the replay's second try (#321)", () => {
         ["nothing", {}],
         ["another option", { minTrackedPatches: 8 }],
         ["undefined", { secondTry: undefined }],
+        ["nothing, with no options at all", undefined],
     ])("is off when the caller says %s, whatever the package's default", (_, options) => {
         for (const mode of ["last-pose", "off"]) {
             const built = [];

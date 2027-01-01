@@ -54,7 +54,7 @@ export function loopTimes(pts, loops) {
  * whether or not its export says so: the package's default never decides it.
  */
 export function replayTrackerOptions(options) {
-    return { ...options, secondTry: options.secondTry ?? { mode: "off" } };
+    return { ...options, secondTry: options?.secondTry ?? { mode: "off" } };
 }
 
 /**
